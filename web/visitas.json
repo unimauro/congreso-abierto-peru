@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generado": "2026-11-27",
+  "generado": "2026-11-28",
   "desde": "2026-07-27",
   "fuente": "Registro de visitas del Congreso de la República (wb2server.congreso.gob.pe/regvisitastransparencia)",
   "nota": "Visitas registradas en el ingreso. Se atribuyen a un congresista cuando lo visitan a él o ella o a su despacho (asesores). No se publica el DNI de los visitantes."
  },
  "totales": {
-  "visitas": 84273,
-  "a_despachos": 48498,
+  "visitas": 84303,
+  "a_despachos": 48523,
   "congresistas_con_visitas": 190
  },
  "top_entidades": [
@@ -189,7 +189,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:02",
-     "salida": "",
+     "salida": "17:24",
      "visitante": "ACERO ZEGARRA, ERNESTINA",
      "entidad": "",
      "motivo": "REUNIÓN",
@@ -199,7 +199,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:02",
-     "salida": "",
+     "salida": "17:24",
      "visitante": "ROMERO CHICATA, MARINA",
      "entidad": "",
      "motivo": "REUNIÓN",
@@ -209,7 +209,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:01",
-     "salida": "",
+     "salida": "17:24",
      "visitante": "CACERES ANAYA, HIENY",
      "entidad": "",
      "motivo": "REUNIÓN",
@@ -649,7 +649,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:58",
-     "salida": "",
+     "salida": "17:37",
      "visitante": "ROJAS ROMERO, JOSE DANIEL",
      "entidad": "",
      "motivo": "NORMAL",
@@ -1608,7 +1608,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "12:54",
-     "salida": "",
+     "salida": "17:26",
      "visitante": "RODRIGUEZ MENDOZA, ROLAND FREDDY",
      "entidad": "",
      "motivo": "REUNIÓN",
@@ -2050,7 +2050,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:16",
-     "salida": "",
+     "salida": "17:37",
      "visitante": "MACHACA MENDIETA, MAGDALENA",
      "entidad": "COMUNIDAD CAMPESINA DE QUISPILLACCTA",
      "motivo": "NORMAL",
@@ -2060,7 +2060,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:15",
-     "salida": "",
+     "salida": "17:37",
      "visitante": "LOAYZA MENDOZA, RUBEN",
      "entidad": "",
      "motivo": "NORMAL",
@@ -2070,7 +2070,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:15",
-     "salida": "",
+     "salida": "17:37",
      "visitante": "AREVALO VASQUEZ, CESAR ULISES",
      "entidad": "",
      "motivo": "NORMAL",
@@ -2080,7 +2080,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:15",
-     "salida": "",
+     "salida": "17:37",
      "visitante": "NUÑEZ CONDE, ANTONIO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -2090,7 +2090,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:14",
-     "salida": "",
+     "salida": "17:38",
      "visitante": "DIAZ CUEVAS, LUIS",
      "entidad": "",
      "motivo": "NORMAL",
@@ -2453,14 +2453,14 @@
    "camara": "S",
    "nombre": "López Chau Nava, Pablo Alfonso",
    "sigla": "AN",
-   "total": 807,
-   "al_congresista": 763,
+   "total": 823,
+   "al_congresista": 779,
    "dias": 68,
    "por_mes": {
     "2026-08": 48,
     "2026-09": 89,
     "2026-10": 355,
-    "2026-11": 315
+    "2026-11": 331
    },
    "top_entidades": [
     [
@@ -2499,7 +2499,7 @@
    "top_tipos": [
     [
      "Normal",
-     756
+     772
     ],
     [
      "Eventos y ceremonias",
@@ -2509,8 +2509,168 @@
    "ultimas": [
     {
      "fecha": "2026-11-27",
+     "hora": "17:33",
+     "salida": "17:37",
+     "visitante": "HUACO MENDOZA, NITZA VIOLETA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:28",
+     "salida": "17:37",
+     "visitante": "POCORI CHOQUEHUANCA, ELOY HUGO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:27",
+     "salida": "17:37",
+     "visitante": "APAZA PALO, ERICK MAICOLL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:27",
+     "salida": "17:37",
+     "visitante": "QUISPE YDME , FREDY ERNAN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:26",
+     "salida": "17:37",
+     "visitante": "LOZANO DIAZ, ALFREDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:25",
+     "salida": "17:37",
+     "visitante": "LOPEZ DAVALOS, LAURA ISABEL",
+     "entidad": "MUNICIPALIDAD DE QUEQUEÑA AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:24",
+     "salida": "17:37",
+     "visitante": "RIVERA CANO, ALEXI GUILLERMO",
+     "entidad": "ALCALDE DE SOCABAYA AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:24",
+     "salida": "17:37",
+     "visitante": "RUELAS CASILLAS, MIRTA MAVEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:23",
+     "salida": "17:37",
+     "visitante": "GUILLEN MEZA , WENDY GABRIELA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:22",
+     "salida": "17:37",
+     "visitante": "LAZARTE RAMOS, HUGO EDGAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:21",
+     "salida": "17:37",
+     "visitante": "TALAVERA MENDOZA, OMAR MAGDIEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:20",
+     "salida": "17:37",
+     "visitante": "SARA GUTIERREZ, ANGEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:19",
+     "salida": "17:37",
+     "visitante": "CHUCTAYA HUARCA, MOISES JESUS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:18",
+     "salida": "17:37",
+     "visitante": "SUPO QUICO, CIRILO METADIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:17",
+     "salida": "17:37",
+     "visitante": "YANQUE CALLA, WILBER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:17",
+     "salida": "17:37",
+     "visitante": "CHECCYA FLORES, JULIO CESAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
+    },
+    {
+     "fecha": "2026-11-27",
      "hora": "16:01",
-     "salida": "",
+     "salida": "17:38",
      "visitante": "LOPEZ FLORES, LUCIANO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -2520,7 +2680,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:54",
-     "salida": "",
+     "salida": "17:38",
      "visitante": "ORDOÑEZ ALCANTARA , OSWALDO ALBERTO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -2601,7 +2761,7 @@
      "fecha": "2026-11-27",
      "hora": "14:30",
      "salida": "17:01",
-     "visitante": "Guillen Meza, Wendy Gabriela",
+     "visitante": "GUILLEN MEZA , WENDY GABRIELA",
      "entidad": "",
      "motivo": "NORMAL - CAPACITACION A AUTORIDADES ELECTAS 2027 - 2030 - SALA DAVID SAMANEZ",
      "tipo": "Normal",
@@ -2744,166 +2904,6 @@
      "visitante": "ANHUAMAN LEON, JIMMY D'MARTI",
      "entidad": "CONTRALORIA",
      "motivo": "NORMAL - CAPACITACION A AUTORIDADES ELECTAS 2027 - 2030 - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:57",
-     "salida": "16:53",
-     "visitante": "LAZARTE RAMOS, HUGO EDGAR",
-     "entidad": "",
-     "motivo": "NORMAL - CAPACITACION A AUTORIDADES ELECTAS 2027 - 2030 - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:56",
-     "salida": "16:53",
-     "visitante": "APAZA PALO, ERICK MAICOLL",
-     "entidad": "",
-     "motivo": "NORMAL - CAPACITACION A AUTORIDADES ELECTAS 2027 - 2030 - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:54",
-     "salida": "16:53",
-     "visitante": "RIVERA CANO, ALEXI GUILLERMO",
-     "entidad": "ALCALDE DE SOCABAYA AREQUIPA",
-     "motivo": "NORMAL - CAPACITACION A AUTORIDADES ELECTAS 2027 - 2030 - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:54",
-     "salida": "16:53",
-     "visitante": "LOZANO DIAZ, ALFREDO",
-     "entidad": "",
-     "motivo": "NORMAL - CAPACITACION A AUTORIDADES ELECTAS 2027 - 2030 - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:29",
-     "salida": "16:23",
-     "visitante": "PECEROS SILVA, CARLA",
-     "entidad": "CONTRALORIA",
-     "motivo": "NORMAL - CAPACITACION A AUTORIDADES ELECTAS 2027 - 2030 - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:10",
-     "salida": "13:35",
-     "visitante": "HINOJOSA RAMOS, JESUS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:09",
-     "salida": "13:00",
-     "visitante": "VILCHEZ VILCHEZ , TITO ROBERTO",
-     "entidad": "DOCENTE D ELA UNI",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "10:19",
-     "salida": "10:28",
-     "visitante": "ORTEGA ROJAS, YESMI KATIA",
-     "entidad": "UNIVERSIDAD NACIONAL DEL CALLAO",
-     "motivo": "NORMAL - REUNION DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "10:19",
-     "salida": "10:26",
-     "visitante": "DELGADO YULGO, ROY",
-     "entidad": "UNIVERDAD NACIONAL SAN CRISTOBAL",
-     "motivo": "NORMAL - REUNION DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "10:16",
-     "salida": "10:28",
-     "visitante": "GUERRERO ROLDAN, FELIX ALFREDO",
-     "entidad": "",
-     "motivo": "NORMAL - REUNION DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "10:04",
-     "salida": "10:28",
-     "visitante": "SARMIENTO MAMANI, VILMA",
-     "entidad": "",
-     "motivo": "NORMAL - REUNION DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "09:06",
-     "salida": "10:28",
-     "visitante": "ALZAMORA RIVERO, CRISTINA ASUNCION",
-     "entidad": "UNIVERSIDAD FEDERICO VILLARREAL",
-     "motivo": "NORMAL - REUNION DE TRABAJADORES DE RECTORES - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "09:06",
-     "salida": "10:30",
-     "visitante": "SAENZ COSQUILLO, BRUCE VLADIMIR",
-     "entidad": "ASOCIACION DE UNIVERSIDADES NACIONALES",
-     "motivo": "NORMAL - REUNION DE TRABAJADORES DE RECTORES - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "09:06",
-     "salida": "10:28",
-     "visitante": "TERRONES SILVA, ANA DORIS",
-     "entidad": "UNIV. VILLAREAL",
-     "motivo": "NORMAL - REUNION DE TRABAJADORES DE RECTORES - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "09:05",
-     "salida": "10:19",
-     "visitante": "RODRIGUEZ RODRIGUEZ, JUAN MARTIN",
-     "entidad": "UNIV. NAC DE INGIENERIA",
-     "motivo": "NORMAL - REUNION DE TRABAJADORES DE RECTORES - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "09:05",
-     "salida": "10:21",
-     "visitante": "Arce Saavedra, Thony",
-     "entidad": "",
-     "motivo": "NORMAL - REUNION DE TRABAJADORES DE RECTORES - SALA DAVID SAMANEZ",
      "tipo": "Normal",
      "anfitrion": "LOPEZ CHAU, PABLO ALFONSO"
     }
@@ -4777,6 +4777,479 @@
    ]
   },
   {
+   "camara": "S",
+   "nombre": "Barragán Coloma, Daniel Hugo",
+   "sigla": "PCO",
+   "total": 641,
+   "al_congresista": 567,
+   "dias": 79,
+   "por_mes": {
+    "2026-07": 1,
+    "2026-08": 144,
+    "2026-09": 146,
+    "2026-10": 142,
+    "2026-11": 208
+   },
+   "top_entidades": [
+    [
+     "ASOCIACION PRODUCTORES AGROPECUARIOS LAMBAYEQUE",
+     12
+    ],
+    [
+     "COORDINADORA DE CODIP",
+     7
+    ],
+    [
+     "MINISTERIO PUBLICO",
+     6
+    ],
+    [
+     "MINISTERIO DE ENERGIA Y MINAS",
+     6
+    ],
+    [
+     "CONTRALORIA",
+     6
+    ],
+    [
+     "JUNTA DE USUARIOS DEL SECTOR HIDRAULICO MENOR LA LECHE",
+     5
+    ],
+    [
+     "ACTIVOS MINEROS",
+     4
+    ],
+    [
+     "MACROSUR",
+     3
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     621
+    ],
+    [
+     "Sesión de comisión senado",
+     7
+    ],
+    [
+     "Sesión de comisión",
+     7
+    ],
+    [
+     "Prensa",
+     3
+    ],
+    [
+     "Sesión de comisión bicameral",
+     2
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:42",
+     "salida": "19:12",
+     "visitante": "TUESTA GATICA, ROMMER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:41",
+     "salida": "19:02",
+     "visitante": "PACA CCOAQUIRA, JENNY SOLEDAD",
+     "entidad": "MACROSUR",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:40",
+     "salida": "19:02",
+     "visitante": "GARCIA ORTIZ, RAQUEL",
+     "entidad": "CONASMAPE",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:39",
+     "salida": "19:02",
+     "visitante": "TABOADA MITMA, JOHNNY ISAIAS",
+     "entidad": "MACROSUR MINEROS DEL PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:38",
+     "salida": "19:02",
+     "visitante": "CAMPOS HUAYHUAPUMA, ADRIAN DAVID",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:38",
+     "salida": "19:02",
+     "visitante": "AMANQUI QUISPE, DAVID JESUS",
+     "entidad": "MACROSUR",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:38",
+     "salida": "19:02",
+     "visitante": "MENDOZA CHIHUANCO, MARY JUSTINA",
+     "entidad": "CONASMAPE NACIONAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:38",
+     "salida": "19:02",
+     "visitante": "VEGA LAYME , BONIFACIO",
+     "entidad": "MACROSUR",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "17:37",
+     "salida": "19:02",
+     "visitante": "INGUNZA RAMIREZ, MAIRY ISABEL",
+     "entidad": "CONFESUR",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "15:52",
+     "salida": "17:25",
+     "visitante": "LESCANO ZEVALLOS, VICTOR ANDRES",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "15:52",
+     "salida": "17:25",
+     "visitante": "FUENTES COLE, ERNESTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "15:01",
+     "salida": "19:25",
+     "visitante": "PAREDES VALENCIA, JOSE CARLOS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "13:29",
+     "salida": "14:16",
+     "visitante": "DIAZ MONAGO, EDWIN JHOEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "13:27",
+     "salida": "14:16",
+     "visitante": "BUSTAMENTE MORENO, EDNA MARIETTA",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE OXAPAMPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-26",
+     "hora": "16:38",
+     "salida": "17:55",
+     "visitante": "CHOQUEHUANCA GUEVARA, ALFREDO",
+     "entidad": "SIN INSTITUCIÓN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-26",
+     "hora": "16:37",
+     "salida": "17:55",
+     "visitante": "HUARACA TOLEDO, YASKA GUILLERMINA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-26",
+     "hora": "11:34",
+     "salida": "13:13",
+     "visitante": "CELIS RAMIREZ, CARLOS FRANK",
+     "entidad": "SOCIEDAD MISIONERA MUNDIAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-26",
+     "hora": "09:38",
+     "salida": "11:07",
+     "visitante": "ROLDAN ARGANDOÑA, DELFOR OMAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "13:39",
+     "salida": "14:21",
+     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "13:01",
+     "salida": "",
+     "visitante": "FERNANDEZ VELARDE, MAIKA ELIANA",
+     "entidad": "COORDINADORA DE CODIP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "11:21",
+     "salida": "13:22",
+     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "11:21",
+     "salida": "12:40",
+     "visitante": "TAPIA MEDINA, GLADYS VICTORIA",
+     "entidad": "ASOC. AMIP- LIMA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "17:29",
+     "salida": "18:14",
+     "visitante": "PAREDES VALENCIA, JOSE CARLOS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "16:36",
+     "salida": "17:18",
+     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "16:31",
+     "salida": "17:04",
+     "visitante": "QUILLAS RODRIGUEZ, ORCELIO FELIPE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "15:48",
+     "salida": "16:55",
+     "visitante": "GONZALEZ FARFAN, MARIA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "15:46",
+     "salida": "16:55",
+     "visitante": "MANSILLA RODRIGUEZ, AUGUSTO MARTIN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "15:32",
+     "salida": "16:02",
+     "visitante": "HUIDOBRO ESPINOZA, CARMEN ROSA",
+     "entidad": "ESLIMP CALLAO S.A.",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:23",
+     "salida": "14:54",
+     "visitante": "DAVILA SILVA, MAURO",
+     "entidad": "",
+     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:22",
+     "salida": "14:55",
+     "visitante": "ARRISBASPLATA BECERRA, EVRE EDINSM",
+     "entidad": "",
+     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:22",
+     "salida": "14:55",
+     "visitante": "GALLARDO VILLEGAS, SLYN EVER",
+     "entidad": "",
+     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:21",
+     "salida": "14:55",
+     "visitante": "FLORES PENSA, ITALO CARLO",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "11:12",
+     "salida": "11:37",
+     "visitante": "YUGRA CARCASI, KARINA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MALAGA CARCASI, CENIT"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "11:12",
+     "salida": "11:37",
+     "visitante": "BUSTINZA BUSTINZA, JIMY FRED",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MALAGA CARCASI, CENIT"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "16:36",
+     "salida": "17:13",
+     "visitante": "FIGUEROA ALVARADO, JAIME ROBERTO",
+     "entidad": "",
+     "motivo": "NORMAL - ME INDICA QUE LO REGISTRE EL AUX. ARRASCO OMAR, PORQUE INGRESO CON EL SEND.",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "16:09",
+     "salida": "16:48",
+     "visitante": "ANGULO RIVAS, ROCIO TERESA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MALAGA CARCASI, CENIT"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "16:07",
+     "salida": "16:48",
+     "visitante": "ANGULO RIVAS, SISSI DEL PILAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MALAGA CARCASI, CENIT"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "14:11",
+     "salida": "14:43",
+     "visitante": "ROLDAN ARGANDOÑA, DELFOR OMAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "13:01",
+     "salida": "14:10",
+     "visitante": "COSME HUERTA, ALEX JOSE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "12:48",
+     "salida": "14:10",
+     "visitante": "CHOQUEHUANCA GUEVARA, ALFREDO",
+     "entidad": "SIN INSTITUCIÓN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    }
+   ]
+  },
+  {
    "camara": "D",
    "nombre": "Bazán Calderón, Diego Alonso Fernando",
    "sigla": "RP",
@@ -4837,7 +5310,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "17:07",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "PALOMINO VILLAVERDE, CESAR AUGUSTO",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4847,7 +5320,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "17:02",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "ZANABRIA PEREZ, CRISTIAN JOHN",
      "entidad": "BETHEL",
      "motivo": "PRENSA - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4857,7 +5330,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "17:02",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "DEL ROSARIO NAVARRO, HERNAN ABEL",
      "entidad": "TV PERU-PRENSA",
      "motivo": "PRENSA - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4867,7 +5340,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:54",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "JARA QUEZADA, QUETVER LEANDRO",
      "entidad": "FISE",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4877,7 +5350,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:45",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "GALINDO SALAZAR, ROXANA",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - EVENTO:PRESENTACION DEL LIBRO ENERGIA PARA TODOS.",
@@ -4887,7 +5360,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:38",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "GARCIA PORTUGAL, JULISSA",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4897,7 +5370,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:31",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "FIGUEROA VALDERRAMA, PATRICIA HILDA ELIZABETH",
      "entidad": "PETROTAL",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4907,7 +5380,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:27",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "VELASQUEZ VENTURA, VLADIMIE",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4917,7 +5390,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:27",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "MOGOLLON ÑAÑEZ, RAYMUNDO JESUS",
      "entidad": "SOCIEDAD NACIONAL DE MINERÍA, PETRÓLEO Y ENERGÍA – SNMPE",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4927,7 +5400,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:27",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "ZAPLANA LUNA VICTORIA , JUAN CARLOS",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4937,7 +5410,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:16",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "VILCHEZ OCOÑA , EDISON",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4947,7 +5420,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:15",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "AGAMA DE LOPEZ, MARTHA ELVIRA",
      "entidad": "ASEG",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4957,7 +5430,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:14",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "GARCIA PORTUGAL, ERICK GIDELBERTH",
      "entidad": "COLEGIO DE INGENIEROS",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -4977,7 +5450,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:02",
-     "salida": "",
+     "salida": "19:03",
      "visitante": "GARCIA PORTUGAL, JIMMY",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - PRESENTACION DE LIBRO ENERGIA PARA TODOS",
@@ -5017,7 +5490,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:13",
-     "salida": "",
+     "salida": "19:13",
      "visitante": "ALMEYDA PACHAS, NANCY MARGOT",
      "entidad": "ENTIDAD PÚBLICA - CONSEJO REGIONAL 3 DE LIMA METROPOLITANA DE ENFERMEROS",
      "motivo": "INVITADO A EVENTO - RECONOCIMIENTO A LOS CONCILIADORES EN EL PERU",
@@ -5027,7 +5500,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "14:47",
-     "salida": "",
+     "salida": "19:26",
      "visitante": "HERRERA ALARCON, MARUJA",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - RECONOCIMIENTO A LOS CONCILIADORES EN EL PERU",
@@ -5698,479 +6171,6 @@
   },
   {
    "camara": "S",
-   "nombre": "Barragán Coloma, Daniel Hugo",
-   "sigla": "PCO",
-   "total": 632,
-   "al_congresista": 567,
-   "dias": 79,
-   "por_mes": {
-    "2026-07": 1,
-    "2026-08": 144,
-    "2026-09": 146,
-    "2026-10": 142,
-    "2026-11": 199
-   },
-   "top_entidades": [
-    [
-     "ASOCIACION PRODUCTORES AGROPECUARIOS LAMBAYEQUE",
-     12
-    ],
-    [
-     "COORDINADORA DE CODIP",
-     7
-    ],
-    [
-     "MINISTERIO PUBLICO",
-     6
-    ],
-    [
-     "MINISTERIO DE ENERGIA Y MINAS",
-     6
-    ],
-    [
-     "CONTRALORIA",
-     6
-    ],
-    [
-     "JUNTA DE USUARIOS DEL SECTOR HIDRAULICO MENOR LA LECHE",
-     5
-    ],
-    [
-     "ACTIVOS MINEROS",
-     4
-    ],
-    [
-     "SOCIEDAD MISIONERA MUNDIAL",
-     3
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     612
-    ],
-    [
-     "Sesión de comisión senado",
-     7
-    ],
-    [
-     "Sesión de comisión",
-     7
-    ],
-    [
-     "Prensa",
-     3
-    ],
-    [
-     "Sesión de comisión bicameral",
-     2
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-11-27",
-     "hora": "15:52",
-     "salida": "",
-     "visitante": "LESCANO ZEVALLOS, VICTOR ANDRES",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "15:52",
-     "salida": "",
-     "visitante": "FUENTES COLE, ERNESTO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "15:01",
-     "salida": "",
-     "visitante": "PAREDES VALENCIA, JOSE CARLOS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:29",
-     "salida": "14:16",
-     "visitante": "DIAZ MONAGO, EDWIN JHOEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "13:27",
-     "salida": "14:16",
-     "visitante": "BUSTAMENTE MORENO, EDNA MARIETTA",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE OXAPAMPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "16:38",
-     "salida": "17:55",
-     "visitante": "CHOQUEHUANCA GUEVARA, ALFREDO",
-     "entidad": "SIN INSTITUCIÓN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "16:37",
-     "salida": "17:55",
-     "visitante": "HUARACA TOLEDO, YASKA GUILLERMINA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "11:34",
-     "salida": "13:13",
-     "visitante": "CELIS RAMIREZ, CARLOS FRANK",
-     "entidad": "SOCIEDAD MISIONERA MUNDIAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "09:38",
-     "salida": "11:07",
-     "visitante": "ROLDAN ARGANDOÑA, DELFOR OMAR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "CORNEJO SILVA, MARIA DEL PILAR"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "13:39",
-     "salida": "14:21",
-     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "13:01",
-     "salida": "",
-     "visitante": "FERNANDEZ VELARDE, MAIKA ELIANA",
-     "entidad": "COORDINADORA DE CODIP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "11:21",
-     "salida": "13:22",
-     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "11:21",
-     "salida": "12:40",
-     "visitante": "TAPIA MEDINA, GLADYS VICTORIA",
-     "entidad": "ASOC. AMIP- LIMA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "17:29",
-     "salida": "18:14",
-     "visitante": "PAREDES VALENCIA, JOSE CARLOS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "16:36",
-     "salida": "17:18",
-     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "16:31",
-     "salida": "17:04",
-     "visitante": "QUILLAS RODRIGUEZ, ORCELIO FELIPE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "15:48",
-     "salida": "16:55",
-     "visitante": "GONZALEZ FARFAN, MARIA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "15:46",
-     "salida": "16:55",
-     "visitante": "MANSILLA RODRIGUEZ, AUGUSTO MARTIN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "15:32",
-     "salida": "16:02",
-     "visitante": "HUIDOBRO ESPINOZA, CARMEN ROSA",
-     "entidad": "ESLIMP CALLAO S.A.",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:23",
-     "salida": "14:54",
-     "visitante": "DAVILA SILVA, MAURO",
-     "entidad": "",
-     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:22",
-     "salida": "14:55",
-     "visitante": "ARRISBASPLATA BECERRA, EVRE EDINSM",
-     "entidad": "",
-     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:22",
-     "salida": "14:55",
-     "visitante": "GALLARDO VILLEGAS, SLYN EVER",
-     "entidad": "",
-     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:21",
-     "salida": "14:55",
-     "visitante": "FLORES PENSA, ITALO CARLO",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL - COMISION EN ASUNTOS DE DESARROLLO PRODUCTIVO ENERGIA Y MINAS INFRAESTRUCTURA Y TRABAJO DEL SENADO",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "11:12",
-     "salida": "11:37",
-     "visitante": "YUGRA CARCASI, KARINA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MALAGA CARCASI, CENIT"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "11:12",
-     "salida": "11:37",
-     "visitante": "BUSTINZA BUSTINZA, JIMY FRED",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MALAGA CARCASI, CENIT"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "16:36",
-     "salida": "17:13",
-     "visitante": "FIGUEROA ALVARADO, JAIME ROBERTO",
-     "entidad": "",
-     "motivo": "NORMAL - ME INDICA QUE LO REGISTRE EL AUX. ARRASCO OMAR, PORQUE INGRESO CON EL SEND.",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "16:09",
-     "salida": "16:48",
-     "visitante": "ANGULO RIVAS, ROCIO TERESA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MALAGA CARCASI, CENIT"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "16:07",
-     "salida": "16:48",
-     "visitante": "ANGULO RIVAS, SISSI DEL PILAR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MALAGA CARCASI, CENIT"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "14:11",
-     "salida": "14:43",
-     "visitante": "ROLDAN ARGANDOÑA, DELFOR OMAR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "13:01",
-     "salida": "14:10",
-     "visitante": "COSME HUERTA, ALEX JOSE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "12:48",
-     "salida": "14:10",
-     "visitante": "CHOQUEHUANCA GUEVARA, ALFREDO",
-     "entidad": "SIN INSTITUCIÓN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "12:42",
-     "salida": "14:10",
-     "visitante": "RAMOS RIVERA, ALEJANDRO HIPOLITO",
-     "entidad": "FEDERACION DE CONSTRUCCION CIVIL / OPERARIO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "11:57",
-     "salida": "12:51",
-     "visitante": "CUYA HUIZA, GIRBERTO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "11:06",
-     "salida": "12:52",
-     "visitante": "PAJUELO ZORRILLA, RENATO DANIEL",
-     "entidad": "AGENCIA ANDINA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "11:05",
-     "salida": "12:52",
-     "visitante": "CHILLITUPA TANTAS, BRUNO RODRIGO",
-     "entidad": "LATINA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "16:32",
-     "salida": "17:49",
-     "visitante": "QUISPE INGA, ELMER",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "16:31",
-     "salida": "17:49",
-     "visitante": "VARGAS HUAMAN, ROSA MARIA ANTONIETA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "16:29",
-     "salida": "17:49",
-     "visitante": "VARGAS PADILLA, MARISOL MADELEINE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "16:18",
-     "salida": "16:21",
-     "visitante": "QUISPE CHOCCÑA , JUAN CARLOS",
-     "entidad": "ENTIDAD PRIVADA - NEGOCIACIONES JULICAR EIRL",
-     "motivo": "MANTENIMIENTO PROGRAMADO - ACONDICIONAMIENTO DE LOS BOÑOS EN LA OF. DIPUTADA NAVAS",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "16:17",
-     "salida": "16:21",
-     "visitante": "BARDALES VILLANUEVA, JAVIER HENRY",
-     "entidad": "ENTIDAD PRIVADA - NEGOCIACIONES JULICAR E. I. R. L.",
-     "motivo": "MANTENIMIENTO PROGRAMADO - ACONDICIONAMIENTO DE LOS BOÑOS EN LA OF. DIPUTADA NAVAS",
-     "tipo": "Normal",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    }
-   ]
-  },
-  {
-   "camara": "S",
    "nombre": "Moyano Delgado, Martha Lupe",
    "sigla": "FP",
    "total": 598,
@@ -6230,7 +6230,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "17:04",
-     "salida": "",
+     "salida": "17:50",
      "visitante": "ZUZUNAGA FILINICH, ROMULO JORGE",
      "entidad": "",
      "motivo": "OTROS",
@@ -6240,7 +6240,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "17:04",
-     "salida": "",
+     "salida": "17:50",
      "visitante": "BORJAS OLAECHEA, ANGEL ALBERTO",
      "entidad": "",
      "motivo": "OTROS",
@@ -7154,7 +7154,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "12:10",
-     "salida": "",
+     "salida": "19:25",
      "visitante": "DIAZ PONCE, VICTOR ALBERTO",
      "entidad": "SINDICATO REGISTROS PUBLICOS",
      "motivo": "NORMAL",
@@ -7174,7 +7174,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "09:56",
-     "salida": "",
+     "salida": "19:25",
      "visitante": "GUTIERREZ SALAZAR, JESUS",
      "entidad": "",
      "motivo": "NORMAL - AUTORIZADO POR LA SRTA CYNTHIA GAMARRA MUNDACA.",
@@ -14235,7 +14235,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "09:45",
-     "salida": "",
+     "salida": "19:25",
      "visitante": "PLAZA ARBULU, MIGUEL ANTONIO RAFAEL",
      "entidad": "",
      "motivo": "NORMAL - AUTORIZADO POR EL MISMO ASESOR",
@@ -18273,7 +18273,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:10",
-     "salida": "",
+     "salida": "17:34",
      "visitante": "GRONERTH PINEDO, ROGER",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18734,7 +18734,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:57",
-     "salida": "",
+     "salida": "19:52",
      "visitante": "REVILLA TORRES, MOISES",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18744,7 +18744,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:55",
-     "salida": "",
+     "salida": "19:52",
      "visitante": "VALENTIN MENDOZA, RUBEN",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18754,7 +18754,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:53",
-     "salida": "",
+     "salida": "19:13",
      "visitante": "ALMERCO OSCATEGUI, MELVA",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18764,7 +18764,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:53",
-     "salida": "",
+     "salida": "19:38",
      "visitante": "RAMOS BATALLA, PATRICIA",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18774,7 +18774,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:52",
-     "salida": "",
+     "salida": "19:52",
      "visitante": "YAURIVILCA MUEDAS, JHEIDY",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18784,7 +18784,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:50",
-     "salida": "",
+     "salida": "19:38",
      "visitante": "HUAMANLAZO LAZARO, ROGEL ALFREDO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18794,7 +18794,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:49",
-     "salida": "",
+     "salida": "19:52",
      "visitante": "REVILLA GUERRA, JEFERSON MOISES",
      "entidad": "",
      "motivo": "NORMAL",
@@ -18804,7 +18804,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:48",
-     "salida": "",
+     "salida": "19:52",
      "visitante": "SALVATIERRA MEZA, GROVER",
      "entidad": "",
      "motivo": "NORMAL",
@@ -19199,7 +19199,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "08:27",
-     "salida": "",
+     "salida": "19:25",
      "visitante": "ODAR SANDOVAL, VICENTA JANET",
      "entidad": "",
      "motivo": "NORMAL - PERSONAL DE APOYO, SEGUN CORREO ELECTRONICO.",
@@ -22436,7 +22436,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:54",
-     "salida": "",
+     "salida": "22:55",
      "visitante": "SANCHEZ RAMIREZ, ORLANDO",
      "entidad": "PNP",
      "motivo": "NORMAL - MESA DE TRABAJO DEFENSA NACIONAL Y ORDEN INTERNO GRUPO MULTIPARTIDARIO PARA LEA REFORMA POLICIAL",
@@ -22446,7 +22446,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:37",
-     "salida": "",
+     "salida": "22:55",
      "visitante": "CORREA CARLOS, ROMEL",
      "entidad": "PNP",
      "motivo": "NORMAL - MESA DE TRABAJO: REFORMA POLICIAL",
@@ -22456,7 +22456,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:36",
-     "salida": "",
+     "salida": "22:55",
      "visitante": "ROMAÑA ACOSTA, HENRY TOMAS",
      "entidad": "PNP",
      "motivo": "NORMAL - MESA DE TRABAJO: REFORMA POLICIAL",
@@ -22466,7 +22466,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:35",
-     "salida": "",
+     "salida": "22:55",
      "visitante": "REYES HINOJOSA, ISAAC",
      "entidad": "PNP",
      "motivo": "NORMAL - MESA DE TRABAJO: REFORMA POLICIAL",
@@ -22476,7 +22476,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:35",
-     "salida": "",
+     "salida": "22:55",
      "visitante": "CARPIO LAMAS, JUAN JOSE",
      "entidad": "PNP",
      "motivo": "NORMAL - MESA DE TRABAJO: REFORMA POLICIAL",
@@ -29392,7 +29392,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "09:49",
-     "salida": "",
+     "salida": "19:25",
      "visitante": "GONZALEZ CHAVEZ , EDUARDO MARTIN",
      "entidad": "MINISTERIO DE ECONOMIA Y FINANZAS",
      "motivo": "NORMAL",
@@ -31697,7 +31697,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "16:54",
-     "salida": "",
+     "salida": "17:12",
      "visitante": "GOMEZ TEJADA, JUAN PABLO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -33098,7 +33098,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "15:09",
-     "salida": "",
+     "salida": "17:38",
      "visitante": "QUISPE CHUCHON, MIGUEL",
      "entidad": "",
      "motivo": "NORMAL",
@@ -38156,7 +38156,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "13:59",
-     "salida": "",
+     "salida": "22:55",
      "visitante": "ABAD NAVARRO, ROSA ANGELICA",
      "entidad": "DIRECTOR LEGAL Y REGULATORIA DE IPT",
      "motivo": "NORMAL - MESA DE TRABAJO PROYECTOS DE GRAN ENVERGADURA Y CIERRE DE BRECHA EN LA REGION TUMBES",
@@ -48724,7 +48724,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "14:54",
-     "salida": "",
+     "salida": "19:25",
      "visitante": "GARCIA CLAVIJO, DANIEL GONZALO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -53758,7 +53758,7 @@
     {
      "fecha": "2026-11-27",
      "hora": "13:31",
-     "salida": "",
+     "salida": "19:25",
      "visitante": "RIOJAS NIZAMA , DIEGO DE JESUS",
      "entidad": "",
      "motivo": "NORMAL",

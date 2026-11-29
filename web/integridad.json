@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generado": "2026-11-26",
+  "generado": "2026-11-28",
   "fechas": {
-   "sancionados.csv": "2026-11-21",
-   "sancionados_multa.csv": "2024-05-18",
+   "sancionados.csv": "2026-11-28",
+   "sancionados_multa.csv": "2026-11-28",
    "penalidades.csv": "2021-09-29",
    "Socios.csv": "2021-09-29",
    "representantes.csv": "2021-09-29",
@@ -15,7 +15,7 @@
  },
  "totales": {
   "proveedores_revisados": 184,
-  "con_sancion": 32,
+  "con_sancion": 30,
   "vigentes": 9,
   "contratados_durante_sancion": 0,
   "con_penalidades": 6,
@@ -270,24 +270,6 @@
    "durante_sancion": []
   },
   {
-   "ruc": "20106897914",
-   "nombre": "ENTEL PERU S.A.",
-   "procesos_congreso": 5,
-   "monto_congreso": 3928743.52,
-   "vigente": false,
-   "sanciones": [
-    {
-     "tipo": "inhabilitación",
-     "inicio": "2022-09-19",
-     "fin": "2022-11-22",
-     "resolucion": "791-2022-TCE-S3",
-     "motivo": "Contratar con el Estado estando en cualquiera de los supuestos de impedimento previstos en el art. 11 de esta Ley"
-    }
-   ],
-   "penalidades": [],
-   "durante_sancion": []
-  },
-  {
    "ruc": "20100139848",
    "nombre": "ASCENSORES SCHINDLER DEL PERU S A",
    "procesos_congreso": 6,
@@ -302,25 +284,6 @@
      "monto": 220.0
     }
    ],
-   "durante_sancion": []
-  },
-  {
-   "ruc": "20565643496",
-   "nombre": "GLOBAL FUEL SOCIEDAD ANONIMA",
-   "procesos_congreso": 4,
-   "monto_congreso": 1606280.0,
-   "vigente": false,
-   "sanciones": [
-    {
-     "tipo": "multa",
-     "inicio": "2022-03-23",
-     "fin": "2022-03-30",
-     "resolucion": "767-2022-TCE-S5",
-     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
-     "monto": 35712.0
-    }
-   ],
-   "penalidades": [],
    "durante_sancion": []
   },
   {
@@ -372,6 +335,14 @@
    "vigente": false,
    "sanciones": [
     {
+     "tipo": "multa",
+     "inicio": "2026-01-26",
+     "fin": "2025-12-30",
+     "resolucion": "8334-2025-TCP-S6",
+     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
+     "monto": 161998.15
+    },
+    {
      "tipo": "inhabilitación",
      "inicio": "2024-12-18",
      "fin": "2025-06-18",
@@ -412,6 +383,25 @@
      "monto": 100.0
     }
    ],
+   "durante_sancion": []
+  },
+  {
+   "ruc": "20602471277",
+   "nombre": "RAM & MAR INGENIEROS S.A.C.",
+   "procesos_congreso": 1,
+   "monto_congreso": 421591.58,
+   "vigente": false,
+   "sanciones": [
+    {
+     "tipo": "multa",
+     "inicio": "2024-11-04",
+     "fin": "2024-11-05",
+     "resolucion": "3815-2024-TCE-S5",
+     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
+     "monto": 8525.0
+    }
+   ],
+   "penalidades": [],
    "durante_sancion": []
   },
   {
@@ -553,6 +543,33 @@
      "fin": "2025-07-07",
      "resolucion": "1335-2025-TCE-S1",
      "motivo": "Presentar información inexacta a las Entidades, al Tribunal de Contrataciones del Estado, al Registro Nacional de Proveedores (RNP), al Organismo Supervisor de las Contrataciones del Estado (OSCE) y a la Central de Compras Públicas–Perú Compras."
+    },
+    {
+     "tipo": "multa",
+     "inicio": "2024-10-31",
+     "fin": "2025-02-28",
+     "resolucion": "3771-2024-TCE-S4",
+     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
+     "monto": 6750.0
+    }
+   ],
+   "penalidades": [],
+   "durante_sancion": []
+  },
+  {
+   "ruc": "20542590344",
+   "nombre": "EMPRESA 1000 JOBS SOCIEDAD ANONIMA CERRADA - EMPRESA 1000 JOBS S.A.C.",
+   "procesos_congreso": 1,
+   "monto_congreso": 304750.0,
+   "vigente": false,
+   "sanciones": [
+    {
+     "tipo": "multa",
+     "inicio": "2025-06-17",
+     "fin": "2025-07-11",
+     "resolucion": "3726-2025-TCP-S6",
+     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
+     "monto": 5350.0
     }
    ],
    "penalidades": [],
@@ -571,6 +588,25 @@
      "fin": "2025-09-07",
      "resolucion": "2735-2023-TCE-S2",
      "motivo": "Presentar documentos falsos o adulterados a las Entidades, al Tribunal de Contrataciones del Estado, al Registro Nacional de Proveedores (RNP), al Organismo Supervisor de las Contrataciones del Estado (OSCE), o a la Central de Compras Públicas– Perú Compras."
+    }
+   ],
+   "penalidades": [],
+   "durante_sancion": []
+  },
+  {
+   "ruc": "20602497519",
+   "nombre": "CREAINTER SOCIEDAD ANONIMA CERRADA-CREAINTER S.A.C.",
+   "procesos_congreso": 2,
+   "monto_congreso": 192199.0,
+   "vigente": false,
+   "sanciones": [
+    {
+     "tipo": "multa",
+     "inicio": "2025-04-08",
+     "fin": "2025-07-08",
+     "resolucion": "2042-2025-TCE-S6",
+     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
+     "monto": 12500.0
     }
    ],
    "penalidades": [],
@@ -676,25 +712,14 @@
      "fin": "2026-06-05",
      "resolucion": "7679-2025-TCP-S4",
      "motivo": "Ocasionar que la Entidad resuelva el contrato, incluido Acuerdos Marco, siempre que dicha resolución haya quedado consentida o firme en vía conciliatoria o arbitral."
-    }
-   ],
-   "penalidades": [],
-   "durante_sancion": []
-  },
-  {
-   "ruc": "20503016649",
-   "nombre": "VILLA INGENIEROS E.I.R.L",
-   "procesos_congreso": 1,
-   "monto_congreso": 138000.0,
-   "vigente": false,
-   "sanciones": [
+    },
     {
      "tipo": "multa",
-     "inicio": "2021-02-26",
-     "fin": "2021-07-26",
-     "resolucion": "394-2021-TCE-S3",
+     "inicio": "2025-04-08",
+     "fin": "2025-07-08",
+     "resolucion": "2039-2025-TCE-S6",
      "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
-     "monto": 20640.0
+     "monto": 7250.0
     }
    ],
    "penalidades": [],
@@ -798,25 +823,6 @@
    "durante_sancion": []
   },
   {
-   "ruc": "20605599401",
-   "nombre": "ALVA CONSTRUCTORA & SERVICIOS GENERALES E.I.R.L.",
-   "procesos_congreso": 1,
-   "monto_congreso": 94200.0,
-   "vigente": false,
-   "sanciones": [
-    {
-     "tipo": "multa",
-     "inicio": "2021-08-18",
-     "fin": "2021-08-19",
-     "resolucion": "1866-2021-TCE-S3",
-     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
-     "monto": 6237.0
-    }
-   ],
-   "penalidades": [],
-   "durante_sancion": []
-  },
-  {
    "ruc": "20601519489",
    "nombre": "CONSTRUCTORA AVACOR INGENIERIA Y PROYECTOS S.A.C.",
    "procesos_congreso": 1,
@@ -847,25 +853,6 @@
      "fin": "2025-07-24",
      "resolucion": "2623-2025-TCE-S1",
      "motivo": "Ocasionar que la Entidad resuelva el contrato, incluido Acuerdos Marco, siempre que dicha resolución haya quedado consentida o firme en vía conciliatoria o arbitral."
-    }
-   ],
-   "penalidades": [],
-   "durante_sancion": []
-  },
-  {
-   "ruc": "20600494300",
-   "nombre": "INGENIERIA DE TELECOMUNICACIONES Y ELECTRICA S.A.C.",
-   "procesos_congreso": 1,
-   "monto_congreso": 44780.0,
-   "vigente": false,
-   "sanciones": [
-    {
-     "tipo": "multa",
-     "inicio": "2021-10-18",
-     "fin": "2021-10-19",
-     "resolucion": "2961-2021-TCE-S1",
-     "motivo": "Incumplir injustificadamente con su obligación de perfeccionar el contrato o de formalizar Acuerdos Marco.",
-     "monto": 4400.0
     }
    ],
    "penalidades": [],
