@@ -19,7 +19,7 @@ import json
 import os
 import re
 import unicodedata
-from datetime import date
+from datetime import date, timedelta
 
 WEB = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://unimauro.github.io/congreso-abierto-peru/"
@@ -116,6 +116,11 @@ th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04
 .pager button{font:inherit;font-size:14px;min-width:38px;padding:7px 11px;border-radius:9px;border:1px solid var(--border);background:var(--panel);color:var(--text);cursor:pointer}
 .pager button.on{background:var(--accent);border-color:var(--accent);color:#fff}.pager button:disabled{opacity:.4;cursor:default}
 .count{font-size:13px;color:var(--muted)}.empty{padding:40px;text-align:center;color:var(--muted)}
+.anda{margin-bottom:16px}.frentes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px 18px}
+.fr{font-size:14px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--panel-2)}.fh{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+ul.tl{list-style:none;margin:0;padding:0}ul.tl li{display:grid;grid-template-columns:88px 22px 1fr;gap:6px;padding:7px 0;border-bottom:1px solid var(--border);font-size:14px}
+ul.tl li:last-child{border-bottom:0}ul.tl .when{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums;padding-top:1px}
+@media (max-width:520px){ul.tl li{grid-template-columns:76px 20px 1fr}}
 /* mismas tarjetas que el tablero: blancas, título en negrita, color solo en cifras y etiquetas */
 .card.s h2{display:flex;align-items:center;gap:8px}.s-red{border-left:3px solid var(--accent)}
 .kpi .v{color:var(--kc,var(--text))}
@@ -351,6 +356,90 @@ def seccion_intereses(vs: list[dict]) -> str:
             'Un "posible conflicto de interés" es una coincidencia de sector con sus comisiones o proyectos y requiere revisión.</p></section>')
 
 
+def corto(t: str, n: int = 110) -> str:
+    t = re.sub(r"^(PROPOSICI[OÓ]N LEGISLATIVA|PROYECTO DE LEY|LEY) (QUE |DE )?", "", (t or "").strip(), flags=re.I).rstrip(".")
+    t = t[:1].upper() + t[1:].lower() if t.isupper() else t
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+
+def seccion_en_que_anda(m: dict, pl: dict | None, vi: dict | None, pf: dict | None, cv: list, it: list, tc: dict | None,
+                        dp: dict | None, generado: str) -> str:
+    """Resumen al inicio de la ficha: sus frentes de trabajo y lo último que hizo, a partir de todas las fuentes."""
+    pr = sorted(m.get("proyectos") or [], key=lambda p: p["fecha"], reverse=True)
+    frentes = []
+    # 1. Agenda legislativa
+    temas = principales_temas(pr)
+    terms = (tc or {}).get("terminos", [])[:4]
+    if pr:
+        txt = f'<b>{len(pr)}</b> proyectos como autor' + (f", sobre todo de <b>{e(temas)}</b>" if temas else "")
+        if terms:
+            txt += f'. En sus textos destacan: {e(", ".join(terms))}'
+        frentes.append(("📄", "Qué propone", txt + "."))
+    else:
+        frentes.append(("📄", "Qué propone", "Aún no presenta proyectos como autor principal."))
+    leyes = (tc or {}).get("leyes_mas_modificadas") or []
+    if leyes:
+        frentes.append(("⚖️", "Qué normas quiere cambiar", e("; ".join(leyes[:3])) + "."))
+    # 2. Comisiones
+    if pf and pf.get("comisiones"):
+        pres = [c for c in pf["comisiones"] if re.match(r"(Presid|Vicepres|Secret)", c["cargo"])]
+        tit = [c for c in pf["comisiones"] if c["cargo"] == "Titular"]
+        nom = lambda c: re.sub(r"^Comisi[oó]n (de |Bicameral de )?", "", c["organo"]).rstrip(". ")
+        txt = ("; ".join(f'<b>{e(c["cargo"])}</b> de {e(nom(c))}' for c in pres[:2]) + ". " if pres else "")
+        if tit:
+            txt += f'Titular en {len(tit)}: {e(", ".join(nom(c) for c in tit[:3]))}{"…" if len(tit) > 3 else ""}.'
+        frentes.append(("🏛️", "Dónde decide", txt or f'{len(pf["comisiones"])} comisiones.'))
+    # 3. Con quién se reúne
+    if vi and vi.get("total"):
+        ult = sorted(vi.get("por_mes", {}).items())[-1:] if vi.get("por_mes") else []
+        txt = f'<b>{vi["total"]:,}</b> visitas registradas'
+        if ult:
+            txt += f' ({ult[0][1]:,} en {ult[0][0]})'
+        if vi.get("top_entidades"):
+            txt += ". Más frecuentes: " + e("; ".join(f"{n.title()} ({c})" for n, c in vi["top_entidades"][:2]))
+        frentes.append(("🚪", "Con quién se reúne", txt + "."))
+    # 4. Cómo vota
+    n_disc = (pl or {}).get("con_bancada", 0) + (pl or {}).get("contra_bancada", 0)
+    if n_disc:
+        contra = [x for x in cv if x.get("contra")]
+        txt = f'Vota con su bancada el <b>{pl["con_bancada"] / n_disc * 100:.0f}%</b> de las veces'
+        if contra:
+            txt += f'; se apartó en «{e(corto(contra[0]["asunto"], 80))}» ({e(contra[0]["fecha"])})'
+        asis = pl.get("pct_asistencia")
+        frentes.append(("🗳️", "Cómo vota", txt + (f'. Asistencia al Pleno: {asis:.0f}%.' if asis is not None else ".")))
+    # 5. Intereses
+    if it:
+        sen = sum(len(v["senales"]) for v in it)
+        frentes.append(("💼", "Empresas", f'Vinculado por DNI a <b>{len(it)}</b> empresa{"s" if len(it) > 1 else ""} '
+                        f'({e(", ".join(v["empresa"].title() for v in it[:2]))})'
+                        + (f'; <b>{sen}</b> coincidencia{"s" if sen > 1 else ""} con sus comisiones o proyectos a revisar.' if sen else '; sin coincidencias con su trabajo legislativo.')))
+    # 6. Equipo
+    if dp and dp.get("personal"):
+        frentes.append(("👥", "Su equipo", f'{dp["personal"]} personas en planilla ({soles(dp["masa"])} al mes).'))
+
+    # Actividad reciente: proyectos, votos, semanas de representación y visitas (últimos 30 días con datos)
+    ev = [(p["fecha"], "📄", f'Presentó <a href="{e(url_expediente(p["codigo"]) or "#")}" target="_blank" rel="noopener">{e(p["codigo"].split("-")[0].lstrip("0"))}</a>: {e(corto(p["titulo"]))}') for p in pr[:12]]
+    ev += [(x["fecha"], "🗳️", f'Votó <b>{VOTO_TXT[x["voto"]]}</b>{" (contra su bancada)" if x.get("contra") else ""}: {e(corto(x["asunto"], 90))}')
+           for x in cv[:10] if x["voto"] in ("S", "N", "A")]
+    ev += [(r["fecha"], "📍", f'Semana de representación: {e(r["lugar"] or "—")}') for r in ((pf or {}).get("representacion") or [])[:4]]
+    dias = {}
+    for v in (vi or {}).get("ultimas", []):
+        dias.setdefault(v["fecha"], []).append(v)
+    for f, vs in list(dias.items())[:4]:
+        ents = [x["entidad"] for x in vs if x.get("entidad")]
+        ev.append((f, "🚪", f'Recibió {len(vs)} visita{"s" if len(vs) > 1 else ""}' + (f' ({e(ents[0].title()[:60])}{"…" if len(set(ents)) > 1 else ""})' if ents else "")))
+    ev.sort(key=lambda x: x[0], reverse=True)
+    if ev:
+        tope = ev[0][0]
+        ev = [x for x in ev if x[0] >= (date.fromisoformat(tope) - timedelta(days=30)).isoformat()][:12]
+    lineas = "".join(f'<li><span class="when">{e(f)}</span><span class="ico">{i}</span><span>{t}</span></li>' for f, i, t in ev)
+    grid = "".join(f'<div class="fr"><div class="fh">{i} {t}</div><div>{x}</div></div>' for i, t, x in frentes)
+    return (f'<section class="card s s-red anda"><h2>🧭 En qué está metido</h2><div class="frentes">{grid}</div>'
+            + (f'<h2 style="margin-top:18px">⏱️ Actividad reciente</h2><ul class="tl">{lineas}</ul>' if lineas else "")
+            + f'<p class="note">Resumen automático de todas las fuentes de esta ficha (proyectos, textos completos, comisiones, actas del Pleno, '
+              f'registro de visitas, planilla y vínculos empresariales verificados), al {e(generado)}.</p></section>')
+
+
 def ficha(m: dict, pl: dict | None, dp: dict | None, generado: str, vi: dict | None = None, pf: dict | None = None,
           ctx: dict | None = None, cv: list | None = None, it: list | None = None, ases: dict | None = None,
           txp: dict | None = None, tc: dict | None = None) -> tuple[str, str]:
@@ -452,7 +541,8 @@ def ficha(m: dict, pl: dict | None, dp: dict | None, generado: str, vi: dict | N
                         for r in pf["representacion"][:8])
         agenda = f'<section class="card s s-teal"><h2>📅 Semana de representación</h2><ul class="clean">{items}</ul></section>'
 
-    cuerpo = f"""{hero}{kpis}
+    anda = seccion_en_que_anda(m, pl, vi, pf, cv or [], it or [], tc, dp, generado)
+    cuerpo = f"""{hero}{kpis}{anda}
 <div class="cols"><div class="stack">{tematicas}{seccion_textos(tc)}{proyectos}{seccion_equipo(dp, ases or {})}{seccion_como_voto(m, cv or [])}{comis}{visitas}</div>
 <aside class="stack">{seccion_intereses(it or [])}{pleno}{gasto}{ents}{agenda}</aside></div>
 <p class="note" style="margin-top:16px">Datos al {e(generado)}.</p>"""
@@ -506,18 +596,21 @@ INDICE_JS = r"""<script>
 </script>"""
 
 
-def tarjeta(m: dict, s: str, pl: dict | None, dp: dict | None, vi: dict | None, pf: dict | None) -> str:
+def tarjeta(m: dict, s: str, pl: dict | None, dp: dict | None, vi: dict | None, pf: dict | None, tc: dict | None = None) -> str:
+    terms = (tc or {}).get("terminos", [])[:3]
     nombre = nombre_natural(m["nombre"])
     foto = pf.get("foto") if pf else None
     img = (f'<img src="{e(foto)}" alt="" loading="lazy" width="58" height="58">' if foto else f'<div class="ph" aria-hidden="true">{e(iniciales(nombre))}</div>')
     asis = pl.get("pct_asistencia") if pl else None
-    txt = " ".join([nombre, m["nombre"], m.get("bancada") or "", m.get("sigla") or "", m.get("distrito") or ""])
+    txt = " ".join([nombre, m["nombre"], m.get("bancada") or "", m.get("sigla") or "", m.get("distrito") or "", *(tc or {}).get("terminos", []),
+                    *(p["titulo"] for p in (m.get("proyectos") or [])[:30])])
     txt = unicodedata.normalize("NFKD", txt).encode("ascii", "ignore").decode().lower()
     return (f'<a class="card mc" style="--bc:{color(m.get("sigla"))}" href="{s}.html" data-cam="{m["camara"]}" data-banc="{e(m.get("bancada") or "")}" data-dist="{e(m.get("distrito") or "")}"'
             f' data-nom="{e(m["nombre"])}" data-txt="{e(txt)}" data-proy="{m.get("principal", 0)}" data-asis="{asis if asis is not None else -1}"'
             f' data-vis="{vi["total"] if vi else -1}" data-masa="{dp["masa"] if dp else -1}">'
             f'<div class="top">{img}<div><div class="n">{e(nombre)}</div><div class="d">{"Senado" if m["camara"] == "S" else "Diputados"} · {e(m.get("distrito") or "—")}</div>'
             f'<span class="chip" style="--c:{color(m.get("sigla"))};margin-top:6px"><span class="dot"></span>{e(m.get("sigla") or "—")}</span></div></div>'
+            + (f'<div class="d">🔎 {e(" · ".join(terms))}</div>' if terms else "") +
             f'<div class="st"><div><b>{m.get("principal", 0)}</b>proyectos</div><div><b>{f"{asis:.0f}%" if asis is not None else "—"}</b>asistencia</div>'
             f'<div><b>{f"{vi["total"]:,}" if vi else "—"}</b>visitas</div></div></a>')
 
@@ -568,7 +661,7 @@ def build() -> list[str]:
     # Índice de congresistas: tarjetas en el HTML (rastreables) + buscador, filtros y paginación en JS
     todos = sorted(((m, sl) for c in por_cam.values() for m, sl in c), key=lambda x: x[0]["nombre"])
     k = lambda m: (m["camara"], m["nombre"])
-    cards = "".join(tarjeta(m, sl, pl.get(k(m)), dp.get(k(m)), vi.get(k(m)), pfs.get(k(m))) for m, sl in todos)
+    cards = "".join(tarjeta(m, sl, pl.get(k(m)), dp.get(k(m)), vi.get(k(m)), pfs.get(k(m)), txc.get(k(m))) for m, sl in todos)
     nS, nD = len(por_cam.get("S", [])), len(por_cam.get("D", []))
     cuerpo = f"""<h1>Congresistas 2026–2031</h1>
 <p class="sub">{nS} senadores y {nD} diputados · proyectos, asistencia, visitas y gasto de despacho · datos al {e(gen)}</p>

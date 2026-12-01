@@ -50,8 +50,9 @@ echo "[*] git pull..."
 git pull --rebase
 
 echo "[*] Presupuesto MEF (2016-$(date +%Y), Playwright)..."
-python3 -m pipeline.scrapers.presupuesto_mef --desde 2016 --hasta "$(date +%Y)" --out data/
-python3 pipeline/sync_presupuesto_context.py
+python3 -m pipeline.scrapers.presupuesto_mef --desde 2016 --hasta "$(date +%Y)" --out data/ \
+  && python3 pipeline/sync_presupuesto_context.py \
+  || echo "[!] presupuesto falló (MEF o Chrome); se mantiene el anterior y se sigue con lo demás"
 
 echo "[*] Personal PTE..."
 ./actualizar_personal.sh
