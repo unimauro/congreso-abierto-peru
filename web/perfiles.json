@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 644,
+  "informes_representacion": 651,
   "viajes": 5
  },
  "perfiles": [
@@ -2766,9 +2766,14 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-11-30",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AVENDANO-VILCA_30-11-2026.pdf"
+    },
+    {
      "fecha": "2026-11-13",
      "lugar": "Lima Metropolitana",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/AVENDANO-VILCA_13-11-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AVENDANO-VILCA_13-11-2026.pdf"
     },
     {
      "fecha": "2026-09-29",
@@ -3847,6 +3852,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-11-27",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MEZA-RIVERA_27-11-2026.pdf"
+    },
     {
      "fecha": "2026-11-02",
      "lugar": "Lima Metropolitana",
@@ -5403,6 +5413,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-11-30",
+     "lugar": "La Libertad",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/BAZAN-CALDERON_30-11-2026.pdf"
+    },
+    {
      "fecha": "2026-10-09",
      "lugar": "La Libertad",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/BAZAN-CALDERON_09-10-2026.pdf"
@@ -6318,6 +6333,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-11-30",
+     "lugar": "Huánuco",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/FLORES-VALDIZAN_30-11-2026.pdf"
+    },
+    {
      "fecha": "2026-10-29",
      "lugar": "Huánuco",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/FLORES-VALDIZAN_29-10-2026.pdf"
@@ -7194,6 +7214,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-11-30",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/TICLLA-RAFAEL_30-11-2026.pdf"
+    },
+    {
      "fecha": "2026-10-28",
      "lugar": "Cajamarca",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/TICLLA-RAFAEL_28-10-2026.pdf"
@@ -7268,6 +7293,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-11-30",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/VILLANUEVA-CALDERON_30-11-2026.pdf"
+    },
     {
      "fecha": "2026-10-27",
      "lugar": "Cajamarca",
@@ -8401,13 +8431,6 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Dominguez-Herrera-Carlos-1-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión de Desarrollo Agrario",
-     "tipo": "Ordinaria",
-     "cargo": "Titular",
-     "desde": "2026-08-13",
-     "hasta": "2027-07-26"
-    },
-    {
      "organo": "Comisión de Justicia y Derechos Humanos",
      "tipo": "Ordinaria",
      "cargo": "Titular",
@@ -8444,6 +8467,13 @@
     },
     {
      "organo": "Comisión de Defensa del Consumidor y Regulación de los Servicios Públicos",
+     "tipo": "Ordinaria",
+     "cargo": "Suplente",
+     "desde": "2026-08-13",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión de Desarrollo Agrario",
      "tipo": "Ordinaria",
      "cargo": "Suplente",
      "desde": "2026-08-13",
@@ -11601,6 +11631,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-11-30",
+     "lugar": "Octubre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/TORRES-MORALES_30-11-2026.pdf"
+    },
     {
      "fecha": "2026-10-14",
      "lugar": "Setiembre",
