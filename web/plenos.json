@@ -1,7 +1,7 @@
 {
  "camaras": {
   "D": {
-   "pases_lista": 46,
+   "pases_lista": 54,
    "votaciones": [
     {
      "id": "D-20261029-1156",
@@ -845,7 +845,9 @@
     {
      "fecha": "2026-11-26",
      "documentos": {
-      "agenda": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/AGENDA-PLENO-DIPUTADOS-26-11-2026.pdf"
+      "temas": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/13_ctt_26.nov_.2026_CD.pdf",
+      "agenda": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/AGENDA-PLENO-DIPUTADOS-26-11-2026.pdf",
+      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf"
      }
     },
     {
@@ -1083,7 +1085,7 @@
    ]
   },
   "S": {
-   "pases_lista": 45,
+   "pases_lista": 39,
    "votaciones": [
     {
      "id": "S-20261028-1114",
@@ -2973,7 +2975,7 @@
      "documentos": {
       "temas": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/14_ctt_27.nov_.2026Senado.pdf",
       "agenda": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/AGENDA-PLENO-SENADO-27-11-2026-V4.pdf",
-      "asistencia": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf"
+      "asistencia": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf"
      }
     },
     {
@@ -3152,17 +3154,17 @@
  },
  "calidad": {
   "D": {
-   "asistencia_total": 46,
+   "asistencia_total": 54,
    "nombres_sin_cruce": 11,
-   "votacion_total": 33,
-   "votacion_descartado": 14
+   "votacion_total": 40,
+   "votacion_descartado": 21
   },
   "S": {
    "asistencia_total": 54,
    "nombres_sin_cruce": 16,
    "votacion_total": 62,
    "votacion_descartado": 22,
-   "asistencia_descartado": 9
+   "asistencia_descartado": 15
   }
  },
  "miembros": [
@@ -3170,8 +3172,8 @@
    "camara": "D",
    "nombre": "Abensur Pinasco, Jaime Américo",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 41,
+   "pases": 54,
+   "presente": 49,
    "ausente": 2,
    "licencia": 3,
    "votaciones": 19,
@@ -3181,14 +3183,14 @@
    "no_voto": 3,
    "con_bancada": 15,
    "contra_bancada": 1,
-   "pct_asistencia": 95.3
+   "pct_asistencia": 96.1
   },
   {
    "camara": "D",
    "nombre": "Aguirre Ramos, Marlon Alberto",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 48,
    "ausente": 4,
    "licencia": 2,
    "votaciones": 19,
@@ -3198,14 +3200,14 @@
    "no_voto": 3,
    "con_bancada": 10,
    "contra_bancada": 6,
-   "pct_asistencia": 90.9
+   "pct_asistencia": 92.3
   },
   {
    "camara": "D",
    "nombre": "Alayza Maccera, Rossana Herminia",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -3215,15 +3217,15 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Albañil Carmona, Henry Antonio",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 41,
-   "ausente": 3,
+   "pases": 54,
+   "presente": 48,
+   "ausente": 4,
    "licencia": 2,
    "votaciones": 19,
    "si": 13,
@@ -3232,15 +3234,15 @@
    "no_voto": 2,
    "con_bancada": 14,
    "contra_bancada": 3,
-   "pct_asistencia": 93.2
+   "pct_asistencia": 92.3
   },
   {
    "camara": "D",
    "nombre": "Alegría García, Luis Arturo",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 39,
-   "ausente": 7,
+   "pases": 54,
+   "presente": 46,
+   "ausente": 8,
    "licencia": 0,
    "votaciones": 19,
    "si": 10,
@@ -3249,15 +3251,15 @@
    "no_voto": 1,
    "con_bancada": 17,
    "contra_bancada": 1,
-   "pct_asistencia": 84.8
+   "pct_asistencia": 85.2
   },
   {
    "camara": "D",
    "nombre": "Alvaron de la Cruz, Edgar Adrián",
    "sigla": "PCO",
-   "pases": 45,
-   "presente": 36,
-   "ausente": 9,
+   "pases": 53,
+   "presente": 41,
+   "ausente": 12,
    "licencia": 0,
    "votaciones": 19,
    "si": 15,
@@ -3266,14 +3268,14 @@
    "no_voto": 2,
    "con_bancada": 16,
    "contra_bancada": 1,
-   "pct_asistencia": 80.0
+   "pct_asistencia": 77.4
   },
   {
    "camara": "D",
    "nombre": "Ambrosio Dominguez, Yuli Liliana",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 39,
+   "pases": 54,
+   "presente": 47,
    "ausente": 4,
    "licencia": 3,
    "votaciones": 19,
@@ -3283,15 +3285,15 @@
    "no_voto": 3,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 90.7
+   "pct_asistencia": 92.2
   },
   {
    "camara": "D",
    "nombre": "Andrade Salguero de Alvarez, Gladys Griselda",
    "sigla": "FP",
-   "pases": 44,
-   "presente": 30,
-   "ausente": 14,
+   "pases": 52,
+   "presente": 37,
+   "ausente": 15,
    "licencia": 0,
    "votaciones": 19,
    "si": 11,
@@ -3300,16 +3302,16 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 68.2
+   "pct_asistencia": 71.2
   },
   {
    "camara": "D",
    "nombre": "Aranda Vasquez, Christian",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 26,
-   "ausente": 2,
-   "licencia": 18,
+   "pases": 54,
+   "presente": 28,
+   "ausente": 3,
+   "licencia": 23,
    "votaciones": 19,
    "si": 8,
    "no": 2,
@@ -3317,16 +3319,16 @@
    "no_voto": 9,
    "con_bancada": 10,
    "contra_bancada": 0,
-   "pct_asistencia": 92.9
+   "pct_asistencia": 90.3
   },
   {
    "camara": "D",
    "nombre": "Arminta Valencia, Marleny Bibiana",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 31,
-   "ausente": 12,
-   "licencia": 3,
+   "pases": 54,
+   "presente": 36,
+   "ausente": 13,
+   "licencia": 5,
    "votaciones": 19,
    "si": 9,
    "no": 0,
@@ -3334,14 +3336,14 @@
    "no_voto": 10,
    "con_bancada": 9,
    "contra_bancada": 0,
-   "pct_asistencia": 72.1
+   "pct_asistencia": 73.5
   },
   {
    "camara": "D",
    "nombre": "Avendaño Vilca, Giannina Iris",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
@@ -3351,14 +3353,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Baella Malca, José Isidro",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -3368,15 +3370,15 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Barbaran Reyes, Rosangella Andrea",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 22,
-   "ausente": 13,
+   "pases": 54,
+   "presente": 29,
+   "ausente": 14,
    "licencia": 11,
    "votaciones": 19,
    "si": 8,
@@ -3385,14 +3387,14 @@
    "no_voto": 6,
    "con_bancada": 13,
    "contra_bancada": 0,
-   "pct_asistencia": 62.9
+   "pct_asistencia": 67.4
   },
   {
    "camara": "D",
    "nombre": "Bazán Calderón, Diego Alonso Fernando",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 28,
+   "pases": 54,
+   "presente": 36,
    "ausente": 8,
    "licencia": 10,
    "votaciones": 19,
@@ -3402,16 +3404,16 @@
    "no_voto": 3,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 77.8
+   "pct_asistencia": 81.8
   },
   {
    "camara": "D",
    "nombre": "Benitez Barrionuevo, Jessica",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 40,
-   "ausente": 3,
-   "licencia": 3,
+   "pases": 54,
+   "presente": 45,
+   "ausente": 5,
+   "licencia": 4,
    "votaciones": 19,
    "si": 13,
    "no": 2,
@@ -3419,15 +3421,15 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 93.0
+   "pct_asistencia": 90.0
   },
   {
    "camara": "D",
    "nombre": "Beteta Rubín, Karina Juliza",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 40,
-   "ausente": 6,
+   "pases": 54,
+   "presente": 47,
+   "ausente": 7,
    "licencia": 0,
    "votaciones": 19,
    "si": 10,
@@ -3442,9 +3444,9 @@
    "camara": "D",
    "nombre": "Bobadilla Galindo, Angel Bruno",
    "sigla": "FP",
-   "pases": 46,
+   "pases": 54,
    "presente": 45,
-   "ausente": 1,
+   "ausente": 9,
    "licencia": 0,
    "votaciones": 19,
    "si": 11,
@@ -3453,14 +3455,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 83.3
   },
   {
    "camara": "D",
    "nombre": "Bravo Quispe, Aldo Antonio",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -3470,15 +3472,15 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Buitron Martínez, Freshman",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 45,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 51,
+   "ausente": 3,
    "licencia": 0,
    "votaciones": 19,
    "si": 17,
@@ -3487,14 +3489,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Cabrera Nieto, Juan César",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 46,
+   "pases": 54,
+   "presente": 54,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 19,
@@ -3510,8 +3512,8 @@
    "camara": "D",
    "nombre": "Cahuaza Mitivire, Oswar Elbis",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 48,
    "ausente": 6,
    "licencia": 0,
    "votaciones": 19,
@@ -3521,14 +3523,14 @@
    "no_voto": 3,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 87.0
+   "pct_asistencia": 88.9
   },
   {
    "camara": "D",
    "nombre": "Camargo Porta, Raúl Jesús",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 42,
+   "pases": 54,
+   "presente": 50,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 19,
@@ -3538,15 +3540,15 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Castillo Rivas, Eduardo Enrique",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 29,
-   "ausente": 8,
+   "pases": 54,
+   "presente": 35,
+   "ausente": 10,
    "licencia": 9,
    "votaciones": 19,
    "si": 10,
@@ -3555,16 +3557,16 @@
    "no_voto": 5,
    "con_bancada": 14,
    "contra_bancada": 0,
-   "pct_asistencia": 78.4
+   "pct_asistencia": 77.8
   },
   {
    "camara": "D",
    "nombre": "Castrejon Fernandez, Segundo Juan",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 34,
+   "pases": 54,
+   "presente": 36,
    "ausente": 10,
-   "licencia": 2,
+   "licencia": 8,
    "votaciones": 19,
    "si": 14,
    "no": 2,
@@ -3572,14 +3574,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 77.3
+   "pct_asistencia": 78.3
   },
   {
    "camara": "D",
    "nombre": "Castro Cruz, Javier Alejandro",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 3,
    "licencia": 0,
    "votaciones": 19,
@@ -3589,16 +3591,16 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Castro Grandez, Royser",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 35,
+   "pases": 54,
+   "presente": 42,
    "ausente": 2,
-   "licencia": 9,
+   "licencia": 10,
    "votaciones": 19,
    "si": 11,
    "no": 7,
@@ -3606,14 +3608,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "pct_asistencia": 95.5
   },
   {
    "camara": "D",
    "nombre": "Celiz Castillo, Rafael Aldo",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 28,
+   "pases": 54,
+   "presente": 36,
    "ausente": 2,
    "licencia": 16,
    "votaciones": 19,
@@ -3623,14 +3625,14 @@
    "no_voto": 4,
    "con_bancada": 15,
    "contra_bancada": 0,
-   "pct_asistencia": 93.3
+   "pct_asistencia": 94.7
   },
   {
    "camara": "D",
    "nombre": "Chacón De Vettori, Cecilia Isabel",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 22,
+   "pases": 54,
+   "presente": 30,
    "ausente": 12,
    "licencia": 12,
    "votaciones": 19,
@@ -3640,14 +3642,14 @@
    "no_voto": 4,
    "con_bancada": 14,
    "contra_bancada": 1,
-   "pct_asistencia": 64.7
+   "pct_asistencia": 71.4
   },
   {
    "camara": "D",
    "nombre": "Chang Apuy, Felix See Hung",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 24,
+   "pases": 54,
+   "presente": 32,
    "ausente": 13,
    "licencia": 9,
    "votaciones": 19,
@@ -3657,15 +3659,15 @@
    "no_voto": 8,
    "con_bancada": 11,
    "contra_bancada": 0,
-   "pct_asistencia": 64.9
+   "pct_asistencia": 71.1
   },
   {
    "camara": "D",
    "nombre": "Chipana Condori, Graciela",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 43,
-   "ausente": 0,
+   "pases": 54,
+   "presente": 50,
+   "ausente": 1,
    "licencia": 3,
    "votaciones": 19,
    "si": 13,
@@ -3674,14 +3676,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 100.0
+   "pct_asistencia": 98.0
   },
   {
    "camara": "D",
    "nombre": "Cipriani Thorne, Javier José María",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 0,
    "licencia": 2,
    "votaciones": 19,
@@ -3697,8 +3699,8 @@
    "camara": "D",
    "nombre": "Colchado Huamani, Harvey Julio",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -3708,16 +3710,16 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Columbus Murata, Diethell",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 36,
-   "ausente": 4,
-   "licencia": 6,
+   "pases": 54,
+   "presente": 41,
+   "ausente": 5,
+   "licencia": 8,
    "votaciones": 19,
    "si": 8,
    "no": 7,
@@ -3725,14 +3727,14 @@
    "no_voto": 4,
    "con_bancada": 15,
    "contra_bancada": 0,
-   "pct_asistencia": 90.0
+   "pct_asistencia": 89.1
   },
   {
    "camara": "D",
    "nombre": "Condori Flores, Remigio",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -3742,14 +3744,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "De Paz Lancho, Leo Miguel",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 18,
@@ -3759,14 +3761,14 @@
    "no_voto": 2,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Dodero Jovich, Pierangeli Daniela",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 2,
    "licencia": 1,
    "votaciones": 19,
@@ -3776,15 +3778,15 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 95.6
+   "pct_asistencia": 96.2
   },
   {
    "camara": "D",
    "nombre": "Dominguez Herrera, Carlos Alberto",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 37,
-   "ausente": 8,
+   "pases": 53,
+   "presente": 43,
+   "ausente": 10,
    "licencia": 0,
    "votaciones": 19,
    "si": 10,
@@ -3793,16 +3795,16 @@
    "no_voto": 3,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 82.2
+   "pct_asistencia": 81.1
   },
   {
    "camara": "D",
    "nombre": "Duarte, Georgina",
    "sigla": "PBG",
-   "pases": 45,
-   "presente": 33,
+   "pases": 53,
+   "presente": 38,
    "ausente": 9,
-   "licencia": 3,
+   "licencia": 6,
    "votaciones": 19,
    "si": 11,
    "no": 2,
@@ -3810,16 +3812,16 @@
    "no_voto": 4,
    "con_bancada": 15,
    "contra_bancada": 0,
-   "pct_asistencia": 78.6
+   "pct_asistencia": 80.9
   },
   {
    "camara": "D",
    "nombre": "Espinoza Huillca, Edwin",
    "sigla": "PBG",
-   "pases": 46,
+   "pases": 54,
    "presente": 41,
    "ausente": 5,
-   "licencia": 0,
+   "licencia": 8,
    "votaciones": 19,
    "si": 13,
    "no": 2,
@@ -3833,10 +3835,10 @@
    "camara": "D",
    "nombre": "Eusebio Padilla, Arturo César",
    "sigla": "PCO",
-   "pases": 46,
+   "pases": 54,
    "presente": 32,
    "ausente": 4,
-   "licencia": 10,
+   "licencia": 18,
    "votaciones": 19,
    "si": 7,
    "no": 0,
@@ -3850,10 +3852,10 @@
    "camara": "D",
    "nombre": "Fernández Gonzalez, Svieta Valia",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 39,
-   "ausente": 7,
-   "licencia": 0,
+   "pases": 54,
+   "presente": 44,
+   "ausente": 8,
+   "licencia": 2,
    "votaciones": 19,
    "si": 15,
    "no": 3,
@@ -3861,14 +3863,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 84.8
+   "pct_asistencia": 84.6
   },
   {
    "camara": "D",
    "nombre": "Fernández Nina, Nery Rodolfo",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 1,
    "licencia": 1,
    "votaciones": 19,
@@ -3878,14 +3880,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Fernández de la Torre, Hilda Judit",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 41,
+   "pases": 54,
+   "presente": 49,
    "ausente": 1,
    "licencia": 4,
    "votaciones": 15,
@@ -3895,14 +3897,14 @@
    "no_voto": 0,
    "con_bancada": 15,
    "contra_bancada": 0,
-   "pct_asistencia": 97.6
+   "pct_asistencia": 98.0
   },
   {
    "camara": "D",
    "nombre": "Figari Mendoza, Pier Paolo",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -3912,14 +3914,14 @@
    "no_voto": 1,
    "con_bancada": 17,
    "contra_bancada": 1,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Flores Valdizan, Marco Antonio",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 46,
+   "pases": 54,
+   "presente": 54,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 19,
@@ -3935,8 +3937,8 @@
    "camara": "D",
    "nombre": "Gamarra Pita, Luzmila María del Carmen",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 34,
+   "pases": 54,
+   "presente": 42,
    "ausente": 3,
    "licencia": 9,
    "votaciones": 19,
@@ -3946,15 +3948,15 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 91.9
+   "pct_asistencia": 93.3
   },
   {
    "camara": "D",
    "nombre": "García Huby, Fernando Alberto",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 45,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 52,
+   "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
    "si": 15,
@@ -3963,16 +3965,16 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Gatica Vega, Francisco Javier",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 34,
-   "ausente": 1,
-   "licencia": 10,
+   "pases": 53,
+   "presente": 39,
+   "ausente": 2,
+   "licencia": 12,
    "votaciones": 19,
    "si": 11,
    "no": 7,
@@ -3980,14 +3982,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.1
+   "pct_asistencia": 95.1
   },
   {
    "camara": "D",
    "nombre": "Gonzales Delgado, Gabriel Robertino",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
@@ -3997,14 +3999,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Gonzales Polar, Edgar Dember",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 3,
    "licencia": 0,
    "votaciones": 18,
@@ -4014,15 +4016,15 @@
    "no_voto": 2,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Guevara Ramírez, Jessica Roxana",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 45,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 47,
+   "ausente": 7,
    "licencia": 0,
    "votaciones": 19,
    "si": 14,
@@ -4031,14 +4033,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 87.0
   },
   {
    "camara": "D",
    "nombre": "Guillen Valencia, Héctor",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
@@ -4048,14 +4050,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Hancco Hancco, Dina Irene",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 18,
@@ -4065,15 +4067,15 @@
    "no_voto": 0,
    "con_bancada": 17,
    "contra_bancada": 1,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Hirache Pizarro, Gloria Charito",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 45,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 52,
+   "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
    "si": 15,
@@ -4082,14 +4084,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Holguin Aguirre, James Arturo",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 46,
+   "pases": 54,
+   "presente": 54,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 19,
@@ -4105,9 +4107,9 @@
    "camara": "D",
    "nombre": "Holguin Loaiza, Cesar Augusto",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 46,
-   "ausente": 0,
+   "pases": 54,
+   "presente": 53,
+   "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
    "si": 15,
@@ -4116,14 +4118,14 @@
    "no_voto": 0,
    "con_bancada": 15,
    "contra_bancada": 4,
-   "pct_asistencia": 100.0
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Huamán Cornejo, Miguel Felix",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 42,
+   "pases": 54,
+   "presente": 50,
    "ausente": 1,
    "licencia": 3,
    "votaciones": 19,
@@ -4133,14 +4135,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 97.7
+   "pct_asistencia": 98.0
   },
   {
    "camara": "D",
    "nombre": "Huilca Flores, Indira Isabel",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 42,
+   "pases": 54,
+   "presente": 50,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 19,
@@ -4150,14 +4152,14 @@
    "no_voto": 0,
    "con_bancada": 15,
    "contra_bancada": 4,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Infantes Castañeda, Mery Eliana",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 3,
    "licencia": 0,
    "votaciones": 19,
@@ -4167,16 +4169,16 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Isla Rojas, Azucena",
    "sigla": "JP",
-   "pases": 46,
+   "pases": 54,
    "presente": 39,
    "ausente": 3,
-   "licencia": 4,
+   "licencia": 12,
    "votaciones": 19,
    "si": 13,
    "no": 4,
@@ -4190,9 +4192,9 @@
    "camara": "D",
    "nombre": "Jibaja Ramos, Luis Angel",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 43,
-   "ausente": 3,
+   "pases": 54,
+   "presente": 50,
+   "ausente": 4,
    "licencia": 0,
    "votaciones": 19,
    "si": 14,
@@ -4201,14 +4203,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Krklec Torres, Frank",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 30,
+   "pases": 54,
+   "presente": 38,
    "ausente": 4,
    "licencia": 12,
    "votaciones": 19,
@@ -4218,14 +4220,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 88.2
+   "pct_asistencia": 90.5
   },
   {
    "camara": "D",
    "nombre": "Lavado Valdivia, Marino Teofilo",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 37,
+   "pases": 54,
+   "presente": 45,
    "ausente": 6,
    "licencia": 3,
    "votaciones": 19,
@@ -4235,14 +4237,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 86.0
+   "pct_asistencia": 88.2
   },
   {
    "camara": "D",
    "nombre": "Leiva Baylon, Leticia Maruja",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 33,
+   "pases": 54,
+   "presente": 41,
    "ausente": 4,
    "licencia": 9,
    "votaciones": 18,
@@ -4252,14 +4254,14 @@
    "no_voto": 1,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 89.2
+   "pct_asistencia": 91.1
   },
   {
    "camara": "D",
    "nombre": "Llaque Linares, Nora María",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -4269,15 +4271,15 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "López Letona, Heber",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 44,
-   "ausente": 2,
+   "pases": 54,
+   "presente": 51,
+   "ausente": 3,
    "licencia": 0,
    "votaciones": 19,
    "si": 16,
@@ -4286,15 +4288,15 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Manay Pillaca, Alejandro José",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 42,
-   "ausente": 4,
+   "pases": 54,
+   "presente": 48,
+   "ausente": 6,
    "licencia": 0,
    "votaciones": 19,
    "si": 14,
@@ -4303,15 +4305,15 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 88.9
   },
   {
    "camara": "D",
    "nombre": "Manrique Olivera, Bernardino Jair",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 34,
-   "ausente": 12,
+   "pases": 54,
+   "presente": 39,
+   "ausente": 15,
    "licencia": 0,
    "votaciones": 19,
    "si": 14,
@@ -4320,15 +4322,15 @@
    "no_voto": 1,
    "con_bancada": 16,
    "contra_bancada": 2,
-   "pct_asistencia": 73.9
+   "pct_asistencia": 72.2
   },
   {
    "camara": "D",
    "nombre": "Marcelo Salazar, José Miguel",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 37,
-   "ausente": 9,
+   "pases": 54,
+   "presente": 43,
+   "ausente": 11,
    "licencia": 0,
    "votaciones": 19,
    "si": 17,
@@ -4337,16 +4339,16 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 80.4
+   "pct_asistencia": 79.6
   },
   {
    "camara": "D",
    "nombre": "Marquez Huanca, Anali",
    "sigla": "JP",
-   "pases": 46,
+   "pases": 54,
    "presente": 46,
-   "ausente": 0,
-   "licencia": 0,
+   "ausente": 5,
+   "licencia": 3,
    "votaciones": 19,
    "si": 15,
    "no": 4,
@@ -4354,14 +4356,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 100.0
+   "pct_asistencia": 90.2
   },
   {
    "camara": "D",
    "nombre": "Martínez Paitán, Paola Isabel",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 35,
+   "pases": 54,
+   "presente": 43,
    "ausente": 6,
    "licencia": 5,
    "votaciones": 19,
@@ -4371,16 +4373,16 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 85.4
+   "pct_asistencia": 87.8
   },
   {
    "camara": "D",
    "nombre": "Masco Cáceres, Luis Aurelio",
    "sigla": "PCO",
-   "pases": 46,
+   "pases": 54,
    "presente": 40,
    "ausente": 3,
-   "licencia": 3,
+   "licencia": 11,
    "votaciones": 19,
    "si": 15,
    "no": 2,
@@ -4394,9 +4396,9 @@
    "camara": "D",
    "nombre": "Medina Stein, Andrea Dayna",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 45,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 51,
+   "ausente": 3,
    "licencia": 0,
    "votaciones": 18,
    "si": 16,
@@ -4405,15 +4407,15 @@
    "no_voto": 0,
    "con_bancada": 17,
    "contra_bancada": 1,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Mendoza Bernedo, Liz Huli",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 35,
-   "ausente": 1,
+   "pases": 53,
+   "presente": 42,
+   "ausente": 2,
    "licencia": 9,
    "votaciones": 19,
    "si": 10,
@@ -4422,14 +4424,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 97.2
+   "pct_asistencia": 95.5
   },
   {
    "camara": "D",
    "nombre": "Meneses Crispin, Angel Renato",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
@@ -4439,14 +4441,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Meza Rivera, Flor de Jesús",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 34,
+   "pases": 54,
+   "presente": 42,
    "ausente": 8,
    "licencia": 4,
    "votaciones": 19,
@@ -4456,14 +4458,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 81.0
+   "pct_asistencia": 84.0
   },
   {
    "camara": "D",
    "nombre": "Molina Soto, Nathaly Milagros",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 42,
+   "pases": 54,
+   "presente": 50,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 18,
@@ -4473,14 +4475,14 @@
    "no_voto": 0,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Muedas Balbiese, Cesar Augusto",
    "sigla": "AN",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 48,
    "ausente": 6,
    "licencia": 0,
    "votaciones": 19,
@@ -4490,14 +4492,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 87.0
+   "pct_asistencia": 88.9
   },
   {
    "camara": "D",
    "nombre": "Muñoz Yurivilca, Kim Tami",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -4507,15 +4509,15 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Navas Sánchez, Jessica Lizbeth",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 42,
-   "ausente": 4,
+   "pases": 54,
+   "presente": 49,
+   "ausente": 5,
    "licencia": 0,
    "votaciones": 19,
    "si": 11,
@@ -4524,14 +4526,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 90.7
   },
   {
    "camara": "D",
    "nombre": "Obando Morgan, Auristela Ana",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 30,
+   "pases": 54,
+   "presente": 38,
    "ausente": 16,
    "licencia": 0,
    "votaciones": 19,
@@ -4541,14 +4543,14 @@
    "no_voto": 3,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 65.2
+   "pct_asistencia": 70.4
   },
   {
    "camara": "D",
    "nombre": "Pacheco Quispe, Marco Antonio",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 25,
+   "pases": 54,
+   "presente": 33,
    "ausente": 4,
    "licencia": 17,
    "votaciones": 19,
@@ -4558,14 +4560,14 @@
    "no_voto": 7,
    "con_bancada": 11,
    "contra_bancada": 1,
-   "pct_asistencia": 86.2
+   "pct_asistencia": 89.2
   },
   {
    "camara": "D",
    "nombre": "Palma Mendoza, José Marvin",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 3,
    "licencia": 0,
    "votaciones": 19,
@@ -4575,14 +4577,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Palomino Casavilca, Catherin Norma",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -4592,14 +4594,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Palomino Pacheco, Amalia Emilia",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 48,
    "ausente": 6,
    "licencia": 0,
    "votaciones": 19,
@@ -4609,16 +4611,16 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 87.0
+   "pct_asistencia": 88.9
   },
   {
    "camara": "D",
    "nombre": "Paredes Navarro, Yenifer Noelia",
    "sigla": "JP",
-   "pases": 46,
+   "pases": 54,
    "presente": 43,
-   "ausente": 3,
-   "licencia": 0,
+   "ausente": 5,
+   "licencia": 6,
    "votaciones": 19,
    "si": 13,
    "no": 4,
@@ -4626,14 +4628,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 89.6
   },
   {
    "camara": "D",
    "nombre": "Patiño Urco, Ana Bertha",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 42,
+   "pases": 54,
+   "presente": 50,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 19,
@@ -4643,16 +4645,16 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Paucara Paxi, Carmela",
    "sigla": "FP",
-   "pases": 46,
+   "pases": 54,
    "presente": 32,
    "ausente": 4,
-   "licencia": 10,
+   "licencia": 18,
    "votaciones": 19,
    "si": 9,
    "no": 7,
@@ -4666,9 +4668,9 @@
    "camara": "D",
    "nombre": "Peralta Jorpa, Máximo",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 44,
-   "ausente": 2,
+   "pases": 54,
+   "presente": 51,
+   "ausente": 3,
    "licencia": 0,
    "votaciones": 18,
    "si": 16,
@@ -4677,14 +4679,14 @@
    "no_voto": 0,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Perez Quispe, Jessica Sadith",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 18,
@@ -4694,14 +4696,14 @@
    "no_voto": 0,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Peña Córdova, Olver",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 46,
+   "pases": 54,
+   "presente": 54,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 18,
@@ -4717,9 +4719,9 @@
    "camara": "D",
    "nombre": "Pinasco Montenegro, Nary Benvinda",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 43,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 50,
+   "ausente": 2,
    "licencia": 2,
    "votaciones": 19,
    "si": 10,
@@ -4728,16 +4730,16 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 97.7
+   "pct_asistencia": 96.2
   },
   {
    "camara": "D",
    "nombre": "Piñán Mamani, Víctor Eduardo",
    "sigla": "PCO",
-   "pases": 46,
+   "pases": 54,
    "presente": 43,
    "ausente": 3,
-   "licencia": 0,
+   "licencia": 8,
    "votaciones": 19,
    "si": 17,
    "no": 2,
@@ -4751,8 +4753,8 @@
    "camara": "D",
    "nombre": "Poma Huamaní, Haydee Celinda",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 46,
+   "pases": 54,
+   "presente": 54,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 19,
@@ -4768,8 +4770,8 @@
    "camara": "D",
    "nombre": "Prado Vallejos, Lila Marianela",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 3,
    "licencia": 0,
    "votaciones": 19,
@@ -4779,14 +4781,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Pérez Alccahuaman, Jesús",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
@@ -4796,16 +4798,16 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Pérez Mallqui, Julián Luis",
    "sigla": "JP",
-   "pases": 46,
+   "pases": 54,
    "presente": 39,
-   "ausente": 7,
-   "licencia": 0,
+   "ausente": 10,
+   "licencia": 5,
    "votaciones": 19,
    "si": 13,
    "no": 0,
@@ -4813,14 +4815,14 @@
    "no_voto": 6,
    "con_bancada": 13,
    "contra_bancada": 0,
-   "pct_asistencia": 84.8
+   "pct_asistencia": 79.6
   },
   {
    "camara": "D",
    "nombre": "Quezada Castro, Geanmarco Antonio",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 43,
+   "pases": 53,
+   "presente": 51,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
@@ -4830,16 +4832,16 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 95.6
+   "pct_asistencia": 96.2
   },
   {
    "camara": "D",
    "nombre": "Quispe Candia, Luis Eliseo",
    "sigla": "PBG",
-   "pases": 46,
+   "pases": 54,
    "presente": 41,
    "ausente": 5,
-   "licencia": 0,
+   "licencia": 8,
    "votaciones": 19,
    "si": 14,
    "no": 2,
@@ -4853,8 +4855,8 @@
    "camara": "D",
    "nombre": "Ramos Rosales, María Candelaria",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 33,
+   "pases": 54,
+   "presente": 41,
    "ausente": 9,
    "licencia": 4,
    "votaciones": 19,
@@ -4864,14 +4866,14 @@
    "no_voto": 7,
    "con_bancada": 12,
    "contra_bancada": 0,
-   "pct_asistencia": 78.6
+   "pct_asistencia": 82.0
   },
   {
    "camara": "D",
    "nombre": "Reto Otero, Oscar de Jesús",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 3,
    "licencia": 0,
    "votaciones": 0,
@@ -4881,14 +4883,14 @@
    "no_voto": 0,
    "con_bancada": 0,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Revilla Villanueva, César Manuel",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 30,
+   "pases": 54,
+   "presente": 38,
    "ausente": 7,
    "licencia": 9,
    "votaciones": 19,
@@ -4898,15 +4900,15 @@
    "no_voto": 1,
    "con_bancada": 17,
    "contra_bancada": 1,
-   "pct_asistencia": 81.1
+   "pct_asistencia": 84.4
   },
   {
    "camara": "D",
    "nombre": "Rocha Gallegos, Roxana María",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 39,
-   "ausente": 4,
+   "pases": 54,
+   "presente": 46,
+   "ausente": 5,
    "licencia": 3,
    "votaciones": 19,
    "si": 12,
@@ -4915,14 +4917,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 90.7
+   "pct_asistencia": 90.2
   },
   {
    "camara": "D",
    "nombre": "Salas Rivera, Alexander",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 48,
    "ausente": 6,
    "licencia": 0,
    "votaciones": 19,
@@ -4932,15 +4934,15 @@
    "no_voto": 5,
    "con_bancada": 14,
    "contra_bancada": 0,
-   "pct_asistencia": 87.0
+   "pct_asistencia": 88.9
   },
   {
    "camara": "D",
    "nombre": "Samanez Gonzales Vigil, Jeenny Cristina",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 30,
-   "ausente": 16,
+   "pases": 54,
+   "presente": 36,
+   "ausente": 18,
    "licencia": 0,
    "votaciones": 18,
    "si": 11,
@@ -4949,15 +4951,15 @@
    "no_voto": 7,
    "con_bancada": 11,
    "contra_bancada": 0,
-   "pct_asistencia": 65.2
+   "pct_asistencia": 66.7
   },
   {
    "camara": "D",
    "nombre": "Santana Vera, Milagros Karina",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 36,
-   "ausente": 10,
+   "pases": 54,
+   "presente": 43,
+   "ausente": 11,
    "licencia": 0,
    "votaciones": 19,
    "si": 10,
@@ -4966,14 +4968,14 @@
    "no_voto": 8,
    "con_bancada": 11,
    "contra_bancada": 0,
-   "pct_asistencia": 78.3
+   "pct_asistencia": 79.6
   },
   {
    "camara": "D",
    "nombre": "Segura Figueroa, Gustavo Alexander",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 42,
+   "pases": 54,
+   "presente": 50,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 19,
@@ -4983,14 +4985,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Silupu Inga, María Luisa",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 42,
+   "pases": 54,
+   "presente": 50,
    "ausente": 1,
    "licencia": 3,
    "votaciones": 19,
@@ -5000,15 +5002,15 @@
    "no_voto": 3,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 97.7
+   "pct_asistencia": 98.0
   },
   {
    "camara": "D",
    "nombre": "Sonco Villanueva, Helard Bladimir",
    "sigla": "AN",
-   "pases": 46,
+   "pases": 54,
    "presente": 27,
-   "ausente": 13,
+   "ausente": 21,
    "licencia": 6,
    "votaciones": 19,
    "si": 6,
@@ -5017,14 +5019,14 @@
    "no_voto": 10,
    "con_bancada": 8,
    "contra_bancada": 1,
-   "pct_asistencia": 67.5
+   "pct_asistencia": 56.2
   },
   {
    "camara": "D",
    "nombre": "Soto Ferrari, Luz Mérida",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
@@ -5034,15 +5036,15 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Sulca Castillo, Pilar",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 43,
-   "ausente": 3,
+   "pases": 54,
+   "presente": 50,
+   "ausente": 4,
    "licencia": 0,
    "votaciones": 18,
    "si": 13,
@@ -5051,15 +5053,15 @@
    "no_voto": 1,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 93.5
+   "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Takayama Jimenez, Liliana Milagros",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 40,
-   "ausente": 6,
+   "pases": 54,
+   "presente": 47,
+   "ausente": 7,
    "licencia": 0,
    "votaciones": 19,
    "si": 10,
@@ -5074,8 +5076,8 @@
    "camara": "D",
    "nombre": "Tapullima Insapillo, Jacqueline Viviana",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 46,
+   "pases": 54,
+   "presente": 54,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 19,
@@ -5091,8 +5093,8 @@
    "camara": "D",
    "nombre": "Ticlla Rafael, Segundo Senovio",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 33,
+   "pases": 54,
+   "presente": 41,
    "ausente": 13,
    "licencia": 0,
    "votaciones": 19,
@@ -5102,14 +5104,14 @@
    "no_voto": 3,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 71.7
+   "pct_asistencia": 75.9
   },
   {
    "camara": "D",
    "nombre": "Tito Rojas, César Hugo",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -5119,14 +5121,14 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Trujillo Zegarra, Gilmer",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 43,
+   "pases": 54,
+   "presente": 51,
    "ausente": 1,
    "licencia": 2,
    "votaciones": 19,
@@ -5136,14 +5138,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 97.7
+   "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Uribe Saenz, Romina Alejandra",
    "sigla": "PBG",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 48,
    "ausente": 3,
    "licencia": 3,
    "votaciones": 19,
@@ -5153,15 +5155,15 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 93.0
+   "pct_asistencia": 94.1
   },
   {
    "camara": "D",
    "nombre": "Valqui Calderón, Demetrio Flavio",
    "sigla": "PCO",
-   "pases": 46,
-   "presente": 41,
-   "ausente": 5,
+   "pases": 54,
+   "presente": 48,
+   "ausente": 6,
    "licencia": 0,
    "votaciones": 17,
    "si": 14,
@@ -5170,16 +5172,16 @@
    "no_voto": 1,
    "con_bancada": 16,
    "contra_bancada": 0,
-   "pct_asistencia": 89.1
+   "pct_asistencia": 88.9
   },
   {
    "camara": "D",
    "nombre": "Valqui Ordoñez, Jhonn Brayam",
    "sigla": "FP",
-   "pases": 46,
+   "pases": 54,
    "presente": 42,
    "ausente": 2,
-   "licencia": 2,
+   "licencia": 10,
    "votaciones": 19,
    "si": 9,
    "no": 7,
@@ -5193,8 +5195,8 @@
    "camara": "D",
    "nombre": "Varas Seguin, Daniel Jefferson",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 46,
+   "pases": 54,
+   "presente": 54,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 19,
@@ -5210,8 +5212,8 @@
    "camara": "D",
    "nombre": "Vidaurre Floridas, César Manuel",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 48,
    "ausente": 6,
    "licencia": 0,
    "votaciones": 18,
@@ -5221,14 +5223,14 @@
    "no_voto": 1,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 87.0
+   "pct_asistencia": 88.9
   },
   {
    "camara": "D",
    "nombre": "Villanueva Calderón, Juan Amilcar",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 44,
+   "pases": 54,
+   "presente": 52,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 18,
@@ -5238,15 +5240,15 @@
    "no_voto": 1,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Yalta Sotelo, Carlos Alberto",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 45,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 52,
+   "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
    "si": 12,
@@ -5255,14 +5257,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Yarrow Lumbreras, Norma Martina",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 36,
+   "pases": 54,
+   "presente": 44,
    "ausente": 1,
    "licencia": 9,
    "votaciones": 18,
@@ -5272,16 +5274,16 @@
    "no_voto": 8,
    "con_bancada": 10,
    "contra_bancada": 0,
-   "pct_asistencia": 97.3
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Yataco Torrealva, José Ricardo",
    "sigla": "PCO",
-   "pases": 46,
+   "pases": 54,
    "presente": 33,
    "ausente": 1,
-   "licencia": 12,
+   "licencia": 20,
    "votaciones": 19,
    "si": 17,
    "no": 2,
@@ -5295,9 +5297,9 @@
    "camara": "D",
    "nombre": "Yonz Núñez, Mady Verónica",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 30,
-   "ausente": 16,
+   "pases": 54,
+   "presente": 37,
+   "ausente": 17,
    "licencia": 0,
    "votaciones": 19,
    "si": 12,
@@ -5306,16 +5308,16 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 65.2
+   "pct_asistencia": 68.5
   },
   {
    "camara": "D",
    "nombre": "Yuffra Lugo, Ana Luisa",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 40,
+   "pases": 54,
+   "presente": 43,
    "ausente": 6,
-   "licencia": 0,
+   "licencia": 5,
    "votaciones": 19,
    "si": 10,
    "no": 7,
@@ -5323,14 +5325,14 @@
    "no_voto": 2,
    "con_bancada": 17,
    "contra_bancada": 0,
-   "pct_asistencia": 87.0
+   "pct_asistencia": 87.8
   },
   {
    "camara": "D",
    "nombre": "Zeballos Aponte, Jorge Arturo",
    "sigla": "RP",
-   "pases": 46,
-   "presente": 27,
+   "pases": 54,
+   "presente": 35,
    "ausente": 15,
    "licencia": 4,
    "votaciones": 19,
@@ -5340,15 +5342,15 @@
    "no_voto": 6,
    "con_bancada": 13,
    "contra_bancada": 0,
-   "pct_asistencia": 64.3
+   "pct_asistencia": 70.0
   },
   {
    "camara": "D",
    "nombre": "Zegarra Sánchez, Carlos Alberto",
    "sigla": "FP",
-   "pases": 46,
-   "presente": 45,
-   "ausente": 1,
+   "pases": 54,
+   "presente": 52,
+   "ausente": 2,
    "licencia": 0,
    "votaciones": 19,
    "si": 11,
@@ -5357,14 +5359,14 @@
    "no_voto": 1,
    "con_bancada": 18,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 96.3
   },
   {
    "camara": "D",
    "nombre": "Zunini Yerren, Ernesto Alonzo",
    "sigla": "JP",
-   "pases": 46,
-   "presente": 45,
+   "pases": 54,
+   "presente": 53,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 19,
@@ -5374,16 +5376,16 @@
    "no_voto": 0,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 98.1
   },
   {
    "camara": "S",
    "nombre": "Aguinaga Recuenco, Alejandro Aurelio",
    "sigla": "FP",
-   "pases": 42,
+   "pases": 36,
    "presente": 32,
    "ausente": 4,
-   "licencia": 6,
+   "licencia": 0,
    "votaciones": 40,
    "si": 35,
    "no": 5,
@@ -5397,8 +5399,8 @@
    "camara": "S",
    "nombre": "Alcorta Suero, María Lourdes Pía Luisa",
    "sigla": "RP",
-   "pases": 45,
-   "presente": 43,
+   "pases": 39,
+   "presente": 37,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 40,
@@ -5408,15 +5410,15 @@
    "no_voto": 5,
    "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 95.6
+   "pct_asistencia": 94.9
   },
   {
    "camara": "S",
    "nombre": "Ampuero Meza, Katherine Milagros",
    "sigla": "RP",
-   "pases": 44,
-   "presente": 35,
-   "ausente": 9,
+   "pases": 38,
+   "presente": 30,
+   "ausente": 8,
    "licencia": 0,
    "votaciones": 40,
    "si": 30,
@@ -5425,15 +5427,15 @@
    "no_voto": 5,
    "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 79.5
+   "pct_asistencia": 78.9
   },
   {
    "camara": "S",
    "nombre": "Andrés Luján, Serafín",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 38,
-   "ausente": 7,
+   "pases": 39,
+   "presente": 33,
+   "ausente": 6,
    "licencia": 0,
    "votaciones": 40,
    "si": 23,
@@ -5442,15 +5444,15 @@
    "no_voto": 5,
    "con_bancada": 34,
    "contra_bancada": 1,
-   "pct_asistencia": 84.4
+   "pct_asistencia": 84.6
   },
   {
    "camara": "S",
    "nombre": "Arista Arbildo, José Berley",
    "sigla": "FP",
-   "pases": 43,
-   "presente": 32,
-   "ausente": 11,
+   "pases": 37,
+   "presente": 27,
+   "ausente": 10,
    "licencia": 0,
    "votaciones": 40,
    "si": 26,
@@ -5459,14 +5461,14 @@
    "no_voto": 9,
    "con_bancada": 31,
    "contra_bancada": 0,
-   "pct_asistencia": 74.4
+   "pct_asistencia": 73.0
   },
   {
    "camara": "S",
    "nombre": "Armacanqui Morales, Saúl Andrés",
    "sigla": "JP",
-   "pases": 44,
-   "presente": 32,
+   "pases": 38,
+   "presente": 26,
    "ausente": 12,
    "licencia": 0,
    "votaciones": 40,
@@ -5476,14 +5478,14 @@
    "no_voto": 18,
    "con_bancada": 22,
    "contra_bancada": 0,
-   "pct_asistencia": 72.7
+   "pct_asistencia": 68.4
   },
   {
    "camara": "S",
    "nombre": "Astucuri Laura, Roger Miguel",
    "sigla": "PCO",
-   "pases": 45,
-   "presente": 44,
+   "pases": 39,
+   "presente": 38,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 39,
@@ -5493,16 +5495,16 @@
    "no_voto": 1,
    "con_bancada": 36,
    "contra_bancada": 2,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 97.4
   },
   {
    "camara": "S",
    "nombre": "Astudillo Salcedo, César Augusto",
    "sigla": "FP",
-   "pases": 43,
+   "pases": 37,
    "presente": 8,
    "ausente": 1,
-   "licencia": 34,
+   "licencia": 28,
    "votaciones": 40,
    "si": 8,
    "no": 2,
@@ -5516,8 +5518,8 @@
    "camara": "S",
    "nombre": "Barragán Coloma, Daniel Hugo",
    "sigla": "PCO",
-   "pases": 45,
-   "presente": 41,
+   "pases": 39,
+   "presente": 35,
    "ausente": 2,
    "licencia": 2,
    "votaciones": 38,
@@ -5527,14 +5529,14 @@
    "no_voto": 1,
    "con_bancada": 37,
    "contra_bancada": 0,
-   "pct_asistencia": 95.3
+   "pct_asistencia": 94.6
   },
   {
    "camara": "S",
    "nombre": "Bonifaz Carmona, Nora",
    "sigla": "PBG",
-   "pases": 45,
-   "presente": 40,
+   "pases": 39,
+   "presente": 34,
    "ausente": 5,
    "licencia": 0,
    "votaciones": 40,
@@ -5544,14 +5546,14 @@
    "no_voto": 1,
    "con_bancada": 37,
    "contra_bancada": 2,
-   "pct_asistencia": 88.9
+   "pct_asistencia": 87.2
   },
   {
    "camara": "S",
    "nombre": "Caballero León, Carlos David",
    "sigla": "PBG",
-   "pases": 45,
-   "presente": 38,
+   "pases": 39,
+   "presente": 32,
    "ausente": 7,
    "licencia": 0,
    "votaciones": 40,
@@ -5561,14 +5563,14 @@
    "no_voto": 5,
    "con_bancada": 34,
    "contra_bancada": 1,
-   "pct_asistencia": 84.4
+   "pct_asistencia": 82.1
   },
   {
    "camara": "S",
    "nombre": "Calisto Giampietri, Francisco José",
    "sigla": "RP",
-   "pases": 45,
-   "presente": 45,
+   "pases": 39,
+   "presente": 39,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 39,
@@ -5584,10 +5586,10 @@
    "camara": "S",
    "nombre": "Castillo Terrones, José Mercedes",
    "sigla": "JP",
-   "pases": 45,
+   "pases": 39,
    "presente": 36,
    "ausente": 3,
-   "licencia": 6,
+   "licencia": 0,
    "votaciones": 40,
    "si": 25,
    "no": 14,
@@ -5601,8 +5603,8 @@
    "camara": "S",
    "nombre": "Ccahuana Aymachoque, Hugo Isaac",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 22,
+   "pases": 39,
+   "presente": 16,
    "ausente": 23,
    "licencia": 0,
    "votaciones": 40,
@@ -5612,14 +5614,14 @@
    "no_voto": 21,
    "con_bancada": 16,
    "contra_bancada": 3,
-   "pct_asistencia": 48.9
+   "pct_asistencia": 41.0
   },
   {
    "camara": "S",
    "nombre": "Chacón Trujillo, Nilza Merly",
    "sigla": "FP",
-   "pases": 44,
-   "presente": 38,
+   "pases": 38,
+   "presente": 32,
    "ausente": 4,
    "licencia": 2,
    "votaciones": 40,
@@ -5629,14 +5631,14 @@
    "no_voto": 5,
    "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 90.5
+   "pct_asistencia": 88.9
   },
   {
    "camara": "S",
    "nombre": "Chipana Chipana, José Moisés",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 43,
+   "pases": 39,
+   "presente": 37,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 40,
@@ -5646,15 +5648,15 @@
    "no_voto": 3,
    "con_bancada": 35,
    "contra_bancada": 2,
-   "pct_asistencia": 95.6
+   "pct_asistencia": 94.9
   },
   {
    "camara": "S",
    "nombre": "Chávez Cossío, Martha Gladys",
    "sigla": "FP",
-   "pases": 43,
-   "presente": 36,
-   "ausente": 5,
+   "pases": 37,
+   "presente": 33,
+   "ausente": 2,
    "licencia": 2,
    "votaciones": 40,
    "si": 34,
@@ -5663,16 +5665,16 @@
    "no_voto": 2,
    "con_bancada": 38,
    "contra_bancada": 0,
-   "pct_asistencia": 87.8
+   "pct_asistencia": 94.3
   },
   {
    "camara": "S",
    "nombre": "Cutipa Ccama, Víctor Raúl",
    "sigla": "JP",
-   "pases": 45,
+   "pases": 39,
    "presente": 34,
-   "ausente": 7,
-   "licencia": 4,
+   "ausente": 5,
+   "licencia": 0,
    "votaciones": 40,
    "si": 21,
    "no": 16,
@@ -5680,14 +5682,14 @@
    "no_voto": 3,
    "con_bancada": 36,
    "contra_bancada": 1,
-   "pct_asistencia": 82.9
+   "pct_asistencia": 87.2
   },
   {
    "camara": "S",
    "nombre": "Del Águila Cárdenas, Juan Carlos",
    "sigla": "FP",
-   "pases": 44,
-   "presente": 40,
+   "pases": 38,
+   "presente": 34,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 40,
@@ -5697,14 +5699,14 @@
    "no_voto": 4,
    "con_bancada": 36,
    "contra_bancada": 0,
-   "pct_asistencia": 90.9
+   "pct_asistencia": 89.5
   },
   {
    "camara": "S",
    "nombre": "Delgado Zegarra, Jaime Ricardo",
    "sigla": "AN",
-   "pases": 45,
-   "presente": 41,
+   "pases": 39,
+   "presente": 35,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 40,
@@ -5714,14 +5716,14 @@
    "no_voto": 2,
    "con_bancada": 32,
    "contra_bancada": 2,
-   "pct_asistencia": 91.1
+   "pct_asistencia": 89.7
   },
   {
    "camara": "S",
    "nombre": "Figallo Rivadeneyra, Flavio Felipe",
    "sigla": "PBG",
-   "pases": 45,
-   "presente": 42,
+   "pases": 39,
+   "presente": 36,
    "ausente": 3,
    "licencia": 0,
    "votaciones": 39,
@@ -5731,14 +5733,14 @@
    "no_voto": 0,
    "con_bancada": 39,
    "contra_bancada": 0,
-   "pct_asistencia": 93.3
+   "pct_asistencia": 92.3
   },
   {
    "camara": "S",
    "nombre": "Flores Córdova, Agripina María del Pilar",
    "sigla": "PCO",
-   "pases": 45,
-   "presente": 31,
+   "pases": 39,
+   "presente": 25,
    "ausente": 9,
    "licencia": 5,
    "votaciones": 38,
@@ -5748,15 +5750,15 @@
    "no_voto": 10,
    "con_bancada": 27,
    "contra_bancada": 1,
-   "pct_asistencia": 77.5
+   "pct_asistencia": 73.5
   },
   {
    "camara": "S",
    "nombre": "Flores Ruiz, Víctor Seferino",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 41,
-   "ausente": 4,
+   "pases": 39,
+   "presente": 36,
+   "ausente": 3,
    "licencia": 0,
    "votaciones": 40,
    "si": 33,
@@ -5765,15 +5767,15 @@
    "no_voto": 2,
    "con_bancada": 38,
    "contra_bancada": 0,
-   "pct_asistencia": 91.1
+   "pct_asistencia": 92.3
   },
   {
    "camara": "S",
    "nombre": "Flores Suárez, Juver Nilson",
    "sigla": "PBG",
-   "pases": 45,
-   "presente": 36,
-   "ausente": 9,
+   "pases": 39,
+   "presente": 31,
+   "ausente": 8,
    "licencia": 0,
    "votaciones": 40,
    "si": 34,
@@ -5782,15 +5784,15 @@
    "no_voto": 1,
    "con_bancada": 37,
    "contra_bancada": 2,
-   "pct_asistencia": 80.0
+   "pct_asistencia": 79.5
   },
   {
    "camara": "S",
    "nombre": "Gago Rodríguez, Walter Francisco",
    "sigla": "PCO",
-   "pases": 45,
-   "presente": 35,
-   "ausente": 10,
+   "pases": 39,
+   "presente": 30,
+   "ausente": 9,
    "licencia": 0,
    "votaciones": 37,
    "si": 31,
@@ -5799,14 +5801,14 @@
    "no_voto": 3,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 77.8
+   "pct_asistencia": 76.9
   },
   {
    "camara": "S",
    "nombre": "Gavidia Rodríguez, Jorge Octavio",
    "sigla": "—",
-   "pases": 45,
-   "presente": 41,
+   "pases": 39,
+   "presente": 35,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 39,
@@ -5816,15 +5818,15 @@
    "no_voto": 3,
    "con_bancada": 36,
    "contra_bancada": 0,
-   "pct_asistencia": 91.1
+   "pct_asistencia": 89.7
   },
   {
    "camara": "S",
    "nombre": "Iturregui Byrne, Patricia Milagros",
    "sigla": "PBG",
-   "pases": 45,
-   "presente": 37,
-   "ausente": 8,
+   "pases": 39,
+   "presente": 32,
+   "ausente": 7,
    "licencia": 0,
    "votaciones": 38,
    "si": 27,
@@ -5833,15 +5835,15 @@
    "no_voto": 3,
    "con_bancada": 33,
    "contra_bancada": 2,
-   "pct_asistencia": 82.2
+   "pct_asistencia": 82.1
   },
   {
    "camara": "S",
    "nombre": "Jauregui Martínez de Aguayo, María de los Milagros Jackeline",
    "sigla": "RP",
-   "pases": 45,
-   "presente": 37,
-   "ausente": 8,
+   "pases": 39,
+   "presente": 32,
+   "ausente": 7,
    "licencia": 0,
    "votaciones": 40,
    "si": 32,
@@ -5850,15 +5852,15 @@
    "no_voto": 3,
    "con_bancada": 37,
    "contra_bancada": 0,
-   "pct_asistencia": 82.2
+   "pct_asistencia": 82.1
   },
   {
    "camara": "S",
    "nombre": "Jiménez Heredia, David Julio",
    "sigla": "FP",
-   "pases": 44,
-   "presente": 34,
-   "ausente": 6,
+   "pases": 38,
+   "presente": 29,
+   "ausente": 5,
    "licencia": 4,
    "votaciones": 40,
    "si": 29,
@@ -5867,14 +5869,14 @@
    "no_voto": 6,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 85.0
+   "pct_asistencia": 85.3
   },
   {
    "camara": "S",
    "nombre": "Juárez Gallegos, Carmen Patricia",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 44,
+   "pases": 39,
+   "presente": 38,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 40,
@@ -5884,16 +5886,16 @@
    "no_voto": 1,
    "con_bancada": 39,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 97.4
   },
   {
    "camara": "S",
    "nombre": "Luque Ibarra, Ruth",
    "sigla": "AN",
-   "pases": 45,
-   "presente": 31,
-   "ausente": 10,
-   "licencia": 4,
+   "pases": 39,
+   "presente": 28,
+   "ausente": 8,
+   "licencia": 3,
    "votaciones": 38,
    "si": 21,
    "no": 9,
@@ -5901,15 +5903,15 @@
    "no_voto": 6,
    "con_bancada": 28,
    "contra_bancada": 0,
-   "pct_asistencia": 75.6
+   "pct_asistencia": 77.8
   },
   {
    "camara": "S",
    "nombre": "López Chau Nava, Pablo Alfonso",
    "sigla": "AN",
-   "pases": 45,
-   "presente": 22,
-   "ausente": 23,
+   "pases": 39,
+   "presente": 17,
+   "ausente": 22,
    "licencia": 0,
    "votaciones": 40,
    "si": 16,
@@ -5918,15 +5920,15 @@
    "no_voto": 19,
    "con_bancada": 12,
    "contra_bancada": 5,
-   "pct_asistencia": 48.9
+   "pct_asistencia": 43.6
   },
   {
    "camara": "S",
    "nombre": "Mancha Pineda, Estanislao Edgar",
    "sigla": "RP",
-   "pases": 45,
-   "presente": 39,
-   "ausente": 6,
+   "pases": 39,
+   "presente": 36,
+   "ausente": 3,
    "licencia": 0,
    "votaciones": 40,
    "si": 34,
@@ -5935,14 +5937,14 @@
    "no_voto": 1,
    "con_bancada": 39,
    "contra_bancada": 0,
-   "pct_asistencia": 86.7
+   "pct_asistencia": 92.3
   },
   {
    "camara": "S",
    "nombre": "Maraví Olarte, Iber Antenor",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 44,
+   "pases": 39,
+   "presente": 38,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 35,
@@ -5952,14 +5954,14 @@
    "no_voto": 1,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 97.4
   },
   {
    "camara": "S",
    "nombre": "Matute Charún, Susana Flor de María",
    "sigla": "PBG",
-   "pases": 45,
-   "presente": 26,
+   "pases": 39,
+   "presente": 20,
    "ausente": 2,
    "licencia": 17,
    "votaciones": 39,
@@ -5969,14 +5971,14 @@
    "no_voto": 15,
    "con_bancada": 22,
    "contra_bancada": 2,
-   "pct_asistencia": 92.9
+   "pct_asistencia": 90.9
   },
   {
    "camara": "S",
    "nombre": "Melgar Váldez, Elard Galo",
    "sigla": "FP",
-   "pases": 44,
-   "presente": 40,
+   "pases": 38,
+   "presente": 34,
    "ausente": 2,
    "licencia": 2,
    "votaciones": 38,
@@ -5986,14 +5988,14 @@
    "no_voto": 3,
    "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 95.2
+   "pct_asistencia": 94.4
   },
   {
    "camara": "S",
    "nombre": "Mesía Ramírez, Carlos Fernando",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 36,
+   "pases": 39,
+   "presente": 30,
    "ausente": 9,
    "licencia": 0,
    "votaciones": 40,
@@ -6003,15 +6005,15 @@
    "no_voto": 2,
    "con_bancada": 38,
    "contra_bancada": 0,
-   "pct_asistencia": 80.0
+   "pct_asistencia": 76.9
   },
   {
    "camara": "S",
    "nombre": "Miyashiro Arashiro, Marco Enrique",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 26,
-   "ausente": 19,
+   "pases": 39,
+   "presente": 21,
+   "ausente": 18,
    "licencia": 0,
    "votaciones": 40,
    "si": 17,
@@ -6020,14 +6022,14 @@
    "no_voto": 19,
    "con_bancada": 20,
    "contra_bancada": 1,
-   "pct_asistencia": 57.8
+   "pct_asistencia": 53.8
   },
   {
    "camara": "S",
    "nombre": "Morales Ramírez, Edyson Humberto",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 44,
+   "pases": 39,
+   "presente": 38,
    "ausente": 1,
    "licencia": 0,
    "votaciones": 40,
@@ -6037,14 +6039,14 @@
    "no_voto": 0,
    "con_bancada": 38,
    "contra_bancada": 2,
-   "pct_asistencia": 97.8
+   "pct_asistencia": 97.4
   },
   {
    "camara": "S",
    "nombre": "Moyano Delgado, Martha Lupe",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 43,
+   "pases": 39,
+   "presente": 37,
    "ausente": 2,
    "licencia": 0,
    "votaciones": 39,
@@ -6054,15 +6056,15 @@
    "no_voto": 2,
    "con_bancada": 37,
    "contra_bancada": 0,
-   "pct_asistencia": 95.6
+   "pct_asistencia": 94.9
   },
   {
    "camara": "S",
    "nombre": "Muñante Barrios, Alejandro",
    "sigla": "RP",
-   "pases": 45,
-   "presente": 35,
-   "ausente": 10,
+   "pases": 39,
+   "presente": 31,
+   "ausente": 8,
    "licencia": 0,
    "votaciones": 36,
    "si": 22,
@@ -6071,14 +6073,14 @@
    "no_voto": 11,
    "con_bancada": 25,
    "contra_bancada": 0,
-   "pct_asistencia": 77.8
+   "pct_asistencia": 79.5
   },
   {
    "camara": "S",
    "nombre": "Noriega Reátegui, Víctor Manuel",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 45,
+   "pases": 39,
+   "presente": 39,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 40,
@@ -6094,10 +6096,10 @@
    "camara": "S",
    "nombre": "Osorio Palpán, Percy Herbert",
    "sigla": "JP",
-   "pases": 45,
+   "pases": 39,
    "presente": 37,
    "ausente": 2,
-   "licencia": 6,
+   "licencia": 0,
    "votaciones": 40,
    "si": 29,
    "no": 10,
@@ -6111,9 +6113,9 @@
    "camara": "S",
    "nombre": "Quito Sarmiento, Bernardo Jaime",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 38,
-   "ausente": 5,
+   "pases": 39,
+   "presente": 33,
+   "ausente": 4,
    "licencia": 2,
    "votaciones": 40,
    "si": 17,
@@ -6122,14 +6124,14 @@
    "no_voto": 5,
    "con_bancada": 32,
    "contra_bancada": 3,
-   "pct_asistencia": 88.4
+   "pct_asistencia": 89.2
   },
   {
    "camara": "S",
    "nombre": "Ramos Huillcas, Andrés Avelino",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 41,
+   "pases": 39,
+   "presente": 35,
    "ausente": 3,
    "licencia": 1,
    "votaciones": 40,
@@ -6139,16 +6141,16 @@
    "no_voto": 3,
    "con_bancada": 36,
    "contra_bancada": 1,
-   "pct_asistencia": 93.2
+   "pct_asistencia": 92.1
   },
   {
    "camara": "S",
    "nombre": "Robles Araujo, Silvana Emperatriz",
    "sigla": "JP",
-   "pases": 45,
+   "pases": 39,
    "presente": 18,
    "ausente": 3,
-   "licencia": 24,
+   "licencia": 18,
    "votaciones": 38,
    "si": 9,
    "no": 10,
@@ -6162,10 +6164,10 @@
    "camara": "S",
    "nombre": "Rodrich Ackerman, Jacques Salomón",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 31,
+   "pases": 39,
+   "presente": 27,
    "ausente": 6,
-   "licencia": 8,
+   "licencia": 6,
    "votaciones": 40,
    "si": 30,
    "no": 4,
@@ -6173,14 +6175,14 @@
    "no_voto": 6,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 83.8
+   "pct_asistencia": 81.8
   },
   {
    "camara": "S",
    "nombre": "Rospigliosi Capurro, Fernando Miguel",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 39,
+   "pases": 39,
+   "presente": 33,
    "ausente": 2,
    "licencia": 4,
    "votaciones": 37,
@@ -6190,15 +6192,15 @@
    "no_voto": 5,
    "con_bancada": 32,
    "contra_bancada": 0,
-   "pct_asistencia": 95.1
+   "pct_asistencia": 94.3
   },
   {
    "camara": "S",
    "nombre": "Schaefer Cuculiza, Karla Melissa",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 35,
-   "ausente": 8,
+   "pases": 39,
+   "presente": 34,
+   "ausente": 3,
    "licencia": 2,
    "votaciones": 37,
    "si": 31,
@@ -6207,15 +6209,15 @@
    "no_voto": 2,
    "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 81.4
+   "pct_asistencia": 91.9
   },
   {
    "camara": "S",
    "nombre": "Tapia Bernal, Segundo Leocadio",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 37,
-   "ausente": 8,
+   "pases": 39,
+   "presente": 34,
+   "ausente": 5,
    "licencia": 0,
    "votaciones": 39,
    "si": 33,
@@ -6224,16 +6226,16 @@
    "no_voto": 1,
    "con_bancada": 38,
    "contra_bancada": 0,
-   "pct_asistencia": 82.2
+   "pct_asistencia": 87.2
   },
   {
    "camara": "S",
    "nombre": "Ticona Cohaila, Juana Guisella",
    "sigla": "PCO",
-   "pases": 45,
+   "pases": 39,
    "presente": 35,
    "ausente": 4,
-   "licencia": 6,
+   "licencia": 0,
    "votaciones": 40,
    "si": 27,
    "no": 3,
@@ -6247,8 +6249,8 @@
    "camara": "S",
    "nombre": "Torres Morales, Miguel Ángel",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 45,
+   "pases": 39,
+   "presente": 39,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 0,
@@ -6264,9 +6266,9 @@
    "camara": "S",
    "nombre": "Velásquez García, Miguel Angel",
    "sigla": "RP",
-   "pases": 45,
-   "presente": 40,
-   "ausente": 5,
+   "pases": 39,
+   "presente": 35,
+   "ausente": 4,
    "licencia": 0,
    "votaciones": 40,
    "si": 29,
@@ -6275,14 +6277,14 @@
    "no_voto": 6,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 88.9
+   "pct_asistencia": 89.7
   },
   {
    "camara": "S",
    "nombre": "Velásquez Portocarrero, Jorge",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 45,
+   "pases": 39,
+   "presente": 39,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 38,
@@ -6298,9 +6300,9 @@
    "camara": "S",
    "nombre": "Ventura Ángel, Héctor José",
    "sigla": "FP",
-   "pases": 44,
-   "presente": 33,
-   "ausente": 11,
+   "pases": 38,
+   "presente": 29,
+   "ausente": 9,
    "licencia": 0,
    "votaciones": 40,
    "si": 23,
@@ -6309,15 +6311,15 @@
    "no_voto": 12,
    "con_bancada": 28,
    "contra_bancada": 0,
-   "pct_asistencia": 75.0
+   "pct_asistencia": 76.3
   },
   {
    "camara": "S",
    "nombre": "Verano Saravia, Wilfredo",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 39,
-   "ausente": 6,
+   "pases": 39,
+   "presente": 35,
+   "ausente": 4,
    "licencia": 0,
    "votaciones": 39,
    "si": 21,
@@ -6326,14 +6328,14 @@
    "no_voto": 3,
    "con_bancada": 34,
    "contra_bancada": 2,
-   "pct_asistencia": 86.7
+   "pct_asistencia": 89.7
   },
   {
    "camara": "S",
    "nombre": "Vásquez Chuquilín, Mirtha Esther",
    "sigla": "AN",
-   "pases": 45,
-   "presente": 36,
+   "pases": 39,
+   "presente": 30,
    "ausente": 9,
    "licencia": 0,
    "votaciones": 37,
@@ -6343,14 +6345,14 @@
    "no_voto": 1,
    "con_bancada": 29,
    "contra_bancada": 3,
-   "pct_asistencia": 80.0
+   "pct_asistencia": 76.9
   },
   {
    "camara": "S",
    "nombre": "Vásquez Villanueva, Absalón",
    "sigla": "RP",
-   "pases": 45,
-   "presente": 41,
+   "pases": 39,
+   "presente": 35,
    "ausente": 4,
    "licencia": 0,
    "votaciones": 38,
@@ -6360,15 +6362,15 @@
    "no_voto": 1,
    "con_bancada": 37,
    "contra_bancada": 0,
-   "pct_asistencia": 91.1
+   "pct_asistencia": 89.7
   },
   {
    "camara": "S",
    "nombre": "Yamashiro Oré, Rafael Gustavo",
    "sigla": "FP",
-   "pases": 45,
-   "presente": 38,
-   "ausente": 5,
+   "pases": 39,
+   "presente": 33,
+   "ausente": 4,
    "licencia": 2,
    "votaciones": 36,
    "si": 30,
@@ -6377,14 +6379,14 @@
    "no_voto": 2,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 88.4
+   "pct_asistencia": 89.2
   },
   {
    "camara": "S",
    "nombre": "Yauri Tunque, Joaquín",
    "sigla": "JP",
-   "pases": 45,
-   "presente": 45,
+   "pases": 39,
+   "presente": 39,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 38,
@@ -6398,7 +6400,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-11-27",
+  "generado": "2026-12-01",
   "fuente": "Reportes de asistencia y votación del Pleno (PDF) · diputados/senado.congreso.gob.pe",
   "nota": "Pases de lista y votaciones validados contra el total oficial al pie de cada bloque; los escaneos se leen con OCR. Licencias (viaje, enfermedad, oficial…) no cuentan como ausencia.",
   "votos": "votaciones[].votos: un carácter por congresista en el orden de camaras[cam].nominal_orden (S sí, N no, A abstención, X ausente, L licencia, R sin respuesta, P presente, - sin dato)."
