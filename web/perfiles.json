@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-01",
+  "generado": "2026-12-02",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 651,
+  "informes_representacion": 654,
   "viajes": 5
  },
  "perfiles": [
@@ -3778,6 +3778,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-01",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/RETO-OTERO_01-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-06",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/RETO-OTERO_06-11-2026.pdf"
@@ -6457,6 +6462,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-01",
+     "lugar": "Huancavelica",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GUILLEN-VALENCIA_01-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-17",
      "lugar": "Huancavelica",
@@ -10741,6 +10751,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-01",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/RAMOS-HUILLCAS_01-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-02",
      "lugar": "Octubre",
