@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-02",
+  "generado": "2026-12-03",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -9,7 +9,7 @@
   "con_foto": 190,
   "con_comisiones": 190,
   "informes_representacion": 654,
-  "viajes": 5
+  "viajes": 6
  },
  "perfiles": [
   {
@@ -1402,7 +1402,13 @@
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/HUAMAN-CORNEJO_18-09-2026.pdf"
     }
    ],
-   "viajes": []
+   "viajes": [
+    {
+     "fecha": "2026-12-02",
+     "detalle": "Informe 1 · Ver sumilla · Acuerdo 19-2026-2027/MESA · PDF",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-viaje-Panama-nov26.pdf"
+    }
+   ]
   },
   {
    "camara": "D",
@@ -9014,6 +9020,13 @@
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/emancha-1-300x300.png",
    "comisiones": [
     {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "Comisión de Economía, Medio Ambiente y Defensa del Consumidor",
      "tipo": "Ordinaria",
      "cargo": "Titular",
@@ -9281,6 +9294,13 @@
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión Especial Multipartidaria de Protección Integral de la Infancia y la Adolescencia del Senado de la República, encargada de efectuar el seguimiento y la evaluación del cumplimiento de la normativa nacional, así como de la implementación de las políticas públicas, los planes y los programas vinculados con la infancia y la adolescencia; y de fiscalizar, en el marco de sus competencias, la actuación de las entidades de los tres niveles de gobierno en esta materia.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
      "hasta": "2027-07-26"
     },
     {
@@ -9700,6 +9720,13 @@
    "link": "https://senado.congreso.gob.pe/senador/flores-cordova-agripina-maria-del-pilar/",
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Flores-Cordova-Agripina-1-300x300.png",
    "comisiones": [
+    {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
+     "hasta": "2027-07-26"
+    },
     {
      "organo": "Comisión de Justicia y Derechos Humanos",
      "tipo": "Ordinaria",
@@ -10522,6 +10549,13 @@
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Yauri-Tunque-Joaquin-300x300.png",
    "comisiones": [
     {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "Comisión en Asuntos de Desarrollo Productivo, Energía y Minas, Infraestructura y Trabajo",
      "tipo": "Ordinaria",
      "cargo": "Titular",
@@ -10587,6 +10621,13 @@
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
      "hasta": "2027-07-26"
     },
     {
@@ -11751,6 +11792,13 @@
      "hasta": "2027-07-26"
     },
     {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "Comisión en Asuntos de Desarrollo Productivo, Energía y Minas, Infraestructura y Trabajo",
      "tipo": "Ordinaria",
      "cargo": "Titular",
@@ -11853,6 +11901,13 @@
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
      "hasta": "2027-07-26"
     },
     {
@@ -12211,6 +12266,13 @@
      "hasta": "2027-07-26"
     },
     {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "Comisión de Economía, Medio Ambiente y Defensa del Consumidor",
      "tipo": "Ordinaria",
      "cargo": "Titular",
@@ -12337,6 +12399,13 @@
    "link": "https://senado.congreso.gob.pe/senador/gavidia-rodriguez-jorge-octavio/",
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Gavidia-Rodriguez-Jorge-1-300x300.png",
    "comisiones": [
+    {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
+     "hasta": "2027-07-26"
+    },
     {
      "organo": "Comisión de Justicia y Derechos Humanos",
      "tipo": "Ordinaria",
@@ -12529,6 +12598,13 @@
      "tipo": "Ordinaria",
      "cargo": "Secretaria",
      "desde": "2026-08-14",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
      "hasta": "2027-07-26"
     },
     {
@@ -12915,6 +12991,13 @@
      "cargo": "Titular",
      "desde": "2026-07-27",
      "hasta": "2031-07-26"
+    },
+    {
+     "organo": "Comisión Especial Multipartidaria de Transferencia Tecnológica e Innovación Rural, encargada de estudiar, realizar seguimiento, evaluar y formular propuestas legislativas y recomendaciones de política pública destinadas a reducir las brechas de innovación, conocimiento y tecnología en el sector rural.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-12-02",
+     "hasta": "2027-07-26"
     },
     {
      "organo": "Comisión de Defensa Nacional y Orden Interno",
