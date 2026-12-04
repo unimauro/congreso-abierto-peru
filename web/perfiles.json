@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-03",
+  "generado": "2026-12-04",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,8 +8,8 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 654,
-  "viajes": 6
+  "informes_representacion": 662,
+  "viajes": 7
  },
  "perfiles": [
   {
@@ -572,6 +572,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-01",
+     "lugar": "Tacna",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/FERNANDEZ-GONZALES_01-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-03",
      "lugar": "Tacna",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/FERNANDEZ-GONZALEZ_03-11-2026.pdf"
@@ -1091,6 +1096,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-01",
+     "lugar": "Puno",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CONDORI-FLORES_01-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-30",
      "lugar": "Puno",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/CONDORI-FLORES_30-10-2026.pdf"
@@ -1406,7 +1416,7 @@
     {
      "fecha": "2026-12-02",
      "detalle": "Informe 1 · Ver sumilla · Acuerdo 19-2026-2027/MESA · PDF",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-viaje-Panama-nov26.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-viaje-Panama-nov26-1.pdf"
     }
    ]
   },
@@ -2230,6 +2240,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-03",
+     "lugar": "Loreto",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ISLA-ROJAS_03-12-2026-CORREGIDO.pdf"
+    },
+    {
      "fecha": "2026-11-24",
      "lugar": "Loreto",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ISLA-ROJAS_24-11-2026.pdf"
@@ -2238,11 +2253,6 @@
      "fecha": "2026-10-22",
      "lugar": "Loreto",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/ISLA-ROJAS_22-10-2026.pdf"
-    },
-    {
-     "fecha": "2026-10-05",
-     "lugar": "Loreto",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/ISLA-ROJAS_05-10-2026.pdf"
     },
     {
      "fecha": "2026-09-07",
@@ -2710,6 +2720,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-02",
+     "lugar": "Lima Provincias",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ANDRADE-SALGUERO-DE-ALVAREZ_02-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-27",
      "lugar": "Lima Provincias",
@@ -4693,7 +4708,13 @@
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/CIPRIANI-THORNE_15-10-2026-1.pdf"
     }
    ],
-   "viajes": []
+   "viajes": [
+    {
+     "fecha": "2026-12-03",
+     "detalle": "Informe 1 · Ver sumilla · Acuerdo 20-2026-2027/MESA · PDF",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-viaje-Turquia-nov26.pdf"
+    }
+   ]
   },
   {
    "camara": "D",
@@ -7557,6 +7578,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-03",
+     "lugar": "Ayacucho",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/BUITRON-MARTINEZ_03-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-12",
      "lugar": "Ayacucho",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/BUITRON-MARTINEZ_12-10-2026.pdf"
@@ -8110,6 +8136,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-03",
+     "lugar": "Arequipa",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GONZALES-POLAR_03-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-16",
      "lugar": "Arequipa",
@@ -9137,6 +9168,13 @@
      "hasta": "2027-07-26"
     },
     {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-11-26",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "Comisión de Constitución, Reglamento y Relaciones Exteriores",
      "tipo": "Ordinaria",
      "cargo": "Titular",
@@ -9574,6 +9612,13 @@
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Roger-Miguel-Astucuri-Laura-300x300.jpg",
    "comisiones": [
     {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Presidente",
+     "desde": "2026-11-26",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "Comisión de Constitución, Reglamento y Relaciones Exteriores",
      "tipo": "Ordinaria",
      "cargo": "Vicepresidente",
@@ -9776,7 +9821,7 @@
     },
     {
      "fecha": "2026-10-02",
-     "lugar": "Octubre",
+     "lugar": "Setiembre",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/FLORES-CORDOVA_12-10-2026.pdf"
     },
     {
@@ -10025,6 +10070,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-03",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/CUTIPA-CAMA_03-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-09",
      "lugar": "Setiembre",
@@ -10756,6 +10806,13 @@
      "hasta": "2028-07-26"
     },
     {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-11-26",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "Comisión de Economía, Medio Ambiente y Defensa del Consumidor",
      "tipo": "Ordinaria",
      "cargo": "Titular",
@@ -10865,6 +10922,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-03",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/VELASQUEZ-PORTOCARRERO_03-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-26",
      "lugar": "Octubre",
@@ -10997,6 +11059,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-01",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/NORIEGA-REATEGUI_01-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-23",
      "lugar": "Octubre",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/10/NORIEGA-REATEGUI_23-10-2026.pdf"
@@ -11025,6 +11092,13 @@
      "tipo": "Ordinaria",
      "cargo": "Secretaria",
      "desde": "2026-08-13",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-11-26",
      "hasta": "2027-07-26"
     },
     {
@@ -11778,6 +11852,13 @@
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Flores-Ruiz-Victor-1-300x300.png",
    "comisiones": [
     {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Secretario",
+     "desde": "2026-11-26",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "COMISIÓN DE BICAMERAL DE PRESUPUESTO Y CUENTA GENERAL DE LA REPÚBLICA",
      "tipo": "Bicameral",
      "cargo": "Titular",
@@ -11976,6 +12057,13 @@
    "link": "https://senado.congreso.gob.pe/senador/yamashiro-ore-rafael-gustavo/",
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Yamashiro-Ore-Rafael-300x300.png",
    "comisiones": [
+    {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Vicepresidente",
+     "desde": "2026-11-26",
+     "hasta": "2027-07-26"
+    },
     {
      "organo": "Comisión en Asuntos de Desarrollo Productivo, Energía y Minas, Infraestructura y Trabajo",
      "tipo": "Ordinaria",
@@ -12324,6 +12412,13 @@
      "tipo": "Órgano directivo",
      "cargo": "Titular",
      "desde": "2026-08-18",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-11-26",
      "hasta": "2027-07-26"
     },
     {
@@ -12676,17 +12771,17 @@
    "foto": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Flavio-Felipe-Figallo-Rivadeneyra-300x300.jpg",
    "comisiones": [
     {
+     "organo": "Comisión de Justicia y Derechos Humanos",
+     "tipo": "Ordinaria",
+     "cargo": "Vicepresidente",
+     "desde": "2026-11-27",
+     "hasta": "2027-07-26"
+    },
+    {
      "organo": "COMISIÓN PERMANENTE",
      "tipo": "Órgano directivo",
      "cargo": "Titular",
      "desde": "2026-08-18",
-     "hasta": "2027-07-26"
-    },
-    {
-     "organo": "Comisión de Justicia y Derechos Humanos",
-     "tipo": "Ordinaria",
-     "cargo": "Titular",
-     "desde": "2026-11-27",
      "hasta": "2027-07-26"
     },
     {
@@ -12849,6 +12944,13 @@
      "tipo": "Órgano directivo",
      "cargo": "Titular",
      "desde": "2026-08-18",
+     "hasta": "2027-07-26"
+    },
+    {
+     "organo": "Comisión Especial de Seguimiento, Prevención y Respuesta ante el Fenómeno ''El Niño\" y la Gestión del Riesgo de Desastres, como órgano parlamentario encargado de realizar el estudio, evaluación, fiscalización y seguimiento especial de las políticas, planes, programas, intervenciones y medidas adoptadas por las entidades públicas competentes frente al Fenómeno ''El Niño\" y otros eventos climáticos extremos.",
+     "tipo": "Especial",
+     "cargo": "Titular",
+     "desde": "2026-11-26",
      "hasta": "2027-07-26"
     },
     {
