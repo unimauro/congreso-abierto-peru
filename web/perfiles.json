@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-04",
+  "generado": "2026-12-05",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 662,
+  "informes_representacion": 664,
   "viajes": 7
  },
  "perfiles": [
@@ -2787,6 +2787,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-03",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AVENDANO-VILCA_03-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-30",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AVENDANO-VILCA_30-11-2026.pdf"
@@ -4692,6 +4697,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-04",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CIPRIANI-THORNE_04-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-05",
      "lugar": "Lima Metropolitana",
