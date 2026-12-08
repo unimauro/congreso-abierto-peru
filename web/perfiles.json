@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-06",
+  "generado": "2026-12-08",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,8 +8,8 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 664,
-  "viajes": 7
+  "informes_representacion": 673,
+  "viajes": 10
  },
  "perfiles": [
   {
@@ -41,6 +41,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-11-30",
+     "lugar": "Peruanos en el Extranjero",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MENDOZA-BERNEDO_30-11-2026.pdf"
+    },
     {
      "fecha": "2026-11-03",
      "lugar": "Peruanos en el Extranjero",
@@ -1664,6 +1669,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-04",
+     "lugar": "Piura",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CASTILLO-RIVAS_04-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-15",
      "lugar": "Piura",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/CASTILLO-RIVAS_15-10-2026.pdf"
@@ -2665,6 +2675,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-07",
+     "lugar": "Lima Provincias",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/SALAS-RIVERA_07-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-23",
      "lugar": "Lima Provincias",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/SALAS-RIVERA_23-10-2026.pdf"
@@ -2994,6 +3009,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-07",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PINAN-MAMANI_07-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-06",
      "lugar": "Lima Metropolitana",
@@ -3691,6 +3711,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-07",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/QUISPE-CANDIA_07-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-04",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/QUISPE-CANDIA_04-11-2026.pdf"
@@ -4219,6 +4244,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-03",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/COLUMBUS-MURATA_03-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-19",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/COLUMBUS-MURATA_19-11-2026.pdf"
@@ -4293,6 +4323,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-07",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CHACON-DE-VETTORI_07-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-03",
      "lugar": "Lima Metropolitana",
@@ -5660,6 +5695,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-04",
+     "lugar": "La Libertad",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/TRUJILLO-ZEGARRA_04-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-13",
      "lugar": "La Libertad",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/TRUJILLO-ZEGARRA_13-11-2026.pdf"
@@ -6952,7 +6992,23 @@
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Marquez_Huanca_11_09.pdf"
     }
    ],
-   "viajes": []
+   "viajes": [
+    {
+     "fecha": "2026-12-07",
+     "detalle": "Informe 1 · Ver sumilla · Acuerdo 22-2026-2027/MESA · PDF",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-viaje-Suiza-nov26.pdf"
+    },
+    {
+     "fecha": "2026-12-07",
+     "detalle": "Informe 2 · Ver sumilla · PDF",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-de-viaje-Mexico-dic26.pdf"
+    },
+    {
+     "fecha": "2026-12-07",
+     "detalle": "Informe 1 · Ver sumilla · PDF",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-viaje-China-oct26.pdf"
+    }
+   ]
   },
   {
    "camara": "D",
@@ -12527,6 +12583,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-04",
+     "lugar": "Octubre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/GAVIDIA-RODRIGUEZ_04-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-03",
      "lugar": "Setiembre",
