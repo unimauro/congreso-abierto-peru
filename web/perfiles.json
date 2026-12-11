@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-10",
+  "generado": "2026-12-11",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 673,
+  "informes_representacion": 681,
   "viajes": 10
  },
  "perfiles": [
@@ -2882,6 +2882,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-07",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CAMARGO-PORTA_07-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-27",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/CAMARGO-PORTA_27-10-2026.pdf"
@@ -3660,6 +3665,21 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-09",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/FERNANDEZ-DELA-TORRE_09-12-2026-1.pdf"
+    },
+    {
+     "fecha": "2026-12-09",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/FERNANDEZ-DE-LA-TORRE_09-12-2026-1.pdf"
+    },
+    {
+     "fecha": "2026-12-07",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/FERNANDEZ-DE-LA-TORRE_07-12-2026.pdf"
+    },
+    {
      "fecha": "2026-09-11",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Fernandez-De_La_Torre_11_09.pdf"
@@ -4327,6 +4347,11 @@
      "fecha": "2026-12-07",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CHACON-DE-VETTORI_07-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-12-07",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CHACON-DE-VETTORI_07-12-2026-1.pdf"
     },
     {
      "fecha": "2026-11-03",
@@ -7593,6 +7618,16 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-09",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PAREDES-NAVARRO_09-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-12-09",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PAREDES-NAVARRO_09-12-2026-1.pdf"
+    },
+    {
      "fecha": "2026-09-28",
      "lugar": "Cajamarca",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/PAREDES-NAVARRO_28-09-2026.pdf"
@@ -10021,6 +10056,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-01",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/CHIPANA-CHIPANA_01-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-28",
      "lugar": "Octubre",
