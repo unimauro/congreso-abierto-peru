@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-11",
+  "generado": "2026-12-12",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 681,
+  "informes_representacion": 684,
   "viajes": 10
  },
  "perfiles": [
@@ -6318,6 +6318,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-10",
+     "lugar": "Ica",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YONZ-NUNEZ_10-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-10",
      "lugar": "Ica",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/YONZ-NUNEZ_10-09-2026.pdf"
@@ -6875,28 +6880,28 @@
     {
      "organo": "Comisión de Defensa Nacional y Orden Interno",
      "tipo": "Ordinaria",
-     "cargo": "Titular",
+     "cargo": "Suspendido",
      "desde": "2026-08-13",
      "hasta": "2027-07-26"
     },
     {
      "organo": "Comisión de Desarrollo Agrario",
      "tipo": "Ordinaria",
-     "cargo": "Suplente",
+     "cargo": "Suspendido",
      "desde": "2026-08-13",
      "hasta": "2027-07-26"
     },
     {
      "organo": "Comisión de Energía y Minas",
      "tipo": "Ordinaria",
-     "cargo": "Suplente",
+     "cargo": "Suspendido",
      "desde": "2026-08-13",
      "hasta": "2027-07-26"
     },
     {
      "organo": "Comisión de Infraestructura, Vivienda y Transportes",
      "tipo": "Ordinaria",
-     "cargo": "Suplente",
+     "cargo": "Suspendido",
      "desde": "2026-08-13",
      "hasta": "2027-07-26"
     }
@@ -7280,6 +7285,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-09",
+     "lugar": "Callao",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/OBANDO-MORGAN_09-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-28",
      "lugar": "Callao",
@@ -7730,6 +7740,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-10",
+     "lugar": "Ayacucho",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/SULCA-CASTILLO_10-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-23",
      "lugar": "Ayacucho",
