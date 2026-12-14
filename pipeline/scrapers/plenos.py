@@ -62,7 +62,7 @@ VOTO = {"SI": "si", "NO": "no", "ABST": "abst", "ABS": "abst", "SINR": "sin_resp
 LICENCIAS = {"LV", "LVO", "LSGH", "LE", "LAP", "LO", "LA", "LP", "LSC", "LMD", "LOF", "LEN", "SUS"}
 ESTADOS = PRESENTE | AUSENTE | set(VOTO) | LICENCIAS
 
-_BANCADA = r"[A-Z0-9][A-Za-z0-9)]{0,4}"  # incluye "OBRAS" (sigla de PCO en agosto)
+_BANCADA = r"[A-Z0-9][A-Za-z0-9)]{0,4}\.?"  # "FP." en el OCR de dic-2026  # incluye "OBRAS" (sigla de PCO en agosto)
 # En las actas escaneadas el voto va dentro de un recuadro y el OCR lo lee como
 # "Si", "Sl", "S]]", "El]", "NO—"… Se aceptan esas variantes y se normalizan;
 # la validación contra el total oficial descarta el bloque si la lectura falla.
@@ -96,7 +96,7 @@ def codigo_voto(st: str | None) -> str:
     return "X" if st in AUSENTE else "P" if st in PRESENTE else "L"
 
 
-_FILA = re.compile(r"\s*(AN|FP|JP|PBG|PC[A-Za-z0-9]{0,2}|RP|OBRAS|\d{1,2}\))\s+[A-ZÁÉÍÓÚÑÜ]")
+_FILA = re.compile(r"\s*(AN|FP|JP|PBG|PC[A-Za-z0-9]{0,2}|RP|OBRAS|\d{1,2}\))\.?\s+[A-ZÁÉÍÓÚÑÜ]")
 
 
 # ---------------------------------------------------------------- descarga + texto
@@ -244,7 +244,7 @@ def parse_bloques(txt: str) -> list[dict]:
                 asunto = re.sub(r"\s+", " ", " ".join(lineas)).strip()
                 filas = "\n".join(resto[i:])
         filas = _unir_nombres_partidos(filas)
-        entradas = [_resiglar(m["b"], m["n"].strip(" ,.—-"), _estado(m["s"])) for m in _ENTRADA.finditer(filas)]
+        entradas = [_resiglar(m["b"].rstrip("."), m["n"].strip(" ,.—-"), _estado(m["s"])) for m in _ENTRADA.finditer(filas)]
 
         def total(etiqueta: str) -> int | None:
             m = re.search(etiqueta + r"\s+(\d+)", pie)
