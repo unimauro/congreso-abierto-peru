@@ -47,7 +47,11 @@ for i in $(seq 1 20); do
 done
 
 echo "[*] git pull..."
-git pull --rebase
+# Una corrida anterior cortada (laptop dormida, apagón) puede dejar datos a medio escribir: todo lo
+# versionado aquí se regenera en cada corrida, así que se descarta antes de bajar lo nuevo.
+# (Sin esto el pull falla con "cambios sin marcar" y el refresco queda trabado día tras día.)
+git checkout -- . 2>/dev/null || true
+git pull --rebase || { git rebase --abort 2>/dev/null; git pull --no-rebase --no-edit; }
 
 echo "[*] Presupuesto MEF (2016-$(date +%Y), Playwright)..."
 python3 -m pipeline.scrapers.presupuesto_mef --desde 2016 --hasta "$(date +%Y)" --out data/ \
