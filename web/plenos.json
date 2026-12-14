@@ -1,8 +1,2163 @@
 {
  "camaras": {
   "D": {
-   "pases_lista": 56,
+   "pases_lista": 91,
    "votaciones": [
+    {
+     "id": "D-20261210-1915",
+     "fecha": "2026-12-10",
+     "hora": "07:15PM",
+     "asunto": "PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES, DECRETO LEGISLATIVO 1348, A FIN DE FORTALECER LA RESPUESTA ANTE LA CAPTACIÓN",
+     "si": 110,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 37,
+       "ausente": 4
+      },
+      "JP": {
+       "si": 20,
+       "ausente": 12
+      },
+      "PBG": {
+       "si": 16,
+       "ausente": 1
+      },
+      "PCO": {
+       "si": 14
+      },
+      "RP": {
+       "ausente": 1,
+       "si": 14
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSSSSLSSSSSSSSSSSLSSXXXSLSXSSSSSSSSSSSSSSSSSSSSXSSSSSSSSXSSSSSSXSXSSSSSSSSSSSSSSSSLSSSLXSSSSXXSSS-SSXSSSSSSXSSSXSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261210-1650",
+     "fecha": "2026-12-10",
+     "hora": "04:50PM",
+     "asunto": "PROYECTO DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE",
+     "si": 71,
+     "no": 29,
+     "abst": 13,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 31,
+       "ausente": 10
+      },
+      "JP": {
+       "no": 28,
+       "sin_resp": 1,
+       "ausente": 2,
+       "abst": 1
+      },
+      "PBG": {
+       "si": 12,
+       "abst": 4,
+       "no": 1
+      },
+      "PCO": {
+       "abst": 8,
+       "si": 6
+      },
+      "RP": {
+       "ausente": 2,
+       "si": 13
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "abst",
+      "RP": "si"
+     },
+     "votos": "SNSSSSNSLSASXSASSSSALASSSXXLXNSSXNSSSASANASSNSSSNSNNAANSSSXNNSNSNANXSNSASSSSSSSSSSXNNNSSALNSSNSNRSSS-XSXSSSSSNNSNXNSSASNSNSSSSSSSN"
+    },
+    {
+     "id": "D-20261209-1240",
+     "fecha": "2026-12-09",
+     "hora": "12:40PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 791, QUE PROPONE DISPONER LA APLICACIÓN DE LA CLÁUSULA DE EXCEPCIÓN A LAS REGLAS MACROFISCALES DEL SECTOR PÚBLICO NO FINANCIERO Y DISPONE SU RETORNO GRADUAL.",
+     "si": 86,
+     "no": 13,
+     "abst": 18,
+     "por_bancada": {
+      "AN": {
+       "si": 7,
+       "abst": 3
+      },
+      "FP": {
+       "si": 40,
+       "ausente": 1
+      },
+      "JP": {
+       "abst": 12,
+       "si": 2,
+       "no": 13,
+       "ausente": 5
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 1,
+       "abst": 1
+      },
+      "PCO": {
+       "si": 10,
+       "ausente": 2,
+       "abst": 2
+      },
+      "RP": {
+       "si": 12,
+       "ausente": 3
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSLSSNSSSNSSXSSSLSSLSSSSSSSSXSSSASSSSSSNSSSASXSASANLSAASASNASASSANASNLASSSSSSSSSSSNNXSSSLASSNANLSSS-SSSSSSSSAASNSNSSSLSSASSSSSSSA"
+    },
+    {
+     "id": "D-20261209-1130",
+     "fecha": "2026-12-09",
+     "hora": "11:30AM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 30, QUE PROPONE MODIFICAR LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, A FIN DE AUTORIZAR EXCEPCIONALMENTE LA POSTULACIÓN DE LOS SERVIDORES, EMPLEADOS Y OBREROS MUNICIPALES A LOS PROGRAMAS MUNICIPALES DE",
+     "si": 117,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "sin_resp": 1,
+       "si": 8,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 40,
+       "sin_resp": 1
+      },
+      "JP": {
+       "si": 28,
+       "ausente": 3,
+       "sin_resp": 1
+      },
+      "PBG": {
+       "si": 17
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "si": 12,
+       "ausente": 2,
+       "sin_resp": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSLSSSSSRSSSXSSSLSSLSSSSSSSSSSSSSSSSSSSSSSSSSSSSSRSLSSSSSSSSRSSSSSSSSSSSSSSSXSSSSSSSSSSSLSSSSSSLSSS-SSSSSSSSSSSSSSSSSRSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261209-1804",
+     "fecha": "2026-12-09",
+     "hora": "06:04PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 77, QUE PROPONE MODIFICAR LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA FORTALECER LAS GARANTÍAS EN LA RETENCIÓN DE BIENES DURANTE LA FISCALIZACIÓN MUNICIPAL.",
+     "si": 115,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 40,
+       "ausente": 1
+      },
+      "JP": {
+       "sin_resp": 1,
+       "si": 26,
+       "ausente": 5
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 2
+      },
+      "PCO": {
+       "si": 11,
+       "ausente": 3
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSLSSSSSSSSSXSSSSSSLSSXSSSLSSSSSSSSSSSSSSSSRSSSSXSSLSSSSSSSSSSSSSSSXSSSSSSSSSSSSSSSSLSSSLSSXSSSLSSS-SSSSSSSSXSSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261209-1627",
+     "fecha": "2026-12-09",
+     "hora": "04:27PM",
+     "asunto": "MOCIÓN 1337, MEDIANTE LA CUAL PROPONE QUE LA CÁMARA DE DIPUTADOS INVITE AL SEÑOR LUIS ERNESTO NEYRA LEÓN, GOBERNADOR REGIONAL DE PIURA",
+     "si": 115,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 10
+      },
+      "FP": {
+       "si": 38,
+       "ausente": 3
+      },
+      "JP": {
+       "si": 26,
+       "ausente": 6
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 2
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSLSSSSSSSSSXSSSSSSLSSSSSSLSSSSSSSSSSSSSSSSSSXSSXSSLSSSSSSXSSSSSSSSSSSSSSSSSSSSSSSSSLSSSLSSSSSSLSSS-SSXSSSSSXSSSSSSSSSSSSSSSSXSSS"
+    },
+    {
+     "id": "D-20261209-1535",
+     "fecha": "2026-12-09",
+     "hora": "03:35PM",
+     "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN 1337, MEDIANTE LA CUAL PROPONE QUE LA CÁMARA DE DIPUTADOS INVITE AL SEÑOR LUIS ERNESTO NEYRA LEÓN, GOBERNADOR REGIONAL DE PIURA",
+     "si": 103,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "ausente": 2,
+       "sin_resp": 1,
+       "si": 7
+      },
+      "FP": {
+       "ausente": 8,
+       "si": 33
+      },
+      "JP": {
+       "si": 25,
+       "ausente": 7
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "si": 12,
+       "ausente": 3
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "XSSLSSSSSLSSSXSSSSSSLSSSSSSXXSSSSSSLSXSSSSSSSSSSSXSSLSXXSRSXSSSSSSSSSSSSSSSSXSSSSSSSSLXSSLSXSSSSLSSS-XSSSSSSSXSSSSSSSSLSSSSSSXXSSS"
+    },
+    {
+     "id": "D-20261209-1522",
+     "fecha": "2026-12-09",
+     "hora": "03:22PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 801, QUE PROPONE MODIFICAR EL INCISO M) DEL ARTÍCULO 37 DE LA LEY DEL IMPUESTO A LA RENTA",
+     "si": 101,
+     "no": 0,
+     "abst": 1,
+     "por_bancada": {
+      "AN": {
+       "ausente": 2,
+       "si": 8
+      },
+      "FP": {
+       "si": 36,
+       "ausente": 5
+      },
+      "JP": {
+       "si": 20,
+       "ausente": 11,
+       "abst": 1
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 11,
+       "ausente": 3
+      },
+      "RP": {
+       "si": 12,
+       "ausente": 3
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSLSSSSSLSSSXSSSSSSLSSSSSSXXXSSSSSSSSSSXSSSSSXSSXXSLSSXSSSXSSSSSSXSSSSSSSSSXSSSSSSXALXXSLSSXSSSLSSS-XSSSSSSSXSSSSSSSSSSSSSSSSXXSS"
+    },
+    {
+     "id": "D-20261209-1310",
+     "fecha": "2026-12-09",
+     "hora": "01:10PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 213, QUE PROPONE LA PROMOCIÓN DEL CONSUMO Y ADQUISICIÓN DE PRODUCTOS HIDROBIOLÓGICOS POR LAS ENTIDADES DEL SECTOR PÚBLICO.",
+     "si": 114,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 40,
+       "sin_resp": 1
+      },
+      "JP": {
+       "si": 26,
+       "ausente": 6
+      },
+      "PBG": {
+       "si": 17
+      },
+      "PCO": {
+       "si": 10,
+       "ausente": 4
+      },
+      "RP": {
+       "si": 12,
+       "ausente": 3
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSLSSSSSSSSSXSSSLSSLSRSSSSSSXSSSSSSSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSSSLXSSSSSSSSSSSXSLSSSLSSXSSSLSSS-SSSSSSSXSSSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261204-1120",
+     "fecha": "2026-12-04",
+     "hora": "11:20AM",
+     "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN 1247, QUE PROPONE INVITAR AL SEÑOR MAURICIO ARNILLAS GONZÁLEZ, MINISTRO DE VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO, A FIN DE QUE INFORME ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS, CON SUSTENTO DOCUMENTADO, SOBRE LAS ACCIONES DEL SECTOR FRENTE AL FENÓMENO EL NIÑO 2026-2027 Y OTRAS EMERGENCIAS.",
+     "si": 47,
+     "no": 59,
+     "abst": 2,
+     "por_bancada": {
+      "AN": {
+       "abst": 2,
+       "si": 7,
+       "ausente": 1
+      },
+      "FP": {
+       "no": 36,
+       "ausente": 4,
+       "sin_resp": 1
+      },
+      "JP": {
+       "si": 25,
+       "no": 1,
+       "ausente": 6
+      },
+      "PBG": {
+       "si": 10,
+       "no": 2,
+       "ausente": 5
+      },
+      "PCO": {
+       "si": 5,
+       "no": 6,
+       "ausente": 3
+      },
+      "RP": {
+       "no": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "no",
+      "RP": "no"
+     },
+     "votos": "NNSNNLXNNASNNNXXNNSSSSNSNNNNXSNSNSNNNSNNSSLNSNSNSSLSLXSSSSNSSNSNSNSSXSNNNNSNLSNNNNNXSSNNSLSNXSNSXNLL-NNNNSNNASLNSNSXSSNSNSNNSNLNRS"
+    },
+    {
+     "id": "D-20261204-1513",
+     "fecha": "2026-12-04",
+     "hora": "03:13PM",
+     "asunto": "PROPUESTA DE LA PRESIDENCIA PARA QUE EL MINISTRO DE ENERGÍA Y MINAS, SEÑOR GUILLERMO SHINNO HUAMANI, CONCURRA AL PLENO DE LA CÁMARA DE DIPUTADOS A FIN DE CONTESTAR LOS PLIEGOS INTERPELATORIOS CONTENIDOS EN LAS MOCIONES DE ORDEN DEL DÍA 1070 Y 1246, EL DÍA VIERNES 11 DE DICIEMBRE DE 2026, A LAS 10:00 AM.",
+     "si": 53,
+     "no": 53,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "no": 1,
+       "si": 7,
+       "ausente": 2
+      },
+      "FP": {
+       "no": 36,
+       "ausente": 5
+      },
+      "JP": {
+       "si": 21,
+       "ausente": 10,
+       "no": 1
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "ausente": 3,
+       "si": 11
+      },
+      "RP": {
+       "no": 15
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "no"
+     },
+     "votos": "NSSSXSXXNNSNNNLNNNSSSSNSNNNNNSNXNSNNNSSSSSLNSNSNSSLSLSXSSSNXSNSNSSXSXSNSSNSNSSNNNNNXSSNNXLSNSSSSXNLL-XNNXSNNSSLNSNXNSSNSNNNNSNNNXS"
+    },
+    {
+     "id": "D-20261204-1510",
+     "fecha": "2026-12-04",
+     "hora": "03:10PM",
+     "asunto": "ADMISIÓN DE LA MOCIÓN 1246, QUE PROPONE INTERPELAR AL SEÑOR MINISTRO DE ENERGÍA Y MINAS, GUILLERMO SHINNO HUAMANI.",
+     "si": 47,
+     "no": 59,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "no": 36,
+       "ausente": 5
+      },
+      "JP": {
+       "si": 20,
+       "no": 2,
+       "ausente": 10
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "ausente": 3,
+       "no": 6,
+       "si": 5
+      },
+      "RP": {
+       "no": 15
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "no",
+      "RP": "no"
+     },
+     "votos": "NNSNXNXXNSSNNNLNNNSSSSNSNNNNNSNXNSNNNSSNSSLNSNSNSSLSLSXSSSNXSNSNSSXSXSNSNNSNSSNNNNNXSSNNXLSNNSSSXNLL-XNNXSNNSSLNSNXNSNNSNNNNSNNNXS"
+    },
+    {
+     "id": "D-20261204-1451",
+     "fecha": "2026-12-04",
+     "hora": "02:51PM",
+     "asunto": "TEXTO SUSTITUTORIO CONTENIDO EN EL PRIMER DICTAMEN EN MINORÍA RECAÍDO EN LAS PROPOSICIONES LEGISLATIVAS 520, 608, 929 Y 933, QUE PROPONE LA LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL.",
+     "si": 75,
+     "no": 16,
+     "abst": 6,
+     "por_bancada": {
+      "AN": {
+       "abst": 3,
+       "no": 5,
+       "ausente": 2
+      },
+      "FP": {
+       "si": 38,
+       "ausente": 2,
+       "sin_resp": 1
+      },
+      "JP": {
+       "no": 8,
+       "si": 1,
+       "ausente": 20,
+       "abst": 2,
+       "sin_resp": 1
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "ausente": 3,
+       "si": 7,
+       "no": 3,
+       "abst": 1
+      },
+      "RP": {
+       "si": 15
+      }
+     },
+     "posicion": {
+      "AN": "no",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSSXSSAASSSLSSSANNNSSSSSSSXSNSXSSSSSSXSLSNSSSNSLNLSNNSXSXNSXSSAXNXRSXSSNSSASSSSSXXXSSXLNSSXSXXSLL-XSSSSSSNXLSNSXSSSSASXSSNSSSRX"
+    },
+    {
+     "id": "D-20261204-1447",
+     "fecha": "2026-12-04",
+     "hora": "02:47PM",
+     "asunto": "TEXTO SUSTITUTORIO CONTENIDO EN EL DICTAMEN APROBADO EN MAYORÍA DE LA COMISIÓN DE ENERGÍA Y MINAS RECAÍDO EN LAS PROPOSICIONES LEGISLATIVAS 520, 608, 929 Y 933, QUE PROPONE LA LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL.",
+     "si": 6,
+     "no": 81,
+     "abst": 9,
+     "por_bancada": {
+      "AN": {
+       "abst": 3,
+       "no": 4,
+       "si": 2,
+       "ausente": 1
+      },
+      "FP": {
+       "no": 37,
+       "ausente": 3,
+       "sin_resp": 1
+      },
+      "JP": {
+       "abst": 5,
+       "no": 5,
+       "sin_resp": 5,
+       "ausente": 16,
+       "si": 1
+      },
+      "PBG": {
+       "no": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "ausente": 3,
+       "no": 7,
+       "si": 3,
+       "abst": 1
+      },
+      "RP": {
+       "no": 14,
+       "sin_resp": 1
+      }
+     },
+     "posicion": {
+      "AN": "no",
+      "FP": "no",
+      "PBG": "no",
+      "PCO": "no",
+      "RP": "no"
+     },
+     "votos": "NNNNNNXNNAANNNLNNNNSNSNNNNXNRRNNNRNNNNNNXNLNANNNNNLNLNSANNNXNNXNNAXNXXNXNNSNNANNNNNXXXNNXLANNRNRXNLL-XNNNNNNSXLNANXNNNNANRNNSNNNRX"
+    },
+    {
+     "id": "D-20261204-1411",
+     "fecha": "2026-12-04",
+     "hora": "02:11PM",
+     "asunto": "CUESTIÓN PREVIA PARA QUE SE DE POR CULMINADO EL DEBATE Y SE PASE AL VOTO",
+     "si": 79,
+     "no": 32,
+     "abst": 1,
+     "por_bancada": {
+      "AN": {
+       "si": 4,
+       "no": 5,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 39,
+       "ausente": 1,
+       "sin_resp": 1
+      },
+      "JP": {
+       "no": 23,
+       "si": 1,
+       "ausente": 8
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "no": 4,
+       "si": 6,
+       "ausente": 2,
+       "abst": 1,
+       "sin_resp": 1
+      },
+      "RP": {
+       "si": 15
+      }
+     },
+     "posicion": {
+      "AN": "no",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSSXSSSNSSSLSSSNNNNSSSSSSSNSNSNSSSSSSNSLSNSSSNSLNLSNNSNSXNSNSSANNXNSNSSSSSSSSSSSXNNSSNLNSSNSNXSLL-SSSSSSSSNLSNSXSSRSNSNSSXSSSRN"
+    },
+    {
+     "id": "D-20261204-1408",
+     "fecha": "2026-12-04",
+     "hora": "02:08PM",
+     "asunto": "CUESTIÓN PREVIA PARA QUE EL DICTAMEN RECAÍDO EN LOS PROYECTOS DE LEY DE PEQUEÑA MINERÍA, MINERÍA ARTESANAL, MINERÍA ANCESTRAL, TANTO EL DICTAMEN EN MAYORÍA Y EL DICTAMEN EN MINORÍA, RETORNEN A LA COMISIÓN DE ENERGÍA Y MINAS Y QUE PASE A LA COMISIÓN DE MEDIO AMBIENTE Y SOSTENIBILIDAD Y A LA COMISIÓN DE ECONOMÍA, BANCA, FINANZAS E INTELIGENCIA FINANCIERA.",
+     "si": 32,
+     "no": 75,
+     "abst": 6,
+     "por_bancada": {
+      "AN": {
+       "no": 2,
+       "si": 7,
+       "ausente": 1
+      },
+      "FP": {
+       "no": 39,
+       "ausente": 1,
+       "sin_resp": 1
+      },
+      "JP": {
+       "si": 20,
+       "no": 1,
+       "ausente": 8,
+       "abst": 3
+      },
+      "PBG": {
+       "no": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 5,
+       "no": 4,
+       "abst": 3,
+       "ausente": 2
+      },
+      "RP": {
+       "no": 15
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "no",
+      "PCO": "si",
+      "RP": "no"
+     },
+     "votos": "NNNNNNXNNNSNNNLNNNSSSSNNNNNNNSNSNSNNNNNASNLNSNNNSNLSLNSSNSNXSNANNAANXSNSNNSNNSNNNNNXSSNNSLSNASNSXNLL-NNNNNNNSSLNSNXNNSNANSNNXNNNRS"
+    },
+    {
+     "id": "D-20261203-1235",
+     "fecha": "2026-12-03",
+     "hora": "12:35PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 683, QUE PROPONE FORTALECER LA PREVENCIÓN Y LA GESTIÓN INTEGRAL DE LOS INCENDIOS FORESTALES.",
+     "si": 74,
+     "no": 25,
+     "abst": 7,
+     "por_bancada": {
+      "AN": {
+       "si": 7,
+       "abst": 1,
+       "ausente": 2
+      },
+      "FP": {
+       "si": 38,
+       "ausente": 3
+      },
+      "JP": {
+       "ausente": 8,
+       "no": 20,
+       "si": 3,
+       "abst": 1
+      },
+      "PBG": {
+       "sin_resp": 1,
+       "abst": 3,
+       "si": 9,
+       "ausente": 4
+      },
+      "PCO": {
+       "no": 5,
+       "si": 4,
+       "ausente": 3,
+       "abst": 2
+      },
+      "RP": {
+       "si": 13,
+       "ausente": 2
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "no",
+      "RP": "si"
+     },
+     "votos": "SSRSSLXSSSNSSSLSSSSALSSXSSSSLNSSSNSSSAAXNSSXLSASNSXANSNASXSNNXSSSXNLSNSNSSSSSSSSSSSNNXSSNLNSANSNLSLL-SSXSXSSSNXSNSNSSNSSSNSSNSSSSN"
+    },
+    {
+     "id": "D-20261203-1159",
+     "fecha": "2026-12-03",
+     "hora": "11:59AM",
+     "asunto": "CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE MEDIO AMBIENTE Y SOSTENIBILIDAD LA PROPOSICIÓN LEGISLATIVA 683 (ACTUALIZADA), QUE PROPONE FORTALECER LA PREVENCIÓN Y LA GESTIÓN INTEGRAL DE LOS INCENDIOS FORESTALES.",
+     "si": 28,
+     "no": 76,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "no": 1,
+       "si": 5,
+       "ausente": 3,
+       "sin_resp": 1
+      },
+      "FP": {
+       "no": 39,
+       "ausente": 2
+      },
+      "JP": {
+       "ausente": 9,
+       "no": 1,
+       "si": 22
+      },
+      "PBG": {
+       "no": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "no": 9,
+       "ausente": 4,
+       "si": 1
+      },
+      "RP": {
+       "no": 12,
+       "ausente": 3
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "no",
+      "PCO": "no",
+      "RP": "no"
+     },
+     "votos": "NNNNNLXNNNSNNNLNNNXNLNNNNNNXLSNSNSNNNNNXSNNNLNNNSNXSNNSSNSNSSNSNNXSLRSXXNNSNNXNNNNNSSSNNNLLNNSNSLNLL-NNNNXNNSSXNSNSNNNNSNXXNSNNNNS"
+    },
+    {
+     "id": "D-20261203-1134",
+     "fecha": "2026-12-03",
+     "hora": "11:34AM",
+     "asunto": "PROPOSICIONES LEGISLATIVAS 46 Y 679, QUE PROPONEN MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ESTABLECER AGRAVANTES ESPECÍFICAS EN EL DELITO DE EXTORSIÓN VINCULADO AL SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS.",
+     "si": 102,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 37,
+       "ausente": 4
+      },
+      "JP": {
+       "ausente": 10,
+       "si": 21,
+       "sin_resp": 1
+      },
+      "PBG": {
+       "si": 12,
+       "ausente": 5
+      },
+      "PCO": {
+       "si": 9,
+       "ausente": 5
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSLXXSSSSSSLSSSSSLSXSSSSXXRSSSSSSSSSXSXSSLSSSSSXSSSSSSSSXSSSSSXSLSSSXSSSSLSSSSSSSSXSSSLSSXXSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261203-2124",
+     "fecha": "2026-12-03",
+     "hora": "09:24PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 170, QUE PROPONE MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA SANCIONAR LA FALSIFICACIÓN Y LA UTILIZACIÓN FRAUDULENTA DE LA PLACA ÚNICA NACIONAL DE RODAJE.",
+     "si": 104,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "si": 39,
+       "ausente": 2
+      },
+      "JP": {
+       "ausente": 9,
+       "si": 23
+      },
+      "PBG": {
+       "si": 11,
+       "ausente": 6
+      },
+      "PCO": {
+       "ausente": 5,
+       "si": 9
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSXLXSSSSSSSSSSSSXLSSSSSSSLSSSSSSSSXSSXSXSLSSSSXXSSSSSSLSSSSSSLSSLSSSSSSSSSSSSSSSSSSSSXLLSXSSSLSLL-SSSXXSSSSXSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261203-2049",
+     "fecha": "2026-12-03",
+     "hora": "08:49PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 547, QUE PROPONE AUTORIZAR EL AUMENTO DE LA CUOTA DEL PERÚ EN EL FONDO MONETARIO INTERNACIONAL.",
+     "si": 82,
+     "no": 13,
+     "abst": 9,
+     "por_bancada": {
+      "AN": {
+       "si": 7,
+       "ausente": 3
+      },
+      "FP": {
+       "si": 40,
+       "ausente": 1
+      },
+      "JP": {
+       "ausente": 9,
+       "abst": 9,
+       "no": 13,
+       "si": 1
+      },
+      "PBG": {
+       "si": 11,
+       "ausente": 6
+      },
+      "PCO": {
+       "ausente": 5,
+       "si": 9
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SASSSLXSSSASSSSSSSSXLSSSSSSSLNSSSNSSSXSSXSXSLSSSNXXNSSSXSLSNASASLSNLSASSSSSSSSSSSSSNNNSSXLLSXNSALSLL-SSSXXSSSNXSASNSSSSASNSSSSSSSA"
+    },
+    {
+     "id": "D-20261203-2038",
+     "fecha": "2026-12-03",
+     "hora": "08:38PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 76, QUE PROPONE FORTALECER LA INTEGRIDAD Y EL ANTISOBORNO EN LAS ENTIDADES PRESTADORAS DE SERVICIOS DE SANEAMIENTO.",
+     "si": 104,
+     "no": 0,
+     "abst": 2,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "si": 38,
+       "ausente": 3
+      },
+      "JP": {
+       "ausente": 8,
+       "si": 22,
+       "abst": 2
+      },
+      "PBG": {
+       "si": 12,
+       "ausente": 5
+      },
+      "PCO": {
+       "si": 10,
+       "ausente": 4
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSLXSSSASSSSSSSSXLSSSSSSSLSSSSSSSSSSSASXSLSSSSXXSSSSSSLSSSSSSLSSLSSSSSSSLSSSSSSSSSSSSSLLSXSSSLSLL-XSSXXSSSSXSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261203-1904",
+     "fecha": "2026-12-03",
+     "hora": "07:04PM",
+     "asunto": "ADMISIÓN DE LA MOCIÓN 1070, QUE PROPONE INTERPELAR AL SEÑOR MINISTRO DE ENERGÍA Y MINAS, GUILLERMO SHINNO HUAMANI.",
+     "si": 46,
+     "no": 48,
+     "abst": 3,
+     "por_bancada": {
+      "AN": {
+       "si": 7,
+       "ausente": 3
+      },
+      "FP": {
+       "ausente": 7,
+       "no": 34
+      },
+      "JP": {
+       "ausente": 9,
+       "si": 21,
+       "abst": 1,
+       "no": 1
+      },
+      "PBG": {
+       "si": 12,
+       "ausente": 5
+      },
+      "PCO": {
+       "si": 6,
+       "abst": 2,
+       "ausente": 6
+      },
+      "RP": {
+       "no": 13,
+       "ausente": 2
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "no"
+     },
+     "votos": "XASAXLXNNSSNXNSNNNSXLSXSNNNNLSNSNSNNNSSASSXNLNSNSXXSXSSSSLNSSNSNLSSLXSNSXNSNSSNLNNNSXSNNSLSNXSSXLNLL-NNNXXNNSSXNSNSNSSNSNNNNSNLXNS"
+    },
+    {
+     "id": "D-20261203-1850",
+     "fecha": "2026-12-03",
+     "hora": "06:50PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 28, QUE PROPONE MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE PRODUCCIÓN O POSESIÓN DE MATERIAL DESTINADO A LA EXTORSIÓN.",
+     "si": 104,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "ausente": 5,
+       "si": 34,
+       "sin_resp": 2
+      },
+      "JP": {
+       "ausente": 8,
+       "si": 24
+      },
+      "PBG": {
+       "si": 13,
+       "ausente": 4
+      },
+      "PCO": {
+       "si": 11,
+       "ausente": 3
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "XSSSXLXSSSSSSSSSSSSXLSSSSSXSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSLSSSSSSLSSLSSSSSSSSSSRSSSSSXSSSSLSSXSXSLRLL-SSSSXSSSSXSSSSSSSLSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261203-1828",
+     "fecha": "2026-12-03",
+     "hora": "06:28PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 188, QUE PROPONE MODIFICAR EL CÓDIGO PROCESAL CIVIL, DECRETO LEGISLATIVO 768, PARA REGULAR LA EJECUCIÓN DE LAS OBLIGACIONES ALIMENTARIAS CONTENIDAS EN ACTAS DE CONCILIACIÓN.",
+     "si": 100,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "ausente": 6,
+       "si": 35
+      },
+      "JP": {
+       "ausente": 11,
+       "si": 21
+      },
+      "PBG": {
+       "si": 13,
+       "ausente": 4
+      },
+      "PCO": {
+       "si": 11,
+       "ausente": 3
+      },
+      "RP": {
+       "si": 12,
+       "ausente": 3
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "XSSSXLXSSSSSSSSXSSSXLSSXXSSSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSLSSSSSSXSXLSSXSSSSSSSSSLSSXXSSSSLSSXSSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSXSX"
+    },
+    {
+     "id": "D-20261203-1718",
+     "fecha": "2026-12-03",
+     "hora": "05:18PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 127, QUE PROPONE MODIFICAR LA LEY 32069, LEY GENERAL DE CONTRATACIONES PÚBLICAS, A FIN DE INCORPORAR LA FICHA PÚBLICA ACUMULATIVA DE EJECUCIÓN CONTRACTUAL COMO HERRAMIENTA DIGITAL PARA FORTALECER LA TRANSPARENCIA Y EL CONTROL DE LAS MODIFICACIONES EN LOS CONTRATOS PÚBLICOS.",
+     "si": 101,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 7,
+       "ausente": 3
+      },
+      "FP": {
+       "si": 36,
+       "sin_resp": 1,
+       "ausente": 4
+      },
+      "JP": {
+       "ausente": 9,
+       "si": 23
+      },
+      "PBG": {
+       "si": 14,
+       "sin_resp": 1,
+       "ausente": 2
+      },
+      "PCO": {
+       "si": 9,
+       "ausente": 4,
+       "sin_resp": 1
+      },
+      "RP": {
+       "si": 12,
+       "ausente": 3
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSXRLXSSSSXXXSXSSSXLSSSSSSSLSSSSSSSSSSXSSSSLSSSSRXSSSSSSXSSSSSSSSSLXSSRSSSSSSSSLSSXXSSSSLSSSSSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261203-1655",
+     "fecha": "2026-12-03",
+     "hora": "04:55PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 544, PROPONE RECONOCER EL 26 DE JULIO DE 1560 COMO FECHA DE FUNDACIÓN HISTÓRICA DEL PUEBLO DE SANTA ANA DE CHUQUIBAMBA, PROVINCIA DE CONDESUYOS, DEPARTAMENTO DE AREQUIPA.",
+     "si": 109,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "si": 38,
+       "ausente": 2
+      },
+      "JP": {
+       "ausente": 9,
+       "si": 23
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 4
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "si": 14,
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSLXSSSSSSSSSSSSSLXSSSSSSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSXXSSSSLSSSSXSLSLLXSSSSXSSXSXSS-SSSSSSSSSSSSSSXS"
+    },
+    {
+     "id": "D-20261203-1630",
+     "fecha": "2026-12-03",
+     "hora": "04:30PM",
+     "asunto": "PROPOSICIONES LEGISLATIVAS 103, 169 y 208, QUE PROPONEN FORTALECER LA EFICIENCIA DE LA GESTIÓN DEL RIESGO DE DESASTRES (GRD) EN LOS GOBIERNOS REGIONALES Y GOBIERNOS LOCALES.",
+     "si": 109,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "si": 37,
+       "ausente": 3
+      },
+      "JP": {
+       "ausente": 9,
+       "si": 23
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 13,
+       "ausente": 1
+      },
+      "RP": {
+       "si": 13,
+       "ausente": 2
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSLXSSSSSSXSSSSSSLSSSSSSSLSSSSSSSXSSSSSSSLSSSSSXSSSSSSSSSSSSSSSXLSSSSSSSSSSSSSSSSXSSSSLSSSSSSLXLLXSSSSXSSXSXSS-SSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261203-1546",
+     "fecha": "2026-12-03",
+     "hora": "03:46PM",
+     "asunto": "PROPOSICIONES LEGISLATIVAS 535, 706 Y 816, QUE PROPONEN MODIFICAR LA LEY 32712 - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA - Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE.",
+     "si": 109,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 36,
+       "ausente": 4
+      },
+      "JP": {
+       "ausente": 9,
+       "si": 23
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 13,
+       "ausente": 1
+      },
+      "RP": {
+       "si": 13,
+       "ausente": 2
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSLXSSSSSSXSXSSSSLSXSSSSSLSSSSSSSSSSSXSSSLSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSXSXSSSSLSSSSSSLSLLXSSSSXSSSSXSS-SSSSSSSSSSSSSSSS"
+    },
+    {
+     "id": "D-20261201-2000",
+     "fecha": "2026-12-01",
+     "hora": "08:00PM",
+     "asunto": "CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS LA PROPOSICIÓN LEGISLATIVA 22, QUE PROPONE DEROGAR LA LEY 32130, LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES, Y RESTITUYE LA VIGENCIA DE LOS ARTÍCULOS MODIFICADOS POR ESTA LEY.",
+     "si": 60,
+     "no": 44,
+     "abst": 1,
+     "por_bancada": {
+      "AN": {
+       "ausente": 3,
+       "no": 2,
+       "si": 5
+      },
+      "FP": {
+       "si": 38,
+       "ausente": 3
+      },
+      "JP": {
+       "no": 25,
+       "ausente": 7
+      },
+      "PBG": {
+       "no": 8,
+       "ausente": 3,
+       "si": 6
+      },
+      "PCO": {
+       "no": 9,
+       "ausente": 3,
+       "abst": 1,
+       "si": 1
+      },
+      "RP": {
+       "ausente": 5,
+       "si": 10
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "no",
+      "PCO": "no",
+      "RP": "si"
+     },
+     "votos": "SNNNSLNSLXNSSSNSLSSNLNSNSSSSLNSSSNSSSNSSNNSSNSLSLNXNNSNNSNSNLXNSNNNLXXXNASSSSSSSSSSNNNSSNLNSXNSNNSLL-SSSXXSSSNLSNSNSNNLNSNSLNSSSSN"
+    },
+    {
+     "id": "D-20261126-1150",
+     "fecha": "2026-11-26",
+     "hora": "11:50AM",
+     "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 1105, QUE PROPONE INVITAR CON CARÁCTER DE URGENCIA, AL MINISTRO DE RELACIONES EXTERIORES, SEÑOR ALFONSO CARLOS ESPÁ Y GARCÉS-ALVEAR.",
+     "si": 71,
+     "no": 39,
+     "abst": 2,
+     "por_bancada": {
+      "AN": {
+       "no": 1,
+       "si": 8,
+       "ausente": 1
+      },
+      "FP": {
+       "no": 37,
+       "ausente": 4
+      },
+      "JP": {
+       "si": 26,
+       "no": 1,
+       "ausente": 5
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 9,
+       "ausente": 4,
+       "abst": 1
+      },
+      "RP": {
+       "si": 14,
+       "abst": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "NNSSNSSNSNSSNSXNXSSSSSNSNNNNSSSSNSSNNSLLSSSNSNSNSSSSSSSSSSNLSSSNSSXSSXSLANSNSSNXNNNSSXNLSSSNLSSSXNLN-NSNSSSNXSSNSNSNSSLSNSSALSNSNS"
+    },
+    {
+     "id": "D-20261126-1829",
+     "fecha": "2026-11-26",
+     "hora": "06:29PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 202 y 521, SE PROMUEVE LA ENTREGA VOLUNTARIA DE ARMAS DE FUEGO ILEGALES O IRREGULARES DE USO CIVIL Y DE ARMAS DE FUEGO DE USO POLICIAL O MILITAR, MUNICIONES, EXPLOSIVOS Y GRANADAS, A FIN DE CONTRIBUIR AL FORTALECIMIENTO DE LA SEGURIDAD CIUDADANA.",
+     "si": 97,
+     "no": 0,
+     "abst": 1,
+     "por_bancada": {
+      "AN": {
+       "ausente": 3,
+       "si": 7
+      },
+      "FP": {
+       "si": 35,
+       "ausente": 5,
+       "sin_resp": 1
+      },
+      "JP": {
+       "si": 23,
+       "ausente": 7,
+       "abst": 1,
+       "sin_resp": 1
+      },
+      "PBG": {
+       "si": 11,
+       "ausente": 5,
+       "sin_resp": 1
+      },
+      "PCO": {
+       "si": 8,
+       "ausente": 6
+      },
+      "RP": {
+       "ausente": 2,
+       "si": 13
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSXSXSSLLASSSRSXSSSRSSLSRSSSSSSLSSSSSLLLSSSSSXSSSXSSXSSSSSLXSSSSSSSXLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSXSLSLSSS"
+    },
+    {
+     "id": "D-20261126-1737",
+     "fecha": "2026-11-26",
+     "hora": "05:37PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 20, QUE PROPONE CREAR EL DISTRITO DE TUYANKUWAS EN LA PROVINCIA DE BAGUA DEL DEPARTAMENTO DE AMAZONAS.",
+     "si": 106,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "ausente": 2,
+       "si": 8
+      },
+      "FP": {
+       "si": 35,
+       "ausente": 6
+      },
+      "JP": {
+       "si": 26,
+       "ausente": 6
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 9,
+       "ausente": 5
+      },
+      "RP": {
+       "ausente": 1,
+       "si": 14
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSXSSLLSSSSSSXSSSSSSLSLSSSSSSLSSSSSLLLSSSSSSSSSXSSSSSSSSLSSSSSSSSSLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSSSLSLSSS"
+    },
+    {
+     "id": "D-20261126-1701",
+     "fecha": "2026-11-26",
+     "hora": "05:01PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 168, QUE PROPONE MODIFICAR EL DECRETO LEGISLATIVO 1401, DECRETO LEGISLATIVO QUE APRUEBA EL RÉGIMEN ESPECIAL QUE REGULA LAS MODALIDADES FORMATIVAS DE SERVICIOS EN EL SECTOR PÚBLICO, PARA INCORPORAR INCENTIVOS MERITOCRÁTICOS A FAVOR DE LOS EGRESADOS DE LOS CURSOS Y PROGRAMAS DE EXTENSIÓN.",
+     "si": 102,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "ausente": 4,
+       "si": 6
+      },
+      "FP": {
+       "si": 34,
+       "ausente": 7
+      },
+      "JP": {
+       "si": 26,
+       "ausente": 6
+      },
+      "PBG": {
+       "si": 13,
+       "ausente": 4
+      },
+      "PCO": {
+       "si": 9,
+       "ausente": 5
+      },
+      "RP": {
+       "ausente": 1,
+       "si": 14
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSSSSLXSSSSSSXSXSSSXLSSSSSSSSSSSSXLLLXSSSSSSLSSXSSSSSSSSLSSSSSXSXSLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSSSLSLSSS"
+    },
+    {
+     "id": "D-20261126-1629",
+     "fecha": "2026-11-26",
+     "hora": "04:29PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 230, QUE PROPONE MODIFICAR LA LEY 31189, LEY PARA FORTALECER LA PREVENCIÓN, MITIGACIÓN Y ATENCIÓN DE LA SALUD AFECTADA POR LA CONTAMINACIÓN CON METALES PESADOS Y OTRAS SUSTANCIAS QUÍMICAS, PARA ARTICULAR LA VIGILANCIA EN SALUD CON LA RESPUESTA INTERINSTITUCIONAL A LA EXPOSICIÓN.",
+     "si": 101,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 8,
+       "ausente": 2
+      },
+      "FP": {
+       "si": 34,
+       "ausente": 7
+      },
+      "JP": {
+       "si": 25,
+       "ausente": 7
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "ausente": 7,
+       "si": 7
+      },
+      "RP": {
+       "ausente": 2,
+       "si": 13
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSSSSLSSSSSSXXSSSSSSLSSSSSXSSXSSSSSLLSSSSSSSLSSXSSSSSSSSLSSSSSSSXSXSLXSSSSSSSSSSSSLSLXSSSLSSSLSLS-SXSXSSSXSXSSSSSSSLSSSSSLSLSSS"
+    },
+    {
+     "id": "D-20261126-1516",
+     "fecha": "2026-11-26",
+     "hora": "03:16PM",
+     "asunto": "MOCIÓN 1105, PROPUESTA DE LA MESA DIRECTIVA DE LA CÁMARA DE DIPUTADOS PARA QUE EL MINISTRO DE RELACIONES EXTERIORES, SEÑOR ALFONSO CARLOS ESPÁ Y GARCÉS-ALVEAR, CONCURRA AL PLENO DE LA CÁMARA DE DIPUTADOS CON LA FINALIDAD DE QUE INFORME SOBRE LA PARTICIPACIÓN DEL PERÚ EN LA INICIATIVA “ESCUDO DE LAS AMÉRICAS” Y SOBRE LA ORGANIZACIÓN, LA PLANIFICACIÓN, EL PRESUPUESTO EJECUTADO, LOS PROCESOS DE CONTRATACIÓN Y LAS RESPONSABILIDADES FUNCIONALES RESPECTO A LAS FALLAS TÉCNICAS DE AUDIO Y VIDEO OCURRIDAS DURANTE LA MISA DE DESPEDIDA DE LA VISITA DE SU SANTIDAD EL PAPA LEÓN XIV AL PERÚ, PARA EL MARTES 1 DE DICIEMBRE DE 2026, A LAS 15:00 HORAS Y QUE EL TIEMPO DEDEBATE, SEADE DOS HORAS DISTRIBUIDAS PROPORCIONALMENTE ENTRE LOS GRUPOS PARLAMENTARIOS, SIN TIEMPO ADICIONAL Y SIN INTERRUPCIONES.",
+     "si": 67,
+     "no": 35,
+     "abst": 1,
+     "por_bancada": {
+      "AN": {
+       "no": 1,
+       "si": 6,
+       "ausente": 3
+      },
+      "FP": {
+       "no": 34,
+       "ausente": 7
+      },
+      "JP": {
+       "si": 26,
+       "abst": 1,
+       "ausente": 5
+      },
+      "PBG": {
+       "si": 12,
+       "ausente": 5
+      },
+      "PCO": {
+       "si": 9,
+       "ausente": 5
+      },
+      "RP": {
+       "ausente": 1,
+       "si": 14
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "NASSNSSNLNSSNSSNXSSSSSXLNNNNSSSSNSSNNLLLSSSNSNSXSSXSSSSSSSNLSSSNSSSXXXSLXNSNSSNNNNNSSLNLSSSXLSSSLNLN-NSNSXSNXSSNSNSNSSLSNSSSLSLSNS"
+    },
+    {
+     "id": "D-20261126-1305",
+     "fecha": "2026-11-26",
+     "hora": "01:05PM",
+     "asunto": "MOCIÓN DE ORDEN DEL DÍA 1105, QUE PROPONE INVITAR CON CARÁCTER DE URGENCIA, AL MINISTRO DE RELACIONES EXTERIORES, SEÑOR ALFONSO CARLOS ESPÁ Y GARCÉS-ALVEAR,A CONCURRIR ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS PARA INFORMAR SOBRE LA NATURALEZA, LOS OBJETIVOS, EL ALCANCE Y LOS LÍMITES DE LAPARTICIPACIÓN DEL PERÚ EN LA INICIATIVA “ESCUDO DE LAS AMÉRICAS”; E INFORME SOBRE LA VISITA DE SU SANTIDAD EL PAPA LEÓN XIV, SOBRE LA PLANIFICACIÓN, EL PRESUPUESTO EJECUTADO, LOS PROCESOS DE CONTRATACIÓN Y LAS RESPONSABILIDADES FUNCIONALES RESPECTO A LAS FALLAS TÉCNICAS DE AUDIO Y VIDEO OCURRIDAS DURANTE LA MISA DE DESPEDIDA DEL 16 DE NOVIEMBRE DE 2026, REALIZADA EN LA BASE AÉREA LAS PALMAS.",
+     "si": 69,
+     "no": 40,
+     "abst": 1,
+     "por_bancada": {
+      "AN": {
+       "no": 1,
+       "ausente": 2,
+       "si": 7
+      },
+      "FP": {
+       "no": 38,
+       "ausente": 3
+      },
+      "JP": {
+       "si": 26,
+       "no": 1,
+       "ausente": 5
+      },
+      "PBG": {
+       "si": 13,
+       "ausente": 4
+      },
+      "PCO": {
+       "si": 9,
+       "ausente": 4,
+       "abst": 1
+      },
+      "RP": {
+       "ausente": 1,
+       "si": 14
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "no",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "NNSSNSSNXNSSNSLNXSSSSSNLNNNNSSSSNSSNNSLLSSSNSNSNSSXSSSSXSSNLSSSNSSSSSXSLANSNSSNNNNNSSLNLSSSNLSSSXNLN-NSNSSSNXSSNSNSNSSLSNSSSLSNSNS"
+    },
+    {
+     "id": "D-20261117-1134",
+     "fecha": "2026-11-17",
+     "hora": "11:34AM",
+     "asunto": "PROYECTO DE PRESUPUESTO INSTITUCIONAL PARA EL AÑO FISCAL 2027",
+     "si": 101,
+     "no": 1,
+     "abst": 1,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 29,
+       "ausente": 10,
+       "sin_resp": 2
+      },
+      "JP": {
+       "si": 26,
+       "abst": 1,
+       "ausente": 4,
+       "no": 1
+      },
+      "PBG": {
+       "si": 14,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "si": 11,
+       "ausente": 4
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSXSSSSSSXSXXXSSSSSSSSLSSSLSSLSSSSRSSSSSSSSSSSSSSASSSSSSSSSXLSSSSXXSSLSSLSSXSRSXXSSSSSSSSSSSSSSSXSS-XSXSSSSSSXXSSSSSSSSXNSSLSSSSS"
+    },
+    {
+     "id": "D-20261110-2246",
+     "fecha": "2026-11-10",
+     "hora": "10:46PM",
+     "asunto": "PROPOSICIONES LEGISLATIVAS 13, 17, 477, 540 Y 612, QUE PROPONEN MODIFICAR EL DECRETO LEGISLATIVO 1373, DECRETO LEGISLATIVO SOBRE EXTINCIÓN DE DOMINIO, PARA RESTABLECER LA AUTONOMÍA DEL PROCESO Y FORTALECER SUS GARANTÍAS.",
+     "si": 65,
+     "no": 0,
+     "abst": 35,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "abst": 24,
+       "ausente": 17
+      },
+      "JP": {
+       "si": 31,
+       "ausente": 1
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 2
+      },
+      "PCO": {
+       "si": 10,
+       "ausente": 3,
+       "abst": 1
+      },
+      "RP": {
+       "abst": 10,
+       "ausente": 5
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "abst",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "abst"
+     },
+     "votos": "ASSSAXSXASSALLSAAASSSSLXALLLXSASASAAASSSSSSASLXLSSSSSSSSSSASSLXLSSSSXSASALSLSSAAXLASSSALSSSASSSSSASA-LLAXSAASSSASXSASSASXSAALXAAAS"
+    },
+    {
+     "id": "D-20261110-2143",
+     "fecha": "2026-11-10",
+     "hora": "09:43PM",
+     "asunto": "INFORME DE CALIFICACIÓN Y UN PLAZO DE 15 DÍAS HÁBILES PARA QUE LA COMISIÓN DE ACUSACIONES CONSTITUCIONALES REALICE LA INVESTIGACIÓN Y PRESENTE SU INFORME FINAL.",
+     "si": 100,
+     "no": 0,
+     "abst": 2,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 25,
+       "ausente": 16
+      },
+      "JP": {
+       "si": 31,
+       "ausente": 1
+      },
+      "PBG": {
+       "si": 16,
+       "ausente": 1
+      },
+      "PCO": {
+       "si": 9,
+       "abst": 2,
+       "ausente": 3
+      },
+      "RP": {
+       "si": 10,
+       "ausente": 5
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSASXSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLSSSSSSSSSSSSSLXLSASSXSSSSLSLSSSSXLSSSSSLSSSSSSSSSSSS-LLSXSSSSSSSSXSSSSSSSSSSLXSSSS"
+    },
+    {
+     "id": "D-20261110-2133",
+     "fecha": "2026-11-10",
+     "hora": "09:33PM",
+     "asunto": "PROPOSICIONES LEGISLATIVAS 2, 7, 9, 471, 494, 538, 611 Y 625, QUE PROPONEN MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, Y DEROGA LA LEY 32104, LEY QUE PRECISA LA APLICACIÓN DEL PÁRRAFO SEGUNDO DEL ARTÍCULO 84 DEL CÓDIGO PENAL, MODIFICADO POR LA LEY 31751, LEY QUE MODIFICA EL CÓDIGO PENAL Y EL NUEVO CÓDIGO PROCESAL PENAL PARA MODIFICAR LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN, A FIN DE ESTABLECER UN LÍMITE PROPORCIONAL A LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN DE LA ACCIÓN PENAL.",
+     "si": 77,
+     "no": 0,
+     "abst": 24,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "abst": 24,
+       "ausente": 17
+      },
+      "JP": {
+       "si": 31,
+       "ausente": 1
+      },
+      "PBG": {
+       "si": 16,
+       "ausente": 1
+      },
+      "PCO": {
+       "si": 11,
+       "ausente": 3
+      },
+      "RP": {
+       "si": 10,
+       "ausente": 5
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "abst",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "ASSSXXSXSSSSLLSAASSSSSLXALLLXSSSASSAASSSSSSASLSLSSSSSSSSSSASSLXLSSSSXSSSSLSLSSAAXLASSSALSSSASSSSSASA-LLAXSSASSSASXSASSASASSSLXASAS"
+    },
+    {
+     "id": "D-20261110-2020",
+     "fecha": "2026-11-10",
+     "hora": "08:20PM",
+     "asunto": "PROPOSICIÓN LEGISLATIVA 507, QUE PROPONE MODIFICAR LA LEY 30498, LEY QUE PROMUEVE LA DONACIÓN DE ALIMENTOS Y FACILITA EL TRANSPORTE DE DONACIONES EN SITUACIONES DE DESASTRES NATURALES.",
+     "si": 97,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 24,
+       "ausente": 17
+      },
+      "JP": {
+       "si": 29,
+       "ausente": 3
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 2
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "si": 8,
+       "ausente": 7
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSSSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLXSSSSSSSSSSSSLXLSSXSSSXSSLSLSXSXXLSSSSSLSSSSSSSSSSSS-LXSXSSSSSSSSXSSXSSSSSSSLXSXSS"
+    },
+    {
+     "id": "D-20261110-1952",
+     "fecha": "2026-11-10",
+     "hora": "07:52PM",
+     "asunto": "PROPOSICIONES LEGISLATIVA 509, 581 Y 439, QUE PROPONEN MODIFICAR LA LEY DEL IMPUESTO A LA RENTA",
+     "si": 86,
+     "no": 0,
+     "abst": 16,
+     "por_bancada": {
+      "AN": {
+       "abst": 2,
+       "si": 8
+      },
+      "FP": {
+       "si": 26,
+       "ausente": 15
+      },
+      "JP": {
+       "si": 23,
+       "abst": 6,
+       "ausente": 3
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 2
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "abst": 8,
+       "ausente": 4,
+       "sin_resp": 1,
+       "si": 2
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "abst"
+     },
+     "votos": "SSSSSSSXAAAALLSSSASSSSLXSLLLXSSSSSSSSSXSASSSSLSLSSSXSSSSSSSSSLXLSSXASSASSSSXSSSSXLSSASSLSAASSSSASSSS-LRSXSASSSSSSXSSSSSSSSAALXSASS"
+    },
+    {
+     "id": "D-20261110-1918",
+     "fecha": "2026-11-10",
+     "hora": "07:18PM",
+     "asunto": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE EDUCACIÓN Y ECONOMÍA, LEY QUE OTORGA TEMPORALMENTE EL REINTEGRO TRIBUTARIO DEL IMPUESTO GENERAL A LAS VENTAS A LAS EDITORIALES DE LIBROS.",
+     "si": 105,
+     "no": 0,
+     "abst": 0,
+     "por_bancada": {
+      "AN": {
+       "si": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 26,
+       "ausente": 15
+      },
+      "JP": {
+       "si": 31,
+       "ausente": 1
+      },
+      "PBG": {
+       "si": 16,
+       "ausente": 1
+      },
+      "PCO": {
+       "si": 12,
+       "ausente": 2
+      },
+      "RP": {
+       "si": 11,
+       "ausente": 4
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "SSSSSSSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLSSSSSSSSSSSSSLXLSSSSSSSSSSSXSSSSXLSSSSSLSSSSSSSSSSSS-LSSXSSSXSSSSXSSSSSSSSSSLXSSSS"
+    },
+    {
+     "id": "D-20261110-1906",
+     "fecha": "2026-11-10",
+     "hora": "07:06PM",
+     "asunto": "SEGUNDA CONCLUSIÓN DEL INFORME FINAL DE LA DENUNCIA CONSTITUCIONAL 12 (ANTES 403), QUE RECOMIENDA ARCHIVAR EL EXTREMO REFERIDO AL DELITO DE ORGANIZACIÓN CRIMINAL (ARTÍCULO 317 DEL CÓDIGO PENAL), DADO QUE NO SE HA ACREDITADO LA EXISTENCIA DE UNA ESTRUCTURA CRIMINAL PARALELA DISTINTA A LA ESTATAL DE LA DENUNCIA CONSTITUCIONAL, RESPECTO DEL SEÑOR WALTER EDISON AYALA GONZALES, EXMINISTRO DE DEFENSA.",
+     "si": 91,
+     "no": 11,
+     "abst": 5,
+     "por_bancada": {
+      "AN": {
+       "abst": 4,
+       "si": 5,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 26,
+       "ausente": 15
+      },
+      "JP": {
+       "si": 32
+      },
+      "PBG": {
+       "si": 16,
+       "ausente": 1
+      },
+      "PCO": {
+       "si": 12,
+       "abst": 1,
+       "ausente": 1
+      },
+      "RP": {
+       "no": 11,
+       "ausente": 4
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "no"
+     },
+     "votos": "SSSSSSSXNASNLLSSSNSSSSLXSLLLXSNASSNSSSSSSSSSSLSLSSSSSSSSSSSSSLSLSSSAASNSASSSSSSSXLSSSSSLSSSSSSSSSSSX-LNSSSNSXSSSSXSSSSSSSSNNLXSNSS"
+    },
+    {
+     "id": "D-20261110-1900",
+     "fecha": "2026-11-10",
+     "hora": "07:00PM",
+     "asunto": "SEGUNDA CONCLUSIÓN DEL INFORME FINAL DE LA DENUNCIA CONSTITUCIONAL 12 (ANTES 403), EN EL EXTREMO QUE PROPONE ACUSAR AL EXMINISTRO DE DEFENSA WALTER EDISON AYALA GONZALES, POR LA PRESUNTA COMISIÓN DE LOS DELITOS DE ABUSO DE AUTORIDAD (ARTÍCULO 376 DEL CÓDIGO PENAL), COHECHO ACTIVO GENÉRICO (ARTÍCULO 397 DEL CÓDIGO PENAL) Y TRÁFICO DE INFLUENCIAS AGRAVADO (ARTÍCULO 400 DEL CÓDIGO PENAL), AL HABER ACTUADO COMO INTERMEDIARIO Y GESTOR DE LOS INTERESES ILÍCITOS DEL PRESIDENTE Y DE TERCEROS,VULNERANDO SUS DEBERES FUNCIONALES. ASIMISMO, LA PROPUESTA PARA EL LEVANTAMIENTO DEL FUERO DEL ACUSADO PARA QUE EL MINISTERIO PÚBLICO PROCEDA CONFORMEA SUS ATRIBUCIONES RESPECTO A LOS DELITOS FUNCIONALES IDENTIFICADOS.",
+     "si": 52,
+     "no": 45,
+     "abst": 9,
+     "por_bancada": {
+      "AN": {
+       "abst": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 26,
+       "ausente": 15
+      },
+      "JP": {
+       "no": 32
+      },
+      "PBG": {
+       "si": 15,
+       "ausente": 1,
+       "sin_resp": 1
+      },
+      "PCO": {
+       "no": 13,
+       "ausente": 1
+      },
+      "RP": {
+       "si": 11,
+       "ausente": 4
+      }
+     },
+     "posicion": {
+      "AN": "abst",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "no",
+      "RP": "si"
+     },
+     "votos": "SNSNSNNXSANSLLSSSSANNNLXSLLLXNSASNSSSRSNNSSSNLSLNSNNNSNASASNNLNLSNNAANSNNLASSASSXLSNNNSLNNNSNNSNNSSS-LSSNSSSXNNSNXNSSNSNSNSSLXSSSN"
+    },
+    {
+     "id": "D-20261110-1854",
+     "fecha": "2026-11-10",
+     "hora": "06:54PM",
+     "asunto": "PRIMERA CONCLUSIÓN DEL INFORME FINAL DE LA DENUNCIA CONSTITUCIONAL 12 (ANTES 403), QUE PROPONE ACUSAR POR LA PRESUNTA COMISIÓN DE LOS DELITOS DE PATROCINIO ILEGAL(ARTÍCULO 385 DEL CÓDIGO PENAL), ABUSO DE AUTORIDAD (ARTÍCULO 376 DEL CÓDIGO PENAL) Y COHECHO PASIVO PROPIO (ARTÍCULO 393 DEL CÓDIGO PENAL) AL HABERSE ACREDITADO QUE SE INSTRUMENTALIZÓ SU CARGO PARA VENDER ASCENSOS Y FAVORECER INDEBIDAMENTE A TERCEROS, CONDUCTA QUE SE SUBSUME PLENAMENTE EN ESTOS TIPOS PENALES FUNCIONALES, QUE ENERVAN LA PRESUNCIÓN CONSTITUCIONAL DE INOCENCIA DE JOSÉ PEDRO CASTILLO TERRONES.",
+     "si": 52,
+     "no": 43,
+     "abst": 11,
+     "por_bancada": {
+      "AN": {
+       "abst": 9,
+       "ausente": 1
+      },
+      "FP": {
+       "si": 27,
+       "ausente": 14
+      },
+      "JP": {
+       "no": 32
+      },
+      "PBG": {
+       "si": 14,
+       "sin_resp": 1,
+       "ausente": 2
+      },
+      "PCO": {
+       "no": 11,
+       "abst": 2,
+       "ausente": 1
+      },
+      "RP": {
+       "si": 11,
+       "ausente": 4
+      }
+     },
+     "posicion": {
+      "AN": "abst",
+      "FP": "si",
+      "JP": "no",
+      "PBG": "si",
+      "PCO": "no",
+      "RP": "si"
+     },
+     "votos": "SNSNSNNXSANSLLSSSSANNNLXSLLLXNSASNSSSSXNNSSSNLSLNSNNNSNASASNNLNLSNNAANSNASASSASSXLSNNNSLNNNSNNSNNSSS-LSSARSSXNNSNXNSSNSNSNSSLXSSSN"
+    },
     {
      "id": "D-20261029-1156",
      "fecha": "2026-10-29",
@@ -843,10 +2998,46 @@
    ],
    "sesiones": [
     {
+     "fecha": "2026-12-11",
+     "documentos": {
+      "agenda": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-DIPUTADOS-9-10-y-11-12-2026-ACTUALIZADA.pdf",
+      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf"
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "documentos": {
+      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf"
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "documentos": {
+      "temas": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/16_ctt_09.dic_.2026_CD.pdf",
+      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf"
+     }
+    },
+    {
+     "fecha": "2026-12-04",
+     "documentos": {
+      "temas": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/15_ctt_04.dic_.2026_CD.pdf",
+      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf"
+     }
+    },
+    {
+     "fecha": "2026-12-03",
+     "documentos": {
+      "temas": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/14_ctt_03.dic_.2026_CD.pdf",
+      "agenda": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-DIPUTADOS-3-12-2026-1.pdf",
+      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-vbR.pdf"
+     }
+    },
+    {
      "fecha": "2026-12-01",
      "documentos": {
+      "temas": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/13A_ctt_01.dic_.2026_CD.pdf",
       "agenda": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-DIPUTADOS-1-12-2026.pdf",
-      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261201-provisional.pdf"
+      "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf"
      }
     },
     {
@@ -1092,8 +3283,55 @@
    ]
   },
   "S": {
-   "pases_lista": 39,
+   "pases_lista": 40,
    "votaciones": [
+    {
+     "id": "S-20261117-1117",
+     "fecha": "2026-11-17",
+     "hora": "11:17AM",
+     "asunto": "",
+     "si": 32,
+     "no": null,
+     "abst": 6,
+     "por_bancada": {
+      "AN": {
+       "ausente": 2,
+       "si": 1
+      },
+      "FP": {
+       "si": 4
+      },
+      "JP": {
+       "si": 5,
+       "ausente": 5,
+       "abst": 2,
+       "sin_resp": 2
+      },
+      "PBG": {
+       "si": 3,
+       "ausente": 3
+      },
+      "PCO": {
+       "si": 4,
+       "ausente": 1
+      },
+      "RP": {
+       "si": 8
+      },
+      "—": {
+       "ausente": 1
+      }
+     },
+     "posicion": {
+      "AN": "si",
+      "FP": "si",
+      "JP": "si",
+      "PBG": "si",
+      "PCO": "si",
+      "RP": "si"
+     },
+     "votos": "-SSX-SS-SSXSXA-S-S-SSS-SXXLSS--XSXL---L-S-SLAR---SS-SSSSXS-R"
+    },
     {
      "id": "S-20261028-1114",
      "fecha": "2026-10-28",
@@ -2978,6 +5216,21 @@
    ],
    "sesiones": [
     {
+     "fecha": "2026-12-12",
+     "documentos": {
+      "temas": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/16_ctt_12.dic_.2026Senado.pdf",
+      "agenda": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-SENADO-12-12-2026-V7.pdf"
+     }
+    },
+    {
+     "fecha": "2026-12-02",
+     "documentos": {
+      "temas": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/15_ctt_02.dic_.2026Senado.pdf",
+      "agenda": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-SENADO-02-12-2026-V3.pdf",
+      "asistencia": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf"
+     }
+    },
+    {
      "fecha": "2026-11-27",
      "documentos": {
       "temas": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/14_ctt_27.nov_.2026Senado.pdf",
@@ -3161,17 +5414,18 @@
  },
  "calidad": {
   "D": {
-   "asistencia_total": 56,
+   "asistencia_total": 98,
    "nombres_sin_cruce": 11,
-   "votacion_total": 41,
-   "votacion_descartado": 22
+   "votacion_total": 76,
+   "votacion_descartado": 10,
+   "asistencia_descartado": 7
   },
   "S": {
-   "asistencia_total": 54,
-   "nombres_sin_cruce": 16,
-   "votacion_total": 62,
-   "votacion_descartado": 22,
-   "asistencia_descartado": 15
+   "asistencia_total": 57,
+   "nombres_sin_cruce": 30,
+   "votacion_total": 64,
+   "votacion_descartado": 23,
+   "asistencia_descartado": 17
   }
  },
  "miembros": [
@@ -3179,2211 +5433,2211 @@
    "camara": "D",
    "nombre": "Abensur Pinasco, Jaime Américo",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 51,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 82,
+   "ausente": 6,
    "licencia": 3,
-   "votaciones": 19,
-   "si": 8,
-   "no": 7,
-   "abst": 1,
-   "no_voto": 3,
-   "con_bancada": 15,
+   "votaciones": 66,
+   "si": 40,
+   "no": 16,
+   "abst": 3,
+   "no_voto": 7,
+   "con_bancada": 58,
    "contra_bancada": 1,
-   "pct_asistencia": 96.2
+   "pct_asistencia": 93.2
   },
   {
    "camara": "D",
    "nombre": "Aguirre Ramos, Marlon Alberto",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 50,
+   "pases": 91,
+   "presente": 85,
    "ausente": 4,
    "licencia": 2,
-   "votaciones": 19,
-   "si": 11,
-   "no": 2,
-   "abst": 3,
+   "votaciones": 66,
+   "si": 44,
+   "no": 13,
+   "abst": 6,
    "no_voto": 3,
-   "con_bancada": 10,
-   "contra_bancada": 6,
-   "pct_asistencia": 92.6
+   "con_bancada": 43,
+   "contra_bancada": 19,
+   "pct_asistencia": 95.5
   },
   {
    "camara": "D",
    "nombre": "Alayza Maccera, Rossana Herminia",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 54,
+   "pases": 91,
+   "presente": 89,
    "ausente": 2,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 2,
+   "votaciones": 66,
+   "si": 57,
+   "no": 6,
    "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 19,
+   "no_voto": 1,
+   "con_bancada": 65,
    "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Albañil Carmona, Henry Antonio",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 50,
-   "ausente": 4,
-   "licencia": 2,
-   "votaciones": 19,
-   "si": 13,
-   "no": 1,
-   "abst": 3,
-   "no_voto": 2,
-   "con_bancada": 14,
-   "contra_bancada": 3,
+   "pases": 91,
+   "presente": 75,
+   "ausente": 6,
+   "licencia": 10,
+   "votaciones": 66,
+   "si": 40,
+   "no": 9,
+   "abst": 5,
+   "no_voto": 12,
+   "con_bancada": 46,
+   "contra_bancada": 8,
    "pct_asistencia": 92.6
   },
   {
    "camara": "D",
    "nombre": "Alegría García, Luis Arturo",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 48,
-   "ausente": 8,
+   "pases": 91,
+   "presente": 73,
+   "ausente": 18,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 1,
-   "no_voto": 1,
-   "con_bancada": 17,
+   "votaciones": 66,
+   "si": 41,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 9,
+   "con_bancada": 56,
    "contra_bancada": 1,
-   "pct_asistencia": 85.7
+   "pct_asistencia": 80.2
   },
   {
    "camara": "D",
    "nombre": "Alvaron de la Cruz, Edgar Adrián",
    "sigla": "PCO",
-   "pases": 55,
-   "presente": 41,
-   "ausente": 12,
-   "licencia": 2,
-   "votaciones": 19,
-   "si": 15,
-   "no": 1,
+   "pases": 90,
+   "presente": 60,
+   "ausente": 13,
+   "licencia": 17,
+   "votaciones": 66,
+   "si": 37,
+   "no": 6,
    "abst": 1,
-   "no_voto": 2,
-   "con_bancada": 16,
-   "contra_bancada": 1,
-   "pct_asistencia": 77.4
+   "no_voto": 22,
+   "con_bancada": 41,
+   "contra_bancada": 3,
+   "pct_asistencia": 82.2
   },
   {
    "camara": "D",
    "nombre": "Ambrosio Dominguez, Yuli Liliana",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 49,
-   "ausente": 4,
+   "pases": 91,
+   "presente": 63,
+   "ausente": 25,
    "licencia": 3,
-   "votaciones": 19,
-   "si": 12,
-   "no": 4,
+   "votaciones": 66,
+   "si": 34,
+   "no": 9,
    "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
+   "no_voto": 23,
+   "con_bancada": 43,
    "contra_bancada": 0,
-   "pct_asistencia": 92.5
+   "pct_asistencia": 71.6
   },
   {
    "camara": "D",
    "nombre": "Andrade Salguero de Alvarez, Gladys Griselda",
    "sigla": "FP",
-   "pases": 54,
-   "presente": 39,
-   "ausente": 15,
+   "pases": 89,
+   "presente": 70,
+   "ausente": 19,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
+   "votaciones": 66,
+   "si": 38,
+   "no": 15,
    "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 72.2
-  },
-  {
-   "camara": "D",
-   "nombre": "Aranda Vasquez, Christian",
-   "sigla": "RP",
-   "pases": 56,
-   "presente": 28,
-   "ausente": 3,
-   "licencia": 25,
-   "votaciones": 19,
-   "si": 8,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 9,
-   "con_bancada": 10,
-   "contra_bancada": 0,
-   "pct_asistencia": 90.3
-  },
-  {
-   "camara": "D",
-   "nombre": "Arminta Valencia, Marleny Bibiana",
-   "sigla": "AN",
-   "pases": 56,
-   "presente": 37,
-   "ausente": 14,
-   "licencia": 5,
-   "votaciones": 19,
-   "si": 9,
-   "no": 0,
-   "abst": 0,
-   "no_voto": 10,
-   "con_bancada": 9,
-   "contra_bancada": 0,
-   "pct_asistencia": 72.5
-  },
-  {
-   "camara": "D",
-   "nombre": "Avendaño Vilca, Giannina Iris",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
-  },
-  {
-   "camara": "D",
-   "nombre": "Baella Malca, José Isidro",
-   "sigla": "RP",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
-  },
-  {
-   "camara": "D",
-   "nombre": "Barbaran Reyes, Rosangella Andrea",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 31,
-   "ausente": 14,
-   "licencia": 11,
-   "votaciones": 19,
-   "si": 8,
-   "no": 5,
-   "abst": 0,
-   "no_voto": 6,
-   "con_bancada": 13,
-   "contra_bancada": 0,
-   "pct_asistencia": 68.9
-  },
-  {
-   "camara": "D",
-   "nombre": "Bazán Calderón, Diego Alonso Fernando",
-   "sigla": "RP",
-   "pases": 56,
-   "presente": 38,
-   "ausente": 8,
-   "licencia": 10,
-   "votaciones": 19,
-   "si": 10,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
-   "contra_bancada": 0,
-   "pct_asistencia": 82.6
-  },
-  {
-   "camara": "D",
-   "nombre": "Benitez Barrionuevo, Jessica",
-   "sigla": "PBG",
-   "pases": 56,
-   "presente": 47,
-   "ausente": 5,
-   "licencia": 4,
-   "votaciones": 19,
-   "si": 13,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 2,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 90.4
-  },
-  {
-   "camara": "D",
-   "nombre": "Beteta Rubín, Karina Juliza",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 49,
-   "ausente": 7,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 1,
-   "no_voto": 1,
-   "con_bancada": 17,
-   "contra_bancada": 1,
-   "pct_asistencia": 87.5
-  },
-  {
-   "camara": "D",
-   "nombre": "Bobadilla Galindo, Angel Bruno",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 45,
-   "ausente": 9,
-   "licencia": 2,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 83.3
-  },
-  {
-   "camara": "D",
-   "nombre": "Bravo Quispe, Aldo Antonio",
-   "sigla": "RP",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
-  },
-  {
-   "camara": "D",
-   "nombre": "Buitron Martínez, Freshman",
-   "sigla": "AN",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 17,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 94.6
-  },
-  {
-   "camara": "D",
-   "nombre": "Cabrera Nieto, Juan César",
-   "sigla": "PCO",
-   "pases": 56,
-   "presente": 56,
-   "ausente": 0,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 16,
-   "no": 3,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 18,
-   "contra_bancada": 1,
-   "pct_asistencia": 100.0
-  },
-  {
-   "camara": "D",
-   "nombre": "Cahuaza Mitivire, Oswar Elbis",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 48,
-   "ausente": 6,
-   "licencia": 2,
-   "votaciones": 19,
-   "si": 12,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
-   "contra_bancada": 0,
-   "pct_asistencia": 88.9
-  },
-  {
-   "camara": "D",
-   "nombre": "Camargo Porta, Raúl Jesús",
-   "sigla": "PCO",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 4,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 17,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 92.9
-  },
-  {
-   "camara": "D",
-   "nombre": "Castillo Rivas, Eduardo Enrique",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 37,
-   "ausente": 10,
-   "licencia": 9,
-   "votaciones": 19,
-   "si": 10,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 5,
-   "con_bancada": 14,
+   "no_voto": 13,
+   "con_bancada": 53,
    "contra_bancada": 0,
    "pct_asistencia": 78.7
   },
   {
    "camara": "D",
+   "nombre": "Aranda Vasquez, Christian",
+   "sigla": "RP",
+   "pases": 91,
+   "presente": 59,
+   "ausente": 3,
+   "licencia": 29,
+   "votaciones": 66,
+   "si": 36,
+   "no": 10,
+   "abst": 2,
+   "no_voto": 18,
+   "con_bancada": 48,
+   "contra_bancada": 0,
+   "pct_asistencia": 95.2
+  },
+  {
+   "camara": "D",
+   "nombre": "Arminta Valencia, Marleny Bibiana",
+   "sigla": "AN",
+   "pases": 91,
+   "presente": 69,
+   "ausente": 15,
+   "licencia": 7,
+   "votaciones": 66,
+   "si": 36,
+   "no": 6,
+   "abst": 7,
+   "no_voto": 17,
+   "con_bancada": 37,
+   "contra_bancada": 12,
+   "pct_asistencia": 82.1
+  },
+  {
+   "camara": "D",
+   "nombre": "Avendaño Vilca, Giannina Iris",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 88,
+   "ausente": 3,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 48,
+   "no": 10,
+   "abst": 7,
+   "no_voto": 1,
+   "con_bancada": 58,
+   "contra_bancada": 6,
+   "pct_asistencia": 96.7
+  },
+  {
+   "camara": "D",
+   "nombre": "Baella Malca, José Isidro",
+   "sigla": "RP",
+   "pases": 91,
+   "presente": 89,
+   "ausente": 2,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 48,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 2,
+   "con_bancada": 64,
+   "contra_bancada": 0,
+   "pct_asistencia": 97.8
+  },
+  {
+   "camara": "D",
+   "nombre": "Barbaran Reyes, Rosangella Andrea",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 62,
+   "ausente": 18,
+   "licencia": 11,
+   "votaciones": 66,
+   "si": 33,
+   "no": 14,
+   "abst": 0,
+   "no_voto": 19,
+   "con_bancada": 47,
+   "contra_bancada": 0,
+   "pct_asistencia": 77.5
+  },
+  {
+   "camara": "D",
+   "nombre": "Bazán Calderón, Diego Alonso Fernando",
+   "sigla": "RP",
+   "pases": 91,
+   "presente": 60,
+   "ausente": 21,
+   "licencia": 10,
+   "votaciones": 66,
+   "si": 30,
+   "no": 13,
+   "abst": 0,
+   "no_voto": 23,
+   "con_bancada": 43,
+   "contra_bancada": 0,
+   "pct_asistencia": 74.1
+  },
+  {
+   "camara": "D",
+   "nombre": "Benitez Barrionuevo, Jessica",
+   "sigla": "PBG",
+   "pases": 91,
+   "presente": 69,
+   "ausente": 9,
+   "licencia": 13,
+   "votaciones": 66,
+   "si": 44,
+   "no": 3,
+   "abst": 3,
+   "no_voto": 16,
+   "con_bancada": 49,
+   "contra_bancada": 1,
+   "pct_asistencia": 88.5
+  },
+  {
+   "camara": "D",
+   "nombre": "Beteta Rubín, Karina Juliza",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 79,
+   "ausente": 12,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 41,
+   "no": 16,
+   "abst": 3,
+   "no_voto": 6,
+   "con_bancada": 59,
+   "contra_bancada": 1,
+   "pct_asistencia": 86.8
+  },
+  {
+   "camara": "D",
+   "nombre": "Bobadilla Galindo, Angel Bruno",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 80,
+   "ausente": 9,
+   "licencia": 2,
+   "votaciones": 66,
+   "si": 41,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 9,
+   "con_bancada": 57,
+   "contra_bancada": 0,
+   "pct_asistencia": 89.9
+  },
+  {
+   "camara": "D",
+   "nombre": "Bravo Quispe, Aldo Antonio",
+   "sigla": "RP",
+   "pases": 91,
+   "presente": 86,
+   "ausente": 2,
+   "licencia": 3,
+   "votaciones": 66,
+   "si": 46,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 4,
+   "con_bancada": 62,
+   "contra_bancada": 0,
+   "pct_asistencia": 97.7
+  },
+  {
+   "camara": "D",
+   "nombre": "Buitron Martínez, Freshman",
+   "sigla": "AN",
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 57,
+   "no": 4,
+   "abst": 3,
+   "no_voto": 2,
+   "con_bancada": 63,
+   "contra_bancada": 1,
+   "pct_asistencia": 95.6
+  },
+  {
+   "camara": "D",
+   "nombre": "Cabrera Nieto, Juan César",
+   "sigla": "PCO",
+   "pases": 91,
+   "presente": 84,
+   "ausente": 7,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 48,
+   "no": 9,
+   "abst": 2,
+   "no_voto": 7,
+   "con_bancada": 52,
+   "contra_bancada": 7,
+   "pct_asistencia": 92.3
+  },
+  {
+   "camara": "D",
+   "nombre": "Cahuaza Mitivire, Oswar Elbis",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 57,
+   "ausente": 7,
+   "licencia": 27,
+   "votaciones": 66,
+   "si": 30,
+   "no": 9,
+   "abst": 0,
+   "no_voto": 27,
+   "con_bancada": 38,
+   "contra_bancada": 0,
+   "pct_asistencia": 89.1
+  },
+  {
+   "camara": "D",
+   "nombre": "Camargo Porta, Raúl Jesús",
+   "sigla": "PCO",
+   "pases": 91,
+   "presente": 85,
+   "ausente": 6,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 56,
+   "no": 8,
+   "abst": 1,
+   "no_voto": 1,
+   "con_bancada": 59,
+   "contra_bancada": 6,
+   "pct_asistencia": 93.4
+  },
+  {
+   "camara": "D",
+   "nombre": "Castillo Rivas, Eduardo Enrique",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 68,
+   "ausente": 14,
+   "licencia": 9,
+   "votaciones": 66,
+   "si": 34,
+   "no": 12,
+   "abst": 0,
+   "no_voto": 20,
+   "con_bancada": 46,
+   "contra_bancada": 0,
+   "pct_asistencia": 82.9
+  },
+  {
+   "camara": "D",
    "nombre": "Castrejon Fernandez, Segundo Juan",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 38,
-   "ausente": 10,
+   "pases": 91,
+   "presente": 68,
+   "ausente": 15,
    "licencia": 8,
-   "votaciones": 19,
-   "si": 14,
-   "no": 2,
+   "votaciones": 66,
+   "si": 37,
+   "no": 6,
    "abst": 2,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "no_voto": 21,
+   "con_bancada": 45,
    "contra_bancada": 0,
-   "pct_asistencia": 79.2
+   "pct_asistencia": 81.9
   },
   {
    "camara": "D",
    "nombre": "Castro Cruz, Javier Alejandro",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 85,
+   "ausente": 6,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "votaciones": 66,
+   "si": 43,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 4,
+   "con_bancada": 62,
    "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "pct_asistencia": 93.4
   },
   {
    "camara": "D",
    "nombre": "Castro Grandez, Royser",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 44,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 77,
+   "ausente": 4,
    "licencia": 10,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
+   "votaciones": 66,
+   "si": 35,
+   "no": 17,
    "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "no_voto": 14,
+   "con_bancada": 52,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 95.1
   },
   {
    "camara": "D",
    "nombre": "Celiz Castillo, Rafael Aldo",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 38,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 70,
+   "ausente": 5,
    "licencia": 16,
-   "votaciones": 19,
-   "si": 8,
-   "no": 7,
+   "votaciones": 66,
+   "si": 34,
+   "no": 16,
    "abst": 0,
-   "no_voto": 4,
-   "con_bancada": 15,
+   "no_voto": 16,
+   "con_bancada": 50,
    "contra_bancada": 0,
-   "pct_asistencia": 95.0
+   "pct_asistencia": 93.3
   },
   {
    "camara": "D",
    "nombre": "Chacón De Vettori, Cecilia Isabel",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 32,
-   "ausente": 12,
-   "licencia": 12,
-   "votaciones": 19,
-   "si": 8,
-   "no": 6,
+   "pases": 91,
+   "presente": 54,
+   "ausente": 18,
+   "licencia": 19,
+   "votaciones": 66,
+   "si": 28,
+   "no": 15,
    "abst": 1,
-   "no_voto": 4,
-   "con_bancada": 14,
+   "no_voto": 22,
+   "con_bancada": 43,
    "contra_bancada": 1,
-   "pct_asistencia": 72.7
+   "pct_asistencia": 75.0
   },
   {
    "camara": "D",
    "nombre": "Chang Apuy, Felix See Hung",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 32,
-   "ausente": 13,
-   "licencia": 11,
-   "votaciones": 19,
-   "si": 9,
-   "no": 2,
+   "pases": 91,
+   "presente": 48,
+   "ausente": 20,
+   "licencia": 23,
+   "votaciones": 66,
+   "si": 25,
+   "no": 5,
    "abst": 0,
-   "no_voto": 8,
-   "con_bancada": 11,
+   "no_voto": 36,
+   "con_bancada": 30,
    "contra_bancada": 0,
-   "pct_asistencia": 71.1
+   "pct_asistencia": 70.6
   },
   {
    "camara": "D",
    "nombre": "Chipana Condori, Graciela",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 81,
+   "ausente": 7,
    "licencia": 3,
-   "votaciones": 19,
-   "si": 13,
-   "no": 4,
+   "votaciones": 66,
+   "si": 45,
+   "no": 11,
    "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "no_voto": 10,
+   "con_bancada": 56,
    "contra_bancada": 0,
-   "pct_asistencia": 98.1
+   "pct_asistencia": 92.0
   },
   {
    "camara": "D",
    "nombre": "Cipriani Thorne, Javier José María",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 54,
+   "pases": 91,
+   "presente": 89,
    "ausente": 0,
    "licencia": 2,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
+   "votaciones": 66,
+   "si": 49,
+   "no": 14,
+   "abst": 1,
+   "no_voto": 2,
+   "con_bancada": 63,
+   "contra_bancada": 1,
    "pct_asistencia": 100.0
   },
   {
    "camara": "D",
    "nombre": "Colchado Huamani, Harvey Julio",
    "sigla": "AN",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 17,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
+   "votaciones": 66,
+   "si": 56,
+   "no": 5,
+   "abst": 3,
+   "no_voto": 2,
+   "con_bancada": 63,
+   "contra_bancada": 1,
+   "pct_asistencia": 95.6
   },
   {
    "camara": "D",
    "nombre": "Columbus Murata, Diethell",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 43,
-   "ausente": 5,
-   "licencia": 8,
-   "votaciones": 19,
-   "si": 8,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 4,
-   "con_bancada": 15,
+   "pases": 91,
+   "presente": 76,
+   "ausente": 6,
+   "licencia": 9,
+   "votaciones": 66,
+   "si": 39,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 8,
+   "con_bancada": 58,
    "contra_bancada": 0,
-   "pct_asistencia": 89.6
+   "pct_asistencia": 92.7
   },
   {
    "camara": "D",
    "nombre": "Condori Flores, Remigio",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 88,
+   "ausente": 3,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
+   "votaciones": 66,
+   "si": 52,
+   "no": 11,
+   "abst": 1,
+   "no_voto": 2,
+   "con_bancada": 63,
+   "contra_bancada": 1,
+   "pct_asistencia": 96.7
   },
   {
    "camara": "D",
    "nombre": "De Paz Lancho, Leo Miguel",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 54,
+   "pases": 91,
+   "presente": 89,
    "ausente": 2,
    "licencia": 0,
-   "votaciones": 18,
-   "si": 11,
-   "no": 5,
-   "abst": 0,
+   "votaciones": 65,
+   "si": 49,
+   "no": 13,
+   "abst": 1,
    "no_voto": 2,
-   "con_bancada": 16,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "con_bancada": 62,
+   "contra_bancada": 1,
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Dodero Jovich, Pierangeli Daniela",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 53,
+   "pases": 91,
+   "presente": 87,
    "ausente": 2,
-   "licencia": 1,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "licencia": 2,
+   "votaciones": 66,
+   "si": 44,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
    "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Dominguez Herrera, Carlos Alberto",
    "sigla": "FP",
-   "pases": 55,
-   "presente": 45,
-   "ausente": 10,
+   "pases": 90,
+   "presente": 78,
+   "ausente": 12,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
+   "votaciones": 66,
+   "si": 43,
+   "no": 16,
+   "abst": 2,
+   "no_voto": 5,
+   "con_bancada": 61,
    "contra_bancada": 0,
-   "pct_asistencia": 81.8
+   "pct_asistencia": 86.7
   },
   {
    "camara": "D",
    "nombre": "Duarte, Georgina",
    "sigla": "PBG",
-   "pases": 55,
-   "presente": 40,
-   "ausente": 9,
+   "pases": 90,
+   "presente": 69,
+   "ausente": 15,
    "licencia": 6,
-   "votaciones": 19,
-   "si": 11,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 4,
-   "con_bancada": 15,
-   "contra_bancada": 0,
-   "pct_asistencia": 81.6
+   "votaciones": 66,
+   "si": 46,
+   "no": 6,
+   "abst": 4,
+   "no_voto": 10,
+   "con_bancada": 54,
+   "contra_bancada": 2,
+   "pct_asistencia": 82.1
   },
   {
    "camara": "D",
    "nombre": "Espinoza Huillca, Edwin",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 43,
+   "pases": 91,
+   "presente": 78,
    "ausente": 5,
    "licencia": 8,
-   "votaciones": 19,
-   "si": 13,
-   "no": 2,
-   "abst": 3,
-   "no_voto": 1,
-   "con_bancada": 17,
-   "contra_bancada": 1,
-   "pct_asistencia": 89.6
+   "votaciones": 66,
+   "si": 46,
+   "no": 6,
+   "abst": 4,
+   "no_voto": 10,
+   "con_bancada": 52,
+   "contra_bancada": 4,
+   "pct_asistencia": 94.0
   },
   {
    "camara": "D",
    "nombre": "Eusebio Padilla, Arturo César",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 34,
-   "ausente": 4,
+   "pases": 91,
+   "presente": 64,
+   "ausente": 9,
    "licencia": 18,
-   "votaciones": 19,
-   "si": 7,
-   "no": 0,
-   "abst": 1,
-   "no_voto": 11,
-   "con_bancada": 7,
-   "contra_bancada": 1,
-   "pct_asistencia": 89.5
+   "votaciones": 66,
+   "si": 35,
+   "no": 5,
+   "abst": 4,
+   "no_voto": 22,
+   "con_bancada": 40,
+   "contra_bancada": 4,
+   "pct_asistencia": 87.7
   },
   {
    "camara": "D",
    "nombre": "Fernández Gonzalez, Svieta Valia",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 45,
-   "ausente": 9,
+   "pases": 91,
+   "presente": 73,
+   "ausente": 16,
    "licencia": 2,
-   "votaciones": 19,
-   "si": 15,
-   "no": 3,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 83.3
+   "votaciones": 66,
+   "si": 44,
+   "no": 10,
+   "abst": 2,
+   "no_voto": 10,
+   "con_bancada": 54,
+   "contra_bancada": 2,
+   "pct_asistencia": 82.0
   },
   {
    "camara": "D",
    "nombre": "Fernández Nina, Nery Rodolfo",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 88,
+   "ausente": 2,
    "licencia": 1,
-   "votaciones": 19,
-   "si": 15,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
+   "votaciones": 66,
+   "si": 56,
+   "no": 6,
+   "abst": 3,
+   "no_voto": 1,
+   "con_bancada": 64,
+   "contra_bancada": 1,
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Fernández de la Torre, Hilda Judit",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 51,
-   "ausente": 1,
-   "licencia": 4,
-   "votaciones": 15,
-   "si": 12,
-   "no": 1,
+   "pases": 91,
+   "presente": 74,
+   "ausente": 5,
+   "licencia": 12,
+   "votaciones": 62,
+   "si": 47,
+   "no": 2,
    "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 15,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.1
+   "no_voto": 11,
+   "con_bancada": 50,
+   "contra_bancada": 1,
+   "pct_asistencia": 93.7
   },
   {
    "camara": "D",
    "nombre": "Figari Mendoza, Pier Paolo",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 89,
+   "ausente": 2,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 1,
-   "no_voto": 1,
-   "con_bancada": 17,
+   "votaciones": 66,
+   "si": 44,
+   "no": 17,
+   "abst": 3,
+   "no_voto": 2,
+   "con_bancada": 63,
    "contra_bancada": 1,
-   "pct_asistencia": 98.2
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Flores Valdizan, Marco Antonio",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 56,
-   "ausente": 0,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 13,
-   "no": 4,
-   "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 17,
-   "contra_bancada": 2,
-   "pct_asistencia": 100.0
+   "pases": 91,
+   "presente": 77,
+   "ausente": 1,
+   "licencia": 13,
+   "votaciones": 66,
+   "si": 38,
+   "no": 10,
+   "abst": 4,
+   "no_voto": 14,
+   "con_bancada": 48,
+   "contra_bancada": 3,
+   "pct_asistencia": 98.7
   },
   {
    "camara": "D",
    "nombre": "Gamarra Pita, Luzmila María del Carmen",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 44,
+   "pases": 91,
+   "presente": 79,
    "ausente": 3,
    "licencia": 9,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
+   "votaciones": 66,
+   "si": 39,
+   "no": 17,
    "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 93.6
-  },
-  {
-   "camara": "D",
-   "nombre": "García Huby, Fernando Alberto",
-   "sigla": "PBG",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 3,
-   "licencia": 1,
-   "votaciones": 19,
-   "si": 15,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 94.5
-  },
-  {
-   "camara": "D",
-   "nombre": "Gatica Vega, Francisco Javier",
-   "sigla": "FP",
-   "pases": 55,
-   "presente": 41,
-   "ausente": 2,
-   "licencia": 12,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 95.3
-  },
-  {
-   "camara": "D",
-   "nombre": "Gonzales Delgado, Gabriel Robertino",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 2,
-   "licencia": 2,
-   "votaciones": 19,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "no_voto": 10,
+   "con_bancada": 56,
    "contra_bancada": 0,
    "pct_asistencia": 96.3
   },
   {
    "camara": "D",
+   "nombre": "García Huby, Fernando Alberto",
+   "sigla": "PBG",
+   "pases": 91,
+   "presente": 84,
+   "ausente": 6,
+   "licencia": 1,
+   "votaciones": 66,
+   "si": 52,
+   "no": 5,
+   "abst": 3,
+   "no_voto": 6,
+   "con_bancada": 59,
+   "contra_bancada": 1,
+   "pct_asistencia": 93.3
+  },
+  {
+   "camara": "D",
+   "nombre": "Gatica Vega, Francisco Javier",
+   "sigla": "FP",
+   "pases": 90,
+   "presente": 76,
+   "ausente": 2,
+   "licencia": 12,
+   "votaciones": 66,
+   "si": 37,
+   "no": 16,
+   "abst": 0,
+   "no_voto": 13,
+   "con_bancada": 53,
+   "contra_bancada": 0,
+   "pct_asistencia": 97.4
+  },
+  {
+   "camara": "D",
+   "nombre": "Gonzales Delgado, Gabriel Robertino",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 87,
+   "ausente": 2,
+   "licencia": 2,
+   "votaciones": 66,
+   "si": 50,
+   "no": 12,
+   "abst": 1,
+   "no_voto": 3,
+   "con_bancada": 61,
+   "contra_bancada": 1,
+   "pct_asistencia": 97.8
+  },
+  {
+   "camara": "D",
    "nombre": "Gonzales Polar, Edgar Dember",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 79,
+   "ausente": 12,
    "licencia": 0,
-   "votaciones": 18,
-   "si": 13,
-   "no": 1,
+   "votaciones": 65,
+   "si": 47,
+   "no": 5,
    "abst": 2,
-   "no_voto": 2,
-   "con_bancada": 16,
+   "no_voto": 11,
+   "con_bancada": 54,
    "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "pct_asistencia": 86.8
   },
   {
    "camara": "D",
    "nombre": "Guevara Ramírez, Jessica Roxana",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 48,
-   "ausente": 8,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 85.7
+   "pases": 91,
+   "presente": 58,
+   "ausente": 25,
+   "licencia": 8,
+   "votaciones": 66,
+   "si": 26,
+   "no": 7,
+   "abst": 2,
+   "no_voto": 31,
+   "con_bancada": 33,
+   "contra_bancada": 2,
+   "pct_asistencia": 69.9
   },
   {
    "camara": "D",
    "nombre": "Guillen Valencia, Héctor",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 86,
+   "ausente": 5,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "votaciones": 66,
+   "si": 51,
+   "no": 13,
+   "abst": 1,
+   "no_voto": 1,
+   "con_bancada": 63,
+   "contra_bancada": 1,
+   "pct_asistencia": 94.5
   },
   {
    "camara": "D",
    "nombre": "Hancco Hancco, Dina Irene",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
-   "licencia": 0,
-   "votaciones": 18,
-   "si": 17,
-   "no": 1,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 17,
+   "pases": 91,
+   "presente": 72,
+   "ausente": 3,
+   "licencia": 16,
+   "votaciones": 65,
+   "si": 43,
+   "no": 6,
+   "abst": 1,
+   "no_voto": 15,
+   "con_bancada": 49,
    "contra_bancada": 1,
-   "pct_asistencia": 98.2
+   "pct_asistencia": 96.0
   },
   {
    "camara": "D",
    "nombre": "Hirache Pizarro, Gloria Charito",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "votaciones": 66,
+   "si": 56,
+   "no": 5,
+   "abst": 3,
+   "no_voto": 2,
+   "con_bancada": 62,
+   "contra_bancada": 2,
+   "pct_asistencia": 95.6
   },
   {
    "camara": "D",
    "nombre": "Holguin Aguirre, James Arturo",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 56,
-   "ausente": 0,
+   "pases": 91,
+   "presente": 88,
+   "ausente": 3,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 100.0
+   "votaciones": 66,
+   "si": 51,
+   "no": 11,
+   "abst": 1,
+   "no_voto": 3,
+   "con_bancada": 60,
+   "contra_bancada": 2,
+   "pct_asistencia": 96.7
   },
   {
    "camara": "D",
    "nombre": "Holguin Loaiza, Cesar Augusto",
    "sigla": "AN",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 15,
-   "contra_bancada": 4,
-   "pct_asistencia": 98.2
+   "votaciones": 66,
+   "si": 50,
+   "no": 7,
+   "abst": 5,
+   "no_voto": 4,
+   "con_bancada": 54,
+   "contra_bancada": 8,
+   "pct_asistencia": 95.6
   },
   {
    "camara": "D",
    "nombre": "Huamán Cornejo, Miguel Felix",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 52,
+   "pases": 91,
+   "presente": 87,
    "ausente": 1,
    "licencia": 3,
-   "votaciones": 19,
-   "si": 13,
-   "no": 2,
+   "votaciones": 66,
+   "si": 57,
+   "no": 5,
    "abst": 2,
    "no_voto": 2,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.1
+   "con_bancada": 63,
+   "contra_bancada": 1,
+   "pct_asistencia": 98.9
   },
   {
    "camara": "D",
    "nombre": "Huilca Flores, Indira Isabel",
    "sigla": "AN",
-   "pases": 56,
-   "presente": 51,
-   "ausente": 5,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 15,
-   "contra_bancada": 4,
-   "pct_asistencia": 91.1
+   "pases": 91,
+   "presente": 76,
+   "ausente": 9,
+   "licencia": 6,
+   "votaciones": 66,
+   "si": 46,
+   "no": 7,
+   "abst": 3,
+   "no_voto": 10,
+   "con_bancada": 50,
+   "contra_bancada": 6,
+   "pct_asistencia": 89.4
   },
   {
    "camara": "D",
    "nombre": "Infantes Castañeda, Mery Eliana",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "votaciones": 66,
+   "si": 44,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
    "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "pct_asistencia": 95.6
   },
   {
    "camara": "D",
    "nombre": "Isla Rojas, Azucena",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 40,
-   "ausente": 4,
+   "pases": 91,
+   "presente": 63,
+   "ausente": 16,
    "licencia": 12,
-   "votaciones": 19,
-   "si": 13,
-   "no": 4,
+   "votaciones": 66,
+   "si": 35,
+   "no": 11,
    "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "no_voto": 20,
+   "con_bancada": 46,
    "contra_bancada": 0,
-   "pct_asistencia": 90.9
+   "pct_asistencia": 79.7
   },
   {
    "camara": "D",
    "nombre": "Jibaja Ramos, Luis Angel",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 50,
-   "ausente": 4,
+   "pases": 91,
+   "presente": 84,
+   "ausente": 5,
    "licencia": 2,
-   "votaciones": 19,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 92.6
+   "votaciones": 66,
+   "si": 49,
+   "no": 11,
+   "abst": 2,
+   "no_voto": 4,
+   "con_bancada": 59,
+   "contra_bancada": 2,
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Krklec Torres, Frank",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 39,
-   "ausente": 5,
+   "pases": 91,
+   "presente": 73,
+   "ausente": 6,
    "licencia": 12,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
+   "votaciones": 66,
+   "si": 39,
+   "no": 13,
    "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "no_voto": 14,
+   "con_bancada": 52,
    "contra_bancada": 0,
-   "pct_asistencia": 88.6
+   "pct_asistencia": 92.4
   },
   {
    "camara": "D",
    "nombre": "Lavado Valdivia, Marino Teofilo",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 47,
-   "ausente": 6,
+   "pases": 91,
+   "presente": 80,
+   "ausente": 8,
    "licencia": 3,
-   "votaciones": 19,
-   "si": 13,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 88.7
+   "votaciones": 66,
+   "si": 44,
+   "no": 9,
+   "abst": 3,
+   "no_voto": 10,
+   "con_bancada": 52,
+   "contra_bancada": 4,
+   "pct_asistencia": 90.9
   },
   {
    "camara": "D",
    "nombre": "Leiva Baylon, Leticia Maruja",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 42,
+   "pases": 91,
+   "presente": 77,
    "ausente": 4,
    "licencia": 10,
-   "votaciones": 18,
-   "si": 11,
-   "no": 6,
+   "votaciones": 65,
+   "si": 39,
+   "no": 16,
    "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 17,
+   "no_voto": 10,
+   "con_bancada": 55,
    "contra_bancada": 0,
-   "pct_asistencia": 91.3
+   "pct_asistencia": 95.1
   },
   {
    "camara": "D",
    "nombre": "Llaque Linares, Nora María",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 2,
+   "pases": 91,
+   "presente": 84,
+   "ausente": 2,
+   "licencia": 5,
+   "votaciones": 66,
+   "si": 51,
+   "no": 7,
    "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
+   "no_voto": 6,
+   "con_bancada": 59,
+   "contra_bancada": 1,
+   "pct_asistencia": 97.7
   },
   {
    "camara": "D",
    "nombre": "López Letona, Heber",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 85,
+   "ausente": 6,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 16,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "votaciones": 66,
+   "si": 48,
+   "no": 6,
+   "abst": 7,
+   "no_voto": 5,
+   "con_bancada": 54,
+   "contra_bancada": 7,
+   "pct_asistencia": 93.4
   },
   {
    "camara": "D",
    "nombre": "Manay Pillaca, Alejandro José",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 50,
-   "ausente": 6,
+   "pases": 91,
+   "presente": 75,
+   "ausente": 16,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 89.3
+   "votaciones": 66,
+   "si": 40,
+   "no": 12,
+   "abst": 1,
+   "no_voto": 13,
+   "con_bancada": 52,
+   "contra_bancada": 1,
+   "pct_asistencia": 82.4
   },
   {
    "camara": "D",
    "nombre": "Manrique Olivera, Bernardino Jair",
    "sigla": "AN",
-   "pases": 56,
-   "presente": 39,
-   "ausente": 16,
-   "licencia": 1,
-   "votaciones": 19,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 16,
-   "contra_bancada": 2,
-   "pct_asistencia": 70.9
+   "pases": 91,
+   "presente": 57,
+   "ausente": 19,
+   "licencia": 15,
+   "votaciones": 66,
+   "si": 33,
+   "no": 8,
+   "abst": 5,
+   "no_voto": 20,
+   "con_bancada": 40,
+   "contra_bancada": 6,
+   "pct_asistencia": 75.0
   },
   {
    "camara": "D",
    "nombre": "Marcelo Salazar, José Miguel",
    "sigla": "AN",
-   "pases": 56,
-   "presente": 44,
-   "ausente": 12,
+   "pases": 91,
+   "presente": 65,
+   "ausente": 26,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 17,
+   "votaciones": 66,
+   "si": 43,
    "no": 2,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 78.6
+   "abst": 3,
+   "no_voto": 18,
+   "con_bancada": 47,
+   "contra_bancada": 1,
+   "pct_asistencia": 71.4
   },
   {
    "camara": "D",
    "nombre": "Marquez Huanca, Anali",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 47,
-   "ausente": 6,
+   "pases": 91,
+   "presente": 80,
+   "ausente": 8,
    "licencia": 3,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 88.7
+   "votaciones": 66,
+   "si": 45,
+   "no": 10,
+   "abst": 1,
+   "no_voto": 10,
+   "con_bancada": 55,
+   "contra_bancada": 1,
+   "pct_asistencia": 90.9
   },
   {
    "camara": "D",
    "nombre": "Martínez Paitán, Paola Isabel",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 44,
-   "ausente": 7,
-   "licencia": 5,
-   "votaciones": 19,
-   "si": 11,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "pases": 91,
+   "presente": 75,
+   "ausente": 9,
+   "licencia": 7,
+   "votaciones": 66,
+   "si": 42,
+   "no": 13,
+   "abst": 2,
+   "no_voto": 9,
+   "con_bancada": 57,
    "contra_bancada": 0,
-   "pct_asistencia": 86.3
+   "pct_asistencia": 89.3
   },
   {
    "camara": "D",
    "nombre": "Masco Cáceres, Luis Aurelio",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 42,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 72,
+   "ausente": 8,
    "licencia": 11,
-   "votaciones": 19,
-   "si": 15,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 93.3
+   "votaciones": 66,
+   "si": 41,
+   "no": 8,
+   "abst": 2,
+   "no_voto": 15,
+   "con_bancada": 48,
+   "contra_bancada": 3,
+   "pct_asistencia": 90.0
   },
   {
    "camara": "D",
    "nombre": "Medina Stein, Andrea Dayna",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 86,
+   "ausente": 5,
    "licencia": 0,
-   "votaciones": 18,
-   "si": 16,
-   "no": 1,
-   "abst": 1,
-   "no_voto": 0,
-   "con_bancada": 17,
-   "contra_bancada": 1,
-   "pct_asistencia": 94.6
+   "votaciones": 65,
+   "si": 48,
+   "no": 7,
+   "abst": 7,
+   "no_voto": 3,
+   "con_bancada": 52,
+   "contra_bancada": 10,
+   "pct_asistencia": 94.5
   },
   {
    "camara": "D",
    "nombre": "Mendoza Bernedo, Liz Huli",
    "sigla": "FP",
-   "pases": 55,
-   "presente": 44,
+   "pases": 90,
+   "presente": 79,
    "ausente": 2,
    "licencia": 9,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
+   "votaciones": 66,
+   "si": 41,
+   "no": 17,
    "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "no_voto": 8,
+   "con_bancada": 58,
    "contra_bancada": 0,
-   "pct_asistencia": 95.7
+   "pct_asistencia": 97.5
   },
   {
    "camara": "D",
    "nombre": "Meneses Crispin, Angel Renato",
    "sigla": "AN",
-   "pases": 56,
-   "presente": 54,
+   "pases": 91,
+   "presente": 89,
    "ausente": 2,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 17,
-   "no": 2,
-   "abst": 0,
+   "votaciones": 66,
+   "si": 61,
+   "no": 3,
+   "abst": 2,
    "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "con_bancada": 64,
+   "contra_bancada": 2,
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Meza Rivera, Flor de Jesús",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 44,
+   "pases": 91,
+   "presente": 78,
    "ausente": 8,
-   "licencia": 4,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
+   "licencia": 5,
+   "votaciones": 66,
+   "si": 40,
+   "no": 17,
    "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "no_voto": 9,
+   "con_bancada": 57,
    "contra_bancada": 0,
-   "pct_asistencia": 84.6
+   "pct_asistencia": 90.7
   },
   {
    "camara": "D",
    "nombre": "Molina Soto, Nathaly Milagros",
    "sigla": "PBG",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 4,
-   "licencia": 0,
-   "votaciones": 18,
-   "si": 14,
-   "no": 2,
+   "pases": 91,
+   "presente": 80,
+   "ausente": 7,
+   "licencia": 4,
+   "votaciones": 65,
+   "si": 53,
+   "no": 5,
    "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 92.9
+   "no_voto": 5,
+   "con_bancada": 59,
+   "contra_bancada": 1,
+   "pct_asistencia": 92.0
   },
   {
    "camara": "D",
    "nombre": "Muedas Balbiese, Cesar Augusto",
    "sigla": "AN",
-   "pases": 56,
-   "presente": 49,
-   "ausente": 7,
+   "pases": 91,
+   "presente": 81,
+   "ausente": 10,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 17,
+   "votaciones": 66,
+   "si": 57,
    "no": 2,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 87.5
+   "abst": 4,
+   "no_voto": 3,
+   "con_bancada": 60,
+   "contra_bancada": 3,
+   "pct_asistencia": 89.0
   },
   {
    "camara": "D",
    "nombre": "Muñoz Yurivilca, Kim Tami",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 89,
+   "ausente": 2,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "votaciones": 66,
+   "si": 44,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
    "contra_bancada": 0,
-   "pct_asistencia": 98.2
+   "pct_asistencia": 97.8
   },
   {
    "camara": "D",
    "nombre": "Navas Sánchez, Jessica Lizbeth",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 51,
+   "pases": 91,
+   "presente": 84,
    "ausente": 5,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "licencia": 2,
+   "votaciones": 66,
+   "si": 45,
+   "no": 15,
+   "abst": 2,
+   "no_voto": 4,
+   "con_bancada": 62,
    "contra_bancada": 0,
-   "pct_asistencia": 91.1
+   "pct_asistencia": 94.4
   },
   {
    "camara": "D",
    "nombre": "Obando Morgan, Auristela Ana",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 40,
+   "pases": 91,
+   "presente": 73,
    "ausente": 16,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 9,
-   "no": 7,
+   "licencia": 2,
+   "votaciones": 66,
+   "si": 34,
+   "no": 17,
    "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
+   "no_voto": 15,
+   "con_bancada": 51,
    "contra_bancada": 0,
-   "pct_asistencia": 71.4
+   "pct_asistencia": 82.0
   },
   {
    "camara": "D",
    "nombre": "Pacheco Quispe, Marco Antonio",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 35,
+   "pases": 91,
+   "presente": 70,
    "ausente": 4,
    "licencia": 17,
-   "votaciones": 19,
-   "si": 8,
-   "no": 3,
+   "votaciones": 66,
+   "si": 35,
+   "no": 13,
    "abst": 1,
-   "no_voto": 7,
-   "con_bancada": 11,
+   "no_voto": 17,
+   "con_bancada": 48,
    "contra_bancada": 1,
-   "pct_asistencia": 89.7
+   "pct_asistencia": 94.6
   },
   {
    "camara": "D",
    "nombre": "Palma Mendoza, José Marvin",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 86,
+   "ausente": 5,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "votaciones": 66,
+   "si": 43,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 4,
+   "con_bancada": 62,
    "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "pct_asistencia": 94.5
   },
   {
    "camara": "D",
    "nombre": "Palomino Casavilca, Catherin Norma",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 76,
+   "ausente": 15,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 14,
-   "no": 4,
+   "votaciones": 66,
+   "si": 42,
+   "no": 11,
    "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "no_voto": 13,
+   "con_bancada": 53,
    "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "pct_asistencia": 83.5
   },
   {
    "camara": "D",
    "nombre": "Palomino Pacheco, Amalia Emilia",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 49,
-   "ausente": 7,
+   "pases": 91,
+   "presente": 73,
+   "ausente": 18,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 13,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 87.5
+   "votaciones": 66,
+   "si": 41,
+   "no": 12,
+   "abst": 2,
+   "no_voto": 11,
+   "con_bancada": 53,
+   "contra_bancada": 2,
+   "pct_asistencia": 80.2
   },
   {
    "camara": "D",
    "nombre": "Paredes Navarro, Yenifer Noelia",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 45,
-   "ausente": 5,
-   "licencia": 6,
-   "votaciones": 19,
-   "si": 13,
-   "no": 4,
+   "pases": 91,
+   "presente": 67,
+   "ausente": 11,
+   "licencia": 13,
+   "votaciones": 66,
+   "si": 36,
+   "no": 10,
    "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "no_voto": 20,
+   "con_bancada": 46,
    "contra_bancada": 0,
-   "pct_asistencia": 90.0
+   "pct_asistencia": 85.9
   },
   {
    "camara": "D",
    "nombre": "Patiño Urco, Ana Bertha",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 4,
+   "pases": 91,
+   "presente": 85,
+   "ausente": 6,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "votaciones": 66,
+   "si": 44,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
    "contra_bancada": 0,
-   "pct_asistencia": 92.9
+   "pct_asistencia": 93.4
   },
   {
    "camara": "D",
    "nombre": "Paucara Paxi, Carmela",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 34,
-   "ausente": 4,
+   "pases": 91,
+   "presente": 67,
+   "ausente": 6,
    "licencia": 18,
-   "votaciones": 19,
-   "si": 9,
-   "no": 7,
+   "votaciones": 66,
+   "si": 32,
+   "no": 14,
    "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
+   "no_voto": 20,
+   "con_bancada": 46,
    "contra_bancada": 0,
-   "pct_asistencia": 89.5
+   "pct_asistencia": 91.8
   },
   {
    "camara": "D",
    "nombre": "Peralta Jorpa, Máximo",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
+   "pases": 91,
+   "presente": 82,
+   "ausente": 9,
    "licencia": 0,
-   "votaciones": 18,
-   "si": 16,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "votaciones": 65,
+   "si": 49,
+   "no": 8,
+   "abst": 1,
+   "no_voto": 7,
+   "con_bancada": 56,
+   "contra_bancada": 2,
+   "pct_asistencia": 90.1
   },
   {
    "camara": "D",
    "nombre": "Perez Quispe, Jessica Sadith",
    "sigla": "JP",
-   "pases": 56,
+   "pases": 91,
    "presente": 53,
    "ausente": 1,
-   "licencia": 2,
-   "votaciones": 18,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 18,
-   "contra_bancada": 0,
+   "licencia": 37,
+   "votaciones": 65,
+   "si": 28,
+   "no": 6,
+   "abst": 1,
+   "no_voto": 30,
+   "con_bancada": 34,
+   "contra_bancada": 1,
    "pct_asistencia": 98.1
   },
   {
    "camara": "D",
    "nombre": "Peña Córdova, Olver",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 56,
-   "ausente": 0,
-   "licencia": 0,
-   "votaciones": 18,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 100.0
+   "pases": 91,
+   "presente": 85,
+   "ausente": 2,
+   "licencia": 4,
+   "votaciones": 65,
+   "si": 46,
+   "no": 11,
+   "abst": 3,
+   "no_voto": 5,
+   "con_bancada": 57,
+   "contra_bancada": 2,
+   "pct_asistencia": 97.7
   },
   {
    "camara": "D",
    "nombre": "Pinasco Montenegro, Nary Benvinda",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 86,
+   "ausente": 3,
    "licencia": 2,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "votaciones": 66,
+   "si": 44,
+   "no": 16,
+   "abst": 2,
+   "no_voto": 4,
+   "con_bancada": 62,
    "contra_bancada": 0,
-   "pct_asistencia": 96.3
+   "pct_asistencia": 96.6
   },
   {
    "camara": "D",
    "nombre": "Piñán Mamani, Víctor Eduardo",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 44,
-   "ausente": 4,
+   "pases": 91,
+   "presente": 66,
+   "ausente": 17,
    "licencia": 8,
-   "votaciones": 19,
-   "si": 17,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 91.7
+   "votaciones": 66,
+   "si": 38,
+   "no": 7,
+   "abst": 2,
+   "no_voto": 19,
+   "con_bancada": 44,
+   "contra_bancada": 3,
+   "pct_asistencia": 79.5
   },
   {
    "camara": "D",
    "nombre": "Poma Huamaní, Haydee Celinda",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 56,
-   "ausente": 0,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 100.0
-  },
-  {
-   "camara": "D",
-   "nombre": "Prado Vallejos, Lila Marianela",
-   "sigla": "PBG",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 94.6
-  },
-  {
-   "camara": "D",
-   "nombre": "Pérez Alccahuaman, Jesús",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 14,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
-  },
-  {
-   "camara": "D",
-   "nombre": "Pérez Mallqui, Julián Luis",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 41,
-   "ausente": 10,
-   "licencia": 5,
-   "votaciones": 19,
-   "si": 13,
-   "no": 0,
-   "abst": 0,
-   "no_voto": 6,
-   "con_bancada": 13,
-   "contra_bancada": 0,
-   "pct_asistencia": 80.4
-  },
-  {
-   "camara": "D",
-   "nombre": "Quezada Castro, Geanmarco Antonio",
-   "sigla": "FP",
-   "pases": 55,
-   "presente": 53,
-   "ausente": 2,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
-  },
-  {
-   "camara": "D",
-   "nombre": "Quispe Candia, Luis Eliseo",
-   "sigla": "PBG",
-   "pases": 56,
-   "presente": 41,
-   "ausente": 5,
-   "licencia": 10,
-   "votaciones": 19,
-   "si": 14,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 89.1
-  },
-  {
-   "camara": "D",
-   "nombre": "Ramos Rosales, María Candelaria",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 41,
-   "ausente": 9,
-   "licencia": 6,
-   "votaciones": 19,
-   "si": 7,
-   "no": 5,
-   "abst": 0,
-   "no_voto": 7,
-   "con_bancada": 12,
-   "contra_bancada": 0,
-   "pct_asistencia": 82.0
-  },
-  {
-   "camara": "D",
-   "nombre": "Reto Otero, Oscar de Jesús",
-   "sigla": "PBG",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 3,
-   "licencia": 0,
-   "votaciones": 0,
-   "si": 0,
-   "no": 0,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 0,
-   "contra_bancada": 0,
-   "pct_asistencia": 94.6
-  },
-  {
-   "camara": "D",
-   "nombre": "Revilla Villanueva, César Manuel",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 39,
-   "ausente": 8,
-   "licencia": 9,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 1,
-   "no_voto": 1,
-   "con_bancada": 17,
-   "contra_bancada": 1,
-   "pct_asistencia": 83.0
-  },
-  {
-   "camara": "D",
-   "nombre": "Rocha Gallegos, Roxana María",
-   "sigla": "RP",
-   "pases": 56,
-   "presente": 48,
-   "ausente": 5,
-   "licencia": 3,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 90.6
-  },
-  {
-   "camara": "D",
-   "nombre": "Salas Rivera, Alexander",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 50,
-   "ausente": 6,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 9,
-   "no": 5,
-   "abst": 0,
-   "no_voto": 5,
-   "con_bancada": 14,
-   "contra_bancada": 0,
-   "pct_asistencia": 89.3
-  },
-  {
-   "camara": "D",
-   "nombre": "Samanez Gonzales Vigil, Jeenny Cristina",
-   "sigla": "PCO",
-   "pases": 56,
-   "presente": 37,
-   "ausente": 19,
-   "licencia": 0,
-   "votaciones": 18,
-   "si": 11,
-   "no": 0,
-   "abst": 0,
-   "no_voto": 7,
-   "con_bancada": 11,
-   "contra_bancada": 0,
-   "pct_asistencia": 66.1
-  },
-  {
-   "camara": "D",
-   "nombre": "Santana Vera, Milagros Karina",
-   "sigla": "PBG",
-   "pases": 56,
-   "presente": 44,
-   "ausente": 12,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 1,
-   "abst": 0,
-   "no_voto": 8,
-   "con_bancada": 11,
-   "contra_bancada": 0,
-   "pct_asistencia": 78.6
-  },
-  {
-   "camara": "D",
-   "nombre": "Segura Figueroa, Gustavo Alexander",
-   "sigla": "RP",
-   "pases": 56,
-   "presente": 52,
+   "pases": 91,
+   "presente": 87,
    "ausente": 4,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
-   "contra_bancada": 0,
-   "pct_asistencia": 92.9
-  },
-  {
-   "camara": "D",
-   "nombre": "Silupu Inga, María Luisa",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 52,
-   "ausente": 1,
-   "licencia": 3,
-   "votaciones": 19,
-   "si": 9,
-   "no": 7,
+   "votaciones": 66,
+   "si": 51,
+   "no": 12,
    "abst": 0,
    "no_voto": 3,
-   "con_bancada": 16,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.1
-  },
-  {
-   "camara": "D",
-   "nombre": "Sonco Villanueva, Helard Bladimir",
-   "sigla": "AN",
-   "pases": 56,
-   "presente": 29,
-   "ausente": 21,
-   "licencia": 6,
-   "votaciones": 19,
-   "si": 6,
-   "no": 3,
-   "abst": 0,
-   "no_voto": 10,
-   "con_bancada": 8,
-   "contra_bancada": 1,
-   "pct_asistencia": 58.0
-  },
-  {
-   "camara": "D",
-   "nombre": "Soto Ferrari, Luz Mérida",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
-  },
-  {
-   "camara": "D",
-   "nombre": "Sulca Castillo, Pilar",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 51,
-   "ausente": 4,
-   "licencia": 1,
-   "votaciones": 18,
-   "si": 13,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 92.7
-  },
-  {
-   "camara": "D",
-   "nombre": "Takayama Jimenez, Liliana Milagros",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 49,
-   "ausente": 7,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 10,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 5,
-   "con_bancada": 14,
-   "contra_bancada": 0,
-   "pct_asistencia": 87.5
-  },
-  {
-   "camara": "D",
-   "nombre": "Tapullima Insapillo, Jacqueline Viviana",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 56,
-   "ausente": 0,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 100.0
-  },
-  {
-   "camara": "D",
-   "nombre": "Ticlla Rafael, Segundo Senovio",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 43,
-   "ausente": 13,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 9,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
-   "contra_bancada": 0,
-   "pct_asistencia": 76.8
-  },
-  {
-   "camara": "D",
-   "nombre": "Tito Rojas, César Hugo",
-   "sigla": "JP",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
-   "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
-  },
-  {
-   "camara": "D",
-   "nombre": "Trujillo Zegarra, Gilmer",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 53,
-   "ausente": 1,
-   "licencia": 2,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.1
-  },
-  {
-   "camara": "D",
-   "nombre": "Uribe Saenz, Romina Alejandra",
-   "sigla": "PBG",
-   "pases": 56,
-   "presente": 50,
-   "ausente": 3,
-   "licencia": 3,
-   "votaciones": 19,
-   "si": 13,
-   "no": 2,
-   "abst": 2,
-   "no_voto": 2,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 94.3
-  },
-  {
-   "camara": "D",
-   "nombre": "Valqui Calderón, Demetrio Flavio",
-   "sigla": "PCO",
-   "pases": 56,
-   "presente": 50,
-   "ausente": 6,
-   "licencia": 0,
-   "votaciones": 17,
-   "si": 14,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 16,
-   "contra_bancada": 0,
-   "pct_asistencia": 89.3
-  },
-  {
-   "camara": "D",
-   "nombre": "Valqui Ordoñez, Jhonn Brayam",
-   "sigla": "FP",
-   "pases": 56,
-   "presente": 43,
-   "ausente": 2,
-   "licencia": 11,
-   "votaciones": 19,
-   "si": 9,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 3,
-   "con_bancada": 16,
+   "con_bancada": 63,
    "contra_bancada": 0,
    "pct_asistencia": 95.6
   },
   {
    "camara": "D",
+   "nombre": "Prado Vallejos, Lila Marianela",
+   "sigla": "PBG",
+   "pases": 91,
+   "presente": 86,
+   "ausente": 5,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 55,
+   "no": 6,
+   "abst": 3,
+   "no_voto": 2,
+   "con_bancada": 61,
+   "contra_bancada": 3,
+   "pct_asistencia": 94.5
+  },
+  {
+   "camara": "D",
+   "nombre": "Pérez Alccahuaman, Jesús",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 86,
+   "ausente": 5,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 48,
+   "no": 11,
+   "abst": 2,
+   "no_voto": 5,
+   "con_bancada": 59,
+   "contra_bancada": 2,
+   "pct_asistencia": 94.5
+  },
+  {
+   "camara": "D",
+   "nombre": "Pérez Mallqui, Julián Luis",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 43,
+   "ausente": 21,
+   "licencia": 27,
+   "votaciones": 66,
+   "si": 21,
+   "no": 3,
+   "abst": 0,
+   "no_voto": 42,
+   "con_bancada": 24,
+   "contra_bancada": 0,
+   "pct_asistencia": 67.2
+  },
+  {
+   "camara": "D",
+   "nombre": "Quezada Castro, Geanmarco Antonio",
+   "sigla": "FP",
+   "pases": 90,
+   "presente": 87,
+   "ausente": 3,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 43,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 4,
+   "con_bancada": 62,
+   "contra_bancada": 0,
+   "pct_asistencia": 96.7
+  },
+  {
+   "camara": "D",
+   "nombre": "Quispe Candia, Luis Eliseo",
+   "sigla": "PBG",
+   "pases": 91,
+   "presente": 55,
+   "ausente": 5,
+   "licencia": 31,
+   "votaciones": 66,
+   "si": 33,
+   "no": 2,
+   "abst": 2,
+   "no_voto": 29,
+   "con_bancada": 37,
+   "contra_bancada": 0,
+   "pct_asistencia": 91.7
+  },
+  {
+   "camara": "D",
+   "nombre": "Ramos Rosales, María Candelaria",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 54,
+   "ausente": 9,
+   "licencia": 28,
+   "votaciones": 66,
+   "si": 27,
+   "no": 8,
+   "abst": 2,
+   "no_voto": 29,
+   "con_bancada": 37,
+   "contra_bancada": 0,
+   "pct_asistencia": 85.7
+  },
+  {
+   "camara": "D",
+   "nombre": "Reto Otero, Oscar de Jesús",
+   "sigla": "PBG",
+   "pases": 91,
+   "presente": 85,
+   "ausente": 6,
+   "licencia": 0,
+   "votaciones": 3,
+   "si": 0,
+   "no": 0,
+   "abst": 0,
+   "no_voto": 3,
+   "con_bancada": 0,
+   "contra_bancada": 0,
+   "pct_asistencia": 93.4
+  },
+  {
+   "camara": "D",
+   "nombre": "Revilla Villanueva, César Manuel",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 64,
+   "ausente": 18,
+   "licencia": 9,
+   "votaciones": 66,
+   "si": 32,
+   "no": 14,
+   "abst": 1,
+   "no_voto": 19,
+   "con_bancada": 46,
+   "contra_bancada": 1,
+   "pct_asistencia": 78.0
+  },
+  {
+   "camara": "D",
+   "nombre": "Rocha Gallegos, Roxana María",
+   "sigla": "RP",
+   "pases": 91,
+   "presente": 83,
+   "ausente": 5,
+   "licencia": 3,
+   "votaciones": 66,
+   "si": 45,
+   "no": 14,
+   "abst": 0,
+   "no_voto": 7,
+   "con_bancada": 59,
+   "contra_bancada": 0,
+   "pct_asistencia": 94.3
+  },
+  {
+   "camara": "D",
+   "nombre": "Salas Rivera, Alexander",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 81,
+   "ausente": 10,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 39,
+   "no": 15,
+   "abst": 2,
+   "no_voto": 10,
+   "con_bancada": 56,
+   "contra_bancada": 0,
+   "pct_asistencia": 89.0
+  },
+  {
+   "camara": "D",
+   "nombre": "Samanez Gonzales Vigil, Jeenny Cristina",
+   "sigla": "PCO",
+   "pases": 91,
+   "presente": 66,
+   "ausente": 25,
+   "licencia": 0,
+   "votaciones": 65,
+   "si": 38,
+   "no": 5,
+   "abst": 1,
+   "no_voto": 21,
+   "con_bancada": 40,
+   "contra_bancada": 4,
+   "pct_asistencia": 72.5
+  },
+  {
+   "camara": "D",
+   "nombre": "Santana Vera, Milagros Karina",
+   "sigla": "PBG",
+   "pases": 91,
+   "presente": 65,
+   "ausente": 26,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 39,
+   "no": 3,
+   "abst": 0,
+   "no_voto": 24,
+   "con_bancada": 42,
+   "contra_bancada": 0,
+   "pct_asistencia": 71.4
+  },
+  {
+   "camara": "D",
+   "nombre": "Segura Figueroa, Gustavo Alexander",
+   "sigla": "RP",
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 49,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 1,
+   "con_bancada": 65,
+   "contra_bancada": 0,
+   "pct_asistencia": 95.6
+  },
+  {
+   "camara": "D",
+   "nombre": "Silupu Inga, María Luisa",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 87,
+   "ausente": 1,
+   "licencia": 3,
+   "votaciones": 66,
+   "si": 44,
+   "no": 17,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
+   "contra_bancada": 0,
+   "pct_asistencia": 98.9
+  },
+  {
+   "camara": "D",
+   "nombre": "Sonco Villanueva, Helard Bladimir",
+   "sigla": "AN",
+   "pases": 91,
+   "presente": 60,
+   "ausente": 25,
+   "licencia": 6,
+   "votaciones": 66,
+   "si": 37,
+   "no": 4,
+   "abst": 1,
+   "no_voto": 24,
+   "con_bancada": 38,
+   "contra_bancada": 4,
+   "pct_asistencia": 70.6
+  },
+  {
+   "camara": "D",
+   "nombre": "Soto Ferrari, Luz Mérida",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 82,
+   "ausente": 9,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 48,
+   "no": 11,
+   "abst": 1,
+   "no_voto": 6,
+   "con_bancada": 59,
+   "contra_bancada": 1,
+   "pct_asistencia": 90.1
+  },
+  {
+   "camara": "D",
+   "nombre": "Sulca Castillo, Pilar",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 63,
+   "ausente": 19,
+   "licencia": 9,
+   "votaciones": 65,
+   "si": 32,
+   "no": 7,
+   "abst": 1,
+   "no_voto": 25,
+   "con_bancada": 39,
+   "contra_bancada": 1,
+   "pct_asistencia": 76.8
+  },
+  {
+   "camara": "D",
+   "nombre": "Takayama Jimenez, Liliana Milagros",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 83,
+   "ausente": 8,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 44,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 6,
+   "con_bancada": 60,
+   "contra_bancada": 0,
+   "pct_asistencia": 91.2
+  },
+  {
+   "camara": "D",
+   "nombre": "Tapullima Insapillo, Jacqueline Viviana",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 90,
+   "ausente": 1,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 52,
+   "no": 12,
+   "abst": 2,
+   "no_voto": 0,
+   "con_bancada": 64,
+   "contra_bancada": 1,
+   "pct_asistencia": 98.9
+  },
+  {
+   "camara": "D",
+   "nombre": "Ticlla Rafael, Segundo Senovio",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 77,
+   "ausente": 14,
+   "licencia": 0,
+   "votaciones": 63,
+   "si": 33,
+   "no": 17,
+   "abst": 0,
+   "no_voto": 13,
+   "con_bancada": 50,
+   "contra_bancada": 0,
+   "pct_asistencia": 84.6
+  },
+  {
+   "camara": "D",
+   "nombre": "Tito Rojas, César Hugo",
+   "sigla": "JP",
+   "pases": 91,
+   "presente": 82,
+   "ausente": 9,
+   "licencia": 0,
+   "votaciones": 66,
+   "si": 48,
+   "no": 11,
+   "abst": 0,
+   "no_voto": 7,
+   "con_bancada": 59,
+   "contra_bancada": 0,
+   "pct_asistencia": 90.1
+  },
+  {
+   "camara": "D",
+   "nombre": "Trujillo Zegarra, Gilmer",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 87,
+   "ausente": 2,
+   "licencia": 2,
+   "votaciones": 66,
+   "si": 45,
+   "no": 16,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
+   "contra_bancada": 0,
+   "pct_asistencia": 97.8
+  },
+  {
+   "camara": "D",
+   "nombre": "Uribe Saenz, Romina Alejandra",
+   "sigla": "PBG",
+   "pases": 91,
+   "presente": 85,
+   "ausente": 3,
+   "licencia": 3,
+   "votaciones": 66,
+   "si": 55,
+   "no": 6,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
+   "contra_bancada": 0,
+   "pct_asistencia": 96.6
+  },
+  {
+   "camara": "D",
+   "nombre": "Valqui Calderón, Demetrio Flavio",
+   "sigla": "PCO",
+   "pases": 91,
+   "presente": 84,
+   "ausente": 7,
+   "licencia": 0,
+   "votaciones": 64,
+   "si": 52,
+   "no": 9,
+   "abst": 1,
+   "no_voto": 2,
+   "con_bancada": 61,
+   "contra_bancada": 1,
+   "pct_asistencia": 92.3
+  },
+  {
+   "camara": "D",
+   "nombre": "Valqui Ordoñez, Jhonn Brayam",
+   "sigla": "FP",
+   "pases": 91,
+   "presente": 75,
+   "ausente": 2,
+   "licencia": 14,
+   "votaciones": 66,
+   "si": 35,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 15,
+   "con_bancada": 51,
+   "contra_bancada": 0,
+   "pct_asistencia": 97.4
+  },
+  {
+   "camara": "D",
    "nombre": "Varas Seguin, Daniel Jefferson",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 56,
+   "pases": 91,
+   "presente": 91,
    "ausente": 0,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
+   "votaciones": 66,
+   "si": 53,
+   "no": 9,
+   "abst": 4,
    "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
+   "con_bancada": 60,
+   "contra_bancada": 5,
    "pct_asistencia": 100.0
   },
   {
    "camara": "D",
    "nombre": "Vidaurre Floridas, César Manuel",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 50,
+   "pases": 91,
+   "presente": 83,
    "ausente": 6,
-   "licencia": 0,
-   "votaciones": 18,
-   "si": 10,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 17,
+   "licencia": 2,
+   "votaciones": 65,
+   "si": 44,
+   "no": 17,
+   "abst": 1,
+   "no_voto": 3,
+   "con_bancada": 62,
    "contra_bancada": 0,
-   "pct_asistencia": 89.3
+   "pct_asistencia": 93.3
   },
   {
    "camara": "D",
    "nombre": "Villanueva Calderón, Juan Amilcar",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 18,
-   "si": 13,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 17,
-   "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "votaciones": 65,
+   "si": 45,
+   "no": 15,
+   "abst": 1,
+   "no_voto": 4,
+   "con_bancada": 56,
+   "contra_bancada": 5,
+   "pct_asistencia": 95.6
   },
   {
    "camara": "D",
    "nombre": "Yalta Sotelo, Carlos Alberto",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "votaciones": 66,
+   "si": 48,
+   "no": 13,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 63,
    "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "pct_asistencia": 95.6
   },
   {
    "camara": "D",
    "nombre": "Yarrow Lumbreras, Norma Martina",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 44,
+   "pases": 91,
+   "presente": 79,
    "ausente": 1,
    "licencia": 11,
-   "votaciones": 18,
-   "si": 8,
-   "no": 2,
-   "abst": 0,
-   "no_voto": 8,
-   "con_bancada": 10,
-   "contra_bancada": 0,
-   "pct_asistencia": 97.8
+   "votaciones": 65,
+   "si": 43,
+   "no": 10,
+   "abst": 3,
+   "no_voto": 9,
+   "con_bancada": 55,
+   "contra_bancada": 1,
+   "pct_asistencia": 98.8
   },
   {
    "camara": "D",
    "nombre": "Yataco Torrealva, José Ricardo",
    "sigla": "PCO",
-   "pases": 56,
-   "presente": 35,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 66,
+   "ausente": 5,
    "licencia": 20,
-   "votaciones": 19,
-   "si": 17,
-   "no": 2,
+   "votaciones": 66,
+   "si": 42,
+   "no": 5,
    "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 97.2
+   "no_voto": 19,
+   "con_bancada": 41,
+   "contra_bancada": 6,
+   "pct_asistencia": 93.0
   },
   {
    "camara": "D",
    "nombre": "Yonz Núñez, Mady Verónica",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 39,
-   "ausente": 17,
+   "pases": 91,
+   "presente": 72,
+   "ausente": 19,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 12,
-   "no": 6,
+   "votaciones": 66,
+   "si": 42,
+   "no": 13,
    "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "no_voto": 11,
+   "con_bancada": 55,
    "contra_bancada": 0,
-   "pct_asistencia": 69.6
+   "pct_asistencia": 79.1
   },
   {
    "camara": "D",
    "nombre": "Yuffra Lugo, Ana Luisa",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 44,
-   "ausente": 6,
-   "licencia": 6,
-   "votaciones": 19,
-   "si": 10,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 2,
-   "con_bancada": 17,
+   "pases": 91,
+   "presente": 73,
+   "ausente": 9,
+   "licencia": 9,
+   "votaciones": 66,
+   "si": 38,
+   "no": 14,
+   "abst": 2,
+   "no_voto": 12,
+   "con_bancada": 54,
    "contra_bancada": 0,
-   "pct_asistencia": 88.0
+   "pct_asistencia": 89.0
   },
   {
    "camara": "D",
    "nombre": "Zeballos Aponte, Jorge Arturo",
    "sigla": "RP",
-   "pases": 56,
-   "presente": 37,
-   "ausente": 15,
+   "pases": 91,
+   "presente": 65,
+   "ausente": 22,
    "licencia": 4,
-   "votaciones": 19,
-   "si": 8,
-   "no": 5,
-   "abst": 0,
-   "no_voto": 6,
-   "con_bancada": 13,
+   "votaciones": 66,
+   "si": 42,
+   "no": 12,
+   "abst": 2,
+   "no_voto": 10,
+   "con_bancada": 56,
    "contra_bancada": 0,
-   "pct_asistencia": 71.2
+   "pct_asistencia": 74.7
   },
   {
    "camara": "D",
    "nombre": "Zegarra Sánchez, Carlos Alberto",
    "sigla": "FP",
-   "pases": 56,
-   "presente": 54,
-   "ausente": 2,
+   "pases": 91,
+   "presente": 86,
+   "ausente": 5,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 11,
-   "no": 7,
-   "abst": 0,
-   "no_voto": 1,
-   "con_bancada": 18,
+   "votaciones": 66,
+   "si": 43,
+   "no": 12,
+   "abst": 2,
+   "no_voto": 9,
+   "con_bancada": 57,
    "contra_bancada": 0,
-   "pct_asistencia": 96.4
+   "pct_asistencia": 94.5
   },
   {
    "camara": "D",
    "nombre": "Zunini Yerren, Ernesto Alonzo",
    "sigla": "JP",
-   "pases": 56,
-   "presente": 55,
-   "ausente": 1,
+   "pases": 91,
+   "presente": 87,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 19,
-   "si": 15,
-   "no": 4,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 19,
-   "contra_bancada": 0,
-   "pct_asistencia": 98.2
+   "votaciones": 66,
+   "si": 51,
+   "no": 10,
+   "abst": 2,
+   "no_voto": 3,
+   "con_bancada": 61,
+   "contra_bancada": 2,
+   "pct_asistencia": 95.6
   },
   {
    "camara": "S",
@@ -5410,12 +7664,12 @@
    "presente": 37,
    "ausente": 2,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 31,
+   "votaciones": 41,
+   "si": 32,
    "no": 4,
    "abst": 0,
    "no_voto": 5,
-   "con_bancada": 35,
+   "con_bancada": 36,
    "contra_bancada": 0,
    "pct_asistencia": 94.9
   },
@@ -5427,12 +7681,12 @@
    "presente": 30,
    "ausente": 8,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 30,
+   "votaciones": 41,
+   "si": 31,
    "no": 5,
    "abst": 0,
    "no_voto": 5,
-   "con_bancada": 35,
+   "con_bancada": 36,
    "contra_bancada": 0,
    "pct_asistencia": 78.9
   },
@@ -5440,18 +7694,18 @@
    "camara": "S",
    "nombre": "Andrés Luján, Serafín",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 33,
+   "pases": 40,
+   "presente": 34,
    "ausente": 6,
    "licencia": 0,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 23,
    "no": 11,
    "abst": 1,
-   "no_voto": 5,
+   "no_voto": 6,
    "con_bancada": 34,
    "contra_bancada": 1,
-   "pct_asistencia": 84.6
+   "pct_asistencia": 85.0
   },
   {
    "camara": "S",
@@ -5474,35 +7728,35 @@
    "camara": "S",
    "nombre": "Armacanqui Morales, Saúl Andrés",
    "sigla": "JP",
-   "pases": 38,
-   "presente": 26,
+   "pases": 39,
+   "presente": 27,
    "ausente": 12,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 15,
+   "votaciones": 41,
+   "si": 16,
    "no": 7,
    "abst": 0,
    "no_voto": 18,
-   "con_bancada": 22,
+   "con_bancada": 23,
    "contra_bancada": 0,
-   "pct_asistencia": 68.4
+   "pct_asistencia": 69.2
   },
   {
    "camara": "S",
    "nombre": "Astucuri Laura, Roger Miguel",
    "sigla": "PCO",
-   "pases": 39,
-   "presente": 38,
+   "pases": 40,
+   "presente": 39,
    "ausente": 1,
    "licencia": 0,
-   "votaciones": 39,
-   "si": 35,
+   "votaciones": 40,
+   "si": 36,
    "no": 3,
    "abst": 0,
    "no_voto": 1,
-   "con_bancada": 36,
+   "con_bancada": 37,
    "contra_bancada": 2,
-   "pct_asistencia": 97.4
+   "pct_asistencia": 97.5
   },
   {
    "camara": "S",
@@ -5525,103 +7779,103 @@
    "camara": "S",
    "nombre": "Barragán Coloma, Daniel Hugo",
    "sigla": "PCO",
-   "pases": 39,
-   "presente": 35,
+   "pases": 40,
+   "presente": 36,
    "ausente": 2,
    "licencia": 2,
-   "votaciones": 38,
-   "si": 35,
+   "votaciones": 39,
+   "si": 36,
    "no": 2,
    "abst": 0,
    "no_voto": 1,
-   "con_bancada": 37,
+   "con_bancada": 38,
    "contra_bancada": 0,
-   "pct_asistencia": 94.6
+   "pct_asistencia": 94.7
   },
   {
    "camara": "S",
    "nombre": "Bonifaz Carmona, Nora",
    "sigla": "PBG",
-   "pases": 39,
-   "presente": 34,
+   "pases": 40,
+   "presente": 35,
    "ausente": 5,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 30,
+   "votaciones": 41,
+   "si": 31,
    "no": 3,
    "abst": 6,
    "no_voto": 1,
-   "con_bancada": 37,
+   "con_bancada": 38,
    "contra_bancada": 2,
-   "pct_asistencia": 87.2
+   "pct_asistencia": 87.5
   },
   {
    "camara": "S",
    "nombre": "Caballero León, Carlos David",
    "sigla": "PBG",
-   "pases": 39,
+   "pases": 40,
    "presente": 32,
-   "ausente": 7,
+   "ausente": 8,
    "licencia": 0,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 28,
    "no": 4,
    "abst": 3,
-   "no_voto": 5,
+   "no_voto": 6,
    "con_bancada": 34,
    "contra_bancada": 1,
-   "pct_asistencia": 82.1
+   "pct_asistencia": 80.0
   },
   {
    "camara": "S",
    "nombre": "Calisto Giampietri, Francisco José",
    "sigla": "RP",
-   "pases": 39,
+   "pases": 40,
    "presente": 39,
-   "ausente": 0,
+   "ausente": 1,
    "licencia": 0,
-   "votaciones": 39,
-   "si": 34,
+   "votaciones": 40,
+   "si": 35,
    "no": 5,
    "abst": 0,
    "no_voto": 0,
-   "con_bancada": 39,
+   "con_bancada": 40,
    "contra_bancada": 0,
-   "pct_asistencia": 100.0
+   "pct_asistencia": 97.5
   },
   {
    "camara": "S",
    "nombre": "Castillo Terrones, José Mercedes",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 36,
+   "pases": 40,
+   "presente": 37,
    "ausente": 3,
    "licencia": 0,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 25,
    "no": 14,
    "abst": 1,
-   "no_voto": 0,
+   "no_voto": 1,
    "con_bancada": 37,
    "contra_bancada": 3,
-   "pct_asistencia": 92.3
+   "pct_asistencia": 92.5
   },
   {
    "camara": "S",
    "nombre": "Ccahuana Aymachoque, Hugo Isaac",
    "sigla": "JP",
-   "pases": 39,
+   "pases": 40,
    "presente": 16,
-   "ausente": 23,
+   "ausente": 24,
    "licencia": 0,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 6,
    "no": 11,
-   "abst": 2,
+   "abst": 3,
    "no_voto": 21,
    "con_bancada": 16,
-   "contra_bancada": 3,
-   "pct_asistencia": 41.0
+   "contra_bancada": 4,
+   "pct_asistencia": 40.0
   },
   {
    "camara": "S",
@@ -5644,18 +7898,18 @@
    "camara": "S",
    "nombre": "Chipana Chipana, José Moisés",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 37,
+   "pases": 40,
+   "presente": 38,
    "ausente": 2,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 20,
+   "votaciones": 41,
+   "si": 21,
    "no": 17,
    "abst": 0,
    "no_voto": 3,
-   "con_bancada": 35,
+   "con_bancada": 36,
    "contra_bancada": 2,
-   "pct_asistencia": 94.9
+   "pct_asistencia": 95.0
   },
   {
    "camara": "S",
@@ -5678,18 +7932,18 @@
    "camara": "S",
    "nombre": "Cutipa Ccama, Víctor Raúl",
    "sigla": "JP",
-   "pases": 39,
+   "pases": 40,
    "presente": 34,
-   "ausente": 5,
+   "ausente": 6,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 21,
+   "votaciones": 41,
+   "si": 22,
    "no": 16,
    "abst": 0,
    "no_voto": 3,
-   "con_bancada": 36,
+   "con_bancada": 37,
    "contra_bancada": 1,
-   "pct_asistencia": 87.2
+   "pct_asistencia": 85.0
   },
   {
    "camara": "S",
@@ -5712,18 +7966,18 @@
    "camara": "S",
    "nombre": "Delgado Zegarra, Jaime Ricardo",
    "sigla": "AN",
-   "pases": 39,
-   "presente": 35,
+   "pases": 40,
+   "presente": 36,
    "ausente": 4,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 28,
+   "votaciones": 41,
+   "si": 29,
    "no": 5,
    "abst": 5,
    "no_voto": 2,
-   "con_bancada": 32,
+   "con_bancada": 33,
    "contra_bancada": 2,
-   "pct_asistencia": 89.7
+   "pct_asistencia": 90.0
   },
   {
    "camara": "S",
@@ -5733,12 +7987,12 @@
    "presente": 36,
    "ausente": 3,
    "licencia": 0,
-   "votaciones": 39,
-   "si": 31,
+   "votaciones": 40,
+   "si": 32,
    "no": 4,
    "abst": 4,
    "no_voto": 0,
-   "con_bancada": 39,
+   "con_bancada": 40,
    "contra_bancada": 0,
    "pct_asistencia": 92.3
   },
@@ -5746,18 +8000,18 @@
    "camara": "S",
    "nombre": "Flores Córdova, Agripina María del Pilar",
    "sigla": "PCO",
-   "pases": 39,
-   "presente": 25,
+   "pases": 40,
+   "presente": 26,
    "ausente": 9,
    "licencia": 5,
-   "votaciones": 38,
-   "si": 27,
+   "votaciones": 39,
+   "si": 28,
    "no": 0,
    "abst": 1,
    "no_voto": 10,
-   "con_bancada": 27,
+   "con_bancada": 28,
    "contra_bancada": 1,
-   "pct_asistencia": 73.5
+   "pct_asistencia": 74.3
   },
   {
    "camara": "S",
@@ -5780,84 +8034,84 @@
    "camara": "S",
    "nombre": "Flores Suárez, Juver Nilson",
    "sigla": "PBG",
-   "pases": 39,
+   "pases": 40,
    "presente": 31,
-   "ausente": 8,
+   "ausente": 9,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 34,
+   "votaciones": 41,
+   "si": 35,
    "no": 4,
    "abst": 1,
    "no_voto": 1,
-   "con_bancada": 37,
+   "con_bancada": 38,
    "contra_bancada": 2,
-   "pct_asistencia": 79.5
+   "pct_asistencia": 77.5
   },
   {
    "camara": "S",
    "nombre": "Gago Rodríguez, Walter Francisco",
    "sigla": "PCO",
-   "pases": 39,
+   "pases": 40,
    "presente": 30,
-   "ausente": 9,
+   "ausente": 10,
    "licencia": 0,
-   "votaciones": 37,
+   "votaciones": 38,
    "si": 31,
    "no": 3,
    "abst": 0,
-   "no_voto": 3,
+   "no_voto": 4,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 76.9
+   "pct_asistencia": 75.0
   },
   {
    "camara": "S",
    "nombre": "Gavidia Rodríguez, Jorge Octavio",
    "sigla": "—",
-   "pases": 39,
-   "presente": 35,
+   "pases": 40,
+   "presente": 36,
    "ausente": 4,
    "licencia": 0,
-   "votaciones": 39,
+   "votaciones": 40,
    "si": 34,
    "no": 2,
    "abst": 0,
-   "no_voto": 3,
+   "no_voto": 4,
    "con_bancada": 36,
    "contra_bancada": 0,
-   "pct_asistencia": 89.7
+   "pct_asistencia": 90.0
   },
   {
    "camara": "S",
    "nombre": "Iturregui Byrne, Patricia Milagros",
    "sigla": "PBG",
-   "pases": 39,
+   "pases": 40,
    "presente": 32,
-   "ausente": 7,
+   "ausente": 8,
    "licencia": 0,
-   "votaciones": 38,
+   "votaciones": 39,
    "si": 27,
    "no": 6,
    "abst": 2,
-   "no_voto": 3,
+   "no_voto": 4,
    "con_bancada": 33,
    "contra_bancada": 2,
-   "pct_asistencia": 82.1
+   "pct_asistencia": 80.0
   },
   {
    "camara": "S",
    "nombre": "Jauregui Martínez de Aguayo, María de los Milagros Jackeline",
    "sigla": "RP",
-   "pases": 39,
+   "pases": 40,
    "presente": 32,
    "ausente": 7,
-   "licencia": 0,
-   "votaciones": 40,
-   "si": 32,
+   "licencia": 1,
+   "votaciones": 41,
+   "si": 33,
    "no": 5,
    "abst": 0,
    "no_voto": 3,
-   "con_bancada": 37,
+   "con_bancada": 38,
    "contra_bancada": 0,
    "pct_asistencia": 82.1
   },
@@ -5865,18 +8119,18 @@
    "camara": "S",
    "nombre": "Jiménez Heredia, David Julio",
    "sigla": "FP",
-   "pases": 38,
+   "pases": 39,
    "presente": 29,
-   "ausente": 5,
+   "ausente": 6,
    "licencia": 4,
-   "votaciones": 40,
-   "si": 29,
+   "votaciones": 41,
+   "si": 30,
    "no": 5,
    "abst": 0,
    "no_voto": 6,
-   "con_bancada": 34,
+   "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 85.3
+   "pct_asistencia": 82.9
   },
   {
    "camara": "S",
@@ -5899,9 +8153,9 @@
    "camara": "S",
    "nombre": "Luque Ibarra, Ruth",
    "sigla": "AN",
-   "pases": 39,
+   "pases": 40,
    "presente": 28,
-   "ausente": 8,
+   "ausente": 9,
    "licencia": 3,
    "votaciones": 38,
    "si": 21,
@@ -5910,82 +8164,82 @@
    "no_voto": 6,
    "con_bancada": 28,
    "contra_bancada": 0,
-   "pct_asistencia": 77.8
+   "pct_asistencia": 75.7
   },
   {
    "camara": "S",
    "nombre": "López Chau Nava, Pablo Alfonso",
    "sigla": "AN",
-   "pases": 39,
+   "pases": 40,
    "presente": 17,
-   "ausente": 22,
+   "ausente": 23,
    "licencia": 0,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 16,
    "no": 1,
    "abst": 4,
-   "no_voto": 19,
+   "no_voto": 20,
    "con_bancada": 12,
    "contra_bancada": 5,
-   "pct_asistencia": 43.6
+   "pct_asistencia": 42.5
   },
   {
    "camara": "S",
    "nombre": "Mancha Pineda, Estanislao Edgar",
    "sigla": "RP",
-   "pases": 39,
+   "pases": 40,
    "presente": 36,
-   "ausente": 3,
+   "ausente": 4,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 34,
+   "votaciones": 41,
+   "si": 35,
    "no": 5,
    "abst": 0,
    "no_voto": 1,
-   "con_bancada": 39,
+   "con_bancada": 40,
    "contra_bancada": 0,
-   "pct_asistencia": 92.3
+   "pct_asistencia": 90.0
   },
   {
    "camara": "S",
    "nombre": "Maraví Olarte, Iber Antenor",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 38,
+   "pases": 40,
+   "presente": 39,
    "ausente": 1,
    "licencia": 0,
-   "votaciones": 35,
+   "votaciones": 36,
    "si": 23,
    "no": 11,
    "abst": 0,
-   "no_voto": 1,
+   "no_voto": 2,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 97.4
+   "pct_asistencia": 97.5
   },
   {
    "camara": "S",
    "nombre": "Matute Charún, Susana Flor de María",
    "sigla": "PBG",
-   "pases": 39,
-   "presente": 20,
+   "pases": 40,
+   "presente": 21,
    "ausente": 2,
    "licencia": 17,
-   "votaciones": 39,
+   "votaciones": 40,
    "si": 18,
    "no": 5,
    "abst": 1,
-   "no_voto": 15,
+   "no_voto": 16,
    "con_bancada": 22,
    "contra_bancada": 2,
-   "pct_asistencia": 90.9
+   "pct_asistencia": 91.3
   },
   {
    "camara": "S",
    "nombre": "Melgar Váldez, Elard Galo",
    "sigla": "FP",
-   "pases": 38,
-   "presente": 34,
+   "pases": 39,
+   "presente": 35,
    "ausente": 2,
    "licencia": 2,
    "votaciones": 38,
@@ -5995,16 +8249,16 @@
    "no_voto": 3,
    "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 94.4
+   "pct_asistencia": 94.6
   },
   {
    "camara": "S",
    "nombre": "Mesía Ramírez, Carlos Fernando",
    "sigla": "FP",
-   "pases": 39,
+   "pases": 40,
    "presente": 30,
    "ausente": 9,
-   "licencia": 0,
+   "licencia": 1,
    "votaciones": 40,
    "si": 33,
    "no": 5,
@@ -6018,8 +8272,8 @@
    "camara": "S",
    "nombre": "Miyashiro Arashiro, Marco Enrique",
    "sigla": "FP",
-   "pases": 39,
-   "presente": 21,
+   "pases": 40,
+   "presente": 22,
    "ausente": 18,
    "licencia": 0,
    "votaciones": 40,
@@ -6029,24 +8283,24 @@
    "no_voto": 19,
    "con_bancada": 20,
    "contra_bancada": 1,
-   "pct_asistencia": 53.8
+   "pct_asistencia": 55.0
   },
   {
    "camara": "S",
    "nombre": "Morales Ramírez, Edyson Humberto",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 38,
+   "pases": 40,
+   "presente": 39,
    "ausente": 1,
    "licencia": 0,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 23,
    "no": 16,
    "abst": 1,
-   "no_voto": 0,
+   "no_voto": 1,
    "con_bancada": 38,
    "contra_bancada": 2,
-   "pct_asistencia": 97.4
+   "pct_asistencia": 97.5
   },
   {
    "camara": "S",
@@ -6069,18 +8323,18 @@
    "camara": "S",
    "nombre": "Muñante Barrios, Alejandro",
    "sigla": "RP",
-   "pases": 39,
-   "presente": 31,
+   "pases": 40,
+   "presente": 32,
    "ausente": 8,
    "licencia": 0,
-   "votaciones": 36,
-   "si": 22,
+   "votaciones": 37,
+   "si": 23,
    "no": 3,
    "abst": 0,
    "no_voto": 11,
-   "con_bancada": 25,
+   "con_bancada": 26,
    "contra_bancada": 0,
-   "pct_asistencia": 79.5
+   "pct_asistencia": 80.0
   },
   {
    "camara": "S",
@@ -6103,76 +8357,76 @@
    "camara": "S",
    "nombre": "Osorio Palpán, Percy Herbert",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 37,
+   "pases": 40,
+   "presente": 38,
    "ausente": 2,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 29,
+   "votaciones": 41,
+   "si": 30,
    "no": 10,
    "abst": 1,
    "no_voto": 0,
-   "con_bancada": 35,
+   "con_bancada": 36,
    "contra_bancada": 5,
-   "pct_asistencia": 94.9
+   "pct_asistencia": 95.0
   },
   {
    "camara": "S",
    "nombre": "Quito Sarmiento, Bernardo Jaime",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 33,
+   "pases": 40,
+   "presente": 34,
    "ausente": 4,
    "licencia": 2,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 17,
    "no": 17,
    "abst": 1,
-   "no_voto": 5,
+   "no_voto": 6,
    "con_bancada": 32,
    "contra_bancada": 3,
-   "pct_asistencia": 89.2
+   "pct_asistencia": 89.5
   },
   {
    "camara": "S",
    "nombre": "Ramos Huillcas, Andrés Avelino",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 35,
+   "pases": 40,
+   "presente": 36,
    "ausente": 3,
    "licencia": 1,
-   "votaciones": 40,
+   "votaciones": 41,
    "si": 24,
    "no": 13,
-   "abst": 0,
+   "abst": 1,
    "no_voto": 3,
    "con_bancada": 36,
-   "contra_bancada": 1,
-   "pct_asistencia": 92.1
+   "contra_bancada": 2,
+   "pct_asistencia": 92.3
   },
   {
    "camara": "S",
    "nombre": "Robles Araujo, Silvana Emperatriz",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 18,
+   "pases": 40,
+   "presente": 19,
    "ausente": 3,
    "licencia": 18,
-   "votaciones": 38,
+   "votaciones": 39,
    "si": 9,
    "no": 10,
    "abst": 0,
-   "no_voto": 19,
+   "no_voto": 20,
    "con_bancada": 19,
    "contra_bancada": 0,
-   "pct_asistencia": 85.7
+   "pct_asistencia": 86.4
   },
   {
    "camara": "S",
    "nombre": "Rodrich Ackerman, Jacques Salomón",
    "sigla": "FP",
-   "pases": 39,
-   "presente": 27,
+   "pases": 40,
+   "presente": 28,
    "ausente": 6,
    "licencia": 6,
    "votaciones": 40,
@@ -6182,14 +8436,14 @@
    "no_voto": 6,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 81.8
+   "pct_asistencia": 82.4
   },
   {
    "camara": "S",
    "nombre": "Rospigliosi Capurro, Fernando Miguel",
    "sigla": "FP",
-   "pases": 39,
-   "presente": 33,
+   "pases": 40,
+   "presente": 34,
    "ausente": 2,
    "licencia": 4,
    "votaciones": 37,
@@ -6199,14 +8453,14 @@
    "no_voto": 5,
    "con_bancada": 32,
    "contra_bancada": 0,
-   "pct_asistencia": 94.3
+   "pct_asistencia": 94.4
   },
   {
    "camara": "S",
    "nombre": "Schaefer Cuculiza, Karla Melissa",
    "sigla": "FP",
-   "pases": 39,
-   "presente": 34,
+   "pases": 40,
+   "presente": 35,
    "ausente": 3,
    "licencia": 2,
    "votaciones": 37,
@@ -6216,48 +8470,48 @@
    "no_voto": 2,
    "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 91.9
+   "pct_asistencia": 92.1
   },
   {
    "camara": "S",
    "nombre": "Tapia Bernal, Segundo Leocadio",
    "sigla": "FP",
-   "pases": 39,
-   "presente": 34,
+   "pases": 40,
+   "presente": 35,
    "ausente": 5,
    "licencia": 0,
-   "votaciones": 39,
-   "si": 33,
+   "votaciones": 40,
+   "si": 34,
    "no": 5,
    "abst": 0,
    "no_voto": 1,
-   "con_bancada": 38,
+   "con_bancada": 39,
    "contra_bancada": 0,
-   "pct_asistencia": 87.2
+   "pct_asistencia": 87.5
   },
   {
    "camara": "S",
    "nombre": "Ticona Cohaila, Juana Guisella",
    "sigla": "PCO",
-   "pases": 39,
-   "presente": 35,
+   "pases": 40,
+   "presente": 36,
    "ausente": 4,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 27,
+   "votaciones": 41,
+   "si": 28,
    "no": 3,
    "abst": 9,
    "no_voto": 1,
-   "con_bancada": 28,
+   "con_bancada": 29,
    "contra_bancada": 11,
-   "pct_asistencia": 89.7
+   "pct_asistencia": 90.0
   },
   {
    "camara": "S",
    "nombre": "Torres Morales, Miguel Ángel",
    "sigla": "FP",
-   "pases": 39,
-   "presente": 39,
+   "pases": 40,
+   "presente": 40,
    "ausente": 0,
    "licencia": 0,
    "votaciones": 0,
@@ -6273,35 +8527,35 @@
    "camara": "S",
    "nombre": "Velásquez García, Miguel Angel",
    "sigla": "RP",
-   "pases": 39,
-   "presente": 35,
+   "pases": 40,
+   "presente": 36,
    "ausente": 4,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 29,
+   "votaciones": 41,
+   "si": 30,
    "no": 5,
    "abst": 0,
    "no_voto": 6,
-   "con_bancada": 34,
+   "con_bancada": 35,
    "contra_bancada": 0,
-   "pct_asistencia": 89.7
+   "pct_asistencia": 90.0
   },
   {
    "camara": "S",
    "nombre": "Velásquez Portocarrero, Jorge",
    "sigla": "FP",
-   "pases": 39,
+   "pases": 40,
    "presente": 39,
-   "ausente": 0,
+   "ausente": 1,
    "licencia": 0,
-   "votaciones": 38,
-   "si": 33,
+   "votaciones": 39,
+   "si": 34,
    "no": 5,
    "abst": 0,
    "no_voto": 0,
-   "con_bancada": 38,
+   "con_bancada": 39,
    "contra_bancada": 0,
-   "pct_asistencia": 100.0
+   "pct_asistencia": 97.5
   },
   {
    "camara": "S",
@@ -6311,12 +8565,12 @@
    "presente": 29,
    "ausente": 9,
    "licencia": 0,
-   "votaciones": 40,
-   "si": 23,
+   "votaciones": 41,
+   "si": 24,
    "no": 5,
    "abst": 0,
    "no_voto": 12,
-   "con_bancada": 28,
+   "con_bancada": 29,
    "contra_bancada": 0,
    "pct_asistencia": 76.3
   },
@@ -6324,59 +8578,59 @@
    "camara": "S",
    "nombre": "Verano Saravia, Wilfredo",
    "sigla": "JP",
-   "pases": 39,
+   "pases": 40,
    "presente": 35,
-   "ausente": 4,
+   "ausente": 5,
    "licencia": 0,
-   "votaciones": 39,
-   "si": 21,
+   "votaciones": 40,
+   "si": 22,
    "no": 14,
    "abst": 1,
    "no_voto": 3,
-   "con_bancada": 34,
+   "con_bancada": 35,
    "contra_bancada": 2,
-   "pct_asistencia": 89.7
+   "pct_asistencia": 87.5
   },
   {
    "camara": "S",
    "nombre": "Vásquez Chuquilín, Mirtha Esther",
    "sigla": "AN",
-   "pases": 39,
+   "pases": 40,
    "presente": 30,
-   "ausente": 9,
+   "ausente": 10,
    "licencia": 0,
-   "votaciones": 37,
+   "votaciones": 38,
    "si": 19,
    "no": 8,
    "abst": 9,
-   "no_voto": 1,
+   "no_voto": 2,
    "con_bancada": 29,
    "contra_bancada": 3,
-   "pct_asistencia": 76.9
+   "pct_asistencia": 75.0
   },
   {
    "camara": "S",
    "nombre": "Vásquez Villanueva, Absalón",
    "sigla": "RP",
-   "pases": 39,
+   "pases": 40,
    "presente": 35,
-   "ausente": 4,
+   "ausente": 5,
    "licencia": 0,
-   "votaciones": 38,
-   "si": 32,
+   "votaciones": 39,
+   "si": 33,
    "no": 5,
    "abst": 0,
    "no_voto": 1,
-   "con_bancada": 37,
+   "con_bancada": 38,
    "contra_bancada": 0,
-   "pct_asistencia": 89.7
+   "pct_asistencia": 87.5
   },
   {
    "camara": "S",
    "nombre": "Yamashiro Oré, Rafael Gustavo",
    "sigla": "FP",
-   "pases": 39,
-   "presente": 33,
+   "pases": 40,
+   "presente": 34,
    "ausente": 4,
    "licencia": 2,
    "votaciones": 36,
@@ -6386,28 +8640,28 @@
    "no_voto": 2,
    "con_bancada": 34,
    "contra_bancada": 0,
-   "pct_asistencia": 89.2
+   "pct_asistencia": 89.5
   },
   {
    "camara": "S",
    "nombre": "Yauri Tunque, Joaquín",
    "sigla": "JP",
-   "pases": 39,
-   "presente": 39,
+   "pases": 40,
+   "presente": 40,
    "ausente": 0,
    "licencia": 0,
-   "votaciones": 38,
+   "votaciones": 39,
    "si": 22,
    "no": 13,
    "abst": 1,
-   "no_voto": 2,
+   "no_voto": 3,
    "con_bancada": 35,
    "contra_bancada": 1,
    "pct_asistencia": 100.0
   }
  ],
  "meta": {
-  "generado": "2026-12-02",
+  "generado": "2026-12-14",
   "fuente": "Reportes de asistencia y votación del Pleno (PDF) · diputados/senado.congreso.gob.pe",
   "nota": "Pases de lista y votaciones validados contra el total oficial al pie de cada bloque; los escaneos se leen con OCR. Licencias (viaje, enfermedad, oficial…) no cuentan como ausencia.",
   "votos": "votaciones[].votos: un carácter por congresista en el orden de camaras[cam].nominal_orden (S sí, N no, A abstención, X ausente, L licencia, R sin respuesta, P presente, - sin dato)."
