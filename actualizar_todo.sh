@@ -89,6 +89,9 @@ echo "[*] Visitas a despachos (registro de visitas del Congreso)..."
 python3 -m pipeline.scrapers.visitas || echo "[!] visitas falló; se mantiene el visitas.json anterior"
 echo "[*] Integridad de proveedores (sanciones OECE)..."
 python3 -m pipeline.scrapers.integridad_osce || echo "[!] integridad falló; se mantiene el integridad.json anterior"
+# Titulares de prensa por congresista (Google Noticias RSS; solo titular, medio, fecha y enlace).
+echo "[*] Noticias de cada congresista..."
+python3 -m pipeline.scrapers.noticias || echo "[!] noticias falló; se mantiene el noticias.json anterior"
 
 # Si personal.json solo cambió en la línea "generado" (el PTE no publicó mes
 # nuevo), descartar para no generar un commit diario sin datos.
@@ -109,8 +112,8 @@ def limpio(x):
 a = json.load(sys.stdin); b = json.load(open(sys.argv[1], encoding="utf-8"))
 sys.exit(0 if limpio(a) == limpio(b) else 1)' "$1"
 }
-guardia web/plenos.json web/textos.json web/contratos.json web/visitas.json web/integridad.json
-DATOS="web/movimientos.json web/plenos.json web/contratos.json web/integridad.json web/visitas.json web/textos.json web/asesores.json"
+guardia web/plenos.json web/textos.json web/contratos.json web/visitas.json web/integridad.json web/noticias.json
+DATOS="web/movimientos.json web/plenos.json web/contratos.json web/integridad.json web/visitas.json web/textos.json web/asesores.json web/noticias.json"
 for f in $DATOS; do
   if ! git diff --quiet -- "$f" 2>/dev/null && solo_fecha "$f"; then git checkout -- "$f"; fi
 done
@@ -122,7 +125,7 @@ if git diff --quiet -- web/context.json web/personal.json $DATOS \
 fi
 
 echo "[*] Commiteando datos nuevos..."
-git add web/context.json web/personal.json web/movimientos.json web/plenos.json web/contratos.json web/integridad.json web/visitas.json web/textos.json web/asesores.json
+git add web/context.json web/personal.json $DATOS
 git commit -m "chore(datos): refresco local presupuesto/personal $(date '+%Y-%m-%d')"
 git push
 echo "[ok] Pusheado."

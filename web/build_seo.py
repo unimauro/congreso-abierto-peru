@@ -356,6 +356,20 @@ def seccion_intereses(vs: list[dict]) -> str:
             'Un "posible conflicto de interés" es una coincidencia de sector con sus comisiones o proyectos y requiere revisión.</p></section>')
 
 
+NOTI: dict = {}  # (cámara, nombre) → titulares de noticias.json (lo llena build())
+
+
+def seccion_noticias(nt: dict | None) -> str:
+    if not nt or not nt.get("items"):
+        return ""
+    items = "".join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener nofollow">{e(x["titulo"])}</a>'
+                    f'<div class="note">{e(x["medio"])} · {e(x["fecha"])}</div></li>' for x in nt["items"])
+    temas = "".join(f'<span class="chip t">{e(t)}</span>' for t in nt.get("temas") or [])
+    return (f'<section class="card s"><h2>📰 En las noticias ({nt["total"]} en 90 días)</h2>'
+            + (f'<div class="chips" style="margin:0 0 10px">{temas}</div>' if temas else "")
+            + f'<ul class="clean">{items}</ul><p class="note">Titulares recogidos de Google Noticias que lo mencionan por nombre y apellido; '
+              'pueden colarse homónimos. El contenido es de cada medio.</p></section>')
+
 def corto(t: str, n: int = 110) -> str:
     t = re.sub(r"^(PROPOSICI[OÓ]N LEGISLATIVA|PROYECTO DE LEY|LEY) (QUE |DE )?", "", (t or "").strip(), flags=re.I).rstrip(".")
     t = t[:1].upper() + t[1:].lower() if t.isupper() else t
@@ -413,7 +427,14 @@ def seccion_en_que_anda(m: dict, pl: dict | None, vi: dict | None, pf: dict | No
         frentes.append(("💼", "Empresas", f'Vinculado por DNI a <b>{len(it)}</b> empresa{"s" if len(it) > 1 else ""} '
                         f'({e(", ".join(v["empresa"].title() for v in it[:2]))})'
                         + (f'; <b>{sen}</b> coincidencia{"s" if sen > 1 else ""} con sus comisiones o proyectos a revisar.' if sen else '; sin coincidencias con su trabajo legislativo.')))
-    # 6. Equipo
+    # 6. En los medios
+    nt = NOTI.get((m["camara"], m["nombre"]))
+    if nt and nt.get("total"):
+        x = nt["items"][0]
+        frentes.append(("📰", "En los medios", f'<b>{nt["total"]}</b> nota{"s" if nt["total"] > 1 else ""} en 90 días'
+                        + (f' (sobre todo {e(", ".join(t.lower() for t in nt["temas"][:2]))})' if nt.get("temas") else "")
+                        + f'. Última: «{e(corto(x["titulo"], 90))}» ({e(x["medio"])}, {e(x["fecha"])}).'))
+    # 7. Equipo
     if dp and dp.get("personal"):
         frentes.append(("👥", "Su equipo", f'{dp["personal"]} personas en planilla ({soles(dp["masa"])} al mes).'))
 
@@ -422,6 +443,8 @@ def seccion_en_que_anda(m: dict, pl: dict | None, vi: dict | None, pf: dict | No
     ev += [(x["fecha"], "🗳️", f'Votó <b>{VOTO_TXT[x["voto"]]}</b>{" (contra su bancada)" if x.get("contra") else ""}: {e(corto(x["asunto"], 90))}')
            for x in cv[:10] if x["voto"] in ("S", "N", "A")]
     ev += [(r["fecha"], "📍", f'Semana de representación: {e(r["lugar"] or "—")}') for r in ((pf or {}).get("representacion") or [])[:4]]
+    ev += [(x["fecha"], "📰", f'<a href="{e(x["url"])}" target="_blank" rel="noopener nofollow">{e(corto(x["titulo"], 100))}</a> <span class="note">· {e(x["medio"])}</span>')
+           for x in ((NOTI.get((m["camara"], m["nombre"])) or {}).get("items") or [])[:4]]
     dias = {}
     for v in (vi or {}).get("ultimas", []):
         dias.setdefault(v["fecha"], []).append(v)
@@ -437,7 +460,7 @@ def seccion_en_que_anda(m: dict, pl: dict | None, vi: dict | None, pf: dict | No
     return (f'<section class="card s s-red anda"><h2>🧭 En qué está metido</h2><div class="frentes">{grid}</div>'
             + (f'<h2 style="margin-top:18px">⏱️ Actividad reciente</h2><ul class="tl">{lineas}</ul>' if lineas else "")
             + f'<p class="note">Resumen automático de todas las fuentes de esta ficha (proyectos, textos completos, comisiones, actas del Pleno, '
-              f'registro de visitas, planilla y vínculos empresariales verificados), al {e(generado)}.</p></section>')
+              f'registro de visitas, planilla, vínculos empresariales verificados y titulares de prensa), al {e(generado)}.</p></section>')
 
 
 def ficha(m: dict, pl: dict | None, dp: dict | None, generado: str, vi: dict | None = None, pf: dict | None = None,
@@ -544,7 +567,7 @@ def ficha(m: dict, pl: dict | None, dp: dict | None, generado: str, vi: dict | N
     anda = seccion_en_que_anda(m, pl, vi, pf, cv or [], it or [], tc, dp, generado)
     cuerpo = f"""{hero}{kpis}{anda}
 <div class="cols"><div class="stack">{tematicas}{seccion_textos(tc)}{proyectos}{seccion_equipo(dp, ases or {})}{seccion_como_voto(m, cv or [])}{comis}{visitas}</div>
-<aside class="stack">{seccion_intereses(it or [])}{pleno}{gasto}{ents}{agenda}</aside></div>
+<aside class="stack">{seccion_intereses(it or [])}{seccion_noticias(NOTI.get((m["camara"], m["nombre"])))}{pleno}{gasto}{ents}{agenda}</aside></div>
 <p class="note" style="margin-top:16px">Datos al {e(generado)}.</p>"""
     ld = [{"@context": "https://schema.org", "@type": "Person", "name": nombre, "jobTitle": f"{cargo} 2026–2031",
            "memberOf": [{"@type": "GovernmentOrganization", "name": CAMARA[m["camara"]] + " del Perú"},
@@ -623,6 +646,8 @@ def build() -> list[str]:
     tx = cargar("textos.json") or {}
     txp = {x["codigo"]: x for x in tx.get("proyectos", [])}
     txc = {(x["camara"], x["nombre"]): x for x in tx.get("congresistas", [])}
+    NOTI.clear()
+    NOTI.update({(x["camara"], x["nombre"]): x for x in (cargar("noticias.json") or {}).get("congresistas", [])})
     ase_por_desp = {}
     for a in (cargar("asesores.json") or {}).get("asesores", []):
         if not a.get("ambiguo"):
@@ -748,6 +773,7 @@ Todas las cifras salen de fuentes oficiales (API del Congreso, actas del Pleno, 
 - [personal.json]({BASE}personal.json): planilla nominal del Congreso (PTE)
 - [contratos.json]({BASE}contratos.json): procesos de contratación y proveedores (OCDS/SEACE)
 - [visitas.json]({BASE}visitas.json): visitas registradas a cada despacho congresal (sin DNI)
+- [noticias.json]({BASE}noticias.json): titulares de prensa recientes sobre cada congresista (Google Noticias, con enlace al medio)
 - [integridad.json]({BASE}integridad.json): proveedores con sanciones del Tribunal de Contrataciones
 - [data.json]({BASE}data.json): proyectos de ley 2021–2026 y producción por bancada
 - [context.json]({BASE}context.json): presupuesto del pliego Congreso (MEF)
