@@ -28,7 +28,7 @@ import unicodedata
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from pipeline.scrapers.proyectos_ley import LISTA_ENDPOINT, _filtro, API_BASE  # noqa: E402
+from pipeline.scrapers.proyectos_ley import LISTA_ENDPOINT, _filtro, API_BASE, lista_completa  # noqa: E402
 from pipeline.common.http import build_session  # noqa: E402
 from build_data import clasificar_materia, es_ley  # noqa: E402
 
@@ -147,10 +147,7 @@ def consultar(session, cam: str, **filtros) -> list[dict]:
     body = _filtro(PERIODO)
     body["codTipoParl"] = cam
     body.update(filtros)
-    r = session.post(LISTA_ENDPOINT, params={"pageSize": 100000, "page": 1, "rowStart": 0},
-                     json=body, timeout=180)
-    r.raise_for_status()
-    return (r.json().get("data") or {}).get("proyectos") or []
+    return lista_completa(session, body, timeout=180)
 
 
 def fetch_padron(session) -> list[dict]:

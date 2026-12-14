@@ -16,7 +16,7 @@ import sys
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from pipeline.scrapers.proyectos_ley import fetch_periodo, LISTA_ENDPOINT, _filtro, API_BASE  # noqa: E402
+from pipeline.scrapers.proyectos_ley import fetch_periodo, LISTA_ENDPOINT, _filtro, API_BASE, lista_completa, pagina_lista  # noqa: E402
 from pipeline.common.http import build_session  # noqa: E402
 
 COMISIONES_ENDPOINT = f"{API_BASE}/comisiones"
@@ -92,14 +92,7 @@ def fetch_comisiones(session, periodo: int) -> list[dict]:
     for c in comisiones:
         body = _filtro(periodo)
         body["comisionId"] = c["comisionId"]
-        r = session.post(
-            LISTA_ENDPOINT,
-            params={"pageSize": 100000, "page": 1, "rowStart": 0},
-            json=body,
-            timeout=getattr(session, "request_timeout", 60),
-        )
-        r.raise_for_status()
-        n = len((r.json().get("data") or {}).get("proyectos") or [])
+        n = pagina_lista(session, body, 1, timeout=getattr(session, "request_timeout", 60)).get("rowsTotal") or 0
         salida.append({"nombre": c["nombreComision"], "proyectos": n})
         print(f"    comision {c['comisionId']:>2} {c['nombreComision'][:30]:<30} {n}", file=sys.stderr)
     salida.sort(key=lambda x: x["proyectos"], reverse=True)
@@ -120,10 +113,7 @@ def fetch_bancadas(session, periodo: int) -> list[dict]:
         body = _filtro(periodo)
         body["grupoParlamentarioId"] = g["id"]
         try:
-            r = session.post(LISTA_ENDPOINT, params={"pageSize": 100000, "page": 1, "rowStart": 0},
-                             json=body, timeout=180)
-            r.raise_for_status()
-            ps = (r.json().get("data") or {}).get("proyectos") or []
+            ps = lista_completa(session, body, timeout=180)
         except Exception as e:
             print(f"[!] bancada {g['descripcion']}: {e}", file=sys.stderr)
             continue

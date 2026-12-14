@@ -85,20 +85,44 @@ def _filtro(periodo: int) -> dict[str, Any]:
     }
 
 
-def fetch_periodo(session, periodo: int) -> list[ProyectoLey]:
-    """Descarga todos los proyectos de ley de un periodo parlamentario."""
-    params = {"pageSize": 100000, "page": 1, "rowStart": 0}
-    resp = session.post(
-        LISTA_ENDPOINT,
-        params=params,
-        json=_filtro(periodo),
-        timeout=getattr(session, "request_timeout", 60),
-    )
+PAGINA = 100  # desde dic-2026 la API exige la paginación en el cuerpo y acepta como máximo 100 por página
+
+
+def pagina_lista(session, body: dict, pagina: int = 1, tam: int = PAGINA, timeout: int = 120) -> dict:
+    """Una página de `lista-con-filtro` → data ({proyectos, rowsTotal})."""
+    b = dict(body, pageSize=tam, page=pagina, rowStart=(pagina - 1) * tam)
+    resp = session.post(LISTA_ENDPOINT, json=b, timeout=timeout)
     resp.raise_for_status()
     payload = resp.json()
     if payload.get("code") != 200:
         raise RuntimeError(f"API code {payload.get('code')}: {payload.get('status')}")
-    proyectos = (payload.get("data") or {}).get("proyectos") or []
+    return payload.get("data") or {}
+
+
+def lista_completa(session, body: dict, timeout: int = 120) -> list[dict]:
+    """Todos los proyectos que cumplen el filtro, recorriendo las páginas."""
+    d = pagina_lista(session, body, 1, timeout=timeout)
+    proyectos = list(d.get("proyectos") or [])
+    total = d.get("rowsTotal") or len(proyectos)
+    pagina = 1
+    while len(proyectos) < total:
+        pagina += 1
+        nuevos = pagina_lista(session, body, pagina, timeout=timeout).get("proyectos") or []
+        if not nuevos:
+            break
+        proyectos += nuevos
+    vistos, unicos = set(), []
+    for p in proyectos:  # por si una página se solapa mientras entran proyectos nuevos
+        k = p.get("proyectoLey") or id(p)
+        if k not in vistos:
+            vistos.add(k)
+            unicos.append(p)
+    return unicos
+
+
+def fetch_periodo(session, periodo: int) -> list[ProyectoLey]:
+    """Descarga todos los proyectos de ley de un periodo parlamentario."""
+    proyectos = lista_completa(session, _filtro(periodo), timeout=getattr(session, "request_timeout", 60))
     return [ProyectoLey.from_api(p) for p in proyectos]
 
 
