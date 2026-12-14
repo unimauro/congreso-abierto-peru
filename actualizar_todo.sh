@@ -37,6 +37,20 @@ guardia() {
   done
 }
 
+# Avisos en el Mac: si la corrida falla, o si lleva más de 2 días sin terminar bien (así no se
+# repite el refresco trabado 11 días de dic-2026 sin que nadie lo note). Un candado evita que dos
+# corridas (9:30 y 20:30) se pisen.
+avisar() { osascript -e "display notification \"$1\" with title \"Congreso Abierto Perú\" sound name \"Basso\"" >/dev/null 2>&1 || true; }
+OK_FILE="$HOME/.auto/.congreso_ultimo_ok"
+LOCK="$HOME/.auto/.congreso_refresco.lock"
+if ! mkdir "$LOCK" 2>/dev/null; then
+  if [ -n "$(find "$LOCK" -maxdepth 0 -mmin +240 2>/dev/null)" ]; then rm -rf "$LOCK"; mkdir "$LOCK"; else echo "[!] ya hay un refresco en curso; se omite."; exit 0; fi
+fi
+trap 'c=$?; rmdir "$LOCK" 2>/dev/null; if [ $c -ne 0 ]; then avisar "El refresco falló (código $c). Revisa ~/Library/Logs/congreso-refresco.log"; fi' EXIT
+if [ -f "$OK_FILE" ] && [ -n "$(find "$OK_FILE" -mmin +2880 2>/dev/null)" ]; then
+  avisar "Más de 2 días sin un refresco completo. Revisa ~/Library/Logs/congreso-refresco.log"
+fi
+
 echo "=== Refresco total $(date '+%Y-%m-%d %H:%M') ==="
 
 # Sin internet (laptop dormida, wifi caído) no se refresca nada: esperar hasta ~10 min y si no, salir limpio.
@@ -121,6 +135,7 @@ done
 if git diff --quiet -- web/context.json web/personal.json $DATOS \
    && [ -z "$(git ls-files --others --exclude-standard $DATOS)" ]; then
   echo "[ok] Sin datos nuevos: nada que commitear."
+  touch "$OK_FILE"
   exit 0
 fi
 
@@ -129,3 +144,4 @@ git add web/context.json web/personal.json $DATOS
 git commit -m "chore(datos): refresco local presupuesto/personal $(date '+%Y-%m-%d')"
 git push
 echo "[ok] Pusheado."
+touch "$OK_FILE"

@@ -12,16 +12,14 @@
     <string>/Users/unimauro/.auto/congreso-abierto-peru/actualizar_todo.sh</string>
   </array>
 
-  <!-- Diario 9:30 am hora local. Si la laptop estaba dormida a esa hora,
-       launchd lo ejecuta al despertar. Si estaba apagada, se pierde el día
-       (el cron de GitHub Actions igual cubre el legislativo a diario). -->
+  <!-- Dos veces al día, 9:30 y 20:30 hora local (las actas del Pleno suelen subirse por la tarde).
+       Si la laptop estaba dormida a esa hora, launchd lo ejecuta al despertar. Si estaba apagada,
+       se pierde esa corrida (el cron de GitHub Actions igual cubre el legislativo a diario). -->
   <key>StartCalendarInterval</key>
-  <dict>
-    <key>Hour</key>
-    <integer>9</integer>
-    <key>Minute</key>
-    <integer>30</integer>
-  </dict>
+  <array>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
 
   <key>StandardOutPath</key>
   <string>/Users/unimauro/Library/Logs/congreso-refresco.log</string>

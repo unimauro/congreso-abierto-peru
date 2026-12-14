@@ -2,7 +2,7 @@
 
 El MEF (Consulta Amigable) y el PTE bloquean las IPs de datacenter de GitHub
 Actions, así que **presupuesto** y **personal** se refrescan desde la laptop.
-Este LaunchAgent corre `actualizar_todo.sh` a diario a las **9:30 am** (hora
+Este LaunchAgent corre `actualizar_todo.sh` dos veces al día, a las **9:30 y 20:30** (hora
 local); si la Mac estaba dormida, corre al despertar. Solo commitea y pushea
 cuando hay datos nuevos.
 
@@ -52,3 +52,10 @@ rm ~/Library/LaunchAgents/pe.congresoabierto.refresco.plist
 
 El legislativo (`web/data.json`) no pasa por aquí: lo regenera el cron diario
 de GitHub Actions (`.github/workflows/pages.yml`).
+
+### Avisos y candado (dic-2026)
+
+- Si una corrida termina con error, macOS muestra una notificación con la ruta del log.
+- Si pasan más de 2 días sin una corrida completa (`~/.auto/.congreso_ultimo_ok`), avisa al inicio de la siguiente.
+- `~/.auto/.congreso_refresco.lock` evita que dos corridas se pisen (se libera solo tras 4 horas si quedó colgado).
+- Una corrida cortada a medias ya no traba las siguientes: los datos versionados se descartan antes del `git pull`.
