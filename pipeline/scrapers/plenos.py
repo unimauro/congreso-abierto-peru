@@ -31,6 +31,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
@@ -71,7 +72,7 @@ _OCR_SINR = r"Sin\s?Res\w*"
 _OCR_ABST = r"Abst?"  # las actas de Diputados escriben "Abst." en minúsculas
 _ENTRADA = re.compile(
     rf"(?P<b>{_BANCADA})\s+(?P<n>[A-ZÁÉÍÓÚÑÜ][^\n]*?)\s*[—\-.]*\s+"
-    rf"(?P<s>{'|'.join(sorted(ESTADOS, key=len, reverse=True))}|{_OCR_SINR}|{_OCR_ABST}|{_OCR_SI}|{_OCR_NO})[\]|.]*"
+    rf"(?P<s>{'|'.join(sorted(ESTADOS, key=len, reverse=True))}|{_OCR_SINR}|{_OCR_ABST}|{_OCR_SI}|{_OCR_NO})[\]|.]*(?:\s?[+\-—]{{2,}})?"  # desde nov-2026: "SI +++", "NO ---"
     rf"(?=\s+{_BANCADA}\s+[A-ZÁÉÍÓÚÑÜ]|\s*$)", re.M)
 
 
@@ -149,8 +150,15 @@ def texto_pdf(session, url: str) -> str:
         return open(cache, encoding="utf-8").read()
     with tempfile.TemporaryDirectory() as tmp:
         pdf = os.path.join(tmp, "doc.pdf")
-        r = session.get(url, timeout=120)
-        r.raise_for_status()
+        for intento in range(3):  # el servidor del Senado a veces tarda varios minutos en servir un PDF
+            try:
+                r = session.get(url, timeout=300)
+                r.raise_for_status()
+                break
+            except Exception:
+                if intento == 2:
+                    raise
+                time.sleep(20)
         open(pdf, "wb").write(r.content)
         txt = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True).stdout
         if len(re.findall(r"[A-Za-z]", txt)) < 500:  # escaneo: OCR página por página
@@ -185,7 +193,7 @@ def _unir_nombres_partidos(filas: str) -> str:
     # El estado de la 3.ª columna a veces cae solo en la línea siguiente: se sube.
     lineas: list[str] = []
     for ln in filas.split("\n"):
-        if lineas and _FILA.match(lineas[-1]) and re.fullmatch(r"\s+(?:SI|NO|Abst\.?|ABST|AUS|PRE|SinRes\w*|L[A-Z]{1,3})\s*", ln):
+        if lineas and _FILA.match(lineas[-1]) and re.fullmatch(r"\s+(?:SI|NO|Abst\.?|ABST|AUS|PRE|SinRes\w*|L[A-Z]{1,3})(?:\s?[+\-—]{2,})?\s*", ln):
             lineas[-1] += "  " + ln.strip()
             continue
         lineas.append(ln)
