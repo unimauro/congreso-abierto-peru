@@ -142,6 +142,7 @@ fi
 echo "[*] Commiteando datos nuevos..."
 git add web/context.json web/personal.json $DATOS
 git commit -m "chore(datos): refresco local presupuesto/personal $(date '+%Y-%m-%d')"
-git push
+# Si mientras corría entró otro commit (CI diario o cambios de código), rebasar y reintentar.
+git push || { git pull --rebase && git push; }
 echo "[ok] Pusheado."
 touch "$OK_FILE"
