@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-14T16:05:48+00:00",
+  "generado": "2026-12-15T01:37:31+00:00",
   "fuentes": {
    "pte_historico": {
     "nombre": "Portal de Transparencia Estándar — planillas",
@@ -36,70 +36,78 @@
   "nota": "Cruce por nombre completo (sin DNI) con registros oficiales de otras entidades; excluye al Congreso. Pueden existir homónimos: 'ambiguo' marca nombres con señales de más de una persona. Nombres de 3 palabras con apellidos frecuentes requieren una segunda coincidencia (cargo o área). 'otra_planilla_2026' = figura en la planilla de otra entidad desde agosto de 2026. Máximo 12 registros por asesor, lo más reciente primero."
  },
  "totales": {
-  "evaluados": 1311,
+  "evaluados": 1304,
   "omitidos_nombre_corto": 6,
-  "exigen_segunda_senal": 103,
-  "asesores": 251,
-  "con_historial": 251,
+  "exigen_segunda_senal": 100,
+  "asesores": 254,
+  "con_historial": 254,
   "ambiguos": 3,
-  "otra_planilla_2026": 27,
+  "otra_planilla_2026": 30,
   "registros_por_fuente": {
-   "PTE": 434,
-   "DJ": 51,
-   "El Peruano": 2,
+   "PTE": 442,
+   "DJ": 52,
+   "El Peruano": 1,
    "OCDS": 1
   }
  },
  "asesores": [
   {
-   "nombre": "VERGARA GRANDEZ, YANI LIS",
+   "nombre": "RAMIREZ PEQUEÑO, TERESA GUADALUPE",
    "despacho": "Abensur Pinasco, Jaime Américo",
    "camara": "D",
    "cargo": "ASESOR PRINCIPAL",
    "historial": [
     {
      "fuente": "PTE",
-     "entidad": "Programa Nacional de entrega de la pensión no contributiva a la persona con discapacidad severa (CONTIGO)",
-     "cargo": "ESPECIALISTA EN GESTIÓN",
-     "desde": "2026-10",
-     "hasta": "2026-10",
-     "detalle": "CAS · UNIDAD DE ASESORIA JURIDICA"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Programa Nacional de entrega de la pensión no contributiva a la persona con discapacidad severa (CONTIGO)",
-     "cargo": "ESPECIALISTA I - EN ASUNTOS JURIDICOS",
-     "desde": "2024-12",
-     "hasta": "2025-12",
-     "detalle": "CAS · UNIDAD DE ASESORIA JURIDICA"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "SUPERINTENDENCIA NACIONAL DE FISCALIZACION LABORAL (SUNAFIL)",
-     "cargo": "COORDINADOR LEGAL",
+     "entidad": "Ministerio de Justicia y Derechos Humanos (MINJUS)",
+     "cargo": "ASESOR II",
      "desde": "2025-12",
      "hasta": "2025-12",
-     "detalle": "CAS · GERENCIA GENERAL"
+     "detalle": "CAS · DESPACHO VICEMINISTERIAL DE JUSTICIA"
     },
     {
      "fuente": "PTE",
-     "entidad": "Programa Nacional de entrega de la pensión no contributiva a la persona con discapacidad severa (CONTIGO)",
-     "cargo": "ESPECIALISTA I - EN ASUNTOS JURIDICOS",
+     "entidad": "Ministerio de Desarrollo e Inclusión Social (MIDIS)",
+     "cargo": "CONSULTOR",
      "desde": "2021-12",
      "hasta": "2022-12",
-     "detalle": "CAS · UNIDAD DE OPERACIONES Y TRANSFERENCIA"
+     "detalle": "FAG · SECRETARIA GENERAL"
+    }
+   ],
+   "otra_planilla_2026": false
+  },
+  {
+   "nombre": "HURTADO CALMET, DIEGO DAVID",
+   "despacho": "Aguinaga Recuenco, Alejandro Aurelio",
+   "camara": "S",
+   "cargo": "TECNICO",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Instituto Nacional de Radio y Televisión del Perú (IRTP)",
+     "cargo": "DIRECTOR DE TELEVISIÓN",
+     "desde": "2022-12",
+     "hasta": "2022-12",
+     "detalle": "CAS · GERENCIA TECNICA Y DE OPERACIONES"
     },
     {
      "fuente": "PTE",
-     "entidad": "Programa Nacional de Apoyo Directo a los más Pobres - JUNTOS (JUNTOS)",
-     "cargo": "Especialista Legal para la Unidad de Operaciones y Transferencias",
-     "desde": "2019-12",
+     "entidad": "Instituto Nacional de Radio y Televisión del Perú (IRTP)",
+     "cargo": "Director de Televisión",
+     "desde": "2021-12",
+     "hasta": "2021-12",
+     "detalle": "CAS · GERENCIA TECNICA Y DE OPERACIONES"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Instituto Nacional de Radio y Televisión del Perú (IRTP)",
+     "cargo": "Director de Televisión",
+     "desde": "2018-12",
      "hasta": "2019-12",
-     "detalle": "CAS · PROGRAMA NACIONAL CONTIGO"
+     "detalle": "CAS · GERENCIA DE TELEVISION"
     }
    ],
-   "otra_planilla_2026": true,
-   "ambiguo": true
+   "otra_planilla_2026": false
   },
   {
    "nombre": "CLEMENTE ALVAREZ, JORGE ELVIS",
@@ -135,26 +143,26 @@
    "otra_planilla_2026": false
   },
   {
-   "nombre": "MUSTO QUISPE, LUIS ALBERTO",
+   "nombre": "SALAZAR RUIZ, GIOMAR HUMBERTO",
    "despacho": "Albañil Carmona, Henry Antonio",
    "camara": "D",
-   "cargo": "ASESOR II",
+   "cargo": "TECNICO",
    "historial": [
     {
      "fuente": "PTE",
-     "entidad": "Ministerio del Interior (MININTER)",
-     "cargo": "DIRECTOR",
-     "desde": "2025-12",
-     "hasta": "2025-12",
-     "detalle": "CAS · OFICINA DE ABASTECIMIENTO"
+     "entidad": "Ministerio Público Fiscalía de la Nación (MPFN)",
+     "cargo": "ASISTENTE ADMINISTRATIVO",
+     "desde": "2018-12",
+     "hasta": "2018-12",
+     "detalle": "CAS · 2º FISCALÍA PROVINCIAL PENAL CORPORATIVA DE CASTILLA"
     },
     {
-     "fuente": "DJ",
-     "entidad": "ORGANISMO DE EVALUACIÓN Y FISCALIZACIÓN AMBIENTAL",
-     "cargo": "ASESOR DE GERENCIA GENERAL",
-     "desde": "2022-06-08",
-     "hasta": "2022-10-31",
-     "detalle": "Declaración jurada de intereses presentada el 2022-10-28"
+     "fuente": "PTE",
+     "entidad": "Ministerio Público Fiscalía de la Nación (MPFN)",
+     "cargo": "ASISTENTE ADMINISTRATIVO(NOTIFICADOR)",
+     "desde": "2015-12",
+     "hasta": "2016-12",
+     "detalle": "CAS · UNIDAD EJECUTORA: 007 GERENCIA ADMINISTRATIVA DE PIURA"
     }
    ],
    "otra_planilla_2026": false
@@ -242,6 +250,30 @@
     }
    ],
    "otra_planilla_2026": true
+  },
+  {
+   "nombre": "MORENO DUPUICH, FRANKLING PERCY",
+   "despacho": "Ambrosio Dominguez, Yuli Liliana",
+   "camara": "D",
+   "cargo": "ASESOR PRINCIPAL",
+   "historial": [
+    {
+     "fuente": "DJ",
+     "entidad": "INSTITUTO PERUANO DEL DEPORTE - IPD",
+     "cargo": "JEFE OGA",
+     "desde": "2022-05-31",
+     "detalle": "Declaración jurada de intereses presentada el 2022-08-15"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Seguro Social de Salud (ESSALUD)",
+     "cargo": "JEFE ADMINISTRAT.II",
+     "desde": "2018-12",
+     "hasta": "2018-12",
+     "detalle": "PAC · RA Huanuco"
+    }
+   ],
+   "otra_planilla_2026": false
   },
   {
    "nombre": "VENEGAS OCHOA, ROSSANA",
@@ -777,6 +809,39 @@
    "otra_planilla_2026": false
   },
   {
+   "nombre": "CARNICA CANALES, JUAN EVANGELO",
+   "despacho": "Benitez Barrionuevo, Jessica",
+   "camara": "D",
+   "cargo": "ASESOR II",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Salud (MINSA)",
+     "cargo": "ESPEC. ADMINISTRATIVO/A",
+     "desde": "2024-12",
+     "hasta": "2026-10",
+     "detalle": "CAS · DIRECCIÓN GENERAL DE ASEGURAMIENTO E INTERCAM"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Salud (MINSA)",
+     "cargo": "ESPECIALISTA ADMINISTRATIVO",
+     "desde": "2021-12",
+     "hasta": "2022-12",
+     "detalle": "CAS · DIRECCIÓN GENERAL DE ASEGURAMIENTO E INTERCAM"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Salud (MINSA)",
+     "cargo": "ESPECIALISTA ADMINISTRATIVO",
+     "desde": "2019-12",
+     "hasta": "2019-12",
+     "detalle": "CAS · DIRECCIÓN GENERAL DE ASEGURAMIENTO E INTERCAM"
+    }
+   ],
+   "otra_planilla_2026": true
+  },
+  {
    "nombre": "ANZUALDO VASQUEZ, MARIA LUISA",
    "despacho": "Bobadilla Galindo, Angel Bruno",
    "camara": "D",
@@ -1306,23 +1371,6 @@
      "desde": "2015-12",
      "hasta": "2015-12",
      "detalle": "CAS · FAC. DE ODONTOLOGIA"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
-   "nombre": "CONTRERAS DIAZ, MARIA FATIMA",
-   "despacho": "Castrejon Fernandez, Segundo Juan",
-   "camara": "D",
-   "cargo": "ASESOR II",
-   "historial": [
-    {
-     "fuente": "DJ",
-     "entidad": "OFICINA NACIONAL DE PROCESOS ELECTORALES - ONPE",
-     "cargo": "JEFE DE ODPE MOYOBAMBA",
-     "desde": "2022-06-17",
-     "hasta": "2022-11-20",
-     "detalle": "Declaración jurada de intereses presentada el 2022-07-12"
     }
    ],
    "otra_planilla_2026": false
@@ -2509,6 +2557,23 @@
    "otra_planilla_2026": false
   },
   {
+   "nombre": "ESQUINARILA ANAYA, DIANA PATRICIA",
+   "despacho": "Flores Ruiz, Víctor Seferino",
+   "camara": "S",
+   "cargo": "ASESOR PRINCIPAL",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Programa de Compensaciones para la Competitividad (AGROIDEAS)",
+     "cargo": "Especialista Legal",
+     "desde": "2021-12",
+     "hasta": "2021-12",
+     "detalle": "CAS · Unidad de Asesoría Jurídica"
+    }
+   ],
+   "otra_planilla_2026": false
+  },
+  {
    "nombre": "FALCONI CULACA, CARMEN VILMA",
    "despacho": "Flores Ruiz, Víctor Seferino",
    "camara": "S",
@@ -2521,23 +2586,6 @@
      "desde": "2016-12",
      "hasta": "2016-12",
      "detalle": "CAS · SUB GERENCIA DE RECURSOS HUMANOS"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
-   "nombre": "SALAZAR DE LA TORRE, MILAGROS EMPERATRIZ",
-   "despacho": "Flores Ruiz, Víctor Seferino",
-   "camara": "S",
-   "cargo": "ASESOR PRINCIPAL",
-   "historial": [
-    {
-     "fuente": "PTE",
-     "entidad": "Universidad Nacional Mayor de San Marcos (UNMSM)",
-     "cargo": "DOCENTE UNIVERSITARIO DOCTOR TC",
-     "desde": "2026-07",
-     "hasta": "2026-07",
-     "detalle": "Régimen 276 · FACULTAD DE MEDICINA"
     }
    ],
    "otra_planilla_2026": false
@@ -3236,6 +3284,95 @@
    "otra_planilla_2026": false
   },
   {
+   "nombre": "MONTELLANOS CARBAJAL, FANNY ESTHER",
+   "despacho": "Jauregui Martínez de Aguayo, María de los Milagros Jackeline",
+   "camara": "S",
+   "cargo": "ASESOR PRINCIPAL",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Desarrollo e Inclusión Social (MIDIS)",
+     "cargo": "VICEMINISTRA",
+     "desde": "2024-12",
+     "hasta": "2024-12",
+     "detalle": "Ley Servir · DESPACHO VICEMINISTERIAL DE POLITICAS Y EVALUACION SOCIAL"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Desarrollo e Inclusión Social (MIDIS)",
+     "cargo": "VICEMINISTRA",
+     "desde": "2022-12",
+     "hasta": "2022-12",
+     "detalle": "Ley Servir · DESPACHO VICEMINISTERIAL DE POLITICAS Y EVALUACION SOCIAL"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Trabajo y Promoción del Empleo (MTPE)",
+     "cargo": "DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE PROMOCIÓN DEL EMPLEO",
+     "desde": "2021-12",
+     "hasta": "2022-12",
+     "detalle": "PAC · DIRECCIÓN GENERAL DE PROMOCIÓN DEL EMPLEO"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Trabajo y Promoción del Empleo (MTPE)",
+     "cargo": "SIN CARGO ESTRUCTURAL",
+     "desde": "2022-12",
+     "hasta": "2022-12",
+     "detalle": "CAS · DIRECIÓN GENERAL DE PROMOCIÓN DEL EMPLEO (DGPE)"
+    },
+    {
+     "fuente": "DJ",
+     "entidad": "MINISTERIO DE TRABAJO Y PROMOCIÓN DEL EMPLEO",
+     "cargo": "DIRECTORA GENERAL DE PROMOCION DE EMPLEO",
+     "desde": "2022-11-18",
+     "detalle": "Declaración jurada de intereses presentada el 2022-11-28"
+    },
+    {
+     "fuente": "DJ",
+     "entidad": "MINISTERIO DE TRABAJO Y PROMOCIÓN DEL EMPLEO",
+     "cargo": "DIRECTORA GENERAL DE PROMOCION DE EMPLEO",
+     "desde": "2021-11-12",
+     "hasta": "2022-11-16",
+     "detalle": "Declaración jurada de intereses presentada el 2022-11-28"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Desarrollo e Inclusión Social (MIDIS)",
+     "cargo": "DIRECTORA EJECUTIVA DEL PROGRAMA NACIONAL CUNA MAS",
+     "desde": "2019-12",
+     "hasta": "2019-12",
+     "detalle": "PAC · VICEMINISTERIO DE PRESTACIONES SOCIALES"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de la Mujer y Poblaciones Vulnerables (MIMP)",
+     "cargo": "DIRECTORA EJECUTIVA",
+     "desde": "2018-12",
+     "hasta": "2018-12",
+     "detalle": "PAC · PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Desarrollo e Inclusión Social (MIDIS)",
+     "cargo": "ASESORA DEL DESPACHO VICEMINISTERIAL DE POLITICAS Y EVALUACION SOCIAL",
+     "desde": "2017-12",
+     "hasta": "2017-12",
+     "detalle": "PAC · VICEMINISTERIO DE POLITICAS Y EVALUACION SOCIAL"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Ministerio de Desarrollo e Inclusión Social (MIDIS)",
+     "cargo": "ASESORA DEL DESPACHO VICEMINISTERIAL DE POLÍTICAS Y EVALUACIÓN SOCIAL",
+     "desde": "2016-12",
+     "hasta": "2016-12",
+     "detalle": "PAC · Viceministerio de Políticas y Evaluación Social"
+    }
+   ],
+   "otra_planilla_2026": false,
+   "ambiguo": true
+  },
+  {
    "nombre": "GRANADOS GALVEZ, JONATHAN MAX",
    "despacho": "Jibaja Ramos, Luis Angel",
    "camara": "D",
@@ -3305,64 +3442,6 @@
      "desde": "2017-12",
      "hasta": "2019-12",
      "detalle": "CAS · OFICINA DEFENSORIAL DE CALLAO"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
-   "nombre": "FIGUEROA GUZMAN, JORGE EDUARDO",
-   "despacho": "Jiménez Heredia, David Julio",
-   "camara": "S",
-   "cargo": "ASESOR PRINCIPAL",
-   "historial": [
-    {
-     "fuente": "PTE",
-     "entidad": "Ministerio de Educación (MINEDU)",
-     "cargo": "MINISTRO",
-     "desde": "2025-12",
-     "hasta": "2025-12",
-     "detalle": "Ley Servir · DM"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Ministerio de Educación (MINEDU)",
-     "cargo": "ASESOR II",
-     "desde": "2024-12",
-     "hasta": "2024-12",
-     "detalle": "PAC · DESPACHO MINISTERIAL"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
-   "nombre": "GILES SILUPU, DIANA PATRICIA",
-   "despacho": "Jiménez Heredia, David Julio",
-   "camara": "S",
-   "cargo": "ASISTENTE",
-   "historial": [
-    {
-     "fuente": "PTE",
-     "entidad": "Defensoría del Pueblo (DP)",
-     "cargo": "ESPECIALISTA LEGAL III",
-     "desde": "2024-12",
-     "hasta": "2024-12",
-     "detalle": "CAS · STE - SECRETARIA TECNICA ESPECIALIZADA JNJ - APOYO"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Poder Judicial (PJ)",
-     "cargo": "CONTRATO ADMVO SERVICIOS",
-     "desde": "2018-12",
-     "hasta": "2018-12",
-     "detalle": "CAS · GERENCIA DE INFRAESTRUCTURA INMOBILIARIA"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Ministerio de Salud (MINSA)",
-     "cargo": "JEFE DE EQUIPO",
-     "desde": "2017-12",
-     "hasta": "2017-12",
-     "detalle": "CAS · DESPACHO MINISTERIAL"
     }
    ],
    "otra_planilla_2026": false
@@ -3498,6 +3577,23 @@
      "desde": "2017-12",
      "hasta": "2017-12",
      "detalle": "CAS · 6300"
+    }
+   ],
+   "otra_planilla_2026": false
+  },
+  {
+   "nombre": "GUEVARA CASTELO, NICOLE JHOAN",
+   "despacho": "López Letona, Heber",
+   "camara": "D",
+   "cargo": "ASESOR II",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Procuraduría General del Estado (PGE)",
+     "cargo": "ASISTENTES LEGAL DE DEFENSA JURÍDICA DEL ESTADO",
+     "desde": "2024-12",
+     "hasta": "2025-12",
+     "detalle": "CAS · PROCURADURÍA PÚBLICA ESPECIALIZADA EN DELITOS DE CORRUPCIÓN"
     }
    ],
    "otra_planilla_2026": false
@@ -3776,6 +3872,23 @@
    "otra_planilla_2026": true
   },
   {
+   "nombre": "JIMENEZ OSUNA, YASMILE OLINDA",
+   "despacho": "Martínez Paitán, Paola Isabel",
+   "camara": "D",
+   "cargo": "TECNICO",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Municipalidad Metropolitana de Lima (MUNLIMA)",
+     "cargo": "ASISTENTE LEGAL",
+     "desde": "2019-12",
+     "hasta": "2019-12",
+     "detalle": "CAS · PROCURADURÍA PÚBLICA MUNICIPAL"
+    }
+   ],
+   "otra_planilla_2026": false
+  },
+  {
    "nombre": "MUÑOZ MONTOYA, ALEJANDRA MARIA",
    "despacho": "Matute Charún, Susana Flor de María",
    "camara": "S",
@@ -3799,6 +3912,23 @@
     }
    ],
    "otra_planilla_2026": false
+  },
+  {
+   "nombre": "QUISPE TORRES, JUAN PABLO",
+   "despacho": "Matute Charún, Susana Flor de María",
+   "camara": "S",
+   "cargo": "TECNICO",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Electro Puno S.A.A. (ELPU)",
+     "cargo": "TÉCNICO LÍDER OPERATIVO 2",
+     "desde": "2026-09",
+     "hasta": "2026-09",
+     "detalle": "Régimen 728/OTROS · SUB GERENCIA DE COORDINACIÓN DE ZONALES"
+    }
+   ],
+   "otra_planilla_2026": true
   },
   {
    "nombre": "VERA MONTALVO, SANDRA MILAGROS",
@@ -4719,7 +4849,7 @@
    "nombre": "ROJAS BAUTISTA, YORDY VICTOR HUGO",
    "despacho": "Piñán Mamani, Víctor Eduardo",
    "camara": "D",
-   "cargo": "TECNICO",
+   "cargo": "ASISTENTE",
    "historial": [
     {
      "fuente": "PTE",
@@ -4778,23 +4908,6 @@
      "desde": "2015-12",
      "hasta": "2019-12",
      "detalle": "CAS · ADMINISTRACION LOCAL DE AGUA ICA"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
-   "nombre": "FONSECA VELASQUEZ, CARLOS ENRIQUE",
-   "despacho": "Prado Vallejos, Lila Marianela",
-   "camara": "D",
-   "cargo": "ASISTENTE",
-   "historial": [
-    {
-     "fuente": "El Peruano",
-     "entidad": "Programa Nacional de Infraestructura Educativa",
-     "cargo": "Director del Sistema Administrativo III de la Oficina de Comunicaciones",
-     "desde": "2026-10-05",
-     "detalle": "RESOLUCIÓN DIRECTORAL · Designan Director del Sistema Administrativo III de la Oficina de Comunicaciones del Programa Nacional de Infraestructura Educativa",
-     "url": "https://busquedas.elperuano.pe/dispositivo/NL/2561796-1"
     }
    ],
    "otra_planilla_2026": false
@@ -4879,6 +4992,23 @@
      "desde": "2025-12",
      "hasta": "2025-12",
      "detalle": "CAS · Gerencia Municipal"
+    }
+   ],
+   "otra_planilla_2026": false
+  },
+  {
+   "nombre": "AGUEDO ASENCIOS, JHOSEF KEVIN",
+   "despacho": "Quezada Castro, Geanmarco Antonio",
+   "camara": "D",
+   "cargo": "TECNICO",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Programa Nacional de Apoyo Directo a los más Pobres - JUNTOS (JUNTOS)",
+     "cargo": "COMUNICADOR",
+     "desde": "2019-12",
+     "hasta": "2019-12",
+     "detalle": "CAS · UT ANCASH"
     }
    ],
    "otra_planilla_2026": false
@@ -5250,30 +5380,6 @@
    "otra_planilla_2026": false
   },
   {
-   "nombre": "WURTTELE AGUIRRE, LUIS ALBERTO",
-   "despacho": "Santana Vera, Milagros Karina",
-   "camara": "D",
-   "cargo": "ASESOR PRINCIPAL",
-   "historial": [
-    {
-     "fuente": "PTE",
-     "entidad": "Universidad Nacional Federico Villarreal (UNFV)",
-     "desde": "2026-03",
-     "hasta": "2026-03",
-     "detalle": "Régimen 276 · OFICINA CENTRAL DE ASUNTOS ACADEMICOS"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Universidad Nacional Federico Villarreal (UNFV)",
-     "cargo": "OFICINA CENTRAL DE ASUNTOS ACADEMICOS",
-     "desde": "2025-12",
-     "hasta": "2025-12",
-     "detalle": "CAS · 4150"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
    "nombre": "TORRES SIAS, JIMMY ALEXANDER",
    "despacho": "Schaefer Cuculiza, Karla Melissa",
    "camara": "S",
@@ -5432,47 +5538,6 @@
    "otra_planilla_2026": false
   },
   {
-   "nombre": "REVOREDO LOZANO, NATALIA MILAGROS",
-   "despacho": "Takayama Jimenez, Liliana Milagros",
-   "camara": "D",
-   "cargo": "ASESOR II",
-   "historial": [
-    {
-     "fuente": "PTE",
-     "entidad": "Presidencia del Consejo de Ministros (PCM)",
-     "cargo": "ESPECIALISTA INTERSECTORIAL III",
-     "desde": "2024-12",
-     "hasta": "2024-12",
-     "detalle": "PNUD · SECRETARÍA DE COMUNICACIÓN SOCIAL"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Ministerio de la Mujer y Poblaciones Vulnerables (MIMP)",
-     "cargo": "ANALISTA EN GESTIÓN DE ACTIVIDADES Y PROTOCOLO",
-     "desde": "2022-12",
-     "hasta": "2022-12",
-     "detalle": "CAS · OFICINA DE COMUNICACIÓN"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Ministerio de Desarrollo e Inclusión Social (MIDIS)",
-     "cargo": "ANALISTA EN COMUNICACIONES Y RELACIONES PÚBLICAS",
-     "desde": "2019-12",
-     "hasta": "2019-12",
-     "detalle": "CAS · OFICINA GENERAL DE COMUNICACION ESTRATEGICA"
-    },
-    {
-     "fuente": "PTE",
-     "entidad": "Comisión Nacional para el Desarrollo y Vida sin Drogas (DEVIDA)",
-     "cargo": "ESPECIALISTA EN COMUNICACIONES",
-     "desde": "2015-12",
-     "hasta": "2016-12",
-     "detalle": "CAS · AREA DE COMUNICACIONES"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
    "nombre": "RAMOS HUME, CESAR AUGUSTO",
    "despacho": "Ticona Cohaila, Juana Guisella",
    "camara": "S",
@@ -5607,6 +5672,31 @@
    "otra_planilla_2026": false
   },
   {
+   "nombre": "QUEZADA GONZALES, NATALY ISABEL",
+   "despacho": "Varas Seguin, Daniel Jefferson",
+   "camara": "D",
+   "cargo": "COORDINADOR",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "RED DE SALUD PACIFICO SUR (RSPS)",
+     "cargo": "OBSTETRA",
+     "desde": "2026-10",
+     "hasta": "2026-10",
+     "detalle": "CAS · 021806301 - C.S. SAN JACINTO"
+    },
+    {
+     "fuente": "PTE",
+     "entidad": "Red de Salud Santiago de Chuco (RSCH)",
+     "cargo": "OBSTETRA",
+     "desde": "2021-12",
+     "hasta": "2021-12",
+     "detalle": "CAS · 130705301 - P.S. QUIRUVILCA"
+    }
+   ],
+   "otra_planilla_2026": true
+  },
+  {
    "nombre": "CASTRO ROSSELL, MARCO ALEJANDRO",
    "despacho": "Velásquez García, Miguel Angel",
    "camara": "S",
@@ -5663,6 +5753,23 @@
     }
    ],
    "otra_planilla_2026": false
+  },
+  {
+   "nombre": "RODRIGUEZ MATURRANO, YULIANA DEL CARMEN",
+   "despacho": "Velásquez Portocarrero, Jorge",
+   "camara": "S",
+   "cargo": "ASESOR II",
+   "historial": [
+    {
+     "fuente": "PTE",
+     "entidad": "Servicio de Agua Potable y Alcantarillado de Lima (SEDAPAL)",
+     "cargo": "Especialista Legal",
+     "desde": "2026-09",
+     "hasta": "2026-09",
+     "detalle": "Régimen 728/OTROS · SEDE PRINCIPAL"
+    }
+   ],
+   "otra_planilla_2026": true
   },
   {
    "nombre": "AGUILAR TERRONES, ANAKAREN SOFIA",
@@ -5753,23 +5860,6 @@
      "desde": "2021-12",
      "hasta": "2021-12",
      "detalle": "PAC · DESPACHO MINISTERIAL"
-    }
-   ],
-   "otra_planilla_2026": false
-  },
-  {
-   "nombre": "VELA CLAVO, JORGE ENRIQUE",
-   "despacho": "Vásquez Chuquilín, Mirtha Esther",
-   "camara": "S",
-   "cargo": "AUXILIAR",
-   "historial": [
-    {
-     "fuente": "PTE",
-     "entidad": "Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Us (SUCAMEC)",
-     "cargo": "Inspector",
-     "desde": "2015-12",
-     "hasta": "2015-12",
-     "detalle": "CAS · GCF"
     }
    ],
    "otra_planilla_2026": false
@@ -6028,7 +6118,7 @@
    "nombre": "CAMPOS APARCANA, JOSE MARTIN",
    "despacho": "Yonz Núñez, Mady Verónica",
    "camara": "D",
-   "cargo": "ASESOR II",
+   "cargo": "TECNICO",
    "historial": [
     {
      "fuente": "PTE",
