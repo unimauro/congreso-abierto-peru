@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generado": "2026-12-14",
+  "generado": "2026-12-15",
   "desde": "2026-07-27",
   "fuente": "Registro de visitas del Congreso de la República (wb2server.congreso.gob.pe/regvisitastransparencia)",
   "nota": "Visitas registradas en el ingreso. Se atribuyen a un congresista cuando lo visitan a él o ella o a su despacho (asesores). No se publica el DNI de los visitantes."
  },
  "totales": {
-  "visitas": 93881,
-  "a_despachos": 53919,
+  "visitas": 94130,
+  "a_despachos": 53953,
   "congresistas_con_visitas": 190
  },
  "top_entidades": [
@@ -3396,15 +3396,15 @@
    "camara": "D",
    "nombre": "Eusebio Padilla, Arturo César",
    "sigla": "PCO",
-   "total": 824,
+   "total": 825,
    "al_congresista": 517,
-   "dias": 57,
+   "dias": 58,
    "por_mes": {
     "2026-08": 92,
     "2026-09": 35,
     "2026-10": 151,
     "2026-11": 517,
-    "2026-12": 29
+    "2026-12": 30
    },
    "top_entidades": [
     [
@@ -3443,7 +3443,7 @@
    "top_tipos": [
     [
      "Normal",
-     452
+     453
     ],
     [
      "Eventos y ceremonias",
@@ -3459,6 +3459,16 @@
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:53",
+     "salida": "",
+     "visitante": "VELASQUEZ LOAYZA, RICHAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GAVIÑO AGUILAR, MARCO ANTONIO"
+    },
     {
      "fecha": "2026-12-14",
      "hora": "11:47",
@@ -3844,16 +3854,6 @@
      "hora": "12:56",
      "salida": "14:12",
      "visitante": "RACACHA JANAMPA, JULIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GAVIÑO AGUILAR, MARCO ANTONIO"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "12:55",
-     "salida": "14:12",
-     "visitante": "CESPEDES VASQUEZ, SACRAMENTO JORGE",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
@@ -9444,6 +9444,476 @@
    ]
   },
   {
+   "camara": "D",
+   "nombre": "Yalta Sotelo, Carlos Alberto",
+   "sigla": "RP",
+   "total": 599,
+   "al_congresista": 468,
+   "dias": 75,
+   "por_mes": {
+    "2026-07": 2,
+    "2026-08": 79,
+    "2026-09": 178,
+    "2026-10": 197,
+    "2026-11": 74,
+    "2026-12": 69
+   },
+   "top_entidades": [
+    [
+     "SUNAFIL",
+     20
+    ],
+    [
+     "ARTISTA DE BELLAS ARTES",
+     10
+    ],
+    [
+     "MUNICIPALIDAD DE VENTANILLA",
+     9
+    ],
+    [
+     "CFT ESSALUD",
+     5
+    ],
+    [
+     "EMBAJADA DE ESTADOS UNIDOS",
+     5
+    ],
+    [
+     "ESCUELA NACIONAL DE BELLAS ARTES",
+     4
+    ],
+    [
+     "PROINVERSIÓN",
+     4
+    ],
+    [
+     "EMPRESA VILLA INGENIEROS EIRL",
+     4
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     542
+    ],
+    [
+     "Eventos y ceremonias",
+     53
+    ],
+    [
+     "Coordinador parlamentario",
+     3
+    ],
+    [
+     "Mantenimiento",
+     1
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:34",
+     "salida": "",
+     "visitante": "CHAVEZ TORO, TULIO ALEXSIS",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - EVENTO: INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:28",
+     "salida": "",
+     "visitante": "MARCONE FLORES, SANDRO LUIS",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - EVENTO: INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:20",
+     "salida": "",
+     "visitante": "NEIRA DEL BEN, PAUL RICARDO",
+     "entidad": "TLF",
+     "motivo": "INVITADO A EVENTO - EVENTO INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:39",
+     "salida": "",
+     "visitante": "TUESTA RIVERO, JUAN JORGE",
+     "entidad": "DE GELEXCO",
+     "motivo": "INVITADO A EVENTO - EVENTO INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:38",
+     "salida": "",
+     "visitante": "TASAICO MUNAYCO , CARLOS ALBERTO",
+     "entidad": "",
+     "motivo": "NORMAL - EVENTO: INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION .",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:35",
+     "salida": "",
+     "visitante": "COZ TERRAZAS, CARMEN SOFIA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - EVENTO INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:34",
+     "salida": "",
+     "visitante": "CORONEL SILVESTRE, CARLOS",
+     "entidad": "EMPRESA LEXCO",
+     "motivo": "INVITADO A EVENTO - EVENTO INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:34",
+     "salida": "",
+     "visitante": "MUCHOTRIGO ALBERTIS, BRUNO SEBASTIAN",
+     "entidad": "",
+     "motivo": "NORMAL - EVENTO: INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION .",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:33",
+     "salida": "",
+     "visitante": "CRISTOBAL RAMOS, JORGE MOISES",
+     "entidad": "",
+     "motivo": "NORMAL - EVENTO: INTELIGENCIA ARTIFICIAL Y ROBOTICA EN LA EDUCACION .",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "12:33",
+     "salida": "",
+     "visitante": "GALINDO GUERRERO, ALEJANDRO MARTIN",
+     "entidad": "ARTISTA DE BALLAS ARTES",
+     "motivo": "OTROS - INGRESA A RECOGER CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:18",
+     "salida": "11:43",
+     "visitante": "TELLO LEANDRO, CARITO ILIVA",
+     "entidad": "",
+     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:13",
+     "salida": "11:43",
+     "visitante": "RIESCO DE LA VEGA, HELENA ROCIO",
+     "entidad": "ARTISTA DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:07",
+     "salida": "10:39",
+     "visitante": "SANDOVAL TORRES, MIGUEL ANGEL",
+     "entidad": "ARTISTAS DE LA ESCUELA DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:05",
+     "salida": "11:43",
+     "visitante": "SILVERA CASTAÑEDA, CLAUDIO FABIO",
+     "entidad": "ARTISTA DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "09:46",
+     "salida": "11:43",
+     "visitante": "OLAZO TUPA, OSCAR WILFREDO",
+     "entidad": "ARTISTA DE BELLAS ARTES",
+     "motivo": "OTROS - RETIROS DE CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "09:35",
+     "salida": "11:43",
+     "visitante": "LOPEZ CARREÑO, ALBERTO ANTONIO",
+     "entidad": "",
+     "motivo": "OTROS - RETIRAN CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "09:35",
+     "salida": "11:43",
+     "visitante": "CHUNGA YARLEQUE, CLAUDIO BUENAVENTURA",
+     "entidad": "EXPOSICION ESCUELA NACIONAL DE BELLAS ARTES",
+     "motivo": "OTROS - RETIRAN CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "09:34",
+     "salida": "11:43",
+     "visitante": "PERALTA LA TORRE, VERONICA PATRICIA",
+     "entidad": "ESCUELA NACIONAL DE BELLAS ARTES",
+     "motivo": "OTROS - RETIRAN CUADROS DE LA EXPOSICION",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "11:21",
+     "salida": "11:35",
+     "visitante": "MELCHOR AGUERO, LILIANA OLGA",
+     "entidad": "EXPOSICION DE CUADROS",
+     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "11:18",
+     "salida": "11:35",
+     "visitante": "MELCHOR AGUERO, PAOLA ADRIANA",
+     "entidad": "EXPOSICION DE CUADROS",
+     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:41",
+     "salida": "11:48",
+     "visitante": "HUAMAN ALVARADO, ZOSIMO ENRIQUE",
+     "entidad": "EXPOSICION DE CUADROS",
+     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:37",
+     "salida": "11:40",
+     "visitante": "SARMIENTO MOLINA, CLAUDIO EDMUNDO",
+     "entidad": "",
+     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:34",
+     "salida": "11:50",
+     "visitante": "ASIS ALBERTO, FRANCISCO",
+     "entidad": "EXPOSICION DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:31",
+     "salida": "11:51",
+     "visitante": "CHUNGA YARLEQUE, CLAUDIO BUENAVENTURA",
+     "entidad": "EXPOSICION ESCUELA NACIONAL DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:28",
+     "salida": "14:12",
+     "visitante": "GALINDO GUERRERO, ALEJANDRO MARTIN",
+     "entidad": "ARTISTA DE BALLAS ARTES",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:23",
+     "salida": "12:26",
+     "visitante": "PERALTA LA TORRE, VERONICA PATRICIA",
+     "entidad": "ESCUELA NACIONAL DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:21",
+     "salida": "11:52",
+     "visitante": "RIESCO DE LA VEGA, HELENA ROCIO",
+     "entidad": "ARTISTA DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:19",
+     "salida": "11:48",
+     "visitante": "RAMOS CHAVEZ , JANET MARIBEL",
+     "entidad": "",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:19",
+     "salida": "11:48",
+     "visitante": "CHAVEZ CASTILLO, ALEJANDRINA",
+     "entidad": "",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:17",
+     "salida": "11:48",
+     "visitante": "RAMOS CHAVEZ, CARLOS ALBERTO",
+     "entidad": "",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:16",
+     "salida": "11:54",
+     "visitante": "SILVERA CASTAÑEDA, CLAUDIO FABIO",
+     "entidad": "ARTISTA DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:16",
+     "salida": "11:54",
+     "visitante": "LOPEZ CARREÑO, ALBERTO ANTONIO",
+     "entidad": "",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:15",
+     "salida": "12:04",
+     "visitante": "OYOLA SHEEN, JORGE ROBERTO",
+     "entidad": "",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:14",
+     "salida": "11:59",
+     "visitante": "TERRONES JAUREGUI, FRANCISCO",
+     "entidad": "EILACP",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:14",
+     "salida": "12:26",
+     "visitante": "JULCA VASQUEZ, EDGAR JUBER",
+     "entidad": "BACA CESPEDES AYDA RUBI GRUPO BACES",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:14",
+     "salida": "11:52",
+     "visitante": "OLAZO TUPA, OSCAR WILFREDO",
+     "entidad": "ARTISTA DE BELLAS ARTES",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:13",
+     "salida": "11:50",
+     "visitante": "FERNANDEZ ADANAQUE, JOSE FELICIANO",
+     "entidad": "",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:12",
+     "salida": "11:48",
+     "visitante": "SILUPU PASACHE DE FERNANDEZ , FANNY",
+     "entidad": "",
+     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:12",
+     "salida": "10:47",
+     "visitante": "MELCHOR AGUERO, PAOLA ADRIANA",
+     "entidad": "",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:10",
+     "salida": "10:47",
+     "visitante": "MELCHOR AGUERO, LILIANA OLGA",
+     "entidad": "",
+     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    }
+   ]
+  },
+  {
    "camara": "S",
    "nombre": "Mancha Pineda, Estanislao Edgar",
    "sigla": "RP",
@@ -10367,476 +10837,6 @@
      "motivo": "NORMAL - MESA DE TRABAJO 200 MILLAS",
      "tipo": "Normal",
      "anfitrion": "ARMACANQUI MORALES, SAUL ANDRES"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Yalta Sotelo, Carlos Alberto",
-   "sigla": "RP",
-   "total": 590,
-   "al_congresista": 459,
-   "dias": 74,
-   "por_mes": {
-    "2026-07": 2,
-    "2026-08": 79,
-    "2026-09": 178,
-    "2026-10": 197,
-    "2026-11": 74,
-    "2026-12": 60
-   },
-   "top_entidades": [
-    [
-     "SUNAFIL",
-     20
-    ],
-    [
-     "ARTISTA DE BELLAS ARTES",
-     10
-    ],
-    [
-     "MUNICIPALIDAD DE VENTANILLA",
-     9
-    ],
-    [
-     "CFT ESSALUD",
-     5
-    ],
-    [
-     "EMBAJADA DE ESTADOS UNIDOS",
-     5
-    ],
-    [
-     "ESCUELA NACIONAL DE BELLAS ARTES",
-     4
-    ],
-    [
-     "PROINVERSIÓN",
-     4
-    ],
-    [
-     "EMPRESA VILLA INGENIEROS EIRL",
-     4
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     542
-    ],
-    [
-     "Eventos y ceremonias",
-     44
-    ],
-    [
-     "Coordinador parlamentario",
-     3
-    ],
-    [
-     "Mantenimiento",
-     1
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-12-14",
-     "hora": "12:33",
-     "salida": "",
-     "visitante": "GALINDO GUERRERO, ALEJANDRO MARTIN",
-     "entidad": "ARTISTA DE BALLAS ARTES",
-     "motivo": "OTROS - INGRESA A RECOGER CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:18",
-     "salida": "11:43",
-     "visitante": "TELLO LEANDRO, CARITO ILIVA",
-     "entidad": "",
-     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:13",
-     "salida": "11:43",
-     "visitante": "RIESCO DE LA VEGA, HELENA ROCIO",
-     "entidad": "ARTISTA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:07",
-     "salida": "10:39",
-     "visitante": "SANDOVAL TORRES, MIGUEL ANGEL",
-     "entidad": "ARTISTAS DE LA ESCUELA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:05",
-     "salida": "11:43",
-     "visitante": "SILVERA CASTAÑEDA, CLAUDIO FABIO",
-     "entidad": "ARTISTA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN A RETIRAR CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "09:46",
-     "salida": "11:43",
-     "visitante": "OLAZO TUPA, OSCAR WILFREDO",
-     "entidad": "ARTISTA DE BELLAS ARTES",
-     "motivo": "OTROS - RETIROS DE CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "09:35",
-     "salida": "11:43",
-     "visitante": "LOPEZ CARREÑO, ALBERTO ANTONIO",
-     "entidad": "",
-     "motivo": "OTROS - RETIRAN CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "09:35",
-     "salida": "11:43",
-     "visitante": "CHUNGA YARLEQUE, CLAUDIO BUENAVENTURA",
-     "entidad": "EXPOSICION ESCUELA NACIONAL DE BELLAS ARTES",
-     "motivo": "OTROS - RETIRAN CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "09:34",
-     "salida": "11:43",
-     "visitante": "PERALTA LA TORRE, VERONICA PATRICIA",
-     "entidad": "ESCUELA NACIONAL DE BELLAS ARTES",
-     "motivo": "OTROS - RETIRAN CUADROS DE LA EXPOSICION",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "11:21",
-     "salida": "11:35",
-     "visitante": "MELCHOR AGUERO, LILIANA OLGA",
-     "entidad": "EXPOSICION DE CUADROS",
-     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "11:18",
-     "salida": "11:35",
-     "visitante": "MELCHOR AGUERO, PAOLA ADRIANA",
-     "entidad": "EXPOSICION DE CUADROS",
-     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:41",
-     "salida": "11:48",
-     "visitante": "HUAMAN ALVARADO, ZOSIMO ENRIQUE",
-     "entidad": "EXPOSICION DE CUADROS",
-     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:37",
-     "salida": "11:40",
-     "visitante": "SARMIENTO MOLINA, CLAUDIO EDMUNDO",
-     "entidad": "",
-     "motivo": "OTROS - INGRESAN A EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:34",
-     "salida": "11:50",
-     "visitante": "ASIS ALBERTO, FRANCISCO",
-     "entidad": "EXPOSICION DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:31",
-     "salida": "11:51",
-     "visitante": "CHUNGA YARLEQUE, CLAUDIO BUENAVENTURA",
-     "entidad": "EXPOSICION ESCUELA NACIONAL DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:28",
-     "salida": "14:12",
-     "visitante": "GALINDO GUERRERO, ALEJANDRO MARTIN",
-     "entidad": "ARTISTA DE BALLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:23",
-     "salida": "12:26",
-     "visitante": "PERALTA LA TORRE, VERONICA PATRICIA",
-     "entidad": "ESCUELA NACIONAL DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:21",
-     "salida": "11:52",
-     "visitante": "RIESCO DE LA VEGA, HELENA ROCIO",
-     "entidad": "ARTISTA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:19",
-     "salida": "11:48",
-     "visitante": "RAMOS CHAVEZ , JANET MARIBEL",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:19",
-     "salida": "11:48",
-     "visitante": "CHAVEZ CASTILLO, ALEJANDRINA",
-     "entidad": "",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:17",
-     "salida": "11:48",
-     "visitante": "RAMOS CHAVEZ, CARLOS ALBERTO",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:16",
-     "salida": "11:54",
-     "visitante": "SILVERA CASTAÑEDA, CLAUDIO FABIO",
-     "entidad": "ARTISTA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:16",
-     "salida": "11:54",
-     "visitante": "LOPEZ CARREÑO, ALBERTO ANTONIO",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:15",
-     "salida": "12:04",
-     "visitante": "OYOLA SHEEN, JORGE ROBERTO",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:14",
-     "salida": "11:59",
-     "visitante": "TERRONES JAUREGUI, FRANCISCO",
-     "entidad": "EILACP",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:14",
-     "salida": "12:26",
-     "visitante": "JULCA VASQUEZ, EDGAR JUBER",
-     "entidad": "BACA CESPEDES AYDA RUBI GRUPO BACES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:14",
-     "salida": "11:52",
-     "visitante": "OLAZO TUPA, OSCAR WILFREDO",
-     "entidad": "ARTISTA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:13",
-     "salida": "11:50",
-     "visitante": "FERNANDEZ ADANAQUE, JOSE FELICIANO",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:12",
-     "salida": "11:48",
-     "visitante": "SILUPU PASACHE DE FERNANDEZ , FANNY",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:12",
-     "salida": "10:47",
-     "visitante": "MELCHOR AGUERO, PAOLA ADRIANA",
-     "entidad": "",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:10",
-     "salida": "10:47",
-     "visitante": "MELCHOR AGUERO, LILIANA OLGA",
-     "entidad": "",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:10",
-     "salida": "12:26",
-     "visitante": "CASTAÑEDA AGUILAR, ANGEL LUCIANO",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:09",
-     "salida": "12:26",
-     "visitante": "CRUZ LA TORRE , ELENA ELVIRA",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:09",
-     "salida": "14:12",
-     "visitante": "TELLO LEANDRO, CARITO ILIVA",
-     "entidad": "",
-     "motivo": "OTROS - INGRESA A EXPOSICICON DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:06",
-     "salida": "11:36",
-     "visitante": "LOPEZ RAVICHAGUA, GUMERCINDA HILDA",
-     "entidad": "ARTISTA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:00",
-     "salida": "11:54",
-     "visitante": "SANDOVAL SALCEDO , DANNA FLAVIA",
-     "entidad": "",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "08:57",
-     "salida": "11:54",
-     "visitante": "SANDOVAL TORRES, MIGUEL ANGEL",
-     "entidad": "ARTISTAS DE LA ESCUELA DE BELLAS ARTES",
-     "motivo": "OTROS - INGRESAN PARA EXPOSICION DE CUADROS",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "14:32",
-     "salida": "16:21",
-     "visitante": "ARANDA MOSCOL, IVAN",
-     "entidad": "ENTIDAD PÚBLICA - AGAP-AFIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "14:32",
-     "salida": "16:21",
-     "visitante": "PACHECO ROMANI, JUAN ANTONIO",
-     "entidad": "AFIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "14:22",
-     "salida": "14:42",
-     "visitante": "GALINDO GUERRERO, ALEJANDRO MARTIN",
-     "entidad": "ARTISTA DE BALLAS ARTES",
-     "motivo": "OTROS - INGRESA CON AUTORIZACION DEL DIPUTADO YALTA",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
     }
    ]
   },
@@ -16423,16 +16423,16 @@
    "camara": "D",
    "nombre": "Martínez Paitán, Paola Isabel",
    "sigla": "RP",
-   "total": 444,
-   "al_congresista": 377,
-   "dias": 60,
+   "total": 463,
+   "al_congresista": 396,
+   "dias": 61,
    "por_mes": {
     "2026-07": 2,
     "2026-08": 66,
     "2026-09": 48,
     "2026-10": 161,
     "2026-11": 117,
-    "2026-12": 50
+    "2026-12": 69
    },
    "top_entidades": [
     [
@@ -16471,7 +16471,7 @@
    "top_tipos": [
     [
      "Normal",
-     343
+     362
     ],
     [
      "Sesión de comisión",
@@ -16483,6 +16483,196 @@
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:41",
+     "salida": "",
+     "visitante": "LOYOLA RIOS, OSCAR ZENOBIO",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:14",
+     "salida": "",
+     "visitante": "WHATLEY , BARBARA ANN",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:14",
+     "salida": "",
+     "visitante": "BURNS , DEBORAH LEE",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:14",
+     "salida": "",
+     "visitante": "WHATLEY , GARY STEPHEN",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:14",
+     "salida": "",
+     "visitante": "STILWELL , JONATHAN WAYNE",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:14",
+     "salida": "",
+     "visitante": "WHATLEY WHATLEY, JULIO CESAR",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "NOMBERTO RODRIGUEZ, CARLOS ASUNCION",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "MERCADO PAREDES, DORIS RUTH",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "STILWELL HOGG, STEPHEN DANIEL",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "WHATLEY AULABAUGH, TIMOTHY CHARLES",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "JARAMILLO CORIAT, JULIO MAURO",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "SANTOS ACOSTUPA, AGUSTIN",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "WHATLEY COWDEN, BRIANA JOY",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "SALAS RUIZ, MARIA DEL PILAR",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "ORBEGOSO ROJAS, TITO ALI",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "ALVAREZ CAMARGO, HAIDEE CECILIA",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "ASCATE RAMOS, JOSE GAMALIEL",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "BAZAN RODAS, ROSA INES",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "08:09",
+     "salida": "",
+     "visitante": "ZACARIAS HUERTA, EDWARD ARTURO",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
+    },
     {
      "fecha": "2026-12-14",
      "hora": "17:09",
@@ -16690,196 +16880,6 @@
      "visitante": "RIVADENEYRA SANCHEZ, JUAN JOSE",
      "entidad": "AMERICA MOVIL PERU - CLARO",
      "motivo": "VISITA PROTOCOLAR - REUNION DE TRABAJO: AVANCES Y COMPROMISOS PARA PROMOVER LA CONECTIVIDAD EN COMUNIDADES RURALES",
-     "tipo": "Normal",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "07:57",
-     "salida": "15:52",
-     "visitante": "ESPINOZA CHAVEZ, RAUL ALFONSO",
-     "entidad": "MTC",
-     "motivo": "VISITA PROTOCOLAR - REUNION DE TRABAJO: AVANCES Y COMPROMISOS PARA PROMOVER LA CONECTIVIDAD EN COMUNIDADES RURALES",
-     "tipo": "Normal",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "10:10",
-     "salida": "12:00",
-     "visitante": "CASTILLO MIRANDA, MARIA TERESA DEL CARMEN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ALTUNA TITTO DE TALLEDO, LUZ ANGELICA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "15:09",
-     "salida": "16:38",
-     "visitante": "RUIZ POMALAYA, CAMILA AMBAR",
-     "entidad": "COLEGIO QUIMICO FARMACEUTICO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "FACUNDO NIÑO DE GUZMAN, LUIS MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "15:09",
-     "salida": "16:38",
-     "visitante": "HUARCAYA CALLE, YSAURO WILDER",
-     "entidad": "COLEGIO QUIMICO FARMACEUTICO DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "FACUNDO NIÑO DE GUZMAN, LUIS MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "13:09",
-     "salida": "16:05",
-     "visitante": "PEINADO LOPEZ, MANUEL ENRIQUE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "FACUNDO NIÑO DE GUZMAN, LUIS MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "13:09",
-     "salida": "16:05",
-     "visitante": "COCA BORJA, FREDDY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "FACUNDO NIÑO DE GUZMAN, LUIS MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "13:08",
-     "salida": "16:05",
-     "visitante": "ALMEYDA PACHAS, NANCY MARGOT",
-     "entidad": "ENTIDAD PÚBLICA - CONSEJO REGIONAL 3 DE LIMA METROPOLITANA DE ENFERMEROS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "FACUNDO NIÑO DE GUZMAN, LUIS MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "13:08",
-     "salida": "14:10",
-     "visitante": "ALVARADO CHAVEZ, PETRONILA ELIZABETH",
-     "entidad": "COLEGIO DE ENFERMEROS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "FACUNDO NIÑO DE GUZMAN, LUIS MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "11:07",
-     "salida": "13:27",
-     "visitante": "GONZALES DÌAZ, FERNANDO",
-     "entidad": "",
-     "motivo": "VISITA PROTOCOLAR",
-     "tipo": "Normal",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "11:05",
-     "salida": "13:27",
-     "visitante": "MORALES DAVILA, MARIANELA",
-     "entidad": "SINDICATO CAS CONTRALORIA",
-     "motivo": "VISITA PROTOCOLAR",
-     "tipo": "Normal",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "11:05",
-     "salida": "13:27",
-     "visitante": "CASTRO VILELA , KEMBERLY BRENDA",
-     "entidad": "SINDICATO C AS CONTRALORIA",
-     "motivo": "VISITA PROTOCOLAR",
-     "tipo": "Normal",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "11:43",
-     "salida": "14:56",
-     "visitante": "ALIAGA ZÚÑIGA, CARMEN CELESTE",
-     "entidad": "ENTIDAD PÚBLICA - CAMARA DE COMERCIO",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "11:40",
-     "salida": "15:30",
-     "visitante": "ORTIZ CACERES, ANDREA CECILIA",
-     "entidad": "COORDINADOR PARLAMENTARIO DE VIVIENDA",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "10:34",
-     "salida": "15:25",
-     "visitante": "FERNANDEZ VELARDE, MAIKA ELIANA",
-     "entidad": "COORDINADORA DE CODIP",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "10:32",
-     "salida": "15:16",
-     "visitante": "SANCHEZ RUIZ, ISRAEL ISAAC",
-     "entidad": "SUNASS",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "10:31",
-     "salida": "",
-     "visitante": "SALINAS LAZO, LUIS STEFANO",
-     "entidad": "ENTIDAD PRIVADA - VILLA INGENIEROS",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "10:06",
-     "salida": "",
-     "visitante": "CALDERON SARE, EDER RUBEN",
-     "entidad": "COORDINADOR PARLAMENTARIO DE LA CONTRALORIA",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "09:41",
-     "salida": "10:51",
-     "visitante": "JAVIER VILCHEZ, GIANINA LIZETH",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "09:19",
-     "salida": "10:45",
-     "visitante": "PARIONA VALER, EDITH BETZABETH",
-     "entidad": "PREDECI",
-     "motivo": "NORMAL - REUNION DE TRABAJO : CON COLEGIOS PROFESIONALES .",
      "tipo": "Normal",
      "anfitrion": "MARTINEZ PAITAN, PAOLA ISABEL"
     }
@@ -20122,16 +20122,16 @@
    "camara": "D",
    "nombre": "Palma Mendoza, José Marvin",
    "sigla": "FP",
-   "total": 403,
-   "al_congresista": 322,
-   "dias": 77,
+   "total": 404,
+   "al_congresista": 323,
+   "dias": 78,
    "por_mes": {
     "2026-07": 15,
     "2026-08": 107,
     "2026-09": 120,
     "2026-10": 85,
     "2026-11": 51,
-    "2026-12": 25
+    "2026-12": 26
    },
    "top_entidades": [
     [
@@ -20170,7 +20170,7 @@
    "top_tipos": [
     [
      "Normal",
-     396
+     397
     ],
     [
      "Sesión de comisión diputado",
@@ -20182,6 +20182,16 @@
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:05",
+     "salida": "",
+     "visitante": "ODAR SANDOVAL, VICENTA JANET",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PALMA MENDOZA, JOSE MARVIN"
+    },
     {
      "fecha": "2026-12-14",
      "hora": "12:39",
@@ -20571,16 +20581,6 @@
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "MILES MENDIZABAL, OSCAR"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "08:53",
-     "salida": "18:27",
-     "visitante": "ODAR SANDOVAL, VICENTA JANET",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PALMA MENDOZA, JOSE MARVIN"
     }
    ]
   },
@@ -40995,14 +40995,14 @@
    "camara": "S",
    "nombre": "Gavidia Rodríguez, Jorge Octavio",
    "sigla": "—",
-   "total": 218,
-   "al_congresista": 213,
-   "dias": 22,
+   "total": 219,
+   "al_congresista": 214,
+   "dias": 23,
    "por_mes": {
     "2026-09": 15,
     "2026-10": 149,
     "2026-11": 49,
-    "2026-12": 5
+    "2026-12": 6
    },
    "top_entidades": [
     [
@@ -41045,10 +41045,20 @@
     ],
     [
      "Normal",
-     105
+     106
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:31",
+     "salida": "",
+     "visitante": "VILLACAQUI AYLLON, EGLINTON RUBEN",
+     "entidad": "SERVICIO NACIONAL DE SANIDAD AGRARIA",
+     "motivo": "OTROS",
+     "tipo": "NORMAL",
+     "anfitrion": "GAVIDIA RODRIGUEZ, JORGE OCTAVIO"
+    },
     {
      "fecha": "2026-12-11",
      "hora": "09:28",
@@ -41434,16 +41444,6 @@
      "hora": "10:40",
      "salida": "14:06",
      "visitante": "FALCON RIOS, ANDREA CATALINA",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "GAVIDIA RODRIGUEZ, JORGE OCTAVIO"
-    },
-    {
-     "fecha": "2026-11-05",
-     "hora": "10:25",
-     "salida": "13:38",
-     "visitante": "MARTINEZ SUBILETE, FRANCISCO",
      "entidad": "",
      "motivo": "REUNIÓN",
      "tipo": "NORMAL",
@@ -47464,11 +47464,11 @@
      8
     ],
     [
-     "MUNICIPALIDAD DE RIO GRANDE PALPA - ASESOR COORD. EXTERNO",
+     "CENTRAL NACIONAL DE MINEROS - CENAMI PERU",
      6
     ],
     [
-     "CENTRAL NACIONAL DE MINEROS - CENAMI PERU",
+     "MUNICIPALIDAD DE RIO GRANDE PALPA - ASESOR COORD. EXTERNO",
      6
     ],
     [
@@ -47509,16 +47509,6 @@
      "fecha": "2026-12-11",
      "hora": "15:58",
      "salida": "16:58",
-     "visitante": "MALQUI PALOMINO , ROBERT ENRIQUE",
-     "entidad": "MUNICIPALIDAD DE RIO GRANDE PALPA - ASESOR COORD. EXTERNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PORTAL CHAVEZ, VICTOR MOISES"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "15:58",
-     "salida": "16:58",
      "visitante": "LA TORRE MUÑOZ, ALICIA",
      "entidad": "",
      "motivo": "NORMAL",
@@ -47541,6 +47531,16 @@
      "salida": "16:58",
      "visitante": "GOMEZ PORTOCARRERO, CARLOS ALBERTO",
      "entidad": "MINEROS - CENAMI",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PORTAL CHAVEZ, VICTOR MOISES"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "15:58",
+     "salida": "16:58",
+     "visitante": "MALQUI PALOMINO , ROBERT ENRIQUE",
+     "entidad": "MUNICIPALIDAD DE RIO GRANDE PALPA - ASESOR COORD. EXTERNO",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "PORTAL CHAVEZ, VICTOR MOISES"
@@ -79576,6 +79576,466 @@
    ]
   },
   {
+   "camara": "S",
+   "nombre": "Ticona Cohaila, Juana Guisella",
+   "sigla": "PCO",
+   "total": 62,
+   "al_congresista": 58,
+   "dias": 18,
+   "por_mes": {
+    "2026-09": 1,
+    "2026-10": 15,
+    "2026-11": 25,
+    "2026-12": 21
+   },
+   "top_entidades": [
+    [
+     "PRO INVERSION",
+     2
+    ],
+    [
+     "SUTEP",
+     2
+    ],
+    [
+     "ASOCIACION DE USUARIOS DE ZOFRATACNA",
+     1
+    ],
+    [
+     "ENTIDAD PÚBLICA - ZOFRA TACNA",
+     1
+    ],
+    [
+     "ZOFRA TACNA",
+     1
+    ],
+    [
+     "SAVE CHILDREN INTERNATIONAL",
+     1
+    ],
+    [
+     "RESSOP",
+     1
+    ],
+    [
+     "ORG. ANDINO DE SALUD CONVENIO HIPOLITO UNANUE",
+     1
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     45
+    ],
+    [
+     "Eventos y ceremonias",
+     17
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:24",
+     "salida": "",
+     "visitante": "TELLERIA CARRION , MARIA ISABEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "13:58",
+     "salida": "14:46",
+     "visitante": "TELLERIA CARRION , MARIA ISABEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "11:52",
+     "salida": "12:02",
+     "visitante": "BLOTTE RODRIGUEZ, MARTIN MITCHEL",
+     "entidad": "SI",
+     "motivo": "ENTREGA DE DOCUMENTOS",
+     "tipo": "Normal",
+     "anfitrion": "ROLDAN ARMAS, DANTE"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "11:18",
+     "salida": "12:10",
+     "visitante": "MEZA MALQUI, SABY SONIA",
+     "entidad": "PRO INVERSION",
+     "motivo": "NORMAL - REUNION SALA JOSE GALVEZ",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:54",
+     "salida": "12:10",
+     "visitante": "MIRALLES MIRALLES, DENISSE AZUCENA",
+     "entidad": "PRO INVERSION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "09:08",
+     "salida": "13:01",
+     "visitante": "TELLERIA CARRION, MARIA ISABEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "09:06",
+     "salida": "12:21",
+     "visitante": "MEJIA CAVERO, JOSE HONORIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "08:45",
+     "salida": "13:34",
+     "visitante": "TELLERIA CARRION , MARIA ISABEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "10:06",
+     "salida": "11:53",
+     "visitante": "RAMIREZ MAMANI, WALTER ALFREDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "10:04",
+     "salida": "11:53",
+     "visitante": "CHUNGA CHAVEZ, LUIS MIGUEL MARTIN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "10:02",
+     "salida": "10:27",
+     "visitante": "MEJIA CAVERO, JOSE HONORIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "09:25",
+     "salida": "12:54",
+     "visitante": "TELLERIA CARRION , MARIA ISABEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-09",
+     "hora": "11:34",
+     "salida": "17:00",
+     "visitante": "TELLERIA CARRION , MARIA ISABEL",
+     "entidad": "",
+     "motivo": "NORMAL - ingresa con pasaporte",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "09:16",
+     "salida": "17:03",
+     "visitante": "CAMACHO LAURA, JESUS",
+     "entidad": "S/I",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "16:50",
+     "salida": "17:01",
+     "visitante": "MEJIA CAVERO, JOSE HONORIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "09:19",
+     "salida": "10:36",
+     "visitante": "JIMENEZ SARMIENTO, YOLANDA OLGA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "09:17",
+     "salida": "10:36",
+     "visitante": "VELASQUEZ COLLATUPA, REGINA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "09:17",
+     "salida": "10:36",
+     "visitante": "APAZA MAMANI, PERCY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "08:53",
+     "salida": "10:30",
+     "visitante": "FLORES AYUNTA, LUCIA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "08:52",
+     "salida": "10:30",
+     "visitante": "MAMANI MAQUERA , DANIEL ALCIDES",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "08:52",
+     "salida": "10:26",
+     "visitante": "QUINTO CERRON, ALEX",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "15:39",
+     "salida": "15:58",
+     "visitante": "MEJIA CAVERO, JOSE HONORIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:36",
+     "salida": "14:47",
+     "visitante": "DAVILA QUEVEDO, JAVIER ENRIQUE",
+     "entidad": "ASOCIACION DE USUARIOS DE ZOFRATACNA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:32",
+     "salida": "14:47",
+     "visitante": "AGUERO LOPEZ, VIDALI",
+     "entidad": "ENTIDAD PÚBLICA - ZOFRA TACNA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:32",
+     "salida": "14:47",
+     "visitante": "VALVIDIA RODRIGUEZ, RAMIRO",
+     "entidad": "ZOFRA TACNA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA TICONA, ROSA EMILIA ESPERANZA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "14:18",
+     "salida": "14:47",
+     "visitante": "MEJIA CAVERO, JOSE HONORIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TICONA TICONA, ROSA EMILIA ESPERANZA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "09:14",
+     "salida": "11:26",
+     "visitante": "OSORIO TORRES, SUSANA FATIMA",
+     "entidad": "SAVE CHILDREN INTERNATIONAL",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "09:05",
+     "salida": "11:42",
+     "visitante": "CORREA ARANGOITIA, CARMEN PATRICIA",
+     "entidad": "RESSOP",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "09:02",
+     "salida": "11:42",
+     "visitante": "BOUKERDENNA HAOUCINE, HALA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:57",
+     "salida": "11:42",
+     "visitante": "PADILLA PINO, BRENDA DEL ROSARIO",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:50",
+     "salida": "11:42",
+     "visitante": "MAGAN TRUJILLO, CARMEN ROSA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:50",
+     "salida": "11:42",
+     "visitante": "CALLE DAVILA DE SAAVEDRA, MARIA DEL CARMEN",
+     "entidad": "ORG. ANDINO DE SALUD CONVENIO HIPOLITO UNANUE",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:46",
+     "salida": "12:15",
+     "visitante": "CARDENAS ORTEGA, EDWAR",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:45",
+     "salida": "11:26",
+     "visitante": "SANTIAGO BAILETTI, MARIA DEL CARMEN",
+     "entidad": "MIN. DE LA MUJER",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:45",
+     "salida": "11:26",
+     "visitante": "PAREDES MASACHE, YILDA PAOLA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:44",
+     "salida": "11:42",
+     "visitante": "ZAMBRANO LOCK, ROXANA MARIA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:44",
+     "salida": "11:42",
+     "visitante": "SANTIVAÑEZ DIANDERA, JAKHELIN",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:43",
+     "salida": "11:41",
+     "visitante": "SANCHEZ ROJAS, VICTOR RAUL",
+     "entidad": "CONSEJO NACIONAL DE APAFAS",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:43",
+     "salida": "11:26",
+     "visitante": "CAMPRELL FALCONI, WILLIAN ABELARDO",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "08:42",
+     "salida": "11:26",
+     "visitante": "PRUDENCIO ZUBIETA, EDITH BENERANDA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
+    }
+   ]
+  },
+  {
    "camara": "D",
    "nombre": "Poma Huamaní, Haydee Celinda",
    "sigla": "JP",
@@ -80490,466 +80950,6 @@
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "VILLEGAS VILLEGAS, FRANCISCA YSABEL"
-    }
-   ]
-  },
-  {
-   "camara": "S",
-   "nombre": "Ticona Cohaila, Juana Guisella",
-   "sigla": "PCO",
-   "total": 61,
-   "al_congresista": 57,
-   "dias": 17,
-   "por_mes": {
-    "2026-09": 1,
-    "2026-10": 15,
-    "2026-11": 25,
-    "2026-12": 20
-   },
-   "top_entidades": [
-    [
-     "PRO INVERSION",
-     2
-    ],
-    [
-     "SUTEP",
-     2
-    ],
-    [
-     "ASOCIACION DE USUARIOS DE ZOFRATACNA",
-     1
-    ],
-    [
-     "ENTIDAD PÚBLICA - ZOFRA TACNA",
-     1
-    ],
-    [
-     "ZOFRA TACNA",
-     1
-    ],
-    [
-     "SAVE CHILDREN INTERNATIONAL",
-     1
-    ],
-    [
-     "RESSOP",
-     1
-    ],
-    [
-     "ORG. ANDINO DE SALUD CONVENIO HIPOLITO UNANUE",
-     1
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     44
-    ],
-    [
-     "Eventos y ceremonias",
-     17
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-12-14",
-     "hora": "13:58",
-     "salida": "14:46",
-     "visitante": "TELLERIA CARRION , MARIA ISABEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "11:52",
-     "salida": "12:02",
-     "visitante": "BLOTTE RODRIGUEZ, MARTIN MITCHEL",
-     "entidad": "SI",
-     "motivo": "ENTREGA DE DOCUMENTOS",
-     "tipo": "Normal",
-     "anfitrion": "ROLDAN ARMAS, DANTE"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "11:18",
-     "salida": "12:10",
-     "visitante": "MEZA MALQUI, SABY SONIA",
-     "entidad": "PRO INVERSION",
-     "motivo": "NORMAL - REUNION SALA JOSE GALVEZ",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:54",
-     "salida": "12:10",
-     "visitante": "MIRALLES MIRALLES, DENISSE AZUCENA",
-     "entidad": "PRO INVERSION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "09:08",
-     "salida": "13:01",
-     "visitante": "TELLERIA CARRION, MARIA ISABEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "09:06",
-     "salida": "12:21",
-     "visitante": "MEJIA CAVERO, JOSE HONORIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "08:45",
-     "salida": "13:34",
-     "visitante": "TELLERIA CARRION , MARIA ISABEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "10:06",
-     "salida": "11:53",
-     "visitante": "RAMIREZ MAMANI, WALTER ALFREDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "10:04",
-     "salida": "11:53",
-     "visitante": "CHUNGA CHAVEZ, LUIS MIGUEL MARTIN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "10:02",
-     "salida": "10:27",
-     "visitante": "MEJIA CAVERO, JOSE HONORIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "09:25",
-     "salida": "12:54",
-     "visitante": "TELLERIA CARRION , MARIA ISABEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-09",
-     "hora": "11:34",
-     "salida": "17:00",
-     "visitante": "TELLERIA CARRION , MARIA ISABEL",
-     "entidad": "",
-     "motivo": "NORMAL - ingresa con pasaporte",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "09:16",
-     "salida": "17:03",
-     "visitante": "CAMACHO LAURA, JESUS",
-     "entidad": "S/I",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "16:50",
-     "salida": "17:01",
-     "visitante": "MEJIA CAVERO, JOSE HONORIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "09:19",
-     "salida": "10:36",
-     "visitante": "JIMENEZ SARMIENTO, YOLANDA OLGA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "09:17",
-     "salida": "10:36",
-     "visitante": "VELASQUEZ COLLATUPA, REGINA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "09:17",
-     "salida": "10:36",
-     "visitante": "APAZA MAMANI, PERCY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "08:53",
-     "salida": "10:30",
-     "visitante": "FLORES AYUNTA, LUCIA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "08:52",
-     "salida": "10:30",
-     "visitante": "MAMANI MAQUERA , DANIEL ALCIDES",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "08:52",
-     "salida": "10:26",
-     "visitante": "QUINTO CERRON, ALEX",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "15:39",
-     "salida": "15:58",
-     "visitante": "MEJIA CAVERO, JOSE HONORIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:36",
-     "salida": "14:47",
-     "visitante": "DAVILA QUEVEDO, JAVIER ENRIQUE",
-     "entidad": "ASOCIACION DE USUARIOS DE ZOFRATACNA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:32",
-     "salida": "14:47",
-     "visitante": "AGUERO LOPEZ, VIDALI",
-     "entidad": "ENTIDAD PÚBLICA - ZOFRA TACNA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:32",
-     "salida": "14:47",
-     "visitante": "VALVIDIA RODRIGUEZ, RAMIRO",
-     "entidad": "ZOFRA TACNA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA TICONA, ROSA EMILIA ESPERANZA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "14:18",
-     "salida": "14:47",
-     "visitante": "MEJIA CAVERO, JOSE HONORIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TICONA TICONA, ROSA EMILIA ESPERANZA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "09:14",
-     "salida": "11:26",
-     "visitante": "OSORIO TORRES, SUSANA FATIMA",
-     "entidad": "SAVE CHILDREN INTERNATIONAL",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "09:05",
-     "salida": "11:42",
-     "visitante": "CORREA ARANGOITIA, CARMEN PATRICIA",
-     "entidad": "RESSOP",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "09:02",
-     "salida": "11:42",
-     "visitante": "BOUKERDENNA HAOUCINE, HALA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:57",
-     "salida": "11:42",
-     "visitante": "PADILLA PINO, BRENDA DEL ROSARIO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:50",
-     "salida": "11:42",
-     "visitante": "MAGAN TRUJILLO, CARMEN ROSA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:50",
-     "salida": "11:42",
-     "visitante": "CALLE DAVILA DE SAAVEDRA, MARIA DEL CARMEN",
-     "entidad": "ORG. ANDINO DE SALUD CONVENIO HIPOLITO UNANUE",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:46",
-     "salida": "12:15",
-     "visitante": "CARDENAS ORTEGA, EDWAR",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:45",
-     "salida": "11:26",
-     "visitante": "SANTIAGO BAILETTI, MARIA DEL CARMEN",
-     "entidad": "MIN. DE LA MUJER",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:45",
-     "salida": "11:26",
-     "visitante": "PAREDES MASACHE, YILDA PAOLA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:44",
-     "salida": "11:42",
-     "visitante": "ZAMBRANO LOCK, ROXANA MARIA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:44",
-     "salida": "11:42",
-     "visitante": "SANTIVAÑEZ DIANDERA, JAKHELIN",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:43",
-     "salida": "11:41",
-     "visitante": "SANCHEZ ROJAS, VICTOR RAUL",
-     "entidad": "CONSEJO NACIONAL DE APAFAS",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:43",
-     "salida": "11:26",
-     "visitante": "CAMPRELL FALCONI, WILLIAN ABELARDO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:42",
-     "salida": "11:26",
-     "visitante": "PRUDENCIO ZUBIETA, EDITH BENERANDA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "08:33",
-     "salida": "11:24",
-     "visitante": "CHIRINOS CAZORLA, PAULA LEONOR MARIA D",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - COMISION DE ASUNTOS DE SALUD, EDUCACION EVENTO:DIALOGO MULTINIVEL SOBRE EL FENOMENO DE LA VIOLENCIA ESCOLAR\" SALA: JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TICONA COHAILA, JUANA GUISELLA"
     }
    ]
   },
@@ -82786,6 +82786,462 @@
    ]
   },
   {
+   "camara": "S",
+   "nombre": "Bonifaz Carmona, Nora",
+   "sigla": "PBG",
+   "total": 56,
+   "al_congresista": 43,
+   "dias": 23,
+   "por_mes": {
+    "2026-09": 11,
+    "2026-10": 20,
+    "2026-11": 21,
+    "2026-12": 4
+   },
+   "top_entidades": [
+    [
+     "ONG MANUELA RAMOS",
+     2
+    ],
+    [
+     "FRENTE CAÑERIOS",
+     2
+    ],
+    [
+     "MUNICIPALIDAD PROVINCIAL DE COTABAMBAS-APURIMAC",
+     2
+    ],
+    [
+     "SIN INST",
+     2
+    ],
+    [
+     "FRENTE UNITARIO DE LOS PUEBLOS DEL PERU",
+     1
+    ],
+    [
+     "EX EMBAJADOR",
+     1
+    ],
+    [
+     "SINDICATO NACIONAL CENTRO FEDERAL",
+     1
+    ],
+    [
+     "ESSALUD",
+     1
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     56
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:39",
+     "salida": "",
+     "visitante": "GUARDIA RENE, ESTHER GABRIELA",
+     "entidad": "FRENTE UNITARIO DE LOS PUEBLOS DEL PERU",
+     "motivo": "OTROS",
+     "tipo": "NORMAL",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "09:27",
+     "salida": "",
+     "visitante": "MENDOZA CARUZO, JORGE ANTONIO",
+     "entidad": "",
+     "motivo": "OTROS",
+     "tipo": "NORMAL",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "13:39",
+     "salida": "14:52",
+     "visitante": "SORDO ARIAS, KABU",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARCA PALOMINO, LUIS MIGUEL ALEJANDRO"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "11:47",
+     "salida": "11:54",
+     "visitante": "RODRIGUEZ CONTRERAS, ANDY YEFERSON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "09:23",
+     "salida": "10:34",
+     "visitante": "CASTAÑEDA MENDEZ, JORGE JUAN",
+     "entidad": "EX EMBAJADOR",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "15:33",
+     "salida": "17:55",
+     "visitante": "RAMOS VALLADOLID, JOSÉ FABIÁN",
+     "entidad": "SINDICATO NACIONAL CENTRO FEDERAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "15:32",
+     "salida": "17:55",
+     "visitante": "CORDOVA ROJAS, JESUS",
+     "entidad": "ESSALUD",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "15:32",
+     "salida": "17:55",
+     "visitante": "CUBILLAS PILLCO, YVONNE GRETTA",
+     "entidad": "ENTIDAD PÚBLICA - SINDICATO ESSALUD",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "15:31",
+     "salida": "17:55",
+     "visitante": "PALOMINO VEGA , JORGE LUIS",
+     "entidad": "SINDICATO NACIONAL DE ESSALUD",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
+    },
+    {
+     "fecha": "2026-11-18",
+     "hora": "11:14",
+     "salida": "11:49",
+     "visitante": "COMUN GAVILAN, JUAN CARLOS",
+     "entidad": "GOBERNADOR ELECTO DE HUANCAVELICA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "10:18",
+     "salida": "13:46",
+     "visitante": "DADOR TOZZINI, MARIA JENNIE",
+     "entidad": "COORDINADORA NACIONAL DE DERECHOS HUMANOS",
+     "motivo": "NORMAL - MESA DE TRABAJO - DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "10:17",
+     "salida": "13:46",
+     "visitante": "DÍAZ PICASSO, MARGARITA MARIA",
+     "entidad": "CENTRO DE LA MUJER PERUANA FLORA TRIZTAN",
+     "motivo": "NORMAL - MESA DE TRABAJO - DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "10:17",
+     "salida": "13:46",
+     "visitante": "GUILLEN CHAVEZ, LISBETH BRISEIDA",
+     "entidad": "ONG MANUELA RAMOS",
+     "motivo": "NORMAL - MESA DE TRABAJO - DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "10:16",
+     "salida": "13:46",
+     "visitante": "HERRERA GARCIA, ELIZABETH",
+     "entidad": "ONG MOV.MANUELA RAMOS",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "10:03",
+     "salida": "13:46",
+     "visitante": "MANTILLA FALCON, JULISSA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "09:56",
+     "salida": "13:47",
+     "visitante": "GUERRA ROMERO, CLEA YENIPHER",
+     "entidad": "FLORA TRISTAN",
+     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "09:20",
+     "salida": "13:46",
+     "visitante": "ACCOSTUPA HUAMAN, FELIX",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "09:11",
+     "salida": "13:47",
+     "visitante": "GARAMENDI BERROCAL, MATINIANO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "09:09",
+     "salida": "13:46",
+     "visitante": "GARAY HUAMAN, EDITH PILAR",
+     "entidad": "CENTRO NACIONAL DE LA MUJER PERUANA FLORA TRIZTAN",
+     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "09:07",
+     "salida": "13:46",
+     "visitante": "AYALA CCANTO, NOELIA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-13",
+     "hora": "09:04",
+     "salida": "13:46",
+     "visitante": "MARIÑO RUIZ, WILLIAN",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-09",
+     "hora": "14:58",
+     "salida": "16:12",
+     "visitante": "SILVERA APARI, ESTEBAN SATURNINO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-04",
+     "hora": "15:19",
+     "salida": "17:01",
+     "visitante": "RIVERA BRIOS, YINA MILIZA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-04",
+     "hora": "15:19",
+     "salida": "17:01",
+     "visitante": "SOTOMAYOR GREEN , NILO VICTOR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-11-04",
+     "hora": "11:03",
+     "salida": "11:52",
+     "visitante": "SOBERON GARRETA, DANIELA",
+     "entidad": "AMNISTIA INTERNACIONAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-29",
+     "hora": "15:47",
+     "salida": "17:18",
+     "visitante": "LIZARZABURU HUAMAN, JOSE ANTONIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-29",
+     "hora": "15:46",
+     "salida": "17:18",
+     "visitante": "BERNAOLA ADAUTO, ROLANDO RICARDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-29",
+     "hora": "15:46",
+     "salida": "17:18",
+     "visitante": "RAMOS MALLQUI, KEVIN LUIS RENZO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-29",
+     "hora": "15:46",
+     "salida": "17:18",
+     "visitante": "RAMOS PAUCARPURA , HUMBERTO MARCELINO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-29",
+     "hora": "15:45",
+     "salida": "17:18",
+     "visitante": "CANTA SIFUENTES, ROBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-29",
+     "hora": "15:45",
+     "salida": "17:18",
+     "visitante": "CARDENAS RAMOS, LUIS OSWALDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-29",
+     "hora": "11:50",
+     "salida": "12:54",
+     "visitante": "QUISPE LEDESMA, MAICOL RICHAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PAREDES FLORES, JORGE NERY"
+    },
+    {
+     "fecha": "2026-10-28",
+     "hora": "16:23",
+     "salida": "17:34",
+     "visitante": "FERNANDEZ MARIN , GILBERTO",
+     "entidad": "FRENTE CAÑERIOS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PAREDES FLORES, JORGE NERY"
+    },
+    {
+     "fecha": "2026-10-28",
+     "hora": "16:23",
+     "salida": "17:33",
+     "visitante": "FERNANDEZ FERNANDEZ, KATIA LUCIA",
+     "entidad": "FRENTE CAÑERIOS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PAREDES FLORES, JORGE NERY"
+    },
+    {
+     "fecha": "2026-10-28",
+     "hora": "16:23",
+     "salida": "17:33",
+     "visitante": "QUISPE PALMA, LEOPOLDO",
+     "entidad": "PRESIDENTE DE LAS RONDAS CAMPESINAS DE LIMA CALLAO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PAREDES FLORES, JORGE NERY"
+    },
+    {
+     "fecha": "2026-10-26",
+     "hora": "12:51",
+     "salida": "14:10",
+     "visitante": "DAVILA PALOMINO, JUAN FERNANDO",
+     "entidad": "EMPRESA SERVICIOS SZD EIRL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-19",
+     "hora": "11:08",
+     "salida": "12:18",
+     "visitante": "MENESES SIERRALTA, JIMMY ARMANDO",
+     "entidad": "SIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-19",
+     "hora": "11:07",
+     "salida": "12:18",
+     "visitante": "URCIA RÁZURI , ALEJANDRO ARTURO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-16",
+     "hora": "15:29",
+     "salida": "16:57",
+     "visitante": "GUILLEN CHAVEZ, LISBETH BRISEIDA",
+     "entidad": "ONG MANUELA RAMOS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    },
+    {
+     "fecha": "2026-10-16",
+     "hora": "15:29",
+     "salida": "16:57",
+     "visitante": "MILOSLAVICH TUPAC, DIANA MIRIAN",
+     "entidad": "CENTRO DE LA MUJER PERUANA FLORA TRISTAN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BONIFAZ CARMONA, NORA"
+    }
+   ]
+  },
+  {
    "camara": "D",
    "nombre": "Molina Soto, Nathaly Milagros",
    "sigla": "PBG",
@@ -83243,462 +83699,6 @@
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "LOPEZ SIFUENTES, JEMIS YENER"
-    }
-   ]
-  },
-  {
-   "camara": "S",
-   "nombre": "Bonifaz Carmona, Nora",
-   "sigla": "PBG",
-   "total": 54,
-   "al_congresista": 41,
-   "dias": 22,
-   "por_mes": {
-    "2026-09": 11,
-    "2026-10": 20,
-    "2026-11": 21,
-    "2026-12": 2
-   },
-   "top_entidades": [
-    [
-     "ONG MANUELA RAMOS",
-     2
-    ],
-    [
-     "FRENTE CAÑERIOS",
-     2
-    ],
-    [
-     "MUNICIPALIDAD PROVINCIAL DE COTABAMBAS-APURIMAC",
-     2
-    ],
-    [
-     "SIN INST",
-     2
-    ],
-    [
-     "EX EMBAJADOR",
-     1
-    ],
-    [
-     "SINDICATO NACIONAL CENTRO FEDERAL",
-     1
-    ],
-    [
-     "ESSALUD",
-     1
-    ],
-    [
-     "ENTIDAD PÚBLICA - SINDICATO ESSALUD",
-     1
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     54
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-12-01",
-     "hora": "13:39",
-     "salida": "14:52",
-     "visitante": "SORDO ARIAS, KABU",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARCA PALOMINO, LUIS MIGUEL ALEJANDRO"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "11:47",
-     "salida": "11:54",
-     "visitante": "RODRIGUEZ CONTRERAS, ANDY YEFERSON",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "09:23",
-     "salida": "10:34",
-     "visitante": "CASTAÑEDA MENDEZ, JORGE JUAN",
-     "entidad": "EX EMBAJADOR",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "15:33",
-     "salida": "17:55",
-     "visitante": "RAMOS VALLADOLID, JOSÉ FABIÁN",
-     "entidad": "SINDICATO NACIONAL CENTRO FEDERAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "15:32",
-     "salida": "17:55",
-     "visitante": "CORDOVA ROJAS, JESUS",
-     "entidad": "ESSALUD",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "15:32",
-     "salida": "17:55",
-     "visitante": "CUBILLAS PILLCO, YVONNE GRETTA",
-     "entidad": "ENTIDAD PÚBLICA - SINDICATO ESSALUD",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "15:31",
-     "salida": "17:55",
-     "visitante": "PALOMINO VEGA , JORGE LUIS",
-     "entidad": "SINDICATO NACIONAL DE ESSALUD",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFACIO CARRANZA, GELBER JIMMY"
-    },
-    {
-     "fecha": "2026-11-18",
-     "hora": "11:14",
-     "salida": "11:49",
-     "visitante": "COMUN GAVILAN, JUAN CARLOS",
-     "entidad": "GOBERNADOR ELECTO DE HUANCAVELICA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "10:18",
-     "salida": "13:46",
-     "visitante": "DADOR TOZZINI, MARIA JENNIE",
-     "entidad": "COORDINADORA NACIONAL DE DERECHOS HUMANOS",
-     "motivo": "NORMAL - MESA DE TRABAJO - DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "10:17",
-     "salida": "13:46",
-     "visitante": "DÍAZ PICASSO, MARGARITA MARIA",
-     "entidad": "CENTRO DE LA MUJER PERUANA FLORA TRIZTAN",
-     "motivo": "NORMAL - MESA DE TRABAJO - DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "10:17",
-     "salida": "13:46",
-     "visitante": "GUILLEN CHAVEZ, LISBETH BRISEIDA",
-     "entidad": "ONG MANUELA RAMOS",
-     "motivo": "NORMAL - MESA DE TRABAJO - DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "10:16",
-     "salida": "13:46",
-     "visitante": "HERRERA GARCIA, ELIZABETH",
-     "entidad": "ONG MOV.MANUELA RAMOS",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "10:03",
-     "salida": "13:46",
-     "visitante": "MANTILLA FALCON, JULISSA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "09:56",
-     "salida": "13:47",
-     "visitante": "GUERRA ROMERO, CLEA YENIPHER",
-     "entidad": "FLORA TRISTAN",
-     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "09:20",
-     "salida": "13:46",
-     "visitante": "ACCOSTUPA HUAMAN, FELIX",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "09:11",
-     "salida": "13:47",
-     "visitante": "GARAMENDI BERROCAL, MATINIANO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "09:09",
-     "salida": "13:46",
-     "visitante": "GARAY HUAMAN, EDITH PILAR",
-     "entidad": "CENTRO NACIONAL DE LA MUJER PERUANA FLORA TRIZTAN",
-     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "09:07",
-     "salida": "13:46",
-     "visitante": "AYALA CCANTO, NOELIA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "09:04",
-     "salida": "13:46",
-     "visitante": "MARIÑO RUIZ, WILLIAN",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO AVANCES Y DESAFIOS PARA UNA AGENDA POR LA IGUALIDAD - SALA DAVID SAMANEZ",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-09",
-     "hora": "14:58",
-     "salida": "16:12",
-     "visitante": "SILVERA APARI, ESTEBAN SATURNINO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-04",
-     "hora": "15:19",
-     "salida": "17:01",
-     "visitante": "RIVERA BRIOS, YINA MILIZA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-04",
-     "hora": "15:19",
-     "salida": "17:01",
-     "visitante": "SOTOMAYOR GREEN , NILO VICTOR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-11-04",
-     "hora": "11:03",
-     "salida": "11:52",
-     "visitante": "SOBERON GARRETA, DANIELA",
-     "entidad": "AMNISTIA INTERNACIONAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-29",
-     "hora": "15:47",
-     "salida": "17:18",
-     "visitante": "LIZARZABURU HUAMAN, JOSE ANTONIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-29",
-     "hora": "15:46",
-     "salida": "17:18",
-     "visitante": "BERNAOLA ADAUTO, ROLANDO RICARDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-29",
-     "hora": "15:46",
-     "salida": "17:18",
-     "visitante": "RAMOS MALLQUI, KEVIN LUIS RENZO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-29",
-     "hora": "15:46",
-     "salida": "17:18",
-     "visitante": "RAMOS PAUCARPURA , HUMBERTO MARCELINO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-29",
-     "hora": "15:45",
-     "salida": "17:18",
-     "visitante": "CANTA SIFUENTES, ROBERTO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-29",
-     "hora": "15:45",
-     "salida": "17:18",
-     "visitante": "CARDENAS RAMOS, LUIS OSWALDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-29",
-     "hora": "11:50",
-     "salida": "12:54",
-     "visitante": "QUISPE LEDESMA, MAICOL RICHAR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PAREDES FLORES, JORGE NERY"
-    },
-    {
-     "fecha": "2026-10-28",
-     "hora": "16:23",
-     "salida": "17:34",
-     "visitante": "FERNANDEZ MARIN , GILBERTO",
-     "entidad": "FRENTE CAÑERIOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PAREDES FLORES, JORGE NERY"
-    },
-    {
-     "fecha": "2026-10-28",
-     "hora": "16:23",
-     "salida": "17:33",
-     "visitante": "FERNANDEZ FERNANDEZ, KATIA LUCIA",
-     "entidad": "FRENTE CAÑERIOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PAREDES FLORES, JORGE NERY"
-    },
-    {
-     "fecha": "2026-10-28",
-     "hora": "16:23",
-     "salida": "17:33",
-     "visitante": "QUISPE PALMA, LEOPOLDO",
-     "entidad": "PRESIDENTE DE LAS RONDAS CAMPESINAS DE LIMA CALLAO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PAREDES FLORES, JORGE NERY"
-    },
-    {
-     "fecha": "2026-10-26",
-     "hora": "12:51",
-     "salida": "14:10",
-     "visitante": "DAVILA PALOMINO, JUAN FERNANDO",
-     "entidad": "EMPRESA SERVICIOS SZD EIRL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-19",
-     "hora": "11:08",
-     "salida": "12:18",
-     "visitante": "MENESES SIERRALTA, JIMMY ARMANDO",
-     "entidad": "SIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-19",
-     "hora": "11:07",
-     "salida": "12:18",
-     "visitante": "URCIA RÁZURI , ALEJANDRO ARTURO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-16",
-     "hora": "15:29",
-     "salida": "16:57",
-     "visitante": "GUILLEN CHAVEZ, LISBETH BRISEIDA",
-     "entidad": "ONG MANUELA RAMOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-16",
-     "hora": "15:29",
-     "salida": "16:57",
-     "visitante": "MILOSLAVICH TUPAC, DIANA MIRIAN",
-     "entidad": "CENTRO DE LA MUJER PERUANA FLORA TRISTAN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
-    },
-    {
-     "fecha": "2026-10-14",
-     "hora": "16:21",
-     "salida": "16:43",
-     "visitante": "HUAMANI JANAMPA, ROMULO",
-     "entidad": "CONSEJO NACIONAL DE CULTURA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PAREDES FLORES, JORGE NERY"
-    },
-    {
-     "fecha": "2026-10-07",
-     "hora": "10:20",
-     "salida": "10:53",
-     "visitante": "CONTRERAS GAYOSO, DANTE",
-     "entidad": "MUNICIPALIDAD PROVINCIAL DE COTABAMBAS-APURIMAC",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BONIFAZ CARMONA, NORA"
     }
    ]
   },
