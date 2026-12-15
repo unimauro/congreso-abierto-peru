@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-14",
+  "generado": "2026-12-15",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 190,
   "con_comisiones": 190,
-  "informes_representacion": 684,
+  "informes_representacion": 688,
   "viajes": 10
  },
  "perfiles": [
@@ -8112,6 +8112,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-12",
+     "lugar": "Arequipa",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ARANDA-VASQUEZ_12-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-26",
      "lugar": "Arequipa",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/ARANDA-VASQUEZ_26-10-2026.pdf"
@@ -12073,9 +12078,14 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-11",
+     "lugar": "Setiembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FLORES-RUIZ_11-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-15",
      "lugar": "Octubre",
-     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/10/FLORES-RUIZ_15-10-2026.pdf"
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FLORES-RUIZ_15-10-2026.pdf"
     },
     {
      "fecha": "2026-09-01",
@@ -12632,6 +12642,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-11",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/GAVIDIA-RODRIGUEZ_11-12-2026.pdf"
+    },
+    {
      "fecha": "2026-12-04",
      "lugar": "Octubre",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/GAVIDIA-RODRIGUEZ_04-12-2026.pdf"
@@ -13109,6 +13124,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-11",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/VASQUEZ-CHUQUILIN_11-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-19",
      "lugar": "Octubre",
