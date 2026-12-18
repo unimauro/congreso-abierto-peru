@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generado": "2026-12-17",
+  "generado": "2026-12-18",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
  "totales": {
   "perfiles": 190,
-  "con_foto": 190,
+  "con_foto": 189,
   "con_comisiones": 190,
-  "informes_representacion": 690,
+  "informes_representacion": 693,
   "viajes": 11
  },
  "perfiles": [
@@ -3574,6 +3574,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-11",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ALAYZA-MACCERA_11-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-12",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/ALAYZA-MACCERA_12-10-2026.pdf"
@@ -5166,7 +5171,7 @@
    "camara": "D",
    "nombre": "Takayama Jimenez, Liliana Milagros",
    "link": "https://diputados.congreso.gob.pe/diputado/takayama-jimenez-liliana-milagros/",
-   "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Takayama_Jimenes_Liliana_Milagros-300x300.png",
+   "foto": null,
    "comisiones": [
     {
      "organo": "Comisión Especial de Seguimiento y Fiscalización Parlamentaria de las Inversiones y Recursos Públicos Destinados a la Prevención y Atención de los Efectos del Fenómeno de El Niño de la Cámara de Diputados",
@@ -8373,6 +8378,11 @@
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GONZALES-POLAR_03-12-2026.pdf"
     },
     {
+     "fecha": "2026-12-03",
+     "lugar": "Arequipa",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GONZALES-POLAR_03-12-2026-1.pdf"
+    },
+    {
      "fecha": "2026-10-16",
      "lugar": "Arequipa",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/gonzales-polar_16-10-2026.pdf"
@@ -10550,6 +10560,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-16",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/ARMANCANQUI-MORALES_16-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-13",
      "lugar": "Octubre",
