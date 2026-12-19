@@ -3557,6 +3557,7 @@
     {
      "fecha": "2026-12-11",
      "documentos": {
+      "temas": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/16B_ctt_11.dic_.2026_CD-1.pdf",
       "agenda": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-DIPUTADOS-9-10-y-11-12-2026-ACTUALIZADA.pdf",
       "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf"
      }
@@ -3564,6 +3565,7 @@
     {
      "fecha": "2026-12-10",
      "documentos": {
+      "temas": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/16A_ctt_10.dic_.2026_CD-1.pdf",
       "asistencia": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf"
      }
     },
@@ -9943,7 +9945,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-16",
+  "generado": "2026-12-18",
   "fuente": "Reportes de asistencia y votación del Pleno (PDF) · diputados/senado.congreso.gob.pe",
   "nota": "Pases de lista y votaciones validados contra el total oficial al pie de cada bloque; los escaneos se leen con OCR. Licencias (viaje, enfermedad, oficial…) no cuentan como ausencia.",
   "votos": "votaciones[].votos: un carácter por congresista en el orden de camaras[cam].nominal_orden (S sí, N no, A abstención, X ausente, L licencia, R sin respuesta, P presente, - sin dato)."

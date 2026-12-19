@@ -8,10 +8,10 @@
  "totales": {
   "procesos": 350,
   "adjudicados": 255,
-  "monto": 103546022.74,
-  "proveedores": 185,
+  "monto": 104168118.74,
+  "proveedores": 186,
   "postor_unico": 11,
-  "top10_pct": 42.9
+  "top10_pct": 42.6
  },
  "por_anio": {
   "2021": {
@@ -41,7 +41,7 @@
   },
   "2026": {
    "procesos": 75,
-   "monto": 18924951.79,
+   "monto": 19547047.79,
    "postor_unico": 2
   }
  },
@@ -50,7 +50,7 @@
   "Concurso Público": 19954986.44,
   "Licitación Pública": 17925613.1,
   "Contratación Directa": 12173196.71,
-  "Concurso Público Abreviado": 9908200.34,
+  "Concurso Público Abreviado": 10530296.34,
   "Concurso Público de Servicios": 7925670.32,
   "Licitación Pública Abreviada": 3358536.81,
   "Subasta Inversa Electrónica": 1627560.0,
@@ -59,7 +59,7 @@
   "Contratación Internacional": 0
  },
  "por_categoria": {
-  "services": 62444581.09,
+  "services": 63066677.09,
   "goods": 38041786.94
  },
  "proveedores": [
@@ -68,98 +68,98 @@
    "nombre": "ASCENSORES S A",
    "monto": 7781937.22,
    "procesos": 6,
-   "pct": 7.52
+   "pct": 7.47
   },
   {
    "ruc": "20112351150",
    "nombre": "VIDEO BROADCAST S A",
    "monto": 6422904.0,
    "procesos": 3,
-   "pct": 6.2
+   "pct": 6.17
   },
   {
    "ruc": "20553404631",
    "nombre": "DAILY TECHNOLOGY S.A.C.",
    "monto": 6162251.22,
    "procesos": 8,
-   "pct": 5.95
+   "pct": 5.92
   },
   {
    "ruc": "20431217822",
    "nombre": "TELEFÓNICA SERVICIOS AUDIOVISUALES DEL PERÚ SAC",
    "monto": 5240000.0,
    "procesos": 1,
-   "pct": 5.06
+   "pct": 5.03
   },
   {
    "ruc": "20261898706",
    "nombre": "ADEXUS PERU SA",
    "monto": 4625935.34,
    "procesos": 6,
-   "pct": 4.47
+   "pct": 4.44
   },
   {
    "ruc": "20106897914",
    "nombre": "ENTEL PERU S.A.",
    "monto": 3928743.52,
    "procesos": 5,
-   "pct": 3.79
+   "pct": 3.77
   },
   {
    "ruc": "20100041953",
    "nombre": "RIMAC SEGUROS Y REASEGUROS",
    "monto": 2949918.02,
    "procesos": 4,
-   "pct": 2.85
+   "pct": 2.83
   },
   {
    "ruc": "20552075341",
    "nombre": "IMPERIA SOLUCIONES TECNOLOGICAS S.A.C.",
    "monto": 2610500.0,
    "procesos": 4,
-   "pct": 2.52
+   "pct": 2.51
   },
   {
    "ruc": "20601100593",
    "nombre": "INNOVA TECNOLOGIA CORP S.A.C. - INNOVA TC",
    "monto": 2498000.0,
    "procesos": 1,
-   "pct": 2.41
+   "pct": 2.4
   },
   {
    "ruc": "20600018486",
    "nombre": "JRM SOLUTIONS PERU E.I.R.L.",
    "monto": 2200800.0,
    "procesos": 1,
-   "pct": 2.13
+   "pct": 2.11
   },
   {
    "ruc": "20418896915",
    "nombre": "MAPFRE PERU COMPAÑIA DE SEGUROS Y REASEGUROS",
    "monto": 2162026.75,
    "procesos": 4,
-   "pct": 2.09
+   "pct": 2.08
   },
   {
    "ruc": "20388307677",
    "nombre": "CUARZO TRAVEL S.R.LTDA",
    "monto": 1846002.88,
    "procesos": 3,
-   "pct": 1.78
+   "pct": 1.77
   },
   {
    "ruc": "20467534026",
    "nombre": "AMERICA MOVIL PERU S.A.C.",
    "monto": 1814013.7,
    "procesos": 6,
-   "pct": 1.75
+   "pct": 1.74
   },
   {
    "ruc": "20555241811",
    "nombre": "INET PERU S.A.C.",
    "monto": 1802980.0,
    "procesos": 4,
-   "pct": 1.74
+   "pct": 1.73
   },
   {
    "ruc": "20147869887",
@@ -173,21 +173,21 @@
    "nombre": "GLOBAL FUEL SOCIEDAD ANONIMA",
    "monto": 1606280.0,
    "procesos": 4,
-   "pct": 1.55
+   "pct": 1.54
   },
   {
    "ruc": "20100139848",
    "nombre": "ASCENSORES SCHINDLER DEL PERU S A",
    "monto": 1589794.75,
    "procesos": 6,
-   "pct": 1.54
+   "pct": 1.53
   },
   {
    "ruc": "20302061425",
    "nombre": "CONSTRUCTORA CUSA S.A.C. CONTRATISTAS GE NERALES",
    "monto": 1559097.29,
    "procesos": 3,
-   "pct": 1.51
+   "pct": 1.5
   },
   {
    "ruc": "20332970411",
@@ -208,14 +208,14 @@
    "nombre": "PROTECTA S.A. COMPAÑIA DE SEGUROS",
    "monto": 1220097.33,
    "procesos": 2,
-   "pct": 1.18
+   "pct": 1.17
   },
   {
    "ruc": "491005",
    "nombre": "Noovus Technology Business Unit S.A.C. y Adistec Perú S.A.C.",
    "monto": 1189690.0,
    "procesos": 1,
-   "pct": 1.15
+   "pct": 1.14
   },
   {
    "ruc": "1765129",
@@ -243,14 +243,14 @@
    "nombre": "CHUBB PERU S.A. COMPAÑIA DE SEGUROS Y REASEGUROS",
    "monto": 1066127.34,
    "procesos": 1,
-   "pct": 1.03
+   "pct": 1.02
   },
   {
    "ruc": "20340549750",
    "nombre": "CONQUISTADORES REAL SERVICE S.A.",
    "monto": 917112.08,
    "procesos": 2,
-   "pct": 0.89
+   "pct": 0.88
   },
   {
    "ruc": "20522859410",
@@ -271,7 +271,7 @@
    "nombre": "PANA AUTOS S.A.C.",
    "monto": 795423.57,
    "procesos": 1,
-   "pct": 0.77
+   "pct": 0.76
   },
   {
    "ruc": "10067358177",
@@ -299,7 +299,7 @@
    "nombre": "TELEFONICA DEL PERU SAA",
    "monto": 660424.32,
    "procesos": 1,
-   "pct": 0.64
+   "pct": 0.63
   },
   {
    "ruc": "528979",
@@ -313,14 +313,21 @@
    "nombre": "INNOVATION AUDIO S.A.C.",
    "monto": 628000.0,
    "procesos": 1,
-   "pct": 0.61
+   "pct": 0.6
+  },
+  {
+   "ruc": "20602524460",
+   "nombre": "GRUPO C Y J INGENIERIA Y CONSTRUCCION SOCIEDAD ANONIMA",
+   "monto": 622096.0,
+   "procesos": 1,
+   "pct": 0.6
   },
   {
    "ruc": "20603471955",
    "nombre": "CONSULTORES TECNOLOGICOS EMPRESARIALES E.I.R.L.",
    "monto": 616800.0,
    "procesos": 2,
-   "pct": 0.6
+   "pct": 0.59
   },
   {
    "ruc": "20199144961",
@@ -334,7 +341,7 @@
    "nombre": "UNITY PERU S.A.C.",
    "monto": 585557.0,
    "procesos": 2,
-   "pct": 0.57
+   "pct": 0.56
   },
   {
    "ruc": "20602865721",
@@ -418,7 +425,7 @@
    "nombre": "RAM & MAR INGENIEROS S.A.C.",
    "monto": 421591.58,
    "procesos": 1,
-   "pct": 0.41
+   "pct": 0.4
   },
   {
    "ruc": "20553892253",
@@ -446,14 +453,14 @@
    "nombre": "GRIFO J.H.P. E.I.R.LTDA.",
    "monto": 378100.0,
    "procesos": 1,
-   "pct": 0.37
+   "pct": 0.36
   },
   {
    "ruc": "20606750430",
    "nombre": "INTEGRACIONES J & I S.A.C.",
    "monto": 369100.0,
    "procesos": 3,
-   "pct": 0.36
+   "pct": 0.35
   },
   {
    "ruc": "20557084364",
@@ -495,7 +502,7 @@
    "nombre": "CONSORCIO FRAP S.A.C.",
    "monto": 316572.0,
    "procesos": 1,
-   "pct": 0.31
+   "pct": 0.3
   },
   {
    "ruc": "20608345273",
@@ -565,7 +572,7 @@
    "nombre": "CONSORCIO GRIFOSA S.A.C. - INV. Y COM. MAKA S.A.C.",
    "monto": 284810.0,
    "procesos": 1,
-   "pct": 0.28
+   "pct": 0.27
   },
   {
    "ruc": "20550683645",
@@ -586,7 +593,7 @@
    "nombre": "INTEGRITY PERU S.A.C.",
    "monto": 264798.07,
    "procesos": 1,
-   "pct": 0.26
+   "pct": 0.25
   },
   {
    "ruc": "20563636379",
@@ -600,7 +607,7 @@
    "nombre": "ROMA SOLUCIONES INTEGRALES E.I.R.L.",
    "monto": 233800.0,
    "procesos": 2,
-   "pct": 0.23
+   "pct": 0.22
   },
   {
    "ruc": "20556605816",
@@ -614,7 +621,7 @@
    "nombre": "2R BUSINESS ENGINEERING S.A.C",
    "monto": 223750.0,
    "procesos": 1,
-   "pct": 0.22
+   "pct": 0.21
   },
   {
    "ruc": "20511807124",
@@ -677,7 +684,7 @@
    "nombre": "CREAINTER SOCIEDAD ANONIMA CERRADA-CREAINTER S.A.C.",
    "monto": 192199.0,
    "procesos": 2,
-   "pct": 0.19
+   "pct": 0.18
   },
   {
    "ruc": "20603482027",
@@ -740,7 +747,7 @@
    "nombre": "ECO SELVA FORESTAL E.I.R.L.",
    "monto": 170900.0,
    "procesos": 2,
-   "pct": 0.17
+   "pct": 0.16
   },
   {
    "ruc": "20503611792",
@@ -753,13 +760,6 @@
    "ruc": "20607295388",
    "nombre": "GRUPO SIMON CORPORACION S.A.C.",
    "monto": 168440.0,
-   "procesos": 1,
-   "pct": 0.16
-  },
-  {
-   "ruc": "10416801661",
-   "nombre": "RUIZ CABELLO LISSETTE SARITA",
-   "monto": 165100.0,
    "procesos": 1,
    "pct": 0.16
   }
@@ -801,6 +801,7 @@
   "20100017491": "TELEFONICA DEL PERU SAA",
   "528979": "UEZU INGENIEROS CONTRATISTAS S.R.L Y UEZU COMERCIAL S.A.C",
   "20553376328": "INNOVATION AUDIO S.A.C.",
+  "20602524460": "GRUPO C Y J INGENIERIA Y CONSTRUCCION SOCIEDAD ANONIMA",
   "20603471955": "CONSULTORES TECNOLOGICOS EMPRESARIALES E.I.R.L.",
   "20199144961": "BAFING S.A.C.",
   "20601476291": "UNITY PERU S.A.C.",
@@ -1254,11 +1255,13 @@
    "valor_referencial": 226000.0,
    "convocado": "2026-10-05",
    "postores": 40,
-   "monto": 105000.0,
+   "monto": 727096.0,
    "proveedores": [
-    "C.L.D. CONTRATISTAS GENERALES S.A.C."
+    "C.L.D. CONTRATISTAS GENERALES S.A.C.",
+    "GRUPO C Y J INGENIERIA Y CONSTRUCCION SOCIEDAD ANONIMA"
    ],
    "rucs": [
+    "20602524460",
     "20613921002"
    ],
    "adjudicado": "2026-11-06",
