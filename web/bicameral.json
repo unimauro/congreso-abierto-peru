@@ -6,22 +6,22 @@
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
-  "proyectos": 1264,
+  "proyectos": 1266,
   "leyes": 26,
   "congresistas": 191
  },
  "camaras": {
   "D": {
    "nombre": "Cámara de Diputados",
-   "proyectos": 1194,
+   "proyectos": 1196,
    "leyes": 2,
    "archivados": 98,
    "por_estado": {
-    "EN COMISIÓN": 916,
+    "EN COMISIÓN": 897,
     "Archivado de Plano": 95,
+    "CON DICTAMEN": 70,
     "Expediente de propuesta legislativa remitida al senado de la república": 67,
-    "CON DICTAMEN": 51,
-    "PRESENTADO": 22,
+    "PRESENTADO": 24,
     "EN AGENDA DEL PLENO": 21,
     "Retirado por su Autor": 15,
     "ARCHIVADO": 3,
@@ -34,10 +34,10 @@
     "2026-09": 361,
     "2026-10": 264,
     "2026-11": 273,
-    "2026-12": 194
+    "2026-12": 196
    },
    "por_proponente": {
-    "Cámara de Diputados": 931,
+    "Cámara de Diputados": 933,
     "PODER EJECUTIVO": 180,
     "Colegios Profesionales": 30,
     "Poder Judicial": 18,
@@ -48,13 +48,13 @@
     "Senado de la República": 2
    },
    "materias": {
-    "Otros": 270,
+    "Otros": 271,
     "Justicia y penal": 138,
     "Economía y tributación": 105,
     "Educación": 103,
     "Salud": 100,
     "Transporte e infraestructura": 88,
-    "Seguridad y orden": 69,
+    "Seguridad y orden": 70,
     "Declarativa / simbólica": 69,
     "Trabajo y pensiones": 64,
     "Ambiente y recursos": 48,
@@ -67,7 +67,7 @@
     "Inversión, empleo y competitividad": 218,
     "Actualización (periodo anterior)": 204,
     "Capital humano: educación y salud": 163,
-    "Seguridad y Estado de derecho": 158,
+    "Seguridad y Estado de derecho": 160,
     "Otros": 133,
     "Inclusión y protección social": 73,
     "Infraestructura y conectividad": 63,
@@ -112,10 +112,10 @@
     {
      "bancada": "Fuerza Popular",
      "miembros": 41,
-     "proyectos": 123,
+     "proyectos": 125,
      "por_miembro": 3.0,
      "actualizaciones": 1,
-     "pct_desarrollo": 86.9,
+     "pct_desarrollo": 87.1,
      "pct_simbolico": 0.8
     },
     {
@@ -566,7 +566,7 @@
      "codigo": "00551-2026-2031-CD",
      "fecha": "2026-10-07",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES FRENTE A LA VIOLENCIA ESCOLAR GRAVE, EL BULLYING Y EL CIBERBULLYING",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -912,14 +912,14 @@
      "codigo": "00367-2026-2031-CD",
      "fecha": "2026-09-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29719, PARA FORTALECER LA PREVENCIÓN, ATENCIÓN Y ERRADICACIÓN DEL CIBERACOSO ESCOLAR.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
      "codigo": "00195-2026-2031-CD",
      "fecha": "2026-09-10",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL PARA FORTALECER EL RÉGIMEN ADMINISTRATIVO DISCIPLINARIO DEL SECTOR EDUCACIÓN, FRENTE A CASOS DE VIOLENCIA SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES EN INSTITUCIONES EDUCATIVAS PÚBLICAS.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -1195,7 +1195,7 @@
      "codigo": "00074-2026-2031-CD",
      "fecha": "2026-08-20",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA APLICACIÓN EFECTIVA DE MEDIDAS CORRECTIVAS, SOCIOEDUCATIVAS Y DE PREVENCIÓN FRENTE AL ACOSO ESCOLAR (BULLYING Y CIBERBULLYING) COMETIDO POR NIÑOS Y ADOLESCENTES.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -1593,7 +1593,7 @@
      "codigo": "00617-2026-2031-CD",
      "fecha": "2026-10-20",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN AL DOCENTE FRENTE A AGRESIONES COMETIDAS POR ESTUDIANTES EN LAS INSTITUCIONES EDUCATIVAS.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -1743,7 +1743,7 @@
      "codigo": "00555-2026-2031-CD",
      "fecha": "2026-10-09",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PREVENCIÓN DE LA VIOLENCIA ESCOLAR MEDIANTE LA INTEGRACIÓN DE LA SALUD MENTAL EN LA EDUCACIÓN BÁSICA, LA TRANSVERSALIZACIÓN CURRICULAR SOCIOEMOCIONAL Y LA PRECISIÓN DE RESPONSABILIDADES CIVILES Y ADMINISTRATIVAS",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -1984,7 +1984,7 @@
      "codigo": "00735-2026-2031-CD",
      "fecha": "2026-11-03",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS PARA PRIORIZAR LA PROTECCIÓN DE LAS VÍCTIMAS DE ACOSO Y VIOLENCIA ESCOLAR.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -2239,7 +2239,7 @@
      "codigo": "00086-2026-2031-CD",
      "fecha": "2026-08-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS, PARA GARANTIZAR LA RECUPERACIÓN DE LOS ESTUDIANTES VÍCTIMAS DE ACOSO ESCOLAR",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -2689,7 +2689,7 @@
      "codigo": "00673-2026-2031-CD",
      "fecha": "2026-10-26",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, PARA ESTABLECER EL RÉGIMEN DISCIPLINARIO DE LOS ESTUDIANTES EN LAS INSTITUCIONES EDUCATIVAS",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -2968,7 +2968,7 @@
      "codigo": "00459-2026-2031-CD",
      "fecha": "2026-09-29",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS, PARA FORTALECER LAS MEDIDAS FRENTE AL ACOSO Y LA VIOLENCIA ESCOLAR.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -3648,7 +3648,7 @@
      "codigo": "00446-2026-2031-CD",
      "fecha": "2026-09-28",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE LOS ESTUDIANTES FRENTE A LA VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -4345,7 +4345,7 @@
      "codigo": "00630-2026-2031-CD",
      "fecha": "2026-10-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA LA ORIENTACIÓN Y BIENESTAR DEL EDUCANDO (OBE) EN LA LEY N.° 28044, LEY GENERAL DE EDUCACIÓN, PARA FORTALECER LA AUTORIDAD PEDAGÓGICA EN LA EDUCACIÓN BÁSICA.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -5320,7 +5320,7 @@
      "codigo": "00455-2026-2031-CD",
      "fecha": "2026-09-29",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA AUTORIDAD PEDAGÓGICA, LA DISCIPLINA Y LA CONVIVENCIA ESCOLAR.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -5995,7 +5995,7 @@
      "codigo": "00531-2026-2031-CD",
      "fecha": "2026-10-06",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 30 DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, PARA INCORPORAR LA CONDUCTA COMO DIMENSIÓN DE LA EVALUACIÓN INTEGRAL DEL EDUCANDO.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -6615,7 +6615,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/barbaran-reyes-rosangela-andrea/",
    "principal": 7,
-   "firmas": 38,
+   "firmas": 40,
    "simbolicos": 0,
    "actualizaciones": 1,
    "desarrollo": 6,
@@ -6681,7 +6681,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/gamarra-pita-luzmila-maria-del-carmen/",
    "principal": 7,
-   "firmas": 24,
+   "firmas": 26,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -6704,7 +6704,7 @@
      "codigo": "00748-2026-2031-CD",
      "fecha": "2026-11-04",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PREVENCIÓN Y ATENCIÓN DE LA VIOLENCIA ESCOLAR Y REGULA MEDIDAS DE PROTECCIÓN Y VIDEOVIGILANCIA EN LAS INSTITUCIONES EDUCATIVAS.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -7086,7 +7086,7 @@
      "codigo": "00962-2026-2031-CD",
      "fecha": "2026-11-27",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 29719 Y CREA EL NUEVO MARCO NORMATIVO INTEGRAL PARA PREVENIR, ATENDER Y ELIMINAR LA VIOLENCIA ESCOLAR, Y PROMOVER ENTORNOS EDUCATIVOS SEGUROS Y PROTECTORES.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -7234,6 +7234,65 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE IMPLEMENTA LA ALFABETIZACIÓN DIGITAL Y LA FORMACIÓN EN INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN BÁSICA.",
      "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Pacheco Quispe, Marco Antonio",
+   "bancada": "Fuerza Popular",
+   "sigla": "FP",
+   "distrito": "Lima Metropolitana",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/pacheco-quispe-marco-antonio/",
+   "principal": 6,
+   "firmas": 32,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 5,
+   "proyectos": [
+    {
+     "codigo": "01196-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA POLICIAL, LA SEGURIDAD JURÍDICA DE LAS INTERVENCIONES Y EL RESGUARDO AUDIOVISUAL MEDIANTE EL USO PROGRESIVO DE CÁMARAS CORPORALES EN LA POLICÍA NACIONAL DEL PERÚ",
+     "estado": "PRESENTADO",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "01195-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL, EL CÓDIGO PENAL MILITAR POLICIAL Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA SANCIONAR CON CADENA PERPETUA A LOS MIEMBROS DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ QUE INTEGREN ORGANIZACIONES O BANDAS CRIMINALES O LES FACILITEN ARMAS, MUNICIONES Y EXPLOSIVOS, Y ESTABLECE MEDIDAS DE TRAZABILIDAD",
+     "estado": "PRESENTADO",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "01182-2026-2031-CD",
+     "fecha": "2026-12-17",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS PARA ACELERAR EL CIERRE DE BRECHAS DE SERVICIOS BÁSICOS EN LOCALES EDUCATIVOS PÚBLICOS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00821-2026-2031-CD",
+     "fecha": "2026-11-10",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, A FIN DE INCORPORAR LA EDUCACIÓN VIAL Y DE TRÁNSITO COMO CONTENIDO OBLIGATORIO DE LA EDUCACIÓN BÁSICA",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00743-2026-2031-CD",
+     "fecha": "2026-11-03",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA FORTALECER LA EDUCACIÓN BÁSICA EN MATERIA DE TENENCIA RESPONSABLE DE ANIMALES DE COMPAÑÍA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00101-2026-2031-CD",
+     "fecha": "2026-08-31",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL REGISTRO NACIONAL DE MALTRATADORES DE ANIMALES DE COMPAÑIA Y SILVESTRES (RENAMA) Y MODIFICA LA LEY 30407 Y EL CÓDIGO PENAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
     }
    ]
   },
@@ -7714,7 +7773,7 @@
      "codigo": "00586-2026-2031-CD",
      "fecha": "2026-10-15",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS, PARA FORTALECER LA PROTECCIÓN FRENTE A LA VIOLENCIA Y EL ACOSO ESCOLAR.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -7736,7 +7795,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/paucara-paxi-carmela/",
    "principal": 5,
-   "firmas": 31,
+   "firmas": 33,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -8109,7 +8168,7 @@
      "codigo": "00868-2026-2031-CD",
      "fecha": "2026-11-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS PARA FORTALECER LA PREVENCIÓN, ATENCIÓN, SEGUIMIENTO Y CONTRARRESTAR LA VIOLENCIA COMO EL ACOSO ESCOLAR.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -8131,7 +8190,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/figari-mendoza-pier-paolo/",
    "principal": 4,
-   "firmas": 20,
+   "firmas": 21,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -8253,51 +8312,6 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA DE PROTECCIÓN DE LA INFORMACIÓN DOMICILIARIA EN EL DOCUMENTO NACIONAL DE IDENTIDAD.",
      "estado": "EN COMISIÓN",
      "agenda": "Otros"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Pacheco Quispe, Marco Antonio",
-   "bancada": "Fuerza Popular",
-   "sigla": "FP",
-   "distrito": "Lima Metropolitana",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/pacheco-quispe-marco-antonio/",
-   "principal": 4,
-   "firmas": 30,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 3,
-   "proyectos": [
-    {
-     "codigo": "01182-2026-2031-CD",
-     "fecha": "2026-12-17",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS PARA ACELERAR EL CIERRE DE BRECHAS DE SERVICIOS BÁSICOS EN LOCALES EDUCATIVOS PÚBLICOS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00821-2026-2031-CD",
-     "fecha": "2026-11-10",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, A FIN DE INCORPORAR LA EDUCACIÓN VIAL Y DE TRÁNSITO COMO CONTENIDO OBLIGATORIO DE LA EDUCACIÓN BÁSICA",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00743-2026-2031-CD",
-     "fecha": "2026-11-03",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA FORTALECER LA EDUCACIÓN BÁSICA EN MATERIA DE TENENCIA RESPONSABLE DE ANIMALES DE COMPAÑÍA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00101-2026-2031-CD",
-     "fecha": "2026-08-31",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL REGISTRO NACIONAL DE MALTRATADORES DE ANIMALES DE COMPAÑIA Y SILVESTRES (RENAMA) Y MODIFICA LA LEY 30407 Y EL CÓDIGO PENAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
     }
    ]
   },
@@ -8477,7 +8491,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/andrade-salguero-de-alvarez-gladys-griselda/",
    "principal": 3,
-   "firmas": 16,
+   "firmas": 18,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -8553,7 +8567,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/columbus-murata-diethell/",
    "principal": 3,
-   "firmas": 26,
+   "firmas": 28,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -9018,7 +9032,7 @@
      "codigo": "00911-2026-2031-CD",
      "fecha": "2026-11-23",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CONVIVENCIA ESCOLAR Y REGULA MEDIDAS PARA PREVENIR Y ATENDER LA VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA.",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -9226,7 +9240,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/quezada-castro-geanmarco-antonio/",
    "principal": 2,
-   "firmas": 17,
+   "firmas": 19,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 1,
@@ -9518,7 +9532,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/salas-rivera-alexander/",
    "principal": 1,
-   "firmas": 15,
+   "firmas": 17,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 1,
@@ -9598,7 +9612,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/beteta-rubin-karina-juliza/",
    "principal": 0,
-   "firmas": 30,
+   "firmas": 32,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -9630,7 +9644,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/leiva-baylon-leticia-maruja/",
    "principal": 0,
-   "firmas": 16,
+   "firmas": 18,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -10848,6 +10862,24 @@
   }
  ],
  "proyectos": [
+  {
+   "codigo": "01196-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-21",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA POLICIAL, LA SEGURIDAD JURÍDICA DE LAS INTERVENCIONES Y EL RESGUARDO AUDIOVISUAL MEDIANTE EL USO PROGRESIVO DE CÁMARAS CORPORALES EN LA POLICÍA NACIONAL DEL PERÚ",
+   "estado": "PRESENTADO",
+   "agenda": "Seguridad y Estado de derecho",
+   "autor": "Pacheco Quispe, Marco Antonio"
+  },
+  {
+   "codigo": "01195-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-21",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL, EL CÓDIGO PENAL MILITAR POLICIAL Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA SANCIONAR CON CADENA PERPETUA A LOS MIEMBROS DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ QUE INTEGREN ORGANIZACIONES O BANDAS CRIMINALES O LES FACILITEN ARMAS, MUNICIONES Y EXPLOSIVOS, Y ESTABLECE MEDIDAS DE TRAZABILIDAD",
+   "estado": "PRESENTADO",
+   "agenda": "Seguridad y Estado de derecho",
+   "autor": "Pacheco Quispe, Marco Antonio"
+  },
   {
    "codigo": "01194-2026-2031-CD",
    "camara": "D",
@@ -13641,7 +13673,7 @@
    "camara": "D",
    "fecha": "2026-11-27",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 29719 Y CREA EL NUEVO MARCO NORMATIVO INTEGRAL PARA PREVENIR, ATENDER Y ELIMINAR LA VIOLENCIA ESCOLAR, Y PROMOVER ENTORNOS EDUCATIVOS SEGUROS Y PROTECTORES.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Duarte, Georgina",
    "com": [
@@ -14269,7 +14301,7 @@
    "camara": "D",
    "fecha": "2026-11-23",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CONVIVENCIA ESCOLAR Y REGULA MEDIDAS PARA PREVENIR Y ATENDER LA VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Castrejon Fernandez, Segundo Juan",
    "com": [
@@ -14795,7 +14827,7 @@
    "camara": "D",
    "fecha": "2026-11-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS PARA FORTALECER LA PREVENCIÓN, ATENCIÓN, SEGUIMIENTO Y CONTRARRESTAR LA VIOLENCIA COMO EL ACOSO ESCOLAR.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Cahuaza Mitivire, Oswar Elbis",
    "com": [
@@ -16239,7 +16271,7 @@
    "camara": "D",
    "fecha": "2026-11-04",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PREVENCIÓN Y ATENCIÓN DE LA VIOLENCIA ESCOLAR Y REGULA MEDIDAS DE PROTECCIÓN Y VIDEOVIGILANCIA EN LAS INSTITUCIONES EDUCATIVAS.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Gamarra Pita, Luzmila María del Carmen",
    "com": [
@@ -16397,7 +16429,7 @@
    "camara": "D",
    "fecha": "2026-11-03",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS PARA PRIORIZAR LA PROTECCIÓN DE LAS VÍCTIMAS DE ACOSO Y VIOLENCIA ESCOLAR.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Muedas Balbiese, Cesar Augusto",
    "com": [
@@ -17153,7 +17185,7 @@
    "camara": "D",
    "fecha": "2026-10-26",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, PARA ESTABLECER EL RÉGIMEN DISCIPLINARIO DE LOS ESTUDIANTES EN LAS INSTITUCIONES EDUCATIVAS",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Aranda Vasquez, Christian",
    "com": [
@@ -17677,7 +17709,7 @@
    "camara": "D",
    "fecha": "2026-10-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA LA ORIENTACIÓN Y BIENESTAR DEL EDUCANDO (OBE) EN LA LEY N.° 28044, LEY GENERAL DE EDUCACIÓN, PARA FORTALECER LA AUTORIDAD PEDAGÓGICA EN LA EDUCACIÓN BÁSICA.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Gonzales Delgado, Gabriel Robertino",
    "com": [
@@ -17835,7 +17867,7 @@
    "camara": "D",
    "fecha": "2026-10-20",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN AL DOCENTE FRENTE A AGRESIONES COMETIDAS POR ESTUDIANTES EN LAS INSTITUCIONES EDUCATIVAS.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Yonz Nuñez, Mady Veronica",
    "com": [
@@ -18214,7 +18246,7 @@
    "camara": "D",
    "fecha": "2026-10-15",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS, PARA FORTALECER LA PROTECCIÓN FRENTE A LA VIOLENCIA Y EL ACOSO ESCOLAR.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Meza Rivera, Flor de Jesús",
    "com": [
@@ -18596,7 +18628,7 @@
    "camara": "D",
    "fecha": "2026-10-09",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PREVENCIÓN DE LA VIOLENCIA ESCOLAR MEDIANTE LA INTEGRACIÓN DE LA SALUD MENTAL EN LA EDUCACIÓN BÁSICA, LA TRANSVERSALIZACIÓN CURRICULAR SOCIOEMOCIONAL Y LA PRECISIÓN DE RESPONSABILIDADES CIVILES Y ADMINISTRATIVAS",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Arminta Valencia, Marleny Bibiana",
    "com": [
@@ -18646,7 +18678,7 @@
    "camara": "D",
    "fecha": "2026-10-07",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES FRENTE A LA VIOLENCIA ESCOLAR GRAVE, EL BULLYING Y EL CIBERBULLYING",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
@@ -18890,7 +18922,7 @@
    "camara": "D",
    "fecha": "2026-10-06",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 30 DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, PARA INCORPORAR LA CONDUCTA COMO DIMENSIÓN DE LA EVALUACIÓN INTEGRAL DEL EDUCANDO.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Peralta Jorpa, Máximo",
    "com": [
@@ -19758,7 +19790,7 @@
    "camara": "D",
    "fecha": "2026-09-29",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS, PARA FORTALECER LAS MEDIDAS FRENTE AL ACOSO Y LA VIOLENCIA ESCOLAR.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Palomino Casavilca, Catherin Norma",
    "com": [
@@ -19807,7 +19839,7 @@
    "camara": "D",
    "fecha": "2026-09-29",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA AUTORIDAD PEDAGÓGICA, LA DISCIPLINA Y LA CONVIVENCIA ESCOLAR.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Krklec Torres, Frank",
    "com": [
@@ -19918,7 +19950,7 @@
    "camara": "D",
    "fecha": "2026-09-28",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE LOS ESTUDIANTES FRENTE A LA VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Rocha Gallegos, Roxana María",
    "com": [
@@ -20817,7 +20849,7 @@
    "camara": "D",
    "fecha": "2026-09-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29719, PARA FORTALECER LA PREVENCIÓN, ATENCIÓN Y ERRADICACIÓN DEL CIBERACOSO ESCOLAR.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Villanueva Calderón, Juan Amilcar",
    "com": [
@@ -22712,7 +22744,7 @@
    "camara": "D",
    "fecha": "2026-09-10",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL PARA FORTALECER EL RÉGIMEN ADMINISTRATIVO DISCIPLINARIO DEL SECTOR EDUCACIÓN, FRENTE A CASOS DE VIOLENCIA SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES EN INSTITUCIONES EDUCATIVAS PÚBLICAS.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Villanueva Calderón, Juan Amilcar",
    "com": [
@@ -24017,7 +24049,7 @@
    "camara": "D",
    "fecha": "2026-08-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS, PARA GARANTIZAR LA RECUPERACIÓN DE LOS ESTUDIANTES VÍCTIMAS DE ACOSO ESCOLAR",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "Isla Rojas, Azucena",
    "com": [
@@ -24165,7 +24197,7 @@
    "camara": "D",
    "fecha": "2026-08-20",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA APLICACIÓN EFECTIVA DE MEDIDAS CORRECTIVAS, SOCIOEDUCATIVAS Y DE PREVENCIÓN FRENTE AL ACOSO ESCOLAR (BULLYING Y CIBERBULLYING) COMETIDO POR NIÑOS Y ADOLESCENTES.",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Capital humano: educación y salud",
    "autor": "De Paz Lancho, Leo Miguel",
    "com": [
@@ -25845,6 +25877,26 @@
  ],
  "recientes": [
   {
+   "codigo": "01196-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-21",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA POLICIAL, LA SEGURIDAD JURÍDICA DE LAS INTERVENCIONES Y EL RESGUARDO AUDIOVISUAL MEDIANTE EL USO PROGRESIVO DE CÁMARAS CORPORALES EN LA POLICÍA NACIONAL DEL PERÚ",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Seguridad y Estado de derecho",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01195-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-21",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL, EL CÓDIGO PENAL MILITAR POLICIAL Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA SANCIONAR CON CADENA PERPETUA A LOS MIEMBROS DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ QUE INTEGREN ORGANIZACIONES O BANDAS CRIMINALES O LES FACILITEN ARMAS, MUNICIONES Y EXPLOSIVOS, Y ESTABLECE MEDIDAS DE TRAZABILIDAD",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Seguridad y Estado de derecho",
+   "riesgo_fiscal": false
+  },
+  {
    "codigo": "01194-2026-2031-CD",
    "camara": "D",
    "estado": "PRESENTADO",
@@ -26222,26 +26274,6 @@
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 32107, LEY QUE PRECISA LA APLICACIÓN Y LOS ALCANCES DEL DELITO DE LESA HUMANIDAD Y CRÍMENES DE GUERRA EN LA LEGISLACIÓN PERUANA.",
    "proponente": "Colegios Profesionales",
    "agenda": "Seguridad y Estado de derecho",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01161-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-15",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 713, CONSOLIDAN LA LEGISLACIÓN SOBRE DESCANSOS REMUNERADOS DE LOS TRABAJADORES SUJETOS AL RÉGIMEN LABORAL DE LA ACTIVIDAD PRIVADA.",
-   "proponente": "PODER EJECUTIVO",
-   "agenda": "Inversión, empleo y competitividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01160-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-15",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 31989 Y RESTITUYE LA PRIMERA DISPOSICIÓN COMPLEMENTARIA FINAL DEL DECRETO LEGISLATIVO 1607.",
-   "proponente": "Colegios Profesionales",
-   "agenda": "Otros",
    "riesgo_fiscal": false
   }
  ]
