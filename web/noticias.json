@@ -9,8 +9,12 @@
   {
    "camara": "D",
    "nombre": "Zunini Yerren, Ernesto Alonzo",
-   "total": 38,
+   "total": 43,
    "medios": [
+    [
+     "Willax",
+     7
+    ],
     [
      "La República",
      7
@@ -20,16 +24,12 @@
      5
     ],
     [
-     "Willax",
-     4
+     "Diario Expreso",
+     3
     ],
     [
      "Canal N",
      3
-    ],
-    [
-     "El Comercio Perú",
-     2
     ]
    ],
    "temas": [
@@ -38,6 +38,36 @@
     "Minería y Reinfo"
    ],
    "items": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Beto Ortiz cuestiona a Ernesto Zunini por asistir a discoteca de Juanjuí en semana de representación: \"Es una vergüenza\"",
+     "medio": "Willax",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSENJLWw5Nkx4RzE0VU9ETjVSZDBvUFZweFVfTjZDQ0treGdDbXpzYmF0dEE3S0tkX2JLSHRjMlpZblFsbkRVa1U4akNkQlI4NHRuSldRdzBOMGpTYTJxN295SzFPUmNPWGNxMFZPZWR2bkZ5bXZlRGVXeFJGZWp3WFd1Ul9pRWlCZWMyQUw1emtCdGZUT2MzNDd2U29jLW8?oc=5"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Ernesto Zunini es captado juergueando en discoteca de Juanjuí durante semana de representación",
+     "medio": "Willax",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVFwR0Z2UUprYmJJMHJjelo1Vy0teFYxZWo3d2loWnNVT2J1amxRR1B5QnRwQWw0T2lsSmdldkFOeHpUQmNxMlFkeFRGSGNEc28wdlRBRmpHWmlLZ3pNSzh0RWZNLU1jUXBCQmpFdEVDNDh2NzNPM01BczZWU1pXTDluUDJHaDlI?oc=5"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Raúl Noblecilla lapida a Ernesto Zunini tras ser captado en discoteca: \"Lambayeque se ahoga entre lluvias y tú en tragos\"",
+     "medio": "Willax",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWs2QmdrVW4xNkFOSEdPc1J3WTJ1SWF6VzNaTDlSdm5BWGJSaUtqTHhqNEt6eWdFcGRtbWRXbi1XWjJQZGpHM3BzbHlXMVZIcng1WEVuSE1CZmloVXNfYjJRYmNJQlJncWVid2lqRUhjMHg0S2RDTllCUXVqeUNNNHRHVGxQd190V1B5RmlJS0oyWlllemc?oc=5"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Ernesto Zunini fue captado en discoteca de Juanjuí durante la reciente semana de representación",
+     "medio": "Diario Altavoz",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2Z6cUNHUGhfakN4VEQzRlZ3SDJWakl5NTJsanhtdFBXNVktTG5raUh1ZS14Uk5ob2JOaUktT2tKRmwweHBYUXZxd0M5NjF5UlVOVnNrUWlMbnltQUZoUjRnb0VsS0c2NTJfeVVvRmh0eHJyak45Smg5V3BMdkhGeEEyT0syNHpNb3V5akhLUUw4NGpmcU1VeExnMndjZFpSTHVMRHRoMElsNnJnSnhFZDVJMG9yaUlEUzY0Y3M5WDg?oc=5"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Congresista Ernesto Zunini es captado en discoteca durante semana de representación",
+     "medio": "Cosmos Televisión",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzY0U01mNW5uM1AzemZXRXhkVjJydERUYnpPVi0xQTlwNjlRVVhoeFVjaWJLN2c4RXA1bGt3REVMXzFJZ3NRS0g1T0NRNUc5WGtTQ0I5YjBlNTdEOE92N1RhNjFfZ1Zzb1Ffbm4zMktPWUZSeHlJN1dqSnNtRWxveHEzdk5IZ2VOdWRrQXNOSEpqb192cTUzdmhQRGU3QXZSOWNfRWtWdXpEcV9S?oc=5"
+    },
     {
      "fecha": "2026-12-18",
      "titulo": "Ernesto Zunini cuestiona la designación de Martha Moyano: \"Este gobierno prioriza las lealtades políticas sobre la capacidad técnica”",
@@ -57,46 +87,16 @@
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnBScFRpSW02Q3c3RWFPZFl1RU1yblhhcUlhQ1ZJMDBTWEh6eXl1S01hZ1pzV28yYl82X0JoemltMXJOUUkyTERtcVJBeU5aUG1qTTRmTjBMN05tNnVLNEtRX3A0VUxJbUVVeW5BenNoTHdPV214SHgzT0FCMW5GVVFxVXgwNU5kWTFiMFk1d0pZMkhzZGNueEgxSjRXSE9YdmV2c1hmSW42VTJhMG5uSnhLZlVIUUZHSUUybm0wR0RHTTZOMzFRbFd3NUptR0MySW1DOWE1OE5FVG9famVqWTBrR19neFl3U0FhRU14ZHBuVzJEOUFLeWZjbHF2VmfSAZMCQVVfeXFMUDZZcWJfWmREUzVCcFM3bGZQLVFHeFBKMmtmcndJZGdOTXBsaU1fTXRxNVEyajlIYlRRQTFKN19VbWhEbzJacW1mazdLLXFRNzZNRXdvVkdfVHotV1VtSC03VlpJYnFyNV9HUGhNOXBOaGlsRzVUWDRHdlpDUm9qUXpud1plaDNDYVpTV0V0ZlhkWmt6dmFKVHpIMUY5UmhmNTlfMDVsSEh6eDc4a2JVWDJtYldja3F5SmtzUEpTZUNZN3ZxMW9GSU9RZ2RlN2JVWEhId0lyTjNhNXhrYS0zUWoxblBRYzFJNE05eG9oTUZsNWRsUTZwdERkbWpvRDh1ek9xZlpMZURNMWpWVlJaeWgwcUE?oc=5"
     },
     {
+     "fecha": "2026-12-11",
+     "titulo": "Juntos por el Perú: Ernesto Zunini exige explicaciones a diputados ausentes durante votación contra Carlos Espá",
+     "medio": "Diario Expreso",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSHBYX1VTbFRuTmNLNUI2U3lJcGc5RWZ1WjVwYjNTTXdoMUw5VFlGZl80Qmx1RkVLTnlQRDFiZGlmMlkwYlM4TG5udzlqYTlrVTVDSFNmN1R6UUFTSDd2U2RwN3h6enB6YkpJS050dUR3Rjl5b2drUnMxUWZjZHBDMUYybXhDOEVRTVNfaVhsV2Z0U1dlOTdKUGdDOXR4S3ZZa0NsR3ZPN2o4NlhMX1dGYW1iWkxIRHcwdnB4aEp4R1M1dVdRZGs1cFF3cFVaV2QxeGlXbWxNel9TcGlPM2x3M1JRUEp4YlhMWFFxeTFDeFp6TUhrOG9vNWZ3VEo5bnV4dDJCNmJZek93T2haV0xWRmdrazRVZUhLX2tWc1BYdW1pM1ZoTnNn?oc=5"
+    },
+    {
      "fecha": "2026-12-08",
      "titulo": "Diputada Rossana Alayza responde a Ernesto Zunini tras empujón: \"Si no sabe gestionar sus frustraciones, es su asunto\"",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOeDBwbzlDSGdpbU5DRHViTHcxeV9RNEZQNnlwMng1cGVGOVVUNnZBVjJ5QlAzbEVOekQ1WlluM2FibGtRS1hxWF9aYmF0Mmp5b3FTNGpvUEg3anExaWIxZ1gxZEtlZUZqZmk0d2NNNnlhQUVSSWdlSUM1Nk9JYUN6NnZxY2Y0Qy1EYk5uRjdkbEtrbFVKOE9PQzRldGtIbG1mcUtVNndFVkhud2FzUHhtUjJxOWN1OWVKaUlmbWNlWkk1YkJPMmZSbm1QdnFFVVJqZTlFYUFpZlJOd0JYT05KSXp1QzhURmR1cWFGRzY5QzItQWozc1ZEZWRwLUNBYkxHYzRnOWVUcEUxUUljd2p2VGdweWtOQ2J3UGZRNERKNFN1cVNi?oc=5"
-    },
-    {
-     "fecha": "2026-12-08",
-     "titulo": "Ernesto Zunini y Rossana Alayza: congresistas bajo la lupa por sus coincidencias políticas y su viaje a China",
-     "medio": "Willax",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2F1X1Npejdaal9vaGtKRnRpMnZzaXpjVHVhYnpUNlF0RFBoZ3VvQmUwSkM4M2RtVks4cC1vZkdvaHZJTG9ienZYbzJTYmswMXJ2U1NwRldERlFxQ0cyRTNTQk9MVl9JTHNjY1pXb3VBN2U1SlU4c19Ed0tWQktYUTRxQTB0TW9zQUZ1Ynh2cVBQa1BqbUV0ZlFkaDc2RUc3aHV2b0J3T01mc0RPUTNBZnd2aG55UEFad25hU2dMZlZnaWhyOEV3RldlQWxLY3Iz?oc=5"
-    },
-    {
-     "fecha": "2026-12-07",
-     "titulo": "Ernesto Zunini sobre empujón a diputada Rossana Alayza en el Congreso: “Fue un exceso, fue una actitud inadecuada”",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdFFUYmVDYmdESWtVbXZkTWdET0JYeUZoMlJ1QjI1UVNXSm5MNjJCNEJZV1ZYOHk3TXhYWllHZFEwVmxURnZvQ2ptY282eTdWX0lRYVgzRS1KRE15SXNLU1F0cmNXTGVWbFNsenVzMkJ6M0dVYWEyek5PdlJ0REY5dWxKY3VCSzQ0YnBoU0RJMFp0T0U2VUdoMU9YSXhBN25zTkxaRUhDY0Eza1ZGajFDMEpYN2oyS0g1WTF3UlJMWjc3SUFmeVBvTlI2aHBKLTBvS3ZBV0ZTOWd6WG5PTTdsQmlwWEh5d9IBgAJBVV95cUxQZjZjNDFZNWU2ZTJ1cTJJdjVES1g0M0FpZGMtVDBrY3NGdHluWEcxZ3Z4Tl9IVVpwWW9uRTA4aUpBVTZZekVCeXdkX0doQnZhaXUwZ3JwM096cDNzLVgycGlYMXI4UERhS3YyOGFqV0Y5cHlyVjFoTFl3VG45SktsUkVib1FRdFhwc0R6MUhPZmRocmdBTGFGdndWWHlvc09yQkVtWHFuLWhBcF9mWEVMMkRVOVQzaGpNamVxRWVkTDdYQlpLeG9GOVF1djFtc0hydVJ0X2FseTMzMnBFaWZhbXpZN1laTDk1WGNnT1NFS2dCTy1hYjRnZGViSDV1UERR?oc=5"
-    },
-    {
-     "fecha": "2026-12-07",
-     "titulo": "Rossana Alayza rompe su silencio tras empujón de Ernesto Zunini: \"Si no sabe gestionar sus frustraciones, es su asunto\"",
-     "medio": "Willax",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2EtY0VUeUllU0FLRkdMOGQ0b2ZBcWVqMVUyWnpsZEh2UlB2LTJ5OEFRZGhpZTJnMnlkRjhtNGIta3llNC1qaTM5TWstUmVWakY4WW1wTHM0eUlnT251X3ZVRWQzMUhJNV9UVEVvb1ZURGp1UEw4b3VsWmRTNVQ1LWxCUUdMVWdZOGo5a3JOSjg2V2Za?oc=5"
-    },
-    {
-     "fecha": "2026-12-05",
-     "titulo": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura",
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkk0VUIzdG85ZllLS1JHUU5SeEpuajUzNFU3X3FvcktXdDV4eWFkZU90TW1uaGxEd05fSHZ0UVpYUGN0NFhVemdVS3VSZjNIZUE2d2hfbE51ckU2LXdQc2FtR0ZuSHZrT0JPM2Q1R0xvaE9EZE5DVDFwTkc2TjZjVUFhTThlV2ZMTHVYOC1nSE02TzlPdXhCSExvY0ZkUXhLMWZuTHUtRnMxLWJDa19LdTlTRGVDSFRhaHF4X0oxTjdHVWd3Yk83S25sT09XcWp4YzkwNGFXWm5GOXIwMWRaNE1pbVFCMEt6akdvY05ndWI1OVBWamZfTkpwYVU4c0xqakFmUtIBigJBVV95cUxNR2o1ODJiWE04Um5MVzJnNXMxcjJYeU1UOE52RV9sUHlMMWtKU1pwQm9wZ2ROZUFxUVYwS0REakZmQkRDTmZ5d1l6R3BZZmtwd0NoWV81Tkc2T1dkOWoxdFMwRk1BN3ZwZXFwZXBGVlNSZncyTXdoZEVQdDFUbk56MFRNZkhwUHJ1bzNYOVJrWkQxQVRRSm53eWl2bmx0V3ota1NTcmpXQURiYjVvZTQtZS04cGtxcHBWci1oeTFPSEc5UmN0NDJTOEhyMDloOEoyUFFvOUY4YW1kNFU4OUd4T25kUGhHaXVNYXBld1hKeWFSRmZEVXg1bzQyUkYzX1hvQlhGRWd6TENldw?oc=5"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "Beto Ortiz arremete contra Ernesto Zunini por empujar a Rossana Alayza: \"No le han enseñado que a las mujeres no se les toca\"",
-     "medio": "Willax",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUnAwZVJIbDAyZzI2bkpGbmhEanFtZkViVVVVdHhuQlR4TTdGR20xRVloblc4aUZ3Q2hmWlpuZWtfYnJPR3N3WXZpU0QwQ1BYd3RaZmJRY28xSGJSMXRtS3NSb3hndnl6VC1yZmlYUGE0VkNZTV9DSllrbThSdWRXSjV6Qk9raE1PN2JqZFhpNVIwQkFUUWc?oc=5"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Ernesto Zunini: “No ha emitido una sola norma para enfrentar el fenómeno del Niño”",
-     "medio": "Epicentro TV",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjRxQWl1RFE2eUhrNDJTSk4xcWtWek1nSVEwbGl6ZFFiYnZsYndrYk5xRURUR005YWxhZmo4UEN1RFk1MFViM0dRMmxvUW9VQUxMU1B5YldTN2lnaFFuX2NrUFp4MEFqZWNZS2ZLTFQ1Um1xSVhBaFNfRUFvaE02UGMzd0VvVWRiQWF4bHZocmZBdEp2LUFSd1FheDJzYWpYU1Vz?oc=5"
     }
    ]
   },
@@ -110,24 +110,32 @@
   },
   {
    "camara": "D",
+   "nombre": "Isla Rojas, Azucena",
+   "total": 0,
+   "medios": [],
+   "temas": [],
+   "items": []
+  },
+  {
+   "camara": "D",
    "nombre": "De Paz Lancho, Leo Miguel",
-   "total": 71,
+   "total": 70,
    "medios": [
     [
      "Congreso",
-     10
+     11
     ],
     [
      "Pulzo",
      5
     ],
     [
-     "Bogota.gov.co",
+     "La Patria Bolivia",
      4
     ],
     [
-     "La Patria Bolivia",
-     3
+     "Bogota.gov.co",
+     4
     ],
     [
      "Secretaría Distrital de Gobierno de Bogotá",
@@ -136,8 +144,8 @@
    ],
    "temas": [
     "Salud y educación",
-    "Denuncias y controversias",
-    "Seguridad"
+    "Seguridad",
+    "Elecciones y reformas"
    ],
    "items": [
     {
@@ -166,21 +174,9 @@
     },
     {
      "fecha": "2026-12-17",
-     "titulo": "El camarada Nguyen Khac Dinh fue elegido presidente del Comité de Paz de Vietnam.",
-     "medio": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMXk2Ym9LY0szSXpQYmxCWk8xVFQxSVZ1Sm8xeXhpYkpHcjQ3RXItejZXcDJsM2staEE1RUREaWluN18zVjJhU3FsRDlWQldLNlB4eDJnZ3VaWTNmYTUwNEI2ZUVwYk0wU0FBRF9qWVhHTWZ4ZXFjSWRsVjVsRXY4V2loLVp6alY3b2dvTjItTkFwdmdSWjRfaHRkNVN2MlE?oc=5"
-    },
-    {
-     "fecha": "2026-12-17",
      "titulo": "El señor Nguyen Khac Dinh fue elegido presidente del Comité de Paz de Vietnam.",
      "medio": "Vietnam.vn",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ25lbTQzLTJtTXRSbzBBclJQd29SUTZKWlFwNFE4Ukw2LWFQemc1WEw0dG1RU2V6VjduQjNIbFI0bTdqMlZ0R0prUndWaGpUZmNUOElVZTZ0XzJNdUhsT0MyamxIZzNib2lSaldVVlZrcGx4WnZnejh0OV9wM1pqZDdPZGZ4VUVqbUdLbDJxR3c4WDFQckZ5RA?oc=5"
-    },
-    {
-     "fecha": "2026-12-16",
-     "titulo": "Leo De Paz sobre caso Heber López: “Por ética debería renunciar”",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZTQyWTByMmpGUGcyNWx6ZXF1NlF4blBtbzRoQS1JbE8wbHpZdU5scEs5bmMtdmpzYkttNlRnRDZta1FyT05KZjZOSDJjWkhWaTVldmlRcFI4S0FPS3ZocW84bmgyRy1tWEl0YUtvVmtoalQ5NVJ3Q3lyTEtWMHpMQncyTGc1XzJLRHY1ei1vSGNCQUVOMnc?oc=5"
     },
     {
      "fecha": "2026-12-12",
@@ -199,16 +195,20 @@
      "titulo": "Promueve Congreso integración y cultura de paz con sesión de zumba",
      "medio": "Diario Evolución",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmpwXy1tTGR2RXJQYmRiaUd3dmpTTnVYa3VvX0cyU1pUSTh2UWZQTWZLUmI5dEdTeC12Y0JiQkNiMjg5Q1ZkRjRaV2FwSlQ0aW13Z3BFYmxZVG5sRlhvQ09FcGstbE9odElxYzJpU2NLRjZUWHN5VFRJbGxTcWVWSFFGcEJRZUIzNGtlSExjQjkxQVgzTFl5VFViSGRualZFT1U4eA?oc=5"
+    },
+    {
+     "fecha": "2026-12-04",
+     "titulo": "ANALIZAN EN EL CONGRESO DE JALISCO RETOS DE EDUCACIÓN, SALUD MENTAL Y COMUNICACIÓN PARA FORTALECER LA CULTURA DE PAZ | Sitio Web del Congreso de Jalisco",
+     "medio": "Congreso del Estado de Jalisco",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dlSUE1b2l6Tmoya3JUWTcyak9KQm91VzJxNHNlOExtOUhoX19rbjZCcmVIMTlEOHdQWWRPZGRJN1dfQXBwTDlITHdoSm8wemZiZEJyVXotOThXMkVfQ1ZLbFhFOE03eEtySUxwcFc3YW9MVTZ0b0NJRFNBQ2s2UDVuY0JlUUd1TG5Td3VublJyZzBiNUtDNGUxX1daYjlWWjZ3blZfd2s0YktDWk53TkYwS0J0Ml9TUkI0RE53dVFGUzJSc0E?oc=5"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Desde el Congreso del Estado reconocen resultados del Cuarto Informe de Gobierno en materia de seguridad y construcción de paz",
+     "medio": "Rosy Ramales",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSEkySU8wR1I4d1Etd1VOVTRpNWl6T1pfcDFFUF9YeU1mSElYX0lOZ2RkUXlwY253V2NVTVZ0QndUc1RnWHZMem9pSlFzczlNVkZkNkUyR1RGbEhhV3dpbXYxbkZIbVNsQlJFYkFEUmFpdG00VmpCbDBxcjZSZnpFb2I1N2s1MmtmcjhwOWh1amVkNUpSOHgtdlZOSk95OUR3Wk1vWDRRa3Y5dWR1VEZ1dTgwYnpBN2lCUlVXdWw3MXdaMmZ3VmVpdEh5VVN4bU9qTGRpUTdRNnJwaVZEeU1Qc3o1aTNBQQ?oc=5"
     }
    ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Isla Rojas, Azucena",
-   "total": 0,
-   "medios": [],
-   "temas": [],
-   "items": []
   },
   {
    "camara": "D",
@@ -295,11 +295,11 @@
   {
    "camara": "D",
    "nombre": "Arminta Valencia, Marleny Bibiana",
-   "total": 23,
+   "total": 22,
    "medios": [
     [
      "Congreso",
-     8
+     7
     ],
     [
      "Evidencia.pe",
@@ -595,222 +595,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Segura Figueroa, Gustavo Alexander",
-   "total": 1,
-   "medios": [
-    [
-     "Lima Gris",
-     1
-    ]
-   ],
-   "temas": [],
-   "items": [
-    {
-     "fecha": "2026-11-27",
-     "titulo": "Diputado Gustavo Segura: “Los delincuentes de alta peligrosidad deben estar completamente aislados”",
-     "medio": "Lima Gris",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlIbnRiNDc0ek5JbWlib3VBUHpBbG5NcHQwX0hrblUxQ0x3R2RnWXBXX3ZvaFJBS052eGJ6SDZ4UmIxNGFpOVZUX2lRVUl4M2l6cU1tXy1INzhXcGt3MV9sYnRVQUVQd2pQYXB5Ylo0YmI1a05HU3FSTGVEWUMwb2l1dERDbURqRkI4SnA2YjdFM0xjd3E4X2FXQ0wtVDdKT3lQb09JVmJ1UDQ3OXNRWGxoQ1lVS19RdUHSAb8BQVVfeXFMUHJRQ202M05yaHNKZTQ3Z0NYWGtOclRSS3ZlUFkxWExZTHZibDZoU3NEd3dGXzk1Qm93VVczSUJhcU5Ta2dUTlJtRm43cmw1dHVsZFNOSW44NUVjdFNTUEw5WjFncmY2TmpseDdkNlNvQWsxN0FMSW1lN3RWVjZ3UTZFRzdsMHVTQ3FTNy1ZNFZjMWZ5RVJpV3duaVdiTTZ6ZFk5V1ZOdTdfN05JdG54MHJ6ZXFXdHExem5VeFVtUGc?oc=5"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Aranda Vasquez, Christian",
-   "total": 34,
-   "medios": [
-    [
-     "Congreso",
-     7
-    ],
-    [
-     "Canal N",
-     3
-    ],
-    [
-     "El Comercio Perú",
-     3
-    ],
-    [
-     "Willax",
-     2
-    ],
-    [
-     "Evidencia.pe",
-     2
-    ]
-   ],
-   "temas": [
-    "Denuncias y controversias",
-    "Fiscalización y censuras",
-    "Salud y educación"
-   ],
-   "items": [
-    {
-     "fecha": "2026-12-09",
-     "titulo": "Christian Aranda respalda que ley MAPE sea evaluada por la Comisión de Defensa del Senado",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzJNQkxFYUk0Q2NFMUxRcno0Z09KTUh4eFpWdDY5LXk0Si1VOGdlZF9zZnFuLUNOcURqS0JodjllcC1vVVczRnNGdVl5N0JBTkMxYmVxeGNQTlgtdXd3X215VDVYTEc3RUw1UGpiM3FDYy1zd3ZFa0dzOWt0LXFCemxsTWtLOWphSVo3dnhST0UzamprT3d0aE41Vk5LYkY5cFFOOFY1Zk9xSkdVNVR6aVB3?oc=5"
-    },
-    {
-     "fecha": "2026-12-08",
-     "titulo": "Diputado Christian Aranda solicita reforzar la protección policial para senadores por protesta de mineros informales",
-     "medio": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTjNFbkZ5ZGRQVHl4UkNVWWFJRVkwZWI4TDdkTlJ2VndheElHdzlJM3dFMDF1U1N6TGVMTzg5cERFSml0azBSTkNkSzBlVFJueU1fSW1HakExNXpZZnBrZFNVc0JBRURQbkVCNEdzNTFicXZkWTdDVndzUmJqLW1XUEgyMU5HN0k0RDAyUHN2a0lQMnhrZ3JTQlg1clA2ZUVTaS1pQlBYdkNxb1NEQWJqV0IxeVV5dzhyTk0xaHhGRHo3WExXalBRVU92ajFCeW1qMEhSMDdJd1IzUURvekZzQ3VJbG95MS03OHpWT1o5MTlKdjJzQ0Z2a3piSG9xODB2em95LTVFM0pMTXZ0NXRrS0hweFhFeHVR0gGsAkFVX3lxTE9PNndNamZDNkxoRTZDMG10aHdmcXZiWmdfdnVRVUVISF9FVXNqZDJ1VXAwNm9aOEhoME5OSzRLUzZ5cEZfV19BZFJ3Vkd0bzJLakZpV3pNQ3JlWHQ1SDBKUUJzWFlwOUpzclViYTNqQm9SdjZySDNBNWZULU1KVVhsZ3dqMVpkQ19fT2JJNnBxR0tDMHRVX2NPVXRpcTZHUTc1T2w0emxNd0pNX01zY09jQVo0WEZWdy1KX05waUJDeW1wdjhrRWNDOXBvZUV4OVAtbURVWW5BTEViM2RQVmF6SmVkRjc1STlPNVJWN1lNOHllcE02X2RxWW9Cb3dSOXpKU2FiQ3pkaGg1Qkw1R3dvcHloUWhWbkdsUkI2ZFpIRjlILUlZSzVMZURzeQ?oc=5"
-    },
-    {
-     "fecha": "2026-12-03",
-     "titulo": "Christian Aranda: Renovación Popular se inclinaría por no censurar al canciller Carlos Espá",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWVdlN2dsdGZVS2VPcW9xY0tORnd6Zk5QTzYwQzU3TVVUNVp6UWIyXzNja2pMZkxKeERreDNhOWJ4T2RGTzNVbzlUQU5udWFEVnpHdHBDRUZnbWxRVWpUSTdMc2xPTl80OHdiajhtZUJULWY2VVNidUxQZlM5aG5xLU9rdWtsaDh5Vzdrd3RPN2VWYllubnRSV0lWN2o2S2t2V2JjeWFTQnpzcnRXOUx4VE9jNUR5MF9CbTZ5Y05hbW4?oc=5"
-    },
-    {
-     "fecha": "2026-12-03",
-     "titulo": "Christian Aranda afirma que Renovación Popular no apoyaría la censura contra Carlos Espá: \"Su presentación en el Pleno fue satisfactoria\"",
-     "medio": "Revista Caretas",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbElmQ1hRYXNEUm9GWlJNUjJpWEV5aXZSN1NlSC1CUkIyTzBTYV93SzVseE5jSXNFSF96NDAtTTlzYUlnRGlFVDlESHp4UkM1d0lCT0FjcVd5RmlyYWFWU0hXckJaLXdsM1hpX0xOaU1tTWxhR1JkQkVpTTBLQ3ZNNEo4eGh2S1ZQd1lnZG9SU0hvVG15bFVfRUpiT2Z1b2NuTV9iYW5BVHZvT0loRGRHeFczTzR4WlR6ajJGa1NXeDRmY182TW5HZVRjbmp6dnZ0SG5nM010c3JubDZ1bkRaYnZ5bW5YOE5aR0pENTR5YXhRYWpPYTFLZEZtUjNlZw?oc=5"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Comisión de Ética sanciona al diputado Christian Aranda por revelar datos confidenciales",
-     "medio": "El Búho.pe",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3c5R3loVEtPcVdBSUMwNXYtaFk3bGpmOVF2OEVpckM1OVFfa3YzQnBEOWthMzFCTU9QdEt5MVpHSXFuQVBfVWdKTjBvOUxoZ19Ub3NmdU1UQnA3VU5MUEpPeU5HWlpKZU94T2dBaldnSU9mM2VydnNnQ3M3ekVYVVA1OHhFNVZpWWMwRmZCOXlMRmQtSjNXMGRpUW90UnFiSnR4UjgxOWEta1liZHhRRXZZSWJHQQ?oc=5"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Descontarán 5 días de sueldo a diputado Christian Aranda por revelar datos de paciente que pidió aborto terapéutico",
-     "medio": "Latina Noticias",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT054aEZHd3pSR1RLc0w3M0tXN2J5VG1XV0FhejlZcHBZY3VvOWhaUDB4UlZVaDRQemNBTi0wbXFYcHJPb3dxTDR6SVVlQzM0RFg3OG42UDlsekt0T2t6eGtsZTJndEd4ZUM0Q0I1QTFPUUFUUS1ZdWJrQl9SeGs5bUsySE96TnMtUDZsQ1JCTENIcFYyRHYtUE53YlR2cFVwdHRJZDFtTEJYNnNoSkNmQ3lXd1ViT3Nkd3BPdnBQc1hrODI5cVloYVdHaHJvb1Y1X053ZmFxSGZvV3dsRzBMeWdKaEJLVTFUelNPaXpISUJNdw?oc=5"
-    },
-    {
-     "fecha": "2026-12-01",
-     "titulo": "Comisión de Ética sanciona a diputado Christian Aranda por exponer datos de paciente en redes",
-     "medio": "Gestión",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYXl4R2NmWXlIR3lUalJoVFZuVzFrVzUtbUJROGlqWV84RnNuZ19tbjJBSy1kemxZVTBDcVRBNUpXVHNMTlJ3WFY4MXl0Q3MzLXptM3BTM2F5aVpLbURPUkNEZFk0OEw4alcyNEJfaGVjcC1qU19MV1FjX1BGWTVwLXVsNS1SOFN0cVVYb0prY0lucFBhQ1M1MHFoUko3aDdxSDFjaXRYbWctQTRkM3V2U2lOMnlDM09yc0h6ei1pd0pteVJIemFrQ0tXZ0pVVXNC?oc=5"
-    },
-    {
-     "fecha": "2026-12-01",
-     "titulo": "Comisión de Ética aprueba amonestaciones y multas contra los diputados Milagros Santana y Christian Aranda",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDBvNlhudi1GTXVNRFNIbVUtQTNIUnJPc0stNGVpRnR1VGprb05OT1BvV2V3bldUc0lsb0dSS3BhSlZ0cWxwNUttTXV6TkgtVW1sM2pMQjFjNmIyQ1B5dkRRQUJESGdzY005cjFjQkxJUVZuUFU4UXMwU1FpRFQwQVRnVXQ3dWVVc2JoY0FUQWNIcng1azZvSE1uSU5DX0VUczBKVUFR?oc=5"
-    },
-    {
-     "fecha": "2026-12-01",
-     "titulo": "Comisión de Ética aprueba amonestación y multa contra diputados Milagros Santana y Christian Aranda",
-     "medio": "Willax",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjVFOUdDNUZCbW55OUN3WTdueVpNYW1qLS0tMjZqRENYN0hDYzgxX3ZDR3M3RkRHR1VMYUh2cHBaNUNPTENsUlU4d2RLWjlFTzIyQlg0WExnQzJabFAwZGpVbThoUXg4UTJyNkFSZUVxRENmQU9MUVBfbkMzQkM2WDI2czh2TDJUTGpFRld2VjgtUQ?oc=5"
-    },
-    {
-     "fecha": "2026-12-01",
-     "titulo": "Ética aprueba multas contra Santana y Aranda",
-     "medio": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeFdPcG1JQmZfM0R3a1BLWHgtY2t2OXNQNWpZbndJT1J5VUtEcWxtb0pSQnRwa19pTnd5SC1kVGc0Zzg5Ym1mMXlJRU0xODdtLXg2cm93RUlIWFFoUkpnNG5Zb0szYjlzR1RDT1Q0UHZVbmpoMXJ5WWtHb1BGa3V5T19hWGt6THNuUDFrUFpQT1RkUGpISmc5QmFVWjdhUjI4Y3NyNC1MN2pvTnotWGVja1dSLUpqbktNVUV1Y9IBwgFBVV95cUxQckE2NnBmZmNlOTc4N2tFQUdOZW5YVE81WXVHWG1qQ01Ma1VaNnJabU1DSnFjYUMzek5oYXlrWTR1b0d2cHZvS1BUS0xYTWZGTkhTeElKb0NnaENfN255enpkSVNFMUF3NmwyLThYZ2hSNEtKZUoyVFpnamcyanJBYzZFQ0JSQkZhOHhzN1FzdGZkQTRtU0JSbXZfUktQeFRnNDBPMHRCbzJkcEktZFp0NjEtWDhSUnBJT2F0OTlVVVgydw?oc=5"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Guillen Valencia, Héctor",
-   "total": 0,
-   "medios": [],
-   "temas": [],
-   "items": []
-  },
-  {
-   "camara": "D",
-   "nombre": "Palomino Casavilca, Catherin Norma",
-   "total": 17,
-   "medios": [
-    [
-     "El Comercio Perú",
-     3
-    ],
-    [
-     "Exitosa Noticias",
-     3
-    ],
-    [
-     "Expreso",
-     1
-    ],
-    [
-     "Trome.com",
-     1
-    ],
-    [
-     "Canal N",
-     1
-    ]
-   ],
-   "temas": [
-    "Denuncias y controversias",
-    "Fiscalización y censuras",
-    "Economía y presupuesto"
-   ],
-   "items": [
-    {
-     "fecha": "2026-12-10",
-     "titulo": "Fiscalía de la Nación cita bajo apercibimiento de grado o fuerza a testigo en investigación contra diputada Catherin Palomino: lo que se sabe",
-     "medio": "Expreso",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQ1B3R1ZYMVFFOXVNWjFSVVczU2NYMmQtNHB0RDdtUFlpWF9SbW9yWmtOM0pyNHJfWm1CUEVWU3A4SEI2cGVwME1WS0tWTnNFY1otcUZRVmhPbFpqRS1NblI4bG5CZGhzWndwWmRuMzVBc3pCTkozOEhsS25jVy1tckJqWHhpdlhPc1ZNZ1dyRGFQRmE4QjJsazNCbFZuV0l0ejhhUkFXY1g0Z0FkcUNxbGZySVA5bHZTd0JlcG1MdnNXT2o4NV9JaHFzNENxd3c1TXhmVWJCbnlmRXVnTVJQOU9QUFU1amVuYW1IRlhYS3Q5M3NRbm9yN2RLS2tUM2NQaHhOZDZaQ1EyUkxCSld1VFNtNA?oc=5"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Pepitas: La diputada Catherin Palomino francamente da vergüenza ajena",
-     "medio": "Trome.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbllpMWxXSlZZa09WdElrWkszcG90TU9fZW4xVVRqOUVxT1A0YmlnYzY1ejJTSzhjMUR2ZG9xR0pVeXFnQ1QzVWQ5dV9PWktpZ0dZdmVaSExYRFA2TjkxNFV3N0hZSXljTVNxTE9pRExWbzNDb2llR0hyck9PTWpjX1Y2UHp4SFBQaUNkR0NPaU1Ed2QwYU9aT0FjS2lhV2lDekQtQzVVdEJuX1NJSnU0dVBPNU52Z9IBygFBVV95cUxNUXZjakxHczFfMHVRdGtweURZeTB0ZHMzb1pmcHpHcTJfcmVMTm8xS1BEc1BSbm9kQ19hU1hNR1p0dV9wS2F0MDlvNFNnamFJSlFBUWdjNVNvY2dsNW5GZVI3ajk2RHo1X3h3SjJyVHJnREx3cHFhMTQyaWd6bjFVeXZ0R2dUQVNZd29QLXRQajhvTS13TXBUMk04ZWVLd2F3VUlXak5fc29MOWZVcnBrdi1WNHQ3WEdkT0ZrTVlldm5NV0FKSlF4bXhR?oc=5"
-    },
-    {
-     "fecha": "2026-11-23",
-     "titulo": "Alfil de Vizcarra contratado en el despacho de la diputada de JPP Catherin Palomino",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUm5PQm82WGp5UWdEaHF0bll5V2V4WXhSNVF3QlJSX0NLSTNONnJ1M2F6VV9hNjRTekUxWGhrWUx6TUVCRWZJSU1uNVFFZEFuQjVEc3IyelpsdnV3U1FOOFlMdkRJWjljSmJaZnc2OTlRd21DSVVmN1JEMW9ZUmNOR0xTQ3V5bUpyRTdobC15bmhvLTN5TU5uUHN2TGtFVGxXNGxwZA?oc=5"
-    },
-    {
-     "fecha": "2026-11-22",
-     "titulo": "Diputada Catherin Palomino tiene como asesor principal a César Figueredo, exabogado de Martín Vizcarra",
-     "medio": "Diario Correo",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeXZsMlIyQ1FtYVl6TVZHTU5HNXB5bWFDQ0tXVk00WUpVWF83b3hjVnlKMzFrY1c0T2lnblA5ZDdfMHBoSy1IU2lKN1l0Z2Y2WkNDVWZEVXZPZEdsQ1B6cDFvSU1yU2RpOG5iRkg5WTJFZzh1VUpSWjlDZW1MWlM0UnpZOEt0MzVOaEhJRDltZXVfcXk2WnBFMmtldUkzb3hTSXVDRnlTNEN5RkZTOWNYVTdMRFBWUThQeUtRSkNrVEFvZWZ5WGVIMXFtVzVzalljRDZuVVU0T25mUE3SAe8BQVVfeXFMT2R1SFlKVDRicVMxQVU0NDJueW5IVXRQU3BHTl9BMFV4NnlkQnJwMlFUcWJfbm4zNEFIdGtfaE1RbVJFenloZXIzTi03enQzV2hhR0lVeU1aX1g3WFJxREhOTTJJcnNtaTZMd1FIV0gwS2lWNXVLSWxPSGZ1eHFOQzYtUTZvLXUxeF93RXVqX3V2WEtJcm1hX1dScnFPaVBjY19MNWFieUhSYUhPc2ZoT0RZNUtqRmJVV0NVMWplQ0FBQkNseHJwSnFUYnl5NlowLUtrY3hYZ2FVMzdJczFqcE1paS1tQzgtWnBEWExzNFk?oc=5"
-    },
-    {
-     "fecha": "2026-11-22",
-     "titulo": "César Figueredo, exdirigente de Perú Primero, fue contratado como asesor de la diputada Catherin Palomino",
-     "medio": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWdJVUNacWxGYVV1RDc0cjhjSDc5VmJqVGk4UklsclFfa3ozcGMtRUJUbjJMMWxLNDBhdVZHNHhMaDBha0cxdGpubkRUeWEyaDJ0b2ZxSGlHeG1IdzRjc3p3VnpLVUZfdldqSGNqdU1FMWRnLU5pMC1nX1NQb1lLTmhDUzFuOGprSmMzd2xCclZYTlhSVmNYbkhTcWN1Tnd4SE9ENkdaT3RmUQ?oc=5"
-    },
-    {
-     "fecha": "2026-11-03",
-     "titulo": "Comisión que preside diputada Catherin Palomino decidirá si avanza amnistía para Pedro Castillo",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUThDRmI1cTV6dmppVlJpWTRxRnFJUWhMRDJqa0JpaEh2TFBaNUY1VG9jYUt4SGpJLTQxVGlpTmhramdEem93TElEbUtmZk1VVkxPVWhtRWRZRUJlSG9zUHZ1XzdMVDVBd01NMmNnQXh5V0x2NndINE9oZ1pzdF94YjMxbTZ2eVY5UXhqOHRhQUxiYWxsbTJZZnkyOHotcEY0ZVVHQl9HVzFOeG1mdHdpUm15Y0RNWF93bFptZHBydFRVbFRrTjB6dkVSbzVwZnhmbVHSAewBQVVfeXFMT1VCNHcyYk5VQmZwenRIMTNIeTBLLWNnQ19BUTZoVXRZRUtwQ1hWM2trSHhMVmNnQXZlZU1ZNU5YbDN1eEQ3Zkh1VjMxUFRfZjI4YklyYmdjcnNodDBINk1mYUMwU090bFhndm9wbXNxMFVIV1lnWjZjRE52LTR5VkUwQ0x3OUJJdGViTTAzYi10SlczVmdEQXpvU05ORklncDk2MW1RN1JkbjRwQkZ5Z3ZwdTZLYWl4Z0RwRlM1Ry16cFNtbGpBQ2xXRVlfRDdFbEF6WVBQTjZONlpBSk05VkNYQV82cGlyRnVQRW8?oc=5"
-    },
-    {
-     "fecha": "2026-11-01",
-     "titulo": "Los chats de la diputada Catherin Palomino:...",
-     "medio": "Panamericana TV",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbDZnQ0lIM3I0d1VEV2N3TUtWanp1dFh0cEE5ZU85dzJRNHJuR3h6UXJRSlRFT0RmdnJvVEozNTJSV19WanJwZ1drX1AtU1p3SWZnME1WSjNXbGNjSEhFdXkxc0pSSlNtdk5QR2pVOG9LRTNxVVB2dlcxOVVwa21jSnZTXzBaZHBOYVd4ZkhCVERoRTlQeGZ6NTdBZXlCR2lTdk5kd2JxWjBHenhCLVF4UkFyS05GUXhnRzU0bHVfUTRUOGw5WlFidzQ3TzQ5bmxBR0HSAdcBQVVfeXFMTjduUFdkMkJBdzNpXzNNTTdWVGpCdUt1emJidUFGZ1hGU3lvNjFaU0RJNDdzX0lBYW9JbmlVRUtRVmF0bWNpZm1BaW92ZEhvLUhmQS1STkdkUm40MEVEaFdkdlNOSmEteGJPc1NBMV82MDJBZHVTTmtIOHltT2JaSUctNHNUYzNSUjhGeWt1QlA5cHBUNnBaanFaZFpsSWdCZG5DYjRQc0NnN1VOeTBPNE10enhSUmJueG1NSEc2ZmlCVWRxZk9SSXdzcW5pcGxsZDN5TUJtR28?oc=5"
-    },
-    {
-     "fecha": "2026-11-01",
-     "titulo": "Denuncian que Pedro Castillo reclamaba puestos laborales a diputada Catherin Palomino",
-     "medio": "Diario Altavoz",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnF0OGtPUThvRGpzSm51LWRaWlUxRE5lNTNSdndqVy1ndWFXR1Q2RUNnRDhOeks5ME9lYWRpazQ3T1o2a2NQVUhuUVdRWTF4bDN2Sngzd1IweFZQbW5vcHdmRGpzUVZWR2pwbjVVVmRpYmxLSXdFTV9ZUmNmUmRXMTlkWmQ5dGNFMzF2NXZUVWxvN252ME9ZaFFiVmM2TFlCaE9KUHNUQjVRNHdWaUprTmFvMVo?oc=5"
-    },
-    {
-     "fecha": "2026-10-28",
-     "titulo": "Renovación Popular pide a diputada Catherin Palomino evaluar su continuidad al frente de la Comisión de Justicia",
-     "medio": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQQ09tTEIydnpWSzJkcE1LYWxETVQyZEVrVGRHQUluTGZMeXhXTDg3bzhmTk8xaGZEd0lWU3JESEZtOG1iRHBkZGgwZjFWXzc2ajFjWjBvb2FlbU5EaVBtUjlqd19wb3paVHBMY2NZbDFwNGV4bHc3RERMQUVFemdoOHFXV0ozQWlqS1A4MF91ZzlnM1RhQldUbWgtX2hzYzV0QkNHUDN5ekN0VkllNFAtal9MWmlVTHF3LUt3WF92WjZiUExfR0s1ZnQwLUZaQ3IxUVJXN0NzYzRCakphbGUzZXBIQktuelBwVVBRdGtaalR0YUtqdXdEMmVRbHd3cnEtSElhVUl5VERXRDFocUVVOGFfMGZjYWxrRDVv0gGvAkFVX3lxTE9WNXgtdXJyT2ZvOGgzMjRUek1pR1NVaGdYOEVYNlVBWjc5NDRobHhfSlRiODRNLWd3Y0FleHo4OHU2ZDRKMU9RS19QR1FmOGJ5VE5iUEVPdWNTcVptRndlZXZVWjg0WU1sNTd6WXY3Z1BFX0duREdERFpmcEstcGl6RVUxYUtRRi16aFNZX2VSVzZ6MDBKYnZ4aHpPVjhVNHNza3loemxOOTJEdktrTEs3bDYzek0tSjVwUS15ZmtZeFFaLW9udTk2MW44WlM2UjhDZkxzc05qQUtXaTBEbE1CRmhPU3J5WnB5TEZYc0VrbUlUR2RNZEM3aldpLVdmVUVVSllrZTVUOE83UFJKVWxwbExYV0gxRUtILXMtYmpGWWxkbWNQcURYUVlwa0EyYw?oc=5"
-    },
-    {
-     "fecha": "2026-10-28",
-     "titulo": "Diputada Catherin Palomino responde a exasesor que la acusa de cobrar a trabajadores: \"Tengo pruebas\"",
-     "medio": "Exitosa Noticias",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3VwM2lrN2x6TXk2TjlxeEp5ckZMbEdSb0NmQWI3VUtaLUdKTzJENlBVYVF0UzgzZDVEYjM4Q1Z4cVBiMGw0VEw3NFpadjc5YlMzMjVheFpiT1dVdEJlUVFQNVhhcmtlNExObHdPQXZCQ2pnTXRfSGFRLUNualVOLXhvUzR0R2JuUEhsU1d0MEJXUHNhT2FuZ09XZTJINlZOMDNtcXlEb2tjRUVjeWw0NlYwUElreWFxaGV6THhCQ3NRRjBJM1hfbGhrYk8?oc=5"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Camargo Porta, Raúl Jesús",
    "total": 10,
    "medios": [
@@ -903,16 +687,232 @@
   },
   {
    "camara": "D",
-   "nombre": "Huilca Flores, Indira Isabel",
-   "total": 28,
+   "nombre": "Segura Figueroa, Gustavo Alexander",
+   "total": 1,
    "medios": [
     [
-     "El Búho.pe",
-     5
+     "Lima Gris",
+     1
+    ]
+   ],
+   "temas": [],
+   "items": [
+    {
+     "fecha": "2026-11-27",
+     "titulo": "Diputado Gustavo Segura: “Los delincuentes de alta peligrosidad deben estar completamente aislados”",
+     "medio": "Lima Gris",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlIbnRiNDc0ek5JbWlib3VBUHpBbG5NcHQwX0hrblUxQ0x3R2RnWXBXX3ZvaFJBS052eGJ6SDZ4UmIxNGFpOVZUX2lRVUl4M2l6cU1tXy1INzhXcGt3MV9sYnRVQUVQd2pQYXB5Ylo0YmI1a05HU3FSTGVEWUMwb2l1dERDbURqRkI4SnA2YjdFM0xjd3E4X2FXQ0wtVDdKT3lQb09JVmJ1UDQ3OXNRWGxoQ1lVS19RdUHSAb8BQVVfeXFMUHJRQ202M05yaHNKZTQ3Z0NYWGtOclRSS3ZlUFkxWExZTHZibDZoU3NEd3dGXzk1Qm93VVczSUJhcU5Ta2dUTlJtRm43cmw1dHVsZFNOSW44NUVjdFNTUEw5WjFncmY2TmpseDdkNlNvQWsxN0FMSW1lN3RWVjZ3UTZFRzdsMHVTQ3FTNy1ZNFZjMWZ5RVJpV3duaVdiTTZ6ZFk5V1ZOdTdfN05JdG54MHJ6ZXFXdHExem5VeFVtUGc?oc=5"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Aranda Vasquez, Christian",
+   "total": 33,
+   "medios": [
+    [
+     "Congreso",
+     7
     ],
+    [
+     "Canal N",
+     3
+    ],
+    [
+     "El Comercio Perú",
+     3
+    ],
+    [
+     "Willax",
+     2
+    ],
+    [
+     "Evidencia.pe",
+     2
+    ]
+   ],
+   "temas": [
+    "Denuncias y controversias",
+    "Fiscalización y censuras",
+    "Salud y educación"
+   ],
+   "items": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "Christian Aranda respalda que ley MAPE sea evaluada por la Comisión de Defensa del Senado",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzJNQkxFYUk0Q2NFMUxRcno0Z09KTUh4eFpWdDY5LXk0Si1VOGdlZF9zZnFuLUNOcURqS0JodjllcC1vVVczRnNGdVl5N0JBTkMxYmVxeGNQTlgtdXd3X215VDVYTEc3RUw1UGpiM3FDYy1zd3ZFa0dzOWt0LXFCemxsTWtLOWphSVo3dnhST0UzamprT3d0aE41Vk5LYkY5cFFOOFY1Zk9xSkdVNVR6aVB3?oc=5"
+    },
+    {
+     "fecha": "2026-12-08",
+     "titulo": "Diputado Christian Aranda solicita reforzar la protección policial para senadores por protesta de mineros informales",
+     "medio": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTjNFbkZ5ZGRQVHl4UkNVWWFJRVkwZWI4TDdkTlJ2VndheElHdzlJM3dFMDF1U1N6TGVMTzg5cERFSml0azBSTkNkSzBlVFJueU1fSW1HakExNXpZZnBrZFNVc0JBRURQbkVCNEdzNTFicXZkWTdDVndzUmJqLW1XUEgyMU5HN0k0RDAyUHN2a0lQMnhrZ3JTQlg1clA2ZUVTaS1pQlBYdkNxb1NEQWJqV0IxeVV5dzhyTk0xaHhGRHo3WExXalBRVU92ajFCeW1qMEhSMDdJd1IzUURvekZzQ3VJbG95MS03OHpWT1o5MTlKdjJzQ0Z2a3piSG9xODB2em95LTVFM0pMTXZ0NXRrS0hweFhFeHVR0gGsAkFVX3lxTE9PNndNamZDNkxoRTZDMG10aHdmcXZiWmdfdnVRVUVISF9FVXNqZDJ1VXAwNm9aOEhoME5OSzRLUzZ5cEZfV19BZFJ3Vkd0bzJLakZpV3pNQ3JlWHQ1SDBKUUJzWFlwOUpzclViYTNqQm9SdjZySDNBNWZULU1KVVhsZ3dqMVpkQ19fT2JJNnBxR0tDMHRVX2NPVXRpcTZHUTc1T2w0emxNd0pNX01zY09jQVo0WEZWdy1KX05waUJDeW1wdjhrRWNDOXBvZUV4OVAtbURVWW5BTEViM2RQVmF6SmVkRjc1STlPNVJWN1lNOHllcE02X2RxWW9Cb3dSOXpKU2FiQ3pkaGg1Qkw1R3dvcHloUWhWbkdsUkI2ZFpIRjlILUlZSzVMZURzeQ?oc=5"
+    },
+    {
+     "fecha": "2026-12-03",
+     "titulo": "Christian Aranda: Renovación Popular se inclinaría por no censurar al canciller Carlos Espá",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWVdlN2dsdGZVS2VPcW9xY0tORnd6Zk5QTzYwQzU3TVVUNVp6UWIyXzNja2pMZkxKeERreDNhOWJ4T2RGTzNVbzlUQU5udWFEVnpHdHBDRUZnbWxRVWpUSTdMc2xPTl80OHdiajhtZUJULWY2VVNidUxQZlM5aG5xLU9rdWtsaDh5Vzdrd3RPN2VWYllubnRSV0lWN2o2S2t2V2JjeWFTQnpzcnRXOUx4VE9jNUR5MF9CbTZ5Y05hbW4?oc=5"
+    },
+    {
+     "fecha": "2026-12-03",
+     "titulo": "Christian Aranda afirma que Renovación Popular no apoyaría la censura contra Carlos Espá: \"Su presentación en el Pleno fue satisfactoria\"",
+     "medio": "Revista Caretas",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbElmQ1hRYXNEUm9GWlJNUjJpWEV5aXZSN1NlSC1CUkIyTzBTYV93SzVseE5jSXNFSF96NDAtTTlzYUlnRGlFVDlESHp4UkM1d0lCT0FjcVd5RmlyYWFWU0hXckJaLXdsM1hpX0xOaU1tTWxhR1JkQkVpTTBLQ3ZNNEo4eGh2S1ZQd1lnZG9SU0hvVG15bFVfRUpiT2Z1b2NuTV9iYW5BVHZvT0loRGRHeFczTzR4WlR6ajJGa1NXeDRmY182TW5HZVRjbmp6dnZ0SG5nM010c3JubDZ1bkRaYnZ5bW5YOE5aR0pENTR5YXhRYWpPYTFLZEZtUjNlZw?oc=5"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Comisión de Ética sanciona al diputado Christian Aranda por revelar datos confidenciales",
+     "medio": "El Búho.pe",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3c5R3loVEtPcVdBSUMwNXYtaFk3bGpmOVF2OEVpckM1OVFfa3YzQnBEOWthMzFCTU9QdEt5MVpHSXFuQVBfVWdKTjBvOUxoZ19Ub3NmdU1UQnA3VU5MUEpPeU5HWlpKZU94T2dBaldnSU9mM2VydnNnQ3M3ekVYVVA1OHhFNVZpWWMwRmZCOXlMRmQtSjNXMGRpUW90UnFiSnR4UjgxOWEta1liZHhRRXZZSWJHQQ?oc=5"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Comisión de Ética sanciona a diputado Christian Aranda por exponer datos de paciente en redes",
+     "medio": "Gestión",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYXl4R2NmWXlIR3lUalJoVFZuVzFrVzUtbUJROGlqWV84RnNuZ19tbjJBSy1kemxZVTBDcVRBNUpXVHNMTlJ3WFY4MXl0Q3MzLXptM3BTM2F5aVpLbURPUkNEZFk0OEw4alcyNEJfaGVjcC1qU19MV1FjX1BGWTVwLXVsNS1SOFN0cVVYb0prY0lucFBhQ1M1MHFoUko3aDdxSDFjaXRYbWctQTRkM3V2U2lOMnlDM09yc0h6ei1pd0pteVJIemFrQ0tXZ0pVVXNC?oc=5"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Comisión de Ética aprueba amonestaciones y multas contra los diputados Milagros Santana y Christian Aranda",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDBvNlhudi1GTXVNRFNIbVUtQTNIUnJPc0stNGVpRnR1VGprb05OT1BvV2V3bldUc0lsb0dSS3BhSlZ0cWxwNUttTXV6TkgtVW1sM2pMQjFjNmIyQ1B5dkRRQUJESGdzY005cjFjQkxJUVZuUFU4UXMwU1FpRFQwQVRnVXQ3dWVVc2JoY0FUQWNIcng1azZvSE1uSU5DX0VUczBKVUFR?oc=5"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Descontarán 5 días de sueldo a diputado Christian Aranda por revelar datos de paciente que pidió aborto terapéutico",
+     "medio": "Latina Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT054aEZHd3pSR1RLc0w3M0tXN2J5VG1XV0FhejlZcHBZY3VvOWhaUDB4UlZVaDRQemNBTi0wbXFYcHJPb3dxTDR6SVVlQzM0RFg3OG42UDlsekt0T2t6eGtsZTJndEd4ZUM0Q0I1QTFPUUFUUS1ZdWJrQl9SeGs5bUsySE96TnMtUDZsQ1JCTENIcFYyRHYtUE53YlR2cFVwdHRJZDFtTEJYNnNoSkNmQ3lXd1ViT3Nkd3BPdnBQc1hrODI5cVloYVdHaHJvb1Y1X053ZmFxSGZvV3dsRzBMeWdKaEJLVTFUelNPaXpISUJNdw?oc=5"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Comisión de Ética aprueba amonestación y multa contra diputados Milagros Santana y Christian Aranda",
+     "medio": "Willax",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjVFOUdDNUZCbW55OUN3WTdueVpNYW1qLS0tMjZqRENYN0hDYzgxX3ZDR3M3RkRHR1VMYUh2cHBaNUNPTENsUlU4d2RLWjlFTzIyQlg0WExnQzJabFAwZGpVbThoUXg4UTJyNkFSZUVxRENmQU9MUVBfbkMzQkM2WDI2czh2TDJUTGpFRld2VjgtUQ?oc=5"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Ética aprueba multas contra Santana y Aranda",
+     "medio": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeFdPcG1JQmZfM0R3a1BLWHgtY2t2OXNQNWpZbndJT1J5VUtEcWxtb0pSQnRwa19pTnd5SC1kVGc0Zzg5Ym1mMXlJRU0xODdtLXg2cm93RUlIWFFoUkpnNG5Zb0szYjlzR1RDT1Q0UHZVbmpoMXJ5WWtHb1BGa3V5T19hWGt6THNuUDFrUFpQT1RkUGpISmc5QmFVWjdhUjI4Y3NyNC1MN2pvTnotWGVja1dSLUpqbktNVUV1Y9IBwgFBVV95cUxQckE2NnBmZmNlOTc4N2tFQUdOZW5YVE81WXVHWG1qQ01Ma1VaNnJabU1DSnFjYUMzek5oYXlrWTR1b0d2cHZvS1BUS0xYTWZGTkhTeElKb0NnaENfN255enpkSVNFMUF3NmwyLThYZ2hSNEtKZUoyVFpnamcyanJBYzZFQ0JSQkZhOHhzN1FzdGZkQTRtU0JSbXZfUktQeFRnNDBPMHRCbzJkcEktZFp0NjEtWDhSUnBJT2F0OTlVVVgydw?oc=5"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Guillen Valencia, Héctor",
+   "total": 0,
+   "medios": [],
+   "temas": [],
+   "items": []
+  },
+  {
+   "camara": "D",
+   "nombre": "Palomino Casavilca, Catherin Norma",
+   "total": 17,
+   "medios": [
+    [
+     "El Comercio Perú",
+     3
+    ],
+    [
+     "Exitosa Noticias",
+     3
+    ],
+    [
+     "Diario Expreso",
+     1
+    ],
+    [
+     "Trome.com",
+     1
+    ],
+    [
+     "Canal N",
+     1
+    ]
+   ],
+   "temas": [
+    "Denuncias y controversias",
+    "Fiscalización y censuras",
+    "Economía y presupuesto"
+   ],
+   "items": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "Fiscalía de la Nación cita bajo apercibimiento de grado o fuerza a testigo en investigación contra diputada Catherin Palomino: lo que se sabe",
+     "medio": "Diario Expreso",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQ1B3R1ZYMVFFOXVNWjFSVVczU2NYMmQtNHB0RDdtUFlpWF9SbW9yWmtOM0pyNHJfWm1CUEVWU3A4SEI2cGVwME1WS0tWTnNFY1otcUZRVmhPbFpqRS1NblI4bG5CZGhzWndwWmRuMzVBc3pCTkozOEhsS25jVy1tckJqWHhpdlhPc1ZNZ1dyRGFQRmE4QjJsazNCbFZuV0l0ejhhUkFXY1g0Z0FkcUNxbGZySVA5bHZTd0JlcG1MdnNXT2o4NV9JaHFzNENxd3c1TXhmVWJCbnlmRXVnTVJQOU9QUFU1amVuYW1IRlhYS3Q5M3NRbm9yN2RLS2tUM2NQaHhOZDZaQ1EyUkxCSld1VFNtNA?oc=5"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Pepitas: La diputada Catherin Palomino francamente da vergüenza ajena",
+     "medio": "Trome.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbllpMWxXSlZZa09WdElrWkszcG90TU9fZW4xVVRqOUVxT1A0YmlnYzY1ejJTSzhjMUR2ZG9xR0pVeXFnQ1QzVWQ5dV9PWktpZ0dZdmVaSExYRFA2TjkxNFV3N0hZSXljTVNxTE9pRExWbzNDb2llR0hyck9PTWpjX1Y2UHp4SFBQaUNkR0NPaU1Ed2QwYU9aT0FjS2lhV2lDekQtQzVVdEJuX1NJSnU0dVBPNU52Z9IBygFBVV95cUxNUXZjakxHczFfMHVRdGtweURZeTB0ZHMzb1pmcHpHcTJfcmVMTm8xS1BEc1BSbm9kQ19hU1hNR1p0dV9wS2F0MDlvNFNnamFJSlFBUWdjNVNvY2dsNW5GZVI3ajk2RHo1X3h3SjJyVHJnREx3cHFhMTQyaWd6bjFVeXZ0R2dUQVNZd29QLXRQajhvTS13TXBUMk04ZWVLd2F3VUlXak5fc29MOWZVcnBrdi1WNHQ3WEdkT0ZrTVlldm5NV0FKSlF4bXhR?oc=5"
+    },
+    {
+     "fecha": "2026-11-23",
+     "titulo": "Alfil de Vizcarra contratado en el despacho de la diputada de JPP Catherin Palomino",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUm5PQm82WGp5UWdEaHF0bll5V2V4WXhSNVF3QlJSX0NLSTNONnJ1M2F6VV9hNjRTekUxWGhrWUx6TUVCRWZJSU1uNVFFZEFuQjVEc3IyelpsdnV3U1FOOFlMdkRJWjljSmJaZnc2OTlRd21DSVVmN1JEMW9ZUmNOR0xTQ3V5bUpyRTdobC15bmhvLTN5TU5uUHN2TGtFVGxXNGxwZA?oc=5"
+    },
+    {
+     "fecha": "2026-11-22",
+     "titulo": "Diputada Catherin Palomino tiene como asesor principal a César Figueredo, exabogado de Martín Vizcarra",
+     "medio": "Diario Correo",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeXZsMlIyQ1FtYVl6TVZHTU5HNXB5bWFDQ0tXVk00WUpVWF83b3hjVnlKMzFrY1c0T2lnblA5ZDdfMHBoSy1IU2lKN1l0Z2Y2WkNDVWZEVXZPZEdsQ1B6cDFvSU1yU2RpOG5iRkg5WTJFZzh1VUpSWjlDZW1MWlM0UnpZOEt0MzVOaEhJRDltZXVfcXk2WnBFMmtldUkzb3hTSXVDRnlTNEN5RkZTOWNYVTdMRFBWUThQeUtRSkNrVEFvZWZ5WGVIMXFtVzVzalljRDZuVVU0T25mUE3SAe8BQVVfeXFMT2R1SFlKVDRicVMxQVU0NDJueW5IVXRQU3BHTl9BMFV4NnlkQnJwMlFUcWJfbm4zNEFIdGtfaE1RbVJFenloZXIzTi03enQzV2hhR0lVeU1aX1g3WFJxREhOTTJJcnNtaTZMd1FIV0gwS2lWNXVLSWxPSGZ1eHFOQzYtUTZvLXUxeF93RXVqX3V2WEtJcm1hX1dScnFPaVBjY19MNWFieUhSYUhPc2ZoT0RZNUtqRmJVV0NVMWplQ0FBQkNseHJwSnFUYnl5NlowLUtrY3hYZ2FVMzdJczFqcE1paS1tQzgtWnBEWExzNFk?oc=5"
+    },
+    {
+     "fecha": "2026-11-22",
+     "titulo": "César Figueredo, exdirigente de Perú Primero, fue contratado como asesor de la diputada Catherin Palomino",
+     "medio": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWdJVUNacWxGYVV1RDc0cjhjSDc5VmJqVGk4UklsclFfa3ozcGMtRUJUbjJMMWxLNDBhdVZHNHhMaDBha0cxdGpubkRUeWEyaDJ0b2ZxSGlHeG1IdzRjc3p3VnpLVUZfdldqSGNqdU1FMWRnLU5pMC1nX1NQb1lLTmhDUzFuOGprSmMzd2xCclZYTlhSVmNYbkhTcWN1Tnd4SE9ENkdaT3RmUQ?oc=5"
+    },
+    {
+     "fecha": "2026-11-03",
+     "titulo": "Comisión que preside diputada Catherin Palomino decidirá si avanza amnistía para Pedro Castillo",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUThDRmI1cTV6dmppVlJpWTRxRnFJUWhMRDJqa0JpaEh2TFBaNUY1VG9jYUt4SGpJLTQxVGlpTmhramdEem93TElEbUtmZk1VVkxPVWhtRWRZRUJlSG9zUHZ1XzdMVDVBd01NMmNnQXh5V0x2NndINE9oZ1pzdF94YjMxbTZ2eVY5UXhqOHRhQUxiYWxsbTJZZnkyOHotcEY0ZVVHQl9HVzFOeG1mdHdpUm15Y0RNWF93bFptZHBydFRVbFRrTjB6dkVSbzVwZnhmbVHSAewBQVVfeXFMT1VCNHcyYk5VQmZwenRIMTNIeTBLLWNnQ19BUTZoVXRZRUtwQ1hWM2trSHhMVmNnQXZlZU1ZNU5YbDN1eEQ3Zkh1VjMxUFRfZjI4YklyYmdjcnNodDBINk1mYUMwU090bFhndm9wbXNxMFVIV1lnWjZjRE52LTR5VkUwQ0x3OUJJdGViTTAzYi10SlczVmdEQXpvU05ORklncDk2MW1RN1JkbjRwQkZ5Z3ZwdTZLYWl4Z0RwRlM1Ry16cFNtbGpBQ2xXRVlfRDdFbEF6WVBQTjZONlpBSk05VkNYQV82cGlyRnVQRW8?oc=5"
+    },
+    {
+     "fecha": "2026-11-01",
+     "titulo": "Los chats de la diputada Catherin Palomino:...",
+     "medio": "Panamericana TV",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbDZnQ0lIM3I0d1VEV2N3TUtWanp1dFh0cEE5ZU85dzJRNHJuR3h6UXJRSlRFT0RmdnJvVEozNTJSV19WanJwZ1drX1AtU1p3SWZnME1WSjNXbGNjSEhFdXkxc0pSSlNtdk5QR2pVOG9LRTNxVVB2dlcxOVVwa21jSnZTXzBaZHBOYVd4ZkhCVERoRTlQeGZ6NTdBZXlCR2lTdk5kd2JxWjBHenhCLVF4UkFyS05GUXhnRzU0bHVfUTRUOGw5WlFidzQ3TzQ5bmxBR0HSAdcBQVVfeXFMTjduUFdkMkJBdzNpXzNNTTdWVGpCdUt1emJidUFGZ1hGU3lvNjFaU0RJNDdzX0lBYW9JbmlVRUtRVmF0bWNpZm1BaW92ZEhvLUhmQS1STkdkUm40MEVEaFdkdlNOSmEteGJPc1NBMV82MDJBZHVTTmtIOHltT2JaSUctNHNUYzNSUjhGeWt1QlA5cHBUNnBaanFaZFpsSWdCZG5DYjRQc0NnN1VOeTBPNE10enhSUmJueG1NSEc2ZmlCVWRxZk9SSXdzcW5pcGxsZDN5TUJtR28?oc=5"
+    },
+    {
+     "fecha": "2026-11-01",
+     "titulo": "Denuncian que Pedro Castillo reclamaba puestos laborales a diputada Catherin Palomino",
+     "medio": "Diario Altavoz",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnF0OGtPUThvRGpzSm51LWRaWlUxRE5lNTNSdndqVy1ndWFXR1Q2RUNnRDhOeks5ME9lYWRpazQ3T1o2a2NQVUhuUVdRWTF4bDN2Sngzd1IweFZQbW5vcHdmRGpzUVZWR2pwbjVVVmRpYmxLSXdFTV9ZUmNmUmRXMTlkWmQ5dGNFMzF2NXZUVWxvN252ME9ZaFFiVmM2TFlCaE9KUHNUQjVRNHdWaUprTmFvMVo?oc=5"
+    },
+    {
+     "fecha": "2026-10-28",
+     "titulo": "Renovación Popular pide a diputada Catherin Palomino evaluar su continuidad al frente de la Comisión de Justicia",
+     "medio": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQQ09tTEIydnpWSzJkcE1LYWxETVQyZEVrVGRHQUluTGZMeXhXTDg3bzhmTk8xaGZEd0lWU3JESEZtOG1iRHBkZGgwZjFWXzc2ajFjWjBvb2FlbU5EaVBtUjlqd19wb3paVHBMY2NZbDFwNGV4bHc3RERMQUVFemdoOHFXV0ozQWlqS1A4MF91ZzlnM1RhQldUbWgtX2hzYzV0QkNHUDN5ekN0VkllNFAtal9MWmlVTHF3LUt3WF92WjZiUExfR0s1ZnQwLUZaQ3IxUVJXN0NzYzRCakphbGUzZXBIQktuelBwVVBRdGtaalR0YUtqdXdEMmVRbHd3cnEtSElhVUl5VERXRDFocUVVOGFfMGZjYWxrRDVv0gGvAkFVX3lxTE9WNXgtdXJyT2ZvOGgzMjRUek1pR1NVaGdYOEVYNlVBWjc5NDRobHhfSlRiODRNLWd3Y0FleHo4OHU2ZDRKMU9RS19QR1FmOGJ5VE5iUEVPdWNTcVptRndlZXZVWjg0WU1sNTd6WXY3Z1BFX0duREdERFpmcEstcGl6RVUxYUtRRi16aFNZX2VSVzZ6MDBKYnZ4aHpPVjhVNHNza3loemxOOTJEdktrTEs3bDYzek0tSjVwUS15ZmtZeFFaLW9udTk2MW44WlM2UjhDZkxzc05qQUtXaTBEbE1CRmhPU3J5WnB5TEZYc0VrbUlUR2RNZEM3aldpLVdmVUVVSllrZTVUOE83UFJKVWxwbExYV0gxRUtILXMtYmpGWWxkbWNQcURYUVlwa0EyYw?oc=5"
+    },
+    {
+     "fecha": "2026-10-28",
+     "titulo": "Diputada Catherin Palomino responde a exasesor que la acusa de cobrar a trabajadores: \"Tengo pruebas\"",
+     "medio": "Exitosa Noticias",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3VwM2lrN2x6TXk2TjlxeEp5ckZMbEdSb0NmQWI3VUtaLUdKTzJENlBVYVF0UzgzZDVEYjM4Q1Z4cVBiMGw0VEw3NFpadjc5YlMzMjVheFpiT1dVdEJlUVFQNVhhcmtlNExObHdPQXZCQ2pnTXRfSGFRLUNualVOLXhvUzR0R2JuUEhsU1d0MEJXUHNhT2FuZ09XZTJINlZOMDNtcXlEb2tjRUVjeWw0NlYwUElreWFxaGV6THhCQ3NRRjBJM1hfbGhrYk8?oc=5"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Huilca Flores, Indira Isabel",
+   "total": 27,
+   "medios": [
     [
      "La República",
      5
+    ],
+    [
+     "El Búho.pe",
+     4
     ],
     [
      "Canal N",
@@ -932,12 +932,6 @@
     "Seguridad"
    ],
    "items": [
-    {
-     "fecha": "2026-12-13",
-     "titulo": "Indira Huilca: los cuidados diarios que damos y recibimos en casa, deben ser objeto de una ley",
-     "medio": "El Búho.pe",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzl0cnhOUlN3SFdJcXdadzlMbkZxbjVfdG8ydkJEWUVLbnk4c3N1WHZtMTdncVBmU0hzbnZSTXdnQkdBLUxNNi1vQVNIeVRmNDdwcVhBWF90SExTTENzdHpjREV3NGttbUZxTUxpSzlIdDJzc1JwVVZIYTZzVXZZRU45ZkQ1bFRXZXdZOU9SYVpVYWYwMjNkS3V6NUY1eE1OZmVoay1PdnpCaTZPZDRFYkxteVRFWUltZXpn?oc=5"
-    },
     {
      "fecha": "2026-12-13",
      "titulo": "Indira Huilca propone ampliar sesiones del Congreso hasta julio",
@@ -991,6 +985,12 @@
      "titulo": "Indira Huilca quiere rebajar las sanciones de la “Ley Anti-ONG”",
      "medio": "Jornada",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQjlnYTd5Ni1UUmM5SkJOSkl5VlZRYkZfSl9kQzlkWTNRYkpxVmFYbXYybjhvcGxmVFZkamtVR2ZVc1Y4WndSMGNEOEh0UVFGUzBySm5RRmxiTU1ZbVBMTDRreC1CSzk4SHFOczhTdUVuREMzMEVKNVlPTzFYc09SVm1oS24xdmV0aGJYbmFB?oc=5"
+    },
+    {
+     "fecha": "2026-11-04",
+     "titulo": "Indira Huilca respalda a Svieta Fernández tras altercado con alcalde de Tacna: “Es una falta de respeto a la ciudadanía”",
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPM2tPdTZVZVBGM29oNk93TVM5TzBrMkFEUGNKUllCNlIxV2tsX2Z3QjQzeFFKNEIzWWUxY0xxQ2w0YWx4M2lKdEhBekZpNUJZSUxKeFpnX0xlRDN2eGw1ci1mM29oQ1dFUmdVWnY1b3FfNXgyaTJhbWhzS3ZsMGgxelJ5Ukw2VmRpQWM4TDNtLVo2UktpS3BtS1UyQ3FuSUhPTFE0VFdnRUxiQ3RIdzh5NGMtY2I5YUlGSjNndVJ6U19IdUl5TC00QXBab0d0eHJSQ2FDYkdMajM2UWFncDZzdFctc0lrdmozSGhsdW1wQk8xQlI2Rkl3SDN1M19hTG5yY1Rn0gGIAkFVX3lxTE9Xbm4tdzREVFFKWHlabDEtQWN4LVBKMW9CZUlrNC1KRzFRRkFmS1pEUzNFTWNBSVhndjlFYlVxZ0Y0MldQdGJqNUpEcEcyT0NXM2J1TUk3RU9LWXd0R29wNTI0dnRGR3pFdmtWeW9oaWw5Nml6ZElQQ2RJMkdmamthc3B0WWVIdEgwR1NrRmVsNVBybl8xZHpibm1MTzJreDBiRWEycEpHaEoxbVp0QTRlN2hNTDI0R2pPX3F5VHdJa0tfSHJfbUluX2hOeDVXWXB2UWFWd1gzLU81XzNsbkpnYWY4eHZXTS1nOFVNVFdNeGI2eWNjek9WUjFNVVlwc0FTd2gyaWYxYw?oc=5"
     }
    ]
   },
@@ -1069,11 +1069,11 @@
   {
    "camara": "D",
    "nombre": "Rocha Gallegos, Roxana María",
-   "total": 40,
+   "total": 39,
    "medios": [
     [
      "Canal N",
-     11
+     10
     ],
     [
      "El Comercio Perú",
@@ -1081,28 +1081,34 @@
     ],
     [
      "www.apnoticias.pe",
-     3
-    ],
-    [
-     "Infobae",
-     3
+     4
     ],
     [
      "Diario Altavoz",
+     3
+    ],
+    [
+     "Congreso",
      3
     ]
    ],
    "temas": [
     "Fiscalización y censuras",
     "Denuncias y controversias",
-    "Minería y Reinfo"
+    "Elecciones y reformas"
    ],
    "items": [
     {
+     "fecha": "2026-12-22",
+     "titulo": "🔴🔵 Diputada Roxana Rocha sobre postura de su bancada frente al Gobierno",
+     "medio": "www.apnoticias.pe",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVdDQ1JMZ2puejI1MWVWOXh5UjZCdWNaZzdkN3JkVjA3cS1hLXZEX0RxVG83d2o1T1J2WmQyNFl6ZWZmWHlQNkRTR0VGcXNhLVlEY3JMRmlGbFNHSHpWRUVkU3JuSEp5LVdjMy1GSHJES1k2Z2VPdHNPbWJ3dnN4Ymdia2NGeVNEOGw5dFV3V3l6eDUtV1NMX24zeTVUU09mSkUwV19ucldGbjg?oc=5"
+    },
+    {
      "fecha": "2026-12-16",
-     "titulo": "Roxana Rocha estima que Congreso podría votar sanción contra Heber López antes del 21 de diciembre",
+     "titulo": "Roxana Rocha plantea adelantar la reapertura del Congreso ante emergencia por el fenómeno El Niño",
      "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjQ2UFdoRVY5Sm9JSHJsa0JZeXdzdEdGX0lZQ1g5NHJ4RVJkMnlYWVVialBmNGt4dk4yOC1UbGVWLTI1bVpvRG53NnVhWmVWSXV6b3o1ZldTcnZOcy1TTHNUVENnMFJrY1F3emQzRTk3dHN2VFpOUFNsMVg1V1lMWGJVRDRQVS1rY0k1aTd2cXZGTXJLdTd1NVVPUEFtVlR5ZFBMQUtZdFlibndBeDNOSWh6WWtWSzdQaFY2SmlweXZLOXIyWUNR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmltZ3A2SnFQbDhqbGplYzNwV29hZmhfN3hrcjVYMjhtTG82NGVmeXhROVdPNHBtb3FNZUpFLUNDdWFhQkxWOFBtZDdpdDZtbTg2MmxVR1RMR2w2R0xMbE5aNmdGY1JqZGY2QlpWbVFfZVlha2QwcE5uSEZpOGl4THc3UEgzdHZpdkc5WkFHa0c0QVJoOTJISU9sWWZyYU9iSGw3TnFXVXVpb1huSDZOeTgxNENLOW5O?oc=5"
     },
     {
      "fecha": "2026-12-16",
@@ -1112,9 +1118,9 @@
     },
     {
      "fecha": "2026-12-16",
-     "titulo": "Roxana Rocha plantea adelantar la reapertura del Congreso ante emergencia por el fenómeno El Niño",
+     "titulo": "Roxana Rocha estima que Congreso podría votar sanción contra Heber López antes del 21 de diciembre",
      "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmltZ3A2SnFQbDhqbGplYzNwV29hZmhfN3hrcjVYMjhtTG82NGVmeXhROVdPNHBtb3FNZUpFLUNDdWFhQkxWOFBtZDdpdDZtbTg2MmxVR1RMR2w2R0xMbE5aNmdGY1JqZGY2QlpWbVFfZVlha2QwcE5uSEZpOGl4THc3UEgzdHZpdkc5WkFHa0c0QVJoOTJISU9sWWZyYU9iSGw3TnFXVXVpb1huSDZOeTgxNENLOW5O?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjQ2UFdoRVY5Sm9JSHJsa0JZeXdzdEdGX0lZQ1g5NHJ4RVJkMnlYWVVialBmNGt4dk4yOC1UbGVWLTI1bVpvRG53NnVhWmVWSXV6b3o1ZldTcnZOcy1TTHNUVENnMFJrY1F3emQzRTk3dHN2VFpOUFNsMVg1V1lMWGJVRDRQVS1rY0k1aTd2cXZGTXJLdTd1NVVPUEFtVlR5ZFBMQUtZdFlibndBeDNOSWh6WWtWSzdQaFY2SmlweXZLOXIyWUNR?oc=5"
     },
     {
      "fecha": "2026-12-16",
@@ -1151,27 +1157,17 @@
      "titulo": "Carlos Espá: Roxana Rocha anuncia que bancada de Renovación Popular “no apoyará moción de censura” contra el canciller",
      "medio": "El Comercio Perú",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPS01SRDUtWjZmLVdpWTVNZGRjVkNFU2EwYW1tYUxpaGZyMHdJSnNkaFo4Zk9nZmEwN1hWcEZ5RHpPSEprM3YxdGhlazAwRHhxblZmS0E5azJtanJIM2daSjRkLWRxcnhRd01xVnB3cHhMYUpWR2Z5MU40WVoxei1PVno4ZHdjOTU5M2NlUExKYlEyZmwzcndJREVlZ3RYSDNJR2pYZld6ZXpNTDA3T2JpUTMzQmF6cW9ZMDE2aWNYenh5dXhoUHlrbnJSd0JvWmlfWS1mZlZrSzVHa0VNYS16a1pmYVk3bjBHUERieHlPalM5WkRFV2YycGxia1ZCZnlMbnfSAZYCQVVfeXFMTTdfWVJRMWI1VEFpTExDdWo5cm9uaEhnX25JZ2VpRkpvWUFQakFxVDViejRZcFFUdDdaYlo2MkxSOS1WNjRvd2Z5a3NYNkRrbEh0cFBzTjVvSHFWT3R2SEhmZElXMS1ud1h2TTZxT0VneFhZMzBUM05SZUdQakxvTHJWRURRRUo5d1FpTXZNNzJ5ZzFydVZsRmpYTFZ6YzhfclQ2ODRFeFB0U0hzSXAyOWFvWG9mTjNKVVRoalB0aEgyUWEtWjF1cU05MWk1T3FIQlZMckhxMHV3UWhHV29JLXNoMDU1OG52X3dlUC0wclUzOU83bjZfR01yYTB6RkpZSVNaUU1MRF90R0RZSXQzUmt3MHN1UWc?oc=5"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "Roxana Rocha plantea que Carlos Espá evalúe “dar un paso al costado” ante posible censura",
-     "medio": "Gestión",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGNoMlByekYzMHJVb1czOFRnMUZ2VzZMNnBiV0VPcWhKZnN6Qmltd2JlQi1ibzQzTGhaSE9DTDhNeXNxckRNUzZzY0YzQzN4elE0RjQ4WHNrUUswWEo2Q2hIc0tNdVJlMWxqdGNfSDd6cFdPNHlTTUJSbjhNVkFOb0dwRHV3LUk4cm40bDFOLVFvbDR1cWdyYmtSNmtrT2ZuS2M4ZHo5QmNnMlJlUnMycldOZDBZSTIyVW96UA?oc=5"
     }
    ]
   },
   {
    "camara": "D",
    "nombre": "Baella Malca, José Isidro",
-   "total": 17,
+   "total": 16,
    "medios": [
     [
-     "Diario Expreso",
-     3
-    ],
-    [
      "Canal N",
-     3
+     4
     ],
     [
      "Congreso",
@@ -1184,6 +1180,10 @@
     [
      "www.apnoticias.pe",
      1
+    ],
+    [
+     "ATV.pe",
+     1
     ]
    ],
    "temas": [
@@ -1193,16 +1193,16 @@
    ],
    "items": [
     {
+     "fecha": "2026-12-22",
+     "titulo": "José Baella afirma que capacidad de respuesta ante El Niño \"ya ha sido rebasada\" y pide filtros en el Congreso",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObU1KWEFRWkF1b0x0Z3RPSnlqRmh6d0dDOFNiWTVaZ0l0anQ3ZzBwdjJndEVsZ2FyckpFRVRWWEpsMkVtdDZXcGRyQ3kySFJ0Sk1zOXZxS2ozWjBkckFtQW5uQlZMcVk5N1RzZ2JjbW1DYWpsWmNBUDBQaWJKcGNsSUR6X050LWo1NlotR25wUHZyN25qVHhfaFR3?oc=5"
+    },
+    {
      "fecha": "2026-12-17",
      "titulo": "Diputado José Baella respalda enseñanza en colegios de la historia del terrorismo",
      "medio": "El Comercio Perú",
      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPT1pydFF0MEU3QVJ5UktOajlwN3QwdDQzdnpXdVhfX3BvbWxFNzd0LWpadlRYNGlqbURfVVVodzA4QnVvU3lGM2tZSTRjU3VQR1pvU2lKN0RmSXhqYVNjLWpWa2xJclFtejR2bGhZZjVHclhmMmExZlZQenY3MTBBQ3FYY1Q5aVk2OTg0dWhDbkdrVWRBcGpLNXlBUjUxWGR6RjQ1TGFIekpBSW00M0E3eDJMMFZJSlFfTFFHUXZiMTVSNm1icWVmSUhvZDVQQUFJYlhacWlBaXp6RWQtVE9JbTRwVExsbnMyTU1rZjd1ejNZZUFYcUQxdk5DZU40VklSeGV2T1dpRV9oVjFLdGxIcjRLeHU1aU1PS3fSAa4CQVVfeXFMTTlfb1M4Wjl1ZWpkV1FTQ09OdmVja2FtRnFuemxIdjhJUi1mczMwUndFb1lPSXJEREFIc01oYk5NdUVvYzJjdTFKM29Mb3ExRE1rZ09SMHZSaDZSdUtUWEp6V3FqTi04d29zMWVzT2Q0ZjlabUZMMmhxQTNVck5lb0hHdzd2OWlsNUZGN1ZobnRxM2Q3QWtkNmdvMjdpaVo2SlluSVAwanZ0eVZIaEFIS0xZQ1NqeDQ3ZHAwTkZpMWdmRlItTmw1VmZQYU9KVTBHMzVHZkJ4ZVFBU1otZm12RzhNY1VoYTcyYjdNTEttYzRlRnAyd0xDYjdRMHZ2UTZIUWtaeEZzMmRGc05xaUY4Qnp2T2lldmpGbG8ya0MyWnBCMkZ4WkhaUFRXQVk3dnc?oc=5"
-    },
-    {
-     "fecha": "2026-12-17",
-     "titulo": "Diputados José Baella y Luis Quispe solicitan 120 días de suspensión para Heber López pese a sus disculpas",
-     "medio": "Diario Expreso",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa3I4VzFITU9fcnc3SFRCV2puNEJtMGhzN1JOSXM2OFF3UVVWWXdISUNLb3NoVXJJNndvdjNrSEdKd1FqVkxRVE5wOTBJbk1ZV0JFd1FyNHZ6SGVETVVFSGVYdk5nSFdTUVFfNFdDNEZqdGVuSFlSSFQtQS1TWUN6UENpV1RWSnBBazlqbHkxQWZiVll1ZFJQSEM3anM5dUhWbnhLM2VNejRaMEh1dDNTYjl0VmZVejVVVjFITXN4ejcxTE4yVy1NejgxZEI2eEg3eDNBZDRoLWpjNExianhnQmh6NUpVaEc1ekpPclAzS18?oc=5"
     },
     {
      "fecha": "2026-12-17",
@@ -1276,7 +1276,7 @@
      3
     ],
     [
-     "Canal N",
+     "Diario Expreso",
      2
     ],
     [
@@ -1405,7 +1405,7 @@
     {
      "fecha": "2026-12-15",
      "titulo": "Keiko Fujimori expresa condolencias a diputada Dina Hancco por muerte de su hija",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFFOOFVrNkktVlE3aHRrTHhDdkJBYVZTTzFPcjd0RVM3NkJ2UFo2eVZXQmlnM3lRclFxSWVwSzE5enoxZWFvU09WQVdXUTh5M21YMnBUVml5LUZRdFBGc1hoNWRkZGs5cVpnOFVXdy1ZY0JkcU53TXBZVDRYbFJaakJfZnVqQ0o4VDIwbURKa1MxdUExc3VGekRCay1BMVlIRnU4N0dwWDd1OF8tNFpLR1B0MmxFUkJHa1RNTlN3Zm5JTGRDWklYV1otS2xEX0dPUlNMd3VCbG9wdWVSWnpsQklSWERkSzZMZy1pR29qSXY?oc=5"
     },
     {
@@ -1430,7 +1430,7 @@
      "fecha": "2026-12-14",
      "titulo": "Diputada Dina Hancco exige a presidenta Keiko Fujimori obras para Puno: “Nuestra región está abandonada”",
      "medio": "La Decana Radio Juliaca",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnNuZjBoR1V5Q09US3NoTktyM2pGZC1KaHphYzFyS2FOVlBIUzA3RFVtWHJ6akNNaXRKc01QQkZ5a29heHhDZF9SYk4yT3NRNFVrTmVURmdBNGpyZ2pWa2JZUWF3U2ExRjlwbl9UZ2wxWk5Sak9uRWR5UGpoX254QkZMRTJYZ3JpVFU5MTBoSDlWaktKM181X0lfeERaRjNSR1NxUXlIMFU2Zk1PeXhHU2syZjJ2bDlTMWdmRFRrb0xrZF9CMzdBTnk0QUVKczJEWVUtNHRKbmJqZlZsOUEySS1zNHk?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2c0RTQ0S2kwY0VacjluT3JXQVVxZzdpV2IxWUpGRHBkTVFwMlJlRFM0R1lETk9DcVVIaHAxWGI1VzZsSUp6TDRwYXl1VXRyaVhpT3dDNjFyZnhEYjBoMGliVlJjQW4wN0dvMzlwb2h4M3FtSE9BM0Z0RnpKNV9YdndUR3pyU2I5UTZWSlhTMFBmdmNMQk5iS0VYZmdydVdhRldvNmhrTDE1UElTWXh3ZTUtZGJvdUJlb3h5enJBLTR5bXIzZWpIWlNxb1RPYlFxSEk5ZEMyaFZSQ1k?oc=5"
     },
     {
      "fecha": "2026-10-07",
@@ -1586,15 +1586,15 @@
     },
     {
      "fecha": "2026-10-20",
-     "titulo": "Carlos Yalta pide investigar contrataciones en Callao",
-     "medio": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0xVUUQwZG9QaVZkT05ZMEp6SzQzTXZOS080OHRybTdXWS1td2dBY3lfZHVvRU50MHlFTk1LVEx3MEowMnQxcm5lY04yV2JWM0dnUUZ2dG1xb1lEbGpNdTVPdDhiWXoxV1l3c29rbkY3LWVrTGRVeFJwbnFsMW1xNThDeEZNUUZWZWlEUENYejQwMVFSUHotRElwZnNCcWFZUXR4ZFppbzktWmxWR25Ib2xB0gG3AUFVX3lxTFBVWVdaR2hPbUlqU0ZqQ0ZJOWVqRG0yMHdzMmJYaWtJSHo4azhQUzVmdDF2N2RLbjkxV0FoX0NuclBzb0o3YnZNUXY0TTZHNGdLV3FOZEF1YXgtdmluN3dCYnU5U2s3R0JxSmJnQ2w5eUtjNjJQMURRMW9vN3ctb1kzTE1CajFXcVpwNG56TWttbGpIX3J4eW94VHJwSG1tUGFESG9jOWtrTjFhVHNiVjBxNWNOdm5Icw?oc=5"
-    },
-    {
-     "fecha": "2026-10-20",
      "titulo": "Carlos Yalta pide a Contraloría intervenir en GORE Callao",
      "medio": "Canal N",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTUVFZ1E0S0ZCZnQwTk9aQU5IaTFaTjlCcGQ4cW1wQ1cwY1poS3hGeHpOZi14VlY2Qm1LMEJ2OGY4b05FRXpjamlFamJxUWlmWlBRZzZmdmxwMnV6Vk1peGRzWUF1UzVERHVDTFk2UkdfaHl5RU1YN0c5WlI0cUlQcTRsQkdjMjl3Z2dyOXBpdWNEbDctT2pNdTNsbHgtd0FO?oc=5"
+    },
+    {
+     "fecha": "2026-10-20",
+     "titulo": "Carlos Yalta pide investigar contrataciones en Callao",
+     "medio": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0xVUUQwZG9QaVZkT05ZMEp6SzQzTXZOS080OHRybTdXWS1td2dBY3lfZHVvRU50MHlFTk1LVEx3MEowMnQxcm5lY04yV2JWM0dnUUZ2dG1xb1lEbGpNdTVPdDhiWXoxV1l3c29rbkY3LWVrTGRVeFJwbnFsMW1xNThDeEZNUUZWZWlEUENYejQwMVFSUHotRElwZnNCcWFZUXR4ZFppbzktWmxWR25Ib2xB0gG3AUFVX3lxTFBVWVdaR2hPbUlqU0ZqQ0ZJOWVqRG0yMHdzMmJYaWtJSHo4azhQUzVmdDF2N2RLbjkxV0FoX0NuclBzb0o3YnZNUXY0TTZHNGdLV3FOZEF1YXgtdmluN3dCYnU5U2s3R0JxSmJnQ2w5eUtjNjJQMURRMW9vN3ctb1kzTE1CajFXcVpwNG56TWttbGpIX3J4eW94VHJwSG1tUGFESG9jOWtrTjFhVHNiVjBxNWNOdm5Icw?oc=5"
     },
     {
      "fecha": "2026-10-16",
@@ -1627,7 +1627,7 @@
   {
    "camara": "D",
    "nombre": "Eusebio Padilla, Arturo César",
-   "total": 8,
+   "total": 7,
    "medios": [
     [
      "Perú 21",
@@ -1692,35 +1692,9 @@
     },
     {
      "fecha": "2026-10-18",
-     "titulo": "Arturo Eusebio: tesis de maestría bajo la lupa por presunto plagio de 65%, según análisis de Turnitin",
-     "medio": "Revista Caretas",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZlpza2t0ZUFJOEdDMi1NXzhraU42R3B6SGZvZ1N3WlNVUjEwWk1kd3VyOWFjVlA0bnZpa2E2cm9yMEFFZlBFSHdnTFo4VDNWOFFjd29vWlpJTmh3b3FGVmVwYVk0VjZ5Zm1uN0gyS1p2cnNDTjRKUzRrazUzY2pBWlR5dmdTUXpHazNWR3VwcU1oTmpUdDRlUUx6WEJyWjU0Z2NBejJSNFdXMV9HX2Z0aFdFOVFuLXBSdDJuUjNrVmNLd2NJeHc?oc=5"
-    },
-    {
-     "fecha": "2026-10-18",
      "titulo": "Diputado de Obras Arturo Eusebio es cuestionado por presunto plagio en su tesis de maestría",
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdGZENFlyR3I3SW1JOHdiak56RjA3eng3ZHR6MDBfZlFkcmZRX2x3R1BIcEdRZkNqd2ZfTnYtSk13dkhJdkNlclZfTGFNSl9TY285THEzWGNpVXhKQV9tY0dxTnhYSlVIRFh3enRJMUpja2xvT19zY0stWnVFU3lmcXRjczFoWW9IZnJjajlBaFdvWjVLZ1JNWlU0QncwaEh5OHRfUDlGeWxUTC04UmVzaU9rb3pNTHRHT2s5MVZVaUxIa3ZBbmxnV3dUSERfcXlWUkp6Q2xackY2Q3JxS1A1WtIB5gFBVV95cUxPUXpVVlg2YTdOZGFjcWV1cGxmZ29sTGlwV0U1dGJYZEFsQ1cxeThTWE8tTzhvNmxUbDFxNE9UWWE5MjhiMmxJZFg1VExyNDJnNWJWZDJrOFVNQW5wcHgtQlowUVBMWjlUV1poNWJFRjdaSjlkdngzbWp3d2tDSWxoYlpfN3IwdGRXRkxPM0g1RG9zOFRYVXBSMmRUdVdiWFBxNlBoZnVPeURXUHJNMGNoTHNON3BJbll3NGdycmVlWGY2R3A1dlVhU0dsQjAzZU5PNUpadk9iZEZFUkFCc3R1U1FaZkxTdw?oc=5"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Bazán Calderón, Diego Alonso Fernando",
-   "total": 1,
-   "medios": [
-    [
-     "Congreso",
-     1
-    ]
-   ],
-   "temas": [],
-   "items": [
-    {
-     "fecha": "2026-10-30",
-     "titulo": "Liga Parlamentaria de Amistad Perú-El Salvador quedó instalada y eligió a Diego Bazán como presidente",
-     "medio": "Congreso",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRHJDYWZTNHJFNXlmdUtMUXI5OUhaX3hlcVVBMG5EXzJBQU5fNUJWczlia2EzcVpvd09lV19WY3hlQ0g4SGlPaEtQMTRIUllkMV9IdXc3X2drVTdQUVVmci1vdWNMTE9UbEtMOGplRFZxZWpaREZqVDJhVTc2bGUxY3lFcGc3MktLMmtVZ2ViRF9XWnJNLWVNYlM1d3VXdFUzdEU5YUZUYl9RZXF3QVlZNnE3QmxIQU9jWDUyeFlsRFpWam15UG9YX3Nhd2ZleTljUTI3MEFLZFVxenJndktOUy13T20?oc=5"
     }
    ]
   },
@@ -1741,6 +1715,26 @@
      "titulo": "Diputada Gloria Hirache justifica viajes con pasajes del Congreso",
      "medio": "Diario Correo",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1FjRlU1Qk9HTms5NUpvekd5X1pEc3kyWndkR2hsZG9zMnA3SXk2NW1kajlwREZmNjI0TXp3bmdxS0hVTE1Edi01S0NtOHk2XzA0cC1GSWNMdFhnZURMWGljODIxRzJZNUlBMU54M1BjejYyWmJDOVFGSGxsMmEzb3IzNjhCM3dLd3V3eUJneFVDbWt6OWthLVphRG41SmlhaHRtUXZMTmVXOHJrS3ExaFdlTE9Sd9IBygFBVV95cUxOQ3NLdVdjRDJGeGJMcjRSWUgyUTRGVlRtelg0VWJqWFoyanExSDNqdWgwcUM2YTNmZ1hHRW1EcnFCbW1ZcnIzN1RLTS1vRW5mUkxscVdoNG1FMC1vUEdCQllsTktWT1dBeTFkM24yeW5NVHl1dGtWbTF4eUNGMXN0WXNOaHpaelNQTkJVY3BBSWVFOE1aeXN0ck5OdGNuSjZTeFNhbU9UQ21ZTmdYQkp0VGFFY1N1VnEwM1JnWmFTandfT3RLZjIydVRB?oc=5"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Bazán Calderón, Diego Alonso Fernando",
+   "total": 1,
+   "medios": [
+    [
+     "Congreso",
+     1
+    ]
+   ],
+   "temas": [],
+   "items": [
+    {
+     "fecha": "2026-10-30",
+     "titulo": "Liga Parlamentaria de Amistad Perú-El Salvador quedó instalada y eligió a Diego Bazán como presidente",
+     "medio": "Congreso",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRHJDYWZTNHJFNXlmdUtMUXI5OUhaX3hlcVVBMG5EXzJBQU5fNUJWczlia2EzcVpvd09lV19WY3hlQ0g4SGlPaEtQMTRIUllkMV9IdXc3X2drVTdQUVVmci1vdWNMTE9UbEtMOGplRFZxZWpaREZqVDJhVTc2bGUxY3lFcGc3MktLMmtVZ2ViRF9XWnJNLWVNYlM1d3VXdFUzdEU5YUZUYl9RZXF3QVlZNnE3QmxIQU9jWDUyeFlsRFpWam15UG9YX3Nhd2ZleTljUTI3MEFLZFVxenJndktOUy13T20?oc=5"
     }
    ]
   },
@@ -1901,7 +1895,7 @@
   {
    "camara": "D",
    "nombre": "Krklec Torres, Frank",
-   "total": 14,
+   "total": 15,
    "medios": [
     [
      "Rumbo Minero",
@@ -1909,7 +1903,7 @@
     ],
     [
      "RPP Noticias",
-     2
+     3
     ],
     [
      "Willax",
@@ -1925,7 +1919,8 @@
     ]
    ],
    "temas": [
-    "Minería y Reinfo"
+    "Minería y Reinfo",
+    "Seguridad"
    ],
    "items": [
     {
@@ -1948,12 +1943,6 @@
     },
     {
      "fecha": "2026-12-04",
-     "titulo": "Formalización minera en Perú: Frank Krklec propone plazo improrrogable hasta junio de 2027",
-     "medio": "Minería en Línea",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUi1GR2ZKTk01TFA2akQxX0xGSzJNREU2Y3hkOEQ2aGN2TUlrSFRrNEQ3SFM0cl9ENTQyR2hINlh5YTEyM2dwU0VGLVo4dDFvb0V4dUpmOHNHeVllOG9lVzJqMENIdlF2aFcxUzRQN3BuS3A3QVV5cUhMSGpBekc4N09mUFB6NEcxdTBxVEg5a2N6MWt3ajB2YzhGRXpqMWZJaklJZ2hHbWZmTnBCSE1BRFk1VjYyN1FWdGpJS3diZndnVzg?oc=5"
-    },
-    {
-     "fecha": "2026-12-04",
      "titulo": "Frank Krklec tras cierre del Reinfo: “Terminamos con este régimen perverso”",
      "medio": "Willax",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPazV2ZDNpck5Vam8tcS1PSnVaejdpVXV4U0YyWF9EZHA3d0xvV18zZUFqZTBoUzllSFBEVFBIalhiWlZwbnE2YUFwM1Y3S2d1dklMMjc5NjBPN3ZsWHE3TWloa2VFWk05dXJ0bzZlOHI1YjB0RFlZWnhzRExocUxVUldmVW5oU0FTSFJfeklmXzltNGJMS1JIdg?oc=5"
@@ -1969,6 +1958,12 @@
      "titulo": "REINFO: Frank Krklec destaca su cierre y respalda la formalización",
      "medio": "Rumbo Minero",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0o1TjZCU2pxRmNLVllJRTZDb0F6R1A2cjlNMmJNaUVxS2dZcHFicUdKVG5CeUFDWkhmZENPTGxHOG04c2hyQnU1eGtFS0VTbzJwaVJTZU54a0dicGw0cmlydngxRzhXWkxfU2tyTmQxdlZUMV9nN0ctZzA3Q043a2RWOUs0YTJON1RyQ3hiYUpHWDlEbXpzMDJRRVBTSVRidHpDcFNHc0tPMGMyaFctNXlBWHk5NE0?oc=5"
+    },
+    {
+     "fecha": "2026-12-04",
+     "titulo": "Formalización minera en Perú: Frank Krklec propone plazo improrrogable hasta junio de 2027",
+     "medio": "Minería en Línea",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUi1GR2ZKTk01TFA2akQxX0xGSzJNREU2Y3hkOEQ2aGN2TUlrSFRrNEQ3SFM0cl9ENTQyR2hINlh5YTEyM2dwU0VGLVo4dDFvb0V4dUpmOHNHeVllOG9lVzJqMENIdlF2aFcxUzRQN3BuS3A3QVV5cUhMSGpBekc4N09mUFB6NEcxdTBxVEg5a2N6MWt3ajB2YzhGRXpqMWZJaklJZ2hHbWZmTnBCSE1BRFk1VjYyN1FWdGpJS3diZndnVzg?oc=5"
     },
     {
      "fecha": "2026-12-03",
@@ -2155,11 +2150,11 @@
   {
    "camara": "D",
    "nombre": "Chipana Condori, Graciela",
-   "total": 20,
+   "total": 18,
    "medios": [
     [
      "La Prensa Regional",
-     4
+     3
     ],
     [
      "El Comercio Perú",
@@ -2302,6 +2297,36 @@
   },
   {
    "camara": "D",
+   "nombre": "Alvaron de la Cruz, Edgar Adrián",
+   "total": 2,
+   "medios": [
+    [
+     "Diario Correo",
+     1
+    ],
+    [
+     "luminanoticias.pe",
+     1
+    ]
+   ],
+   "temas": [],
+   "items": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "Revelan que diputado Edgar Alvarón tiene una denuncia por presunta apropiación ilícita y administración fraudulenta",
+     "medio": "Diario Correo",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMkpVZmFKOWpHRVZhWlVGaFNwTGs2dkV2M3RJY2Z5REs2LTNkS3hDWHpUbzd5bFRXLUo1enVaTEJMVklHSmtIMnhXTTNhVDZZWi01YXg0Ynd5Y3BMYlVCYU9sOF9fUXRIdUlmM2VYc1VpbUtDWjJONzdyVHNxUExzRTdEdU9paXd2b1Y2dlVYRUFVR1YyZkpZRGp4ZFkxVS1lXzFqcnhPMUVNb1FVdHhJRU1RU0lxZ2d2aUZyV25hZkdYOVJvSTZZeXFmcHdmWDE0MlRXQ28wb09lcTZvQU05aTBEY2QwU0dXVWFndFJn0gGCAkFVX3lxTE1SQ29FUHVoUUJndnNBbWdhRGczS01USU01WmFyd2Y1OE9QOVhueEUyRGh6aUJQV3JjVjhFRlJXTGNLckpNbXRMbHBOZ3BWR212eGJoTkJvZTYxbDdfNmg5MkhZTWZrWG9OQldhTGhyVndRMmx6VzlraVExQm5BU2VMa3BhMzItWFNicG1lR1BlbzFGZjZzZXh3NDY5cFRBOFdEMnZwRmhPS3YxUHpGNTRHQ3dhY3VOZ29kY2dkbnVOYmI5bFZJblVtSVNrN0xmRm9YeF85ZTNUOENCM2xmNzhBSVY2WVdmLVFFcU9qMDFla1NCdTlDX1Fxa0d3M2N6b1V4dw?oc=5"
+    },
+    {
+     "fecha": "2026-11-06",
+     "titulo": "Diputado Alvaron es incluido en investigación por presunta malversación en Colegios de Ingenieros de Huaraz",
+     "medio": "luminanoticias.pe",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOERUYnBZRktRbGlNbWJBbm1QMWZMaUZ6cEJKcm5VMHdUZVRmUUFaaFd6VGRoTmQtTXRLN2xDU1lqeXpxSWg5ZUdoemZnc3BYUWl4ckF6ZUwwc2NGcS0tZmFKWmlIR1lVMUUxbVRZNUM3aEhjRGt1UFI0WXI2SHBodXl1YXZzYk84VGRtbWJIMHRsME9Kdms0c2V4bkxaTjFMdHpCZjhjNm9KU2NTVkVEcUdLcUdzdXZxRnNSTXdvYkZGRjFHNF9kWTBHaEkwSjlGb3draDZCN0sydUE?oc=5"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Bravo Quispe, Aldo Antonio",
    "total": 25,
    "medios": [
@@ -2397,7 +2422,7 @@
   {
    "camara": "D",
    "nombre": "Chacón De Vettori, Cecilia Isabel",
-   "total": 15,
+   "total": 14,
    "medios": [
     [
      "El Comercio Perú",
@@ -2408,15 +2433,15 @@
      2
     ],
     [
-     "Willax",
-     2
-    ],
-    [
      "Rumbo Minero",
      1
     ],
     [
      "La Nación Costa Rica",
+     1
+    ],
+    [
+     "La República",
      1
     ]
    ],
@@ -2496,6 +2521,10 @@
      3
     ],
     [
+     "www.apnoticias.pe",
+     2
+    ],
+    [
      "Infobae",
      2
     ],
@@ -2506,14 +2535,16 @@
     [
      "Diario Correo",
      2
-    ],
-    [
-     "Willax",
-     1
     ]
    ],
    "temas": [],
    "items": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Congreso bajo presión: diputado Javier Cipriani responde por inseguridad y baja producción de leyes",
+     "medio": "www.apnoticias.pe",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON3VYTTJVQ19LZzFIQzhHbTZZSEl2QjluUU9zMnBKRnVsamw2WU0wYzZnVWRzNGVJelIyUVhabVZiVzFyb19tdFNXNFUwNGNra09BRGZCLTVJTENsb0FHZjNzNVFPV2NoX1Rld1RrTVN6UWxkVGJhaWpObVktamN3S1JTYkpEZkg1UGVxODItc2NJbDNWc19VT2FoQVk1QU9ybF94TWxmRk5DZ3pfUV9kN2VhR1J1XzExWFplakx1Q3BWRXQ3OFVPMVhwZW5WM1RmWjRn?oc=5"
+    },
     {
      "fecha": "2026-12-19",
      "titulo": "Javier Cipriani arremete contra Heber López: \"Tiene una conducta irracional, es un borracho burlándose del Perú\"",
@@ -2567,12 +2598,6 @@
      "titulo": "Diputado Javier Cipriani propone eliminar financiamiento público a partidos y el voto obligatorio",
      "medio": "Diario Altavoz",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa3pGLWx4SktGcGZEaFFyOWF1LTNvT3JJaHozUUpZcU55LW9rdTR0aHlOYUFOdGg5aVRObHZ2Ym4zZV84Q3dBZGxTeDNVWDJVRjVMNUFCbUdnNHZKT21lMTdZVU1nMDh0YmE3OGN1TFpUQmNtMGdpWW1ybGNZQ2FON2dnM0JIaWd3aTE3YWtGOXpRZmRtRl9jamsyeUYzcUpaclRkb2ZtaXNBMktpYzRRSWRQb0hHOGNfdU1heTF1VmpnaWx2?oc=5"
-    },
-    {
-     "fecha": "2026-11-26",
-     "titulo": "Javier Cipriani plantea voto voluntario y eliminación del financiamiento público a partidos políticos",
-     "medio": "Diario Correo",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT2xfcHpaQ2ZvMHdJRm1nRmZpQ2d6ZTROSkJGMUdudE9Pa2F5bUptSk1Ud1ZXa0tQTEE5NFA1R2F4cmtCVnptdVhOdERaNjhZc3ZVUndVZFllNExWM0ExYVJkVVgzSVVNOV90dHExNzZIUW5wSGlmaU9La21ycU91TEU0T1dIR2lHN0dCYW1OV09vQ2dvVFJLYjYzUjJOZW1yTUZMSnRzY2ZVbnJIWV9TMS1Kb05Jb3A5SFk2SDE0S295WllEX0Fhcjh4YkcyUXJEamNtbXNRNU1zMHlZbU1qSUxoQmNRS2xmajF6V3NIZ9IBgwJBVV95cUxPSjI5Y0tCbEZERkhQMGZ3TFFqY3B5VXR4NFMxMHJpZXZ3RmZLaDZ3bjEwSkdHd3RvR01OUDhKUUJzOGVoVG4wRjVEWUM2Zko3TFBQdG96UWhtSEZDbDdSUThUUURPVk1JTlJtNW9ScldYZVFteFppZEh1NzZwUUtXRlZEZzZISU1LUVFNOEtqS2g4ZlpJMlMxMUhoYVh1dFRBN1V6bkQ4aGdnMjBWb3pkOUdFaXNfeDhTN2lJQlhBS3JqUEY3UG9CODNSdXR3RVN1Nkw1b2ZybDFwZVI4WnlObGNOS3lTVGI0RHJUUDNBb1dWNHNrMFFWU21yTGJ4dlNDdEVV?oc=5"
     }
    ]
   },
@@ -2628,7 +2653,7 @@
      2
     ],
     [
-     "Expreso",
+     "Diario Expreso",
      1
     ]
    ],
@@ -2647,7 +2672,7 @@
     {
      "fecha": "2026-12-11",
      "titulo": "Disputas continúan en partido Cívico Obras: Ricardo Belmont responde a Víctor Piñán por desconocer respaldo electoral",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc0pfZ1lhVGttd1VYVjVPaFhFSF9QejRlZWUtTko2U1pVME5pTzdoejlKUW1aMG5ZbVFvMmVZcEExZUx2N1VsSHo5dDJhdjhMTFZ0Z05XRHlYYlFScEtyLWRFc0h3bGUtNk4tU1d2SlBzYjRRdHViVWx2VWg5QkpLRU1UT2VNQlpsc0tpejV3V0d3a2tBeFhrQWdDUWREWmZvNnNiRDE0VDl5emlNTWNxeVVnMEZxcGN5ZGtHaVh5eTFOZy1lYXYwVGVBWWx3RzBldy1CZVB1TEF0enZVSlpWTUxmMl9OdUE0WVRNRFBJZWFHT1ljbDA0bzF1UTFjd0hVWkdkNHdkempGZVN6TkRJaTNPSThCY19mdHViN3d4bnJtbHVvZENaXw?oc=5"
     },
     {
@@ -2703,12 +2728,8 @@
   {
    "camara": "D",
    "nombre": "Sulca Castillo, Pilar",
-   "total": 8,
+   "total": 7,
    "medios": [
-    [
-     "Infobae",
-     1
-    ],
     [
      "Willax",
      1
@@ -2722,6 +2743,10 @@
      1
     ],
     [
+     "Infobae",
+     1
+    ],
+    [
      "RPP Noticias",
      1
     ]
@@ -2730,12 +2755,6 @@
     "Salud y educación"
    ],
    "items": [
-    {
-     "fecha": "2026-12-15",
-     "titulo": "Pilar Sulca, diputada de Juntos por el Perú, es internada de emergencia en UCI por neumonía y suspende sus actividades",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNHV3amV2ZW1yQ2dJbDROZE5lT0V0bWxFXzdUWGpzZnRZWDJIZmtNVFJKeTg2RTJNazNiVXhVdnJmRnRoMDhSUlFFU0NNRWZ0YXpMazhUbDVQdXB0OUlHMW5UVHNfWlE0U3JvX2hnQ1JuVTc2Y2pfLUlkejlPZktQSS1UZ2tzaWVMMEQzZWw4Y1BDS1h6Tjk5QkhMaTZVZGZzVEFVcjRRNXRoUXVxSnY3MnRVdjhlNWVTLUJPTHZrcm4zVE9oeUNESDBobzlhWU9RdmlOandrZHpiTlNZcVY0SVh2ZnB0WG53T0cwbnlB0gGIAkFVX3lxTE84MWxJUUxZelZqdTdMODl6WGNsNFdIMllDMFFUbHZoVEpXaUdEQzNCU1U1U3dSNG1SbXlPYUxBMkpiM3pDXzFzeEVjSzlLVkNDMUEyc3E2NXozZzVrdHdjbllqRlFTeE9pQ1JtbUJMOUhjYVAzSnRCaF9fdG1OcnRHaGFOem1KODFVYy1KcHlfNVJUUmIyTEpoUU5aUUpHSU0yZ2dRd2QtOVEtSkl2bDd5YTB3bW9QWm9CZ2hLdlNjb0hnVTk5aXd2M0h4d0NjOXBRX0F4amFjbHJrekNfVnNieW9NbVNiN1ZwVjlxQ0xGRFUyS2w4empIRkJhTkJEaTl5MGZ1VHlzSg?oc=5"
-    },
     {
      "fecha": "2026-12-15",
      "titulo": "Pilar Sulca, diputada de JPP, es internada de emergencia en UCI por cuadro de neumonía",
@@ -2756,6 +2775,12 @@
     },
     {
      "fecha": "2026-12-14",
+     "titulo": "Pilar Sulca, diputada de Juntos por el Perú, es internada de emergencia en UCI por neumonía y suspende sus actividades",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNHV3amV2ZW1yQ2dJbDROZE5lT0V0bWxFXzdUWGpzZnRZWDJIZmtNVFJKeTg2RTJNazNiVXhVdnJmRnRoMDhSUlFFU0NNRWZ0YXpMazhUbDVQdXB0OUlHMW5UVHNfWlE0U3JvX2hnQ1JuVTc2Y2pfLUlkejlPZktQSS1UZ2tzaWVMMEQzZWw4Y1BDS1h6Tjk5QkhMaTZVZGZzVEFVcjRRNXRoUXVxSnY3MnRVdjhlNWVTLUJPTHZrcm4zVE9oeUNESDBobzlhWU9RdmlOandrZHpiTlNZcVY0SVh2ZnB0WG53T0cwbnlB0gGIAkFVX3lxTE84MWxJUUxZelZqdTdMODl6WGNsNFdIMllDMFFUbHZoVEpXaUdEQzNCU1U1U3dSNG1SbXlPYUxBMkpiM3pDXzFzeEVjSzlLVkNDMUEyc3E2NXozZzVrdHdjbllqRlFTeE9pQ1JtbUJMOUhjYVAzSnRCaF9fdG1OcnRHaGFOem1KODFVYy1KcHlfNVJUUmIyTEpoUU5aUUpHSU0yZ2dRd2QtOVEtSkl2bDd5YTB3bW9QWm9CZ2hLdlNjb0hnVTk5aXd2M0h4d0NjOXBRX0F4amFjbHJrekNfVnNieW9NbVNiN1ZwVjlxQ0xGRFUyS2w4empIRkJhTkJEaTl5MGZ1VHlzSg?oc=5"
+    },
+    {
+     "fecha": "2026-12-14",
      "titulo": "Diputada Pilar Sulca fue internada de emergencia en UCI en Ayacucho por un cuadro de neumonía",
      "medio": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWs2YVJVazhxMmZxMjN2UnRwbWFmRUs2YnN4ZjZRX19GNjNSTmxQczlja0ZoR1NHNXhndWF2OGFEVlMzT0tVMC1UX0psUkdidHF1YlN6TktPZFBBYWpZYU41Zjg0bmtxMG5DbUF2Zld0cXA4UWE1OGZVenFzaWozMXZxem1kcWtNUUZtcFlfTVpObUJDQmk0b1cyd0prZ0hJQVAteTE5SmNkTC1BS1d6YzVOWWxZQQ?oc=5"
@@ -2771,19 +2796,13 @@
      "titulo": "Diputada Pilar Sulca propone declarar a Huanta “Cuna de la Defensa de la Gratuidad de la Educación en el Perú”",
      "medio": "Jornada",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDBqOGl6WFVpdXhxY05FbFBOTDhISHQ5ZmxWOTZIZWNHS2pUNVphUjFXNWVOR2tJVWlDZ08yOHlZdjBVckFqNnoyUkFudjBoSEM0bmU4YjRac1M0STE4N05BYzk0N2JtQmZMUjZZd0w0MHdCMkNHR1ZIdjB2Tm55dElzQ09LSm1VNUF3cUVYVC16c1NoRWJFZVYwV2hfTi1sYVBXenZZMGx5QkNoNHpHbFplbzBYV092MEhOS2ZLN19TTFl3Q2l3UTN0UlY?oc=5"
-    },
-    {
-     "fecha": "2026-09-23",
-     "titulo": "Diputada Pilar Sulca realiza una visita inopinada al Hospital de Contingencia de Puquio",
-     "medio": "Congreso",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSTRsekJ1bEFiZ1h0dDlGWXdBM3FmTFhwRUdjM3ZHajNVWThuTkR6WWVzUVRMeE1QdExGY2J2ZFBvdEZFUjlsUE5kY1BwRWswcGR3eGZHSzlsVmdLZFR2RGxkR1JvejYtWnZIcUdYb2VpTTVNQy1GM05JQ1h6QkN0MnVUVWt1MTdpbF9Td1QwSGVsYklCZTZHd3VJSEVNdGhrc0xfYzMybFByU1RGbFVZc3UzQzZiWjJ5WmV3ZGhXa3pjVFdoTXlNLVdjeWdCRWw1LUh1VkpFWi1xT2Ru?oc=5"
     }
    ]
   },
   {
    "camara": "D",
    "nombre": "Tito Rojas, César Hugo",
-   "total": 7,
+   "total": 5,
    "medios": [
     [
      "Pachamama Radio",
@@ -2791,33 +2810,15 @@
     ],
     [
      "La Decana Radio Juliaca",
-     2
-    ],
-    [
-     "Radio Onda Azul",
      1
     ],
     [
-     "Diario Expreso",
+     "Expreso",
      1
     ]
    ],
-   "temas": [
-    "Fiscalización y censuras"
-   ],
+   "temas": [],
    "items": [
-    {
-     "fecha": "2026-12-17",
-     "titulo": "Nancy Rossel cuestiona ausencia de César Tito Rojas en votación de censura",
-     "medio": "Radio Onda Azul",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVpGN2gzTC1ZV2lqYi1pd05sZ1AzS2Z3aVc1Rl9oUWlsVTRJQUo0WklIcTRVXzdQT2gtMTdJY1Jkb29ibWlualJmRWh3Ynh5THlyTXJhRmQ0am12cEoxVUVjeTFxdkVvcTlfM2JKOEl3V3NfTFNjWXpKODMzX2ZseW5jdE95TnFKTDNSNkdCNjdnQUtfMi1FMjVlTkFzZFpCQzRz?oc=5"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "César Tito Rojas justifica su inasistencia a votación de censura contra Carlos Spa por motivos de salud",
-     "medio": "La Decana Radio Juliaca",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRkpoY2lfdmY2WWhieFZuVWs5d3hTZnJkcjFSaThjUlFkZjlfcTBoa2Q0UzJqc0N3bGtYbWFzT2RaOUE2REdKanpuc3lyNVBhVGJGZmU0Umt1cW40emVFUDZFbnBKSGFyU3hBai0xd2VVZ083dllpVmJtRDlLRUYyQ0psNzZjSkpUZGc3cDRGTThid0pQRndxOGZxMGY5S3hYbGRoeU1qemlEY1ExVGhja09QQzdGc0FleTMxZ05IZFA1R3dQVjFtLU91VThQVngzOU9GMTZ6cF95dUcwOEE?oc=5"
-    },
     {
      "fecha": "2026-11-30",
      "titulo": "Puno: Tito Rojas exige resultados en seguridad y cuestiona al Gobierno por falta de avances",
@@ -2845,38 +2846,8 @@
     {
      "fecha": "2026-10-20",
      "titulo": "Aldo Bravo a íber Maraví, Humberto Morales y César Tito Rojas: “Los reto a condenar a Sendero Luminoso”",
-     "medio": "Diario Expreso",
+     "medio": "Expreso",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWjJ4SV9iTXhsempZOHRIVjRMdmRqMzh5WExVNllqMGo5cHhxNE5uNVE1aE1RZThhcXpqSVp5aVdsNUlBbnB2YzBWajRpRmQ2bTd3aWpzNXkzX2VDa1NmQklSRURyai1rRncxV2tzcW9URXR2YWhhYkQ1U3BwMXVQQVFVSWVrRnYzYVZUbGlzTmdPQnBTVGRTWU1tblNUMjdxaUxrYWdmcjBiUVNWWk9HY3lIazczVVNyZ2w0YmNUWEtPWTRTUjBPcG5YTmF2NWNfdWFmd0NPSUNYbmJJSjFWRGdKekFEYnFscVhkV0UxS3N1Zw?oc=5"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Alvaron de la Cruz, Edgar Adrián",
-   "total": 2,
-   "medios": [
-    [
-     "Diario Correo",
-     1
-    ],
-    [
-     "luminanoticias.pe",
-     1
-    ]
-   ],
-   "temas": [],
-   "items": [
-    {
-     "fecha": "2026-12-14",
-     "titulo": "Revelan que diputado Edgar Alvarón tiene una denuncia por presunta apropiación ilícita y administración fraudulenta",
-     "medio": "Diario Correo",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMkpVZmFKOWpHRVZhWlVGaFNwTGs2dkV2M3RJY2Z5REs2LTNkS3hDWHpUbzd5bFRXLUo1enVaTEJMVklHSmtIMnhXTTNhVDZZWi01YXg0Ynd5Y3BMYlVCYU9sOF9fUXRIdUlmM2VYc1VpbUtDWjJONzdyVHNxUExzRTdEdU9paXd2b1Y2dlVYRUFVR1YyZkpZRGp4ZFkxVS1lXzFqcnhPMUVNb1FVdHhJRU1RU0lxZ2d2aUZyV25hZkdYOVJvSTZZeXFmcHdmWDE0MlRXQ28wb09lcTZvQU05aTBEY2QwU0dXVWFndFJn0gGCAkFVX3lxTE1SQ29FUHVoUUJndnNBbWdhRGczS01USU01WmFyd2Y1OE9QOVhueEUyRGh6aUJQV3JjVjhFRlJXTGNLckpNbXRMbHBOZ3BWR212eGJoTkJvZTYxbDdfNmg5MkhZTWZrWG9OQldhTGhyVndRMmx6VzlraVExQm5BU2VMa3BhMzItWFNicG1lR1BlbzFGZjZzZXh3NDY5cFRBOFdEMnZwRmhPS3YxUHpGNTRHQ3dhY3VOZ29kY2dkbnVOYmI5bFZJblVtSVNrN0xmRm9YeF85ZTNUOENCM2xmNzhBSVY2WVdmLVFFcU9qMDFla1NCdTlDX1Fxa0d3M2N6b1V4dw?oc=5"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "Diputado Alvaron es incluido en investigación por presunta malversación en Colegios de Ingenieros de Huaraz",
-     "medio": "luminanoticias.pe",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOERUYnBZRktRbGlNbWJBbm1QMWZMaUZ6cEJKcm5VMHdUZVRmUUFaaFd6VGRoTmQtTXRLN2xDU1lqeXpxSWg5ZUdoemZnc3BYUWl4ckF6ZUwwc2NGcS0tZmFKWmlIR1lVMUUxbVRZNUM3aEhjRGt1UFI0WXI2SHBodXl1YXZzYk84VGRtbWJIMHRsME9Kdms0c2V4bkxaTjFMdHpCZjhjNm9KU2NTVkVEcUdLcUdzdXZxRnNSTXdvYkZGRjFHNF9kWTBHaEkwSjlGb3draDZCN0sydUE?oc=5"
     }
    ]
   },
@@ -3097,11 +3068,11 @@
   {
    "camara": "D",
    "nombre": "López Letona, Heber",
-   "total": 67,
+   "total": 69,
    "medios": [
     [
      "Infobae",
-     14
+     15
     ],
     [
      "RPP Noticias",
@@ -3140,21 +3111,21 @@
     },
     {
      "fecha": "2026-12-21",
-     "titulo": "Cámara de Diputados suspende por 120 días sin sueldo a Heber López, del partido OBRAS, por conducir ebrio",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLWRVWWg4bkNlNG9WWFRoY3R6OTdsb0lyTzdJcFByaEQ0aGNseE1OTVd2MXZ3UDMyd2FmTU5UWUM2ODBMU21lRHpORGRMYUhYNjdQY1pINDhLT2xHYTRxdDhsakpQZDVEdW1vUmJFcjRoX1FfYmI4VE1mRklRNVNPSEY4X1U5ME13akM3WWZjcmJjclNSdmJrd2JwMlpCLW5iR3pCSGFGWFI4ZUxUWDNWUVBUaU1NT0ZVUkxHWVZhSlVqRG5QQ2JwaVg4MkVqRGdLQTJneXVQLXpnQTY10gH3AUFVX3lxTFBFb2NrSUJ5eTQ3MEVFN1Y5a2kwQU9NQ25PdldXdzNYakpUZDdfX0MxYkFqNE9reTJmSHdUSHRZOWxqbHR3MjZkanhMR29QZEVLWkVaWWtsVnpfUGlvTEx1djFTVmV4YWpsMC13aExSbFNxc1MxcVkyNkhoOG8wdEJXSlZoZ1kyMlJGaFh6VzdENnlUbXhUMm84R2d6MkdpT3BNZXhNanAzbnEzUi1ITVVMR2ItdFNOdUdVZUdZZ0I3NnZSakhsY1BXSTEyakNYUUJlcUJid292dnpfQnpvSXVYZDJBanRiZE9YMk5iSzdPQnNhWk1UWFU?oc=5"
-    },
-    {
-     "fecha": "2026-12-21",
-     "titulo": "Congreso EN VIVO: Diputados debaten suspensión por 120 días de Heber López",
+     "titulo": "Diputados debaten suspensión por 120 días de Heber López",
      "medio": "Diario Correo",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOGVHMDNRamtuckZfWkpLajBaUFJ1eVZCR0xoVmJ6WWl1NVFCMWlCYWZ4N3dsX3pUWWI4ZlRYRmdIRGJqN2dmdXdRNVVlYXVFeW9fa0E1cGRaOXhnM0hjMHlLVG5NUkllX2pMNFdLeHFlX2EtVkcxSXNTVjgzUUt4eHh4NWNnSkFfSXd6MkdCXzBqak85QVAydE1WOGtEampNRzdHTkpMUTNFLWQ1VF9sLVFmSmFqd3JIMlVIUDVhONIB0wFBVV95cUxPemVqMXFuRXdrZEtPX0pCcXEzMXMyOExKd2E2N1hjajNCa3dvMkFBS2lzWTZsZ0dLRlRjXzF0U2V2S3JfXzdxX3dsUXg5SU9DZ1NVbk9Scm1zSWRwZldoM1dSODlMeUlFN256OXlpVl9kYm01Szg0M3hPOV9SX1pBWHdkeXdNb3J1LVpjYlRpeU9SZTZYTWNrSDN2UjZqTUsyODRwMV8zcjI0bGNNaVNLeDBBVDRKamFfQUZ4WWdjcjRQcWh2UVIzZEhnTFIzc3o5WWs4?oc=5"
     },
     {
      "fecha": "2026-12-21",
-     "titulo": "Suspenden 120 días a diputado Heber López Letona",
-     "medio": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWJmbGhxeXdkaHZzMFV3TEpMLUpjRUlFMWt6TlM1T21RcXpLSmlCRklVR1RIdm13YVFTV2xJX3A4WlNmSDBCcEh6MEE3RVhFd3RxYkY3LU1zV3RGN3BlYVo4TkRpOTFXdUtuaXNoR3dIelZyanJkZmFIR3oyX3pWQm1WeHZWcEZ6OGhCY3JaSUdyX2EwNlJwcENwTkdwbER6emNkMnhlUTNQdHJpLVAw0gG0AUFVX3lxTE56bHlUTWFLLU5nN05hZ1RLQXR0ZWlUeGh3ZldQUW9SVms0WF9BZ05iSlE4WVhkTDk0ajdQN01iUldCdEFEMUZsWERXczFSXzBtVm1BY25EbnhXaWVac1NhS1RGRkNfd3ZGb3owWHhvVGU2c1Z4THpnR0RjdWZWNmp6Z2VYWEM3YW10Tm16MFFFWGJ0cXpkSUYyU2F4RzVuY25zSmxiYndFcmRvT2lUdzJwNlVmVw?oc=5"
+     "titulo": "Cámara de Diputados suspende por 120 días sin sueldo a Heber López, del partido OBRAS, por conducir ebrio",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLWRVWWg4bkNlNG9WWFRoY3R6OTdsb0lyTzdJcFByaEQ0aGNseE1OTVd2MXZ3UDMyd2FmTU5UWUM2ODBMU21lRHpORGRMYUhYNjdQY1pINDhLT2xHYTRxdDhsakpQZDVEdW1vUmJFcjRoX1FfYmI4VE1mRklRNVNPSEY4X1U5ME13akM3WWZjcmJjclNSdmJrd2JwMlpCLW5iR3pCSGFGWFI4ZUxUWDNWUVBUaU1NT0ZVUkxHWVZhSlVqRG5QQ2JwaVg4MkVqRGdLQTJneXVQLXpnQTY10gH3AUFVX3lxTFBFb2NrSUJ5eTQ3MEVFN1Y5a2kwQU9NQ25PdldXdzNYakpUZDdfX0MxYkFqNE9reTJmSHdUSHRZOWxqbHR3MjZkanhMR29QZEVLWkVaWWtsVnpfUGlvTEx1djFTVmV4YWpsMC13aExSbFNxc1MxcVkyNkhoOG8wdEJXSlZoZ1kyMlJGaFh6VzdENnlUbXhUMm84R2d6MkdpT3BNZXhNanAzbnEzUi1ITVVMR2ItdFNOdUdVZUdZZ0I3NnZSakhsY1BXSTEyakNYUUJlcUJid292dnpfQnpvSXVYZDJBanRiZE9YMk5iSzdPQnNhWk1UWFU?oc=5"
+    },
+    {
+     "fecha": "2026-12-20",
+     "titulo": "Heber López: Comisión de Ética declara improcedente recurso de reconsideración presentado por defensa del diputado",
+     "medio": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObjRCQ2o1aXJPcml0VDFMMmlmWnV1ZlgwTkVpODUtLVJvaTNOazlTN2JPV042RkFxaXk4aXhzYWczZ0RrbDdFbThGaEpjVmZEWWtpWTVoQ3hNT3VvTTk2RXdYT21TeUZ5Vnl2bGp2YTU3bDNla0ZsOVk1cnhlRlhCcGxGaWc3SlBCQmVpaElDdURZbFVtcU44bndYcTZCaF9qM0ptWS1fNi1vTGlPUks3aU15SzZpQ2V4blJBV0g2c3BXYnZEUkNIUGtQRTBoWk9XcmJFYUxaV2R5TGwtSHVLV3dTRXJwSjFUSnYtemxQY0lEdnFmYVVQeXM1dm5XdnR4bjZ5Rk5mVWswU1HSAZ8CQVVfeXFMT19zRVd1Ri02UVQydDV3LVFQV0NVWVI0NndOTVB3UHFpMU5LS3JZVmxBLWdLUlZoMGtfaEc2dHVTY29aaTJnajlreFM5UHRxY0lDbUo2NTBIS0RJSVp2c1RmOTMtWEFXam8yVFlYNUFEY0tYbTZoOV9TdzRMVlRWeWl4Mnl2ZnFzSi1zMWRhSGNTa1BtSVhfXzNLUWNCS1NEbnU5amI3YUVRbGRybEtiUlRhU1o2Q1pxR3VidFRrRjk4Sm4zaGdRcU5xV1dMRkVoSENPcThZMVZaTHVHaDdWcjFqZkpPeFZ3RlowNElEWEU4RHBMVno5RTBwLS1qNHpJN185R3h0NEdsMklScWNlM2ZpaFA2clhRb0Vyc2d4MzQ?oc=5"
     },
     {
      "fecha": "2026-12-18",
@@ -3456,7 +3427,7 @@
    "total": 2,
    "medios": [
     [
-     "Expreso",
+     "Diario Expreso",
      1
     ],
     [
@@ -3471,7 +3442,7 @@
     {
      "fecha": "2026-12-04",
      "titulo": "Diputado de JPP, Jesús Pérez, presenta dictamen en minoría para ampliar el Reinfo hasta el 2030 mientras su hermano figura inscrito en el registro",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeWhNdzdKNXFCeTZlSHZlOHZjRzNCdm1sZ0lMX1hWcjBJdms0THBYVVdyWmlOeWROYlhwcEM3Mzg5S1JwNUtaTlhSSlBDR1l6MElPTWlnM3JZbTJ5Ti1qRzVnTW9OZElHZDRPdExEbEQ1RXhPT0d5VnRQZnRuLURidllveV9MWlJYMWJXOExCX1NoYmNzTGEzdFFXSXNvQjNkWHBXdEwzLUNhTHI3bUNjWERVVTF3YVNZYnhGV2J0Sm0ycjBWYTU1MkhZOFJGZnVtWkhhZVF4U0RTN0pQbFM4MUF0NVJOd1A2RDFlNEZhZ0VhNXlqcTc4aHFfbWV6ejlDN2lEN21oYkJDbEtvclNjZGpiZkJvUzctakhOREtKZzVyM0pwSWNHUlZ3?oc=5"
     },
     {
@@ -3485,7 +3456,7 @@
   {
    "camara": "D",
    "nombre": "Pérez Mallqui, Julián Luis",
-   "total": 89,
+   "total": 88,
    "medios": [
     [
      "Diario Correo",
@@ -3570,9 +3541,29 @@
     },
     {
      "fecha": "2026-12-11",
-     "titulo": "Congreso suspende a Julián Pérez Mallqui por 120 días",
+     "titulo": "Pleno de Diputados suspende por 120 días a Julián Pérez Mallqui",
+     "medio": "Gestión",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3dabTlYUXZLaFZPQVBtNTJGcFNLQ2JiRkIzSWp0UXl0a2JYc0hic1hkd1RHbl9rcExiZ3lLT0IyWDg2VS1YU3hPeVJSVU5veFJZMnltQUJlYXZqX2RqeFhqY21jYVE1cTc3RjJqbFBab0UxUVNzM0RCY3k1R2pnRWhKRlhJdE4wQUFCZk1xNU9SWWdEaHdleFpBeW5GbkNUVXlFcVFyN0hyWGk2VFlDa2otNlZBZHc?oc=5"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Yataco Torrealva, José Ricardo",
+   "total": 1,
+   "medios": [
+    [
+     "Diario Correo",
+     1
+    ]
+   ],
+   "temas": [],
+   "items": [
+    {
+     "fecha": "2026-09-26",
+     "titulo": "GORE Ica y diputado José Yataco, coordinan acciones sobre educación, salud y prevención ante El Niño",
      "medio": "Diario Correo",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY1piaTAtb0lZSXVtemplYXhPb1c5R1NvY1VZMWtyNFJodm9yRlZqclNUTGxhTGhyUEIzT1ZEbWhOQ0RzaXpsdE9nVWF2RWRCSDlkTlFXemdVYXZsZzd5Y0NJSFMwSlZUa1B1cTg3VmIyeTFIZUdwSnJva244djNONmhXSUlFb2hQdi15SDhQOVJXNEZQQnJHUzV4UdIBrwFBVV95cUxOYkFfSTJlQnNKYzZfRWNMWnVpNnV1S25QZXdTdURsR3NDQkdUVV9JbklpZzZSM3QyOHNOUGphMlRjSmM0dUdObUp3UnZnUm9ScS1IbDJqUU10a01TM0lGbWw2bnE3OTZUMVg1ZHJZaHZaNFFDLV8yd2g1TWgzV2YwUGhRRDUxVTdJc3pIcEFKOTBFZW5kZ0lPQnJ3eTJEeVRXVzZzMjhudHhEaTVQWVJj?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTkhJNi1YOHpQOWRkVmJqUkwycmxiYW9neUJuX2l3QU94U0YzRzB2V2tIVFpOTW1DTWFhWU5tWHBFX1JkeDdhZ0IzbU91Z0dVWGt3R2RuQ0o2VDNDemgzTUV0aUNrWTJPb0lqQUJYMFpiQkhJNERZVlBtdkFqUXV6MTRKOGhTRDJNMWRNa2tRRnhSU3RVa1ljOGlnd2hMa3I1YXR0Um1TcXUxaDBuOFBaQnFKek93Sm5ZNXlzdFV6eVRVUEhydTAxUzZRcGt1ZmQtS013TzktcHNISWvSAe8BQVVfeXFMT2hLS2tWMTY1UDM2Y19FRTdqMkdXdDZRLUs1eWdxQnhEZ19NeHRYTzVGbU8wb1RQWklXRWN5elVRZ3JONnpZdV9SVXZVTE5QZ1pQUDFKU3FwckJ6M0J1dVVWQnNPN0FtOGxySHFYeC1abHhTTF9kaVd2dkRSUUx2VnZuRVRwaFhwdW1POFFyRzVGS3NvYnJXdWgwdXVjV3FlSzMySkREbmdkUHFqMGpEWGFDYkRhTnFfb2FpOTcyZTh0akdEdlQwQU11aERvckwxVW5ZLUtSVEU5SklYaHZXY0xfcUhIcVF4M1oxSGJFNUU?oc=5"
     }
    ]
   },
@@ -3587,8 +3578,12 @@
   {
    "camara": "D",
    "nombre": "Castro Cruz, Javier Alejandro",
-   "total": 8,
+   "total": 11,
    "medios": [
+    [
+     "Diario Expreso",
+     3
+    ],
     [
      "RPP Noticias",
      1
@@ -3598,20 +3593,22 @@
      1
     ],
     [
-     "Expreso",
+     "Diario Altavoz",
      1
     ],
     [
      "La República",
      1
-    ],
-    [
-     "Perú 21",
-     1
     ]
    ],
    "temas": [],
    "items": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Diputado Javier Castro no podrá salir de Chiclayo: condenado necesita autorización judicial",
+     "medio": "Diario Expreso",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLVk5V0o3MEV1MG5ZS0VETmNqRmNiUGtvN1QxaklRbmI3dDkybGVhOVRqT1RMOHV3NW9tWllNSFpGUGxkZjdVM1lxdGNaUHBWU3ZiRXNCc2s1MVB4Wk9mRWNJQW00NnJKdTZKaHNlUjAtcmRvWHZGSmFSM29ZQUE4b196ZkkyVGtnQ3YyLWhrZE9aVVBKSTJqMHV2bTFTc01YX3BHSTZUSEVBdzU2MWs1dlMzZkdkZG9TZU8waXpxZ1l2M05fc1RyQW8ycUZ1YU5mUTlReHRMN1ZIclE?oc=5"
+    },
     {
      "fecha": "2026-12-18",
      "titulo": "Lambayeque: confirman condena por difamación agravada contra diputado Javier Castro",
@@ -3626,15 +3623,27 @@
     },
     {
      "fecha": "2026-12-18",
-     "titulo": "Abogado constitucionalista Fernán Altuve-Febres indica que diputado Javier Castro debería dejar su escaño",
-     "medio": "Expreso",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlZjaUpDZ1llTWJpbHlxcHptd3hHVzBJeTlNX3EwcDY3SVVtZFJka2pjMUVrU2JlRlA3WFNjc3hSa08tMXdLQ1VDeDZjbzV1Ykd3ODZoM3dGTVc5Um5aQ0dEVkFucFc0cGQ4UHkzWUU1ZkU1Tl9neTBGdGJmcVFDS2FWcjVWc1ltdWlSVnQ4REpXanA3Y3dPVGg0ZUJJbDdwNmU3cmtaLTM2OXlfR3k0ZEo3NS05ZnRoRXVHOFh3SUNBdEhRSFNBUE1mZWswcVp2ei1MZ19adXIzQkxlSUxzOER0d1NpU1ZMbV9RYjBPZw?oc=5"
+     "titulo": "Confirman condena por difamación agravada contra el diputado Javier Castro de Fuerza Popular",
+     "medio": "Diario Altavoz",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1B4NnAtSnZUemRIaUs1UDdacDNMWGlYYUtPMmNtVlp2dTFPQlg1TUMxeEl4NVJsMVJucXVDaHhuNFcxV0UtWU1tSnpNbXEwV1REcmhRUDFPaktTSTIzd1FFc1NqeFRXYlFHU1VDLW55eldjQTVZQkdDZDlTdWJiVEdBV3FJbjR4Um5yYk9IZzNkak5lTUV1bjhCbmRJNzMzbVdPclpVcHhVTzN6bVBRWEZhQS16dFRyczNz?oc=5"
     },
     {
      "fecha": "2026-12-18",
      "titulo": "Poder Judicial confirma sentencia por difamación contra diputado fujimorista Javier Castro",
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPXzdlX1lOcXNZSkJEcVlYSTRIRDhucUN1OTNRVUFZNXhUSEFBRlQ5SWJDV1lTT2pfV203bWtGdEJTMFN5UVdESDdTZG1zZzJWcGU1c20wWGRYRFE0Mmx2dEF2UG9DYmVGUjFKTzNPNFlTbmZtTG9zUzE1bzVFRm5hbDR0S1lTQXNCV0RGeWJYOE5ydjJOaUlRVmFWak45S3RRT29MTEhoYUpuYXRHVU9FLWl2aThxdmkyZk1GQ2p1NE5YRHZENkFSMUYwdTllQ2RncGRMLWo4TmFxMWVwWHhEU9IB5gFBVV95cUxQU1FnSVNrV1hnUWVuVk9rTGhVX3NRYTBCSG9pSXlXVUJyZVd6SF91YlU2a2VsRktSWVgwX2Q1UUE0U2dOTE1nZEV1SVJuWF95WFhLUjlSQVVQTWk0S1RWN0pRUjFJc3VQT05nYTNzbDJadGFxWmlDOUMyWkxjVGNXNG5xUXotQzdBRnNKQTVaNVVjZkNpcTZVTzFIbVBVUGVlR3pyWlhvUklVNTBhTkdlZXZlQnB6aHZYTTJNNEItWDlGMUY3RzlsUkx0YXp5MjBFeFVma25ueHY4QURUWWlqR0pmcDFYUQ?oc=5"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Abogado constitucionalista Fernán Altuve-Febres indica que diputado Javier Castro debería dejar su escaño",
+     "medio": "Diario Expreso",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlZjaUpDZ1llTWJpbHlxcHptd3hHVzBJeTlNX3EwcDY3SVVtZFJka2pjMUVrU2JlRlA3WFNjc3hSa08tMXdLQ1VDeDZjbzV1Ykd3ODZoM3dGTVc5Um5aQ0dEVkFucFc0cGQ4UHkzWUU1ZkU1Tl9neTBGdGJmcVFDS2FWcjVWc1ltdWlSVnQ4REpXanA3Y3dPVGg0ZUJJbDdwNmU3cmtaLTM2OXlfR3k0ZEo3NS05ZnRoRXVHOFh3SUNBdEhRSFNBUE1mZWswcVp2ei1MZ19adXIzQkxlSUxzOER0d1NpU1ZMbV9RYjBPZw?oc=5"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Confirman condena contra diputado fujimorista Javier Castro",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmM5NDhTN3ZRR3BEenkwTjdOU0lQT3lhS3pLU3dlb2k1Zm5HbXZqQjIxMU9lRGFmQlVNSmZlOE1YeHF1aGFLSkJ4T3JweFZmMDdBdXg2eHh3bWlQTFJabnlvaGw1RlhUb1pFWWcyQ0pEV3JUYi1YNDNJYU52WC1MU0dXS2R4cDZqNE5XRE5Ram92UXdBRE56a0s3ejI?oc=5"
     },
     {
      "fecha": "2026-12-17",
@@ -3653,12 +3662,6 @@
      "titulo": "Diputado Javier Castro perdería curul por haber difamado: Sala Superior condena a fujimorista",
      "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM1BTTXVsZkJMbXBLcmpKdEtiWW5uQXFrcjJ2V3FjRzJac2lxeVFyTTRPUExfSHRTemFwRy1adWQyWjVudjk0UnRjRjhsN0pJZVpiRWx4MlN6aVEzNnpkdjNjTV9RdUNyT0l6Xzl3bU40aXNEVk8ybWxaQWdPLUY4d25kbWhPXzVrSHA3T093MjBQc1hjMHU0UHZpMENFRDBjYnZIT0hnZFFLLVlvWjBnenBRN3hiekU5YVdIWmRCTjY0ZHExb1hod1JkQTVKUDhfdkF3cUtHNHN4ZDY1b2c?oc=5"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "Sala Penal de Lambayeque confirma condena por difamación contra diputado Javier Castro",
-     "medio": "Diario Correo",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaFczZC1mY1JiWmFURkhMOUstX3lSR282SkI5Z0NMek1wR2htNTJuY2NUTGZZeklZUEtUSW5BZlhRb3hVX19vRzNxWWllTWYtTXlrS0FyZUEzNUpXZXplRzA0bkNrRVNKM0V1RHlyamllT0FaYnBLOXJoZk5hdFoyUS04RVZmcExoeDhUenhoSHJEQndUNk53ZUpkaEFYLTFFM3ZpZmVhNnJxV0xKRUx3c2s5cmlNUXplYXJmbkNsYTNFTXB4LS1WVDlTZVkybGFaUHdtdNIB6AFBVV95cUxNcGxhRWR2SkhuQVNMVFJlaDVWZjBrRWZTeXJSeXNDVFZIRWNHSjYwbDZPWEFRb19tM1FZaTlLSVhMM3BwQVRyQTdtS1FMLS1ERy0xNUpjRGVHOG0yaWFFRm5KalpUTHNRenNjaDYxWWxGQWlMMTdaUlFwcGV5bE9ydDBrQUVHeEpnYm5YTFUtVDNZaldoU3hHM3JoZkx4RmZoZE5ReERsNFZGczZmSC13MXJiN09fZEd6SjdhWTJSa1NrY1VzM3pVYkxIbmdkSHpKQUxmQjRvaTBuNjBoVnpEUWI4SkxGcFJC?oc=5"
     }
    ]
   },
@@ -3723,7 +3726,7 @@
   {
    "camara": "D",
    "nombre": "Figari Mendoza, Pier Paolo",
-   "total": 4,
+   "total": 5,
    "medios": [
     [
      "Rumbo Minero",
@@ -3739,6 +3742,10 @@
     ],
     [
      "LP | Pasión por el Derecho",
+     1
+    ],
+    [
+     "Diario Correo",
      1
     ]
    ],
@@ -3767,17 +3774,23 @@
      "titulo": "Pier Figari propone que la defensa pública patrocine a internos de centros penitenciarios",
      "medio": "LP | Pasión por el Derecho",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEw4d3dIZHJqUHdzc0twSEVkY0J0WGJTRERSZDJtb2wybFRKVjg4eV9mcUhQcWh0c3E0dl93T3JYZ013YWlnSVhzUDUzVFN4TzgyNm9pdFkwbnp0T1FQN2p4czg5WkEwSXNMUWlJbnBLWHY2UzM2cmZyQ1g4TFRZaS0tMHhJZk9kSXo0eExkRjNqSFJnMHZ3UVlYTEo2NTll?oc=5"
+    },
+    {
+     "fecha": "2026-10-22",
+     "titulo": "Pier Figari: “No se ha roto el equilibrio de poderes” tras delegación de facultades",
+     "medio": "Diario Correo",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0czMWVTQ1JEUzRncW9FWTgwakZ3Q1RXcFI3SFU1Qk1yOEttRzFGWHlpUThKMkZzdDdOMTY3OUp4b0w5OVk5bURBWDI2c0VrbTdiMThhSXdkVkhtLVVETjlOT3FucmNSWkx6MFNqY3ZpTmFSZ01UUFlaOF9yRGtjdzNHUDhnTXduVy0wbFhMOGZaWkFHV2NFR1dzMDhvM3I3NFpqZ2dvUDdqZ2JXVFVZdmpBUFctM0U4MTZjdUUwbjh4WW9raG1XQS1pRml5OENyall3bHB2ZWFLcFhsRGF1cGgtUlA0S0HSAfsBQVVfeXFMT1VfWmJUelA0MHpNOHdxSXQ2YzNEb3VPV0V5NjVKSVNvdHgxakJoYUdPWEJXUjZuWFVSX3JqMk1rNHIweVowMWE1OEE1YTJDbzVHaTlQTi1PQi1jbTVrZVlHTDFOQmtvbmt6aU1vSG96dnNRN2FvQzh6cE03U3NaaXNmb3pjc0V6aW9KWURKT2xlMDNaejBaR3YxRGFFTGV3VlloMlJxU1dha1hGR0ZnaHNyV1V6WVRCdHg0cXp2UFpNN2dZVFdQVTlvNXJydDMzUUFRd1NzVGVaNjdwTWY0c2ZBNUU1ZTdUVU1VXzY2VVVDTHNNUTNWX2ZqREk?oc=5"
     }
    ]
   },
   {
    "camara": "D",
    "nombre": "Masco Cáceres, Luis Aurelio",
-   "total": 5,
+   "total": 4,
    "medios": [
     [
      "La Prensa Regional",
-     5
+     4
     ]
    ],
    "temas": [],
@@ -3801,12 +3814,6 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX2JlSUxiTnByNkYxaExLT1BxV3kyeTdwS1NYeFN5QVZLaEE5Wk1ISnRmTFdjdDBGWk81WWRsOEprTVh1VjRpdjdDT1lDOEVoMlAxV1lRUjlaODBoRk5ucXMzZURyeDFVSWJrSFVlSWR3UHNET0tmcWhWRU02N0lLbFk1Q2dWczF6MWxXdi1BYmJ6VDNkTTkzZEtHaWM0MkltOVE?oc=5"
     },
     {
-     "fecha": "2026-10-10",
-     "titulo": "Diputado Luis Masco anuncia reuniones ministeriales para atender problemas de Islay",
-     "medio": "La Prensa Regional",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1RKLVpSOUhpN2hkXy1nTDEybWgtYUlvczc1NHlXdEZrSV92SEE2ZFpwYWRlcllMb05TYmVqMFBkSGJwNXB5V1M4bl96ZkFMMHJGbjBHZ3pIS0swTXRMVGNYb3E2bDFMa3phaS1HUjhfUzI1U2pfOEE1bHpfSVlQU1Y1WVlvd25OR1VZV2VCd2VGakJmc3A2VV9fMmlKQzd5Tmo5NlpHR1gwbUVpWVlB?oc=5"
-    },
-    {
      "fecha": "2026-09-25",
      "titulo": "Diputado Masco: Tras reunión en Yunga buscarán licencia social para represa Arapa-Ccota",
      "medio": "La Prensa Regional",
@@ -3817,11 +3824,11 @@
   {
    "camara": "D",
    "nombre": "Meza Rivera, Flor de Jesús",
-   "total": 5,
+   "total": 6,
    "medios": [
     [
      "Congreso",
-     3
+     4
     ],
     [
      "Agencia Andina",
@@ -3832,7 +3839,9 @@
      1
     ]
    ],
-   "temas": [],
+   "temas": [
+    "Economía y presupuesto"
+   ],
    "items": [
     {
      "fecha": "2026-12-09",
@@ -3845,6 +3854,12 @@
      "titulo": "Diputada Flor Meza reconoce a mujeres emprendedoras que impulsan el desarrollo del país",
      "medio": "Congreso",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTXE2cFJ6SnBXWmJFemU4elZnSXoyaWc3T0lGWENrZEptb0dOSFBsZk5MMUVhTUFzM1gxMUpOLWVjNXBjUTQyM2xPZ0MtaFItYVhrNDJVdUVaWEFlazZNbTZsY2ExUnJZaDlPOXJ0alNwbkMwaFRUeGZaanZPSk5uVVFLM0UwOFExclEyNzctaHA2OXhwQm53b29PdXhzQzFBeWdPNGlDckVYVHNhTTI2NUtwb0wwem1RMkdVTjJxcXVXOURadUh2X0pUejR5YmlyZXE5ZF9fZzZhcHNV?oc=5"
+    },
+    {
+     "fecha": "2026-12-09",
+     "titulo": "Llega al Pleno iniciativa de la diputada Flor Meza para impulsar la autonomía económica de las mujeres",
+     "medio": "Congreso",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMDRXT1lZQjd5bkpDQXI4RGJiUDlaNDUxMzYySXE0WFhwUmJTSUZ5OTg0YlNvM2RoMGFjLWRlOWZWZlVJWjBnS01URm9DV2R6MVlqT3JBTGY4ZnJaX05HS1JYSk9uNmhCWW9WTm5YMmgxQURVMkVKc21idHdJRWpmU1gtY0dSd1F5TWJ6WFh0dFhITTdJYlIxVlI4UF92SFFSaTFmUGRoeS1rWWpSWTI2ZURCZC0yLVFLX3J3NFladXctaEF2SlRxbElrRXBZQU50QWoxbEtvWFRTRlR0WktHdTMwanJFWEoteWZzSTdPNnI?oc=5"
     },
     {
      "fecha": "2026-12-01",
@@ -3973,7 +3988,7 @@
   {
    "camara": "D",
    "nombre": "Tapullima Insapillo, Jacqueline Viviana",
-   "total": 21,
+   "total": 20,
    "medios": [
     [
      "El Comercio Perú",
@@ -4038,12 +4053,6 @@
     },
     {
      "fecha": "2026-11-20",
-     "titulo": "Detienen al padre y al primo de la diputada Jacqueline Tapullima por presuntos afiliación terrorista",
-     "medio": "Revista Caretas",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdGFoVnhzT1JGdHF5d1p1ZTBsN090bXBFeGhmOEJBLUxHQlZuX1lBZlRwVVhhR25UMHJySEhaWDVyS3pKSkRjUGtEcHl1UjRQUnJRWDFQU3NUamtibVVxaE0zRmdxN0RRb3NvcXpSZ185NTdZakhnTElDQUlsUmFwVmI3djQ0eXhHVjRrLU1RWkhuak9tVmlDbDdUZXRsZC05SGRwY0pQdnBoUk5iOURyemh4THA4M1FWb0lhUW03dmRhc191aFRjSw?oc=5"
-    },
-    {
-     "fecha": "2026-11-20",
      "titulo": "Jacqueline Tapullima: detienen a padre y tío de...",
      "medio": "Panamericana TV",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYlZJanFObE42YzMtSGZKZ0xsOXFrNTZrRW1QZ3BCYUZ4MjdZRFdvTUY5Z21UMGJGZUwxRW16S1l5LXBoeklKZ2tDTjlCYVN1bFpRQkxCV1RSdjRLaGlTa0E1M3lqRFNvMzhXajlYWHEybHN4b0Z1cXZoQ1FGRUdfcFdZOEJkenQ0ekZMNWZKa2kzeHozTVRSai1NbzdZMXFaS0stM1NYVGFJQ0gtVjEzZTJfNzlSNjFWbl81NU5tZ9IBxAFBVV95cUxPcFF0dlA4MlJDZ1BfVE53VUdmbHdxSlJYT0I3dTZLa3YxdlE0a3R4enJCRGdzSzNBTzZfVW9sYmMyUTloTG90b0ZBaFFYN2N3cUJPdnVXT0x2OHRwaFV6akJybTVSd0Q0RkpmU09qdDlBS0pWX2pURkt1YkZGYkJnTHluWEtSUzNsQ2FOVGVzR0hrV2Y4RXcxalJSNmpGektUUkg1dS1IU2lwaG5PelRma3ZjMkZWRFA0cDktZDBFeEF2RmRV?oc=5"
@@ -4059,45 +4068,19 @@
      "titulo": "Padre y primo de la diputada Jacqueline Tapullima, de Juntos por el Perú, fueron detenidos por la DIRCOTE en Tarapoto",
      "medio": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNDJ2MlFhWENKN1lxbnRyR1JqcnliRGYzQ1R1WEhUdnhVZTJqb1JtNkVqZ2hmNDdPOE9NRkgyakhYTExxNHhxSml6dWN4VEEyaFdsQWd4NzZxUmYwUlpTeFFFcjBwNS14LWZ5TXlLc3REUjRNTVh4M2M0blAzUUEzRURwVWlqMUNBZ3RJMFUyOTRZX0RaZmNjWmJuMllsdXdBX08zNzlpLXBLTk9XbHNmYkJ5bUpjS3J0R2l2SWtGUzNtM0J6Ql8tN0JlcmtuV1F2SlZsSkQ0QU1wS205Q1FlVWtpUDJMTi1NYnVHQtIBhwJBVV95cUxPdzdSbjhrQUdVdURjUmE5Z05HdWM5SWlDTVk3QWRvM1RoR2NJamJia2ZwMWR1QktxZU53V1NvTEJUcVVuRV9OR0NpREdxRkd4c3NqRFUtY1J0TnkyNVBJOFdkY1dhSHB3QlA3TmRjM0o1WlBvMzZGQU5iZk0xNUZPeFhGb3dISjNibjhhSFA5ZXJqeUFxZHhuOXJHenJzXzdtaUNWM3F1dkxoRHNVdjhxcVFTTzlYdHJqYTNiRHEtclRhdW5qRlpvN3V2eVhpTUpkN2V1czFjQnY1Y0s0b2dNT3d6MndxdWJLdTI1ek5zN3NzYzJLVF9EQjNtX1I2SWlMZ0JoQzVPNA?oc=5"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Yataco Torrealva, José Ricardo",
-   "total": 2,
-   "medios": [
-    [
-     "Congreso",
-     1
-    ],
-    [
-     "Diario Correo",
-     1
-    ]
-   ],
-   "temas": [
-    "Salud y educación"
-   ],
-   "items": [
-    {
-     "fecha": "2026-11-27",
-     "titulo": "Diputado Ricardo Yataco presentó moción de saludo por el Día del Biólogo Peruano",
-     "medio": "Congreso",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbVNrajdvRmEzdXVOLXE4RURlUTYyZVpuamRyM2lUclF6UHRZSjlvdUlBX0Q0THhhb09hYTV5YUpVSV9PaDNYcG1QdFV2b21kNHZQampwdjZQTTJOWWxQdnhqMjFfZkJWUjgycGl4d0lfRzlyMlVxdWVjM3A2LXFjbWo5Ymw3dG1HYkpqUTM5enMyV1YtZTJvS3Z2bGxSNTRmQ3JUWDlBazdPQzh2WGd0WjBybVlmMGRYVndoc0lQcU9Obk8zRXBQbFdubUFSeWpGR2VZ?oc=5"
     },
     {
-     "fecha": "2026-09-26",
-     "titulo": "GORE Ica y diputado José Yataco, coordinan acciones sobre educación, salud y prevención ante El Niño",
-     "medio": "Diario Correo",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTkhJNi1YOHpQOWRkVmJqUkwycmxiYW9neUJuX2l3QU94U0YzRzB2V2tIVFpOTW1DTWFhWU5tWHBFX1JkeDdhZ0IzbU91Z0dVWGt3R2RuQ0o2VDNDemgzTUV0aUNrWTJPb0lqQUJYMFpiQkhJNERZVlBtdkFqUXV6MTRKOGhTRDJNMWRNa2tRRnhSU3RVa1ljOGlnd2hMa3I1YXR0Um1TcXUxaDBuOFBaQnFKek93Sm5ZNXlzdFV6eVRVUEhydTAxUzZRcGt1ZmQtS013TzktcHNISWvSAe8BQVVfeXFMT2hLS2tWMTY1UDM2Y19FRTdqMkdXdDZRLUs1eWdxQnhEZ19NeHRYTzVGbU8wb1RQWklXRWN5elVRZ3JONnpZdV9SVXZVTE5QZ1pQUDFKU3FwckJ6M0J1dVVWQnNPN0FtOGxySHFYeC1abHhTTF9kaVd2dkRSUUx2VnZuRVRwaFhwdW1POFFyRzVGS3NvYnJXdWgwdXVjV3FlSzMySkREbmdkUHFqMGpEWGFDYkRhTnFfb2FpOTcyZTh0akdEdlQwQU11aERvckwxVW5ZLUtSVEU5SklYaHZXY0xfcUhIcVF4M1oxSGJFNUU?oc=5"
+     "fecha": "2026-11-03",
+     "titulo": "Diputada Jacqueline Tapullima podría ser investigada en el Comité de Ética por falsificación de firma y huella en su inscripción tras peritaje",
+     "medio": "Uruguay Al Día",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeFdRZjJYQXY3clpvTy1tUDVXSGRWTS1UMl9ZNEVKQ2FsUXpabG1lcnFiZXZjeGNwSFVnRlIySFBtUzA2dHJORko3ZGZpb19wNUdIZV95N1ZWZmxVcHppUzVjeTFfeHU1eE5CUWg2eHdONDB3RVplNW5vSGhvZ05QamtWR01BcW1qSzBJbmRHYjYzN29CS2pCME1IOXB2aTNFTXhFUDEzejlPTC1xVm5FcHdwb211V3gxWGR5RnRZeWRmM1lWZUVvY3pxQUphblA3Tlp4UGZTR0hzeTc5dU85OEpoVzhnMVFrQWdtNjFiRFNnT1p5YVdtRDhvWGo3UjdB?oc=5"
     }
    ]
   },
   {
    "camara": "D",
    "nombre": "Alayza Maccera, Rossana Herminia",
-   "total": 23,
+   "total": 22,
    "medios": [
     [
      "Ideele Radio",
@@ -4151,7 +4134,7 @@
     {
      "fecha": "2026-12-08",
      "titulo": "Diputada Rossana Alayza responde a Ernesto Zunini tras empujón: \"Si no sabe gestionar sus frustraciones, es su asunto\"",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOeDBwbzlDSGdpbU5DRHViTHcxeV9RNEZQNnlwMng1cGVGOVVUNnZBVjJ5QlAzbEVOekQ1WlluM2FibGtRS1hxWF9aYmF0Mmp5b3FTNGpvUEg3anExaWIxZ1gxZEtlZUZqZmk0d2NNNnlhQUVSSWdlSUM1Nk9JYUN6NnZxY2Y0Qy1EYk5uRjdkbEtrbFVKOE9PQzRldGtIbG1mcUtVNndFVkhud2FzUHhtUjJxOWN1OWVKaUlmbWNlWkk1YkJPMmZSbm1QdnFFVVJqZTlFYUFpZlJOd0JYT05KSXp1QzhURmR1cWFGRzY5QzItQWozc1ZEZWRwLUNBYkxHYzRnOWVUcEUxUUljd2p2VGdweWtOQ2J3UGZRNERKNFN1cVNi?oc=5"
     },
     {
@@ -4680,7 +4663,7 @@
   {
    "camara": "D",
    "nombre": "Paredes Navarro, Yenifer Noelia",
-   "total": 15,
+   "total": 16,
    "medios": [
     [
      "Congreso",
@@ -4765,7 +4748,7 @@
     {
      "fecha": "2026-11-25",
      "titulo": "Diputado Jaime Abensur prepara denuncia constitucional contra Yenifer Paredes por demora de la Ley MAPE",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWmZXRzFERkUySzN0a0FfeTFMNWpoVjhRbTNHZF8wX1JGUnNqbnhWTUlrV2g3dkE1UW16Ull5SEpEWmlGZmNFdV9Qb2xMa2dpLWxKaC1vUzRIbWpWb0t2RWt5eFBRclFtN3NjVFVJaFpNSXNXMmJuYjRrMlIyR0lUamVFTVZqYXBiQnNWcUxkaTNYWGZXSFd0cDFKV25EU1E0QUk5dHkyT01KYndWOVVsbk9VOWxlZ2tURktuUEZ2QXRWM2dxd3Rqd3ZWdUNlc21aOXAzeU83SjctOGZTbGwxRlhWcnJsNEIwSzFtMg?oc=5"
     }
    ]
@@ -4773,7 +4756,7 @@
   {
    "camara": "D",
    "nombre": "Revilla Villanueva, César Manuel",
-   "total": 5,
+   "total": 6,
    "medios": [
     [
      "RPP Noticias",
@@ -4829,6 +4812,12 @@
      "titulo": "César Revilla: “Hay una parte de Juntos por el Perú que busca generar caos y enfrentamiento”",
      "medio": "Canal N",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcERzME1ZdURnLXpZTmc2dlBGcWhEc3JJOHREbl8xZjV5dTNzN3VqVnR3cnlrLUZRUnJiSXpwdnRlbVJHSm52eURBZ3Y1SUllbmptOEVCaW16OGhoMkloaUNMNEw2bm1BNUlyRzRtX0FJRUdlRTFSMTVCTUIzck0wZUdDb3JWNTBjWVdYZ29fVEI3ZmVhVVJ2dWFLVUpjQS05NjhteGQ3VExCYV9jU0hQcU13?oc=5"
+    },
+    {
+     "fecha": "2026-09-26",
+     "titulo": "César Revilla: “Es un abuso que Pérez y Vela tengan resguardo policial gracias a la CIDH” %",
+     "medio": "La Razón",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQWZ1Q3NxaVo5Mlh2bkRlMm5aMmhTd0RKRlI3X0xMd0FISG9IMElwMGZiNTBrT0FBVVdVUmhRVGlQNFhNc0s1ckJueFlnVUIwaFNBdU1OMS1LYnE1cEpBSl9FejlmUEpoS1BYbTRKaXV6VEhLdlJLVXhjcEJOclNGQW85cjhuMnlhWnZZWjAxYWwwRXB0OE9hT2xqOEl3d1oyaUZ0Qzl0cTlyUQ?oc=5"
     }
    ]
   },
@@ -4886,23 +4875,27 @@
    "total": 2,
    "medios": [
     [
+     "Canal N",
+     1
+    ],
+    [
      "Congreso",
-     2
+     1
     ]
    ],
    "temas": [],
    "items": [
     {
+     "fecha": "2026-12-22",
+     "titulo": "Víctor Flores afirma que caso de Ana Yuffra es omisión y pide investigar a legisladores",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzJRWFBZWVdLLWZURUJmb2hqWEx5c3FiS3pvekxEdGpueC1sS3Y1S1ZjVXlxM3V6X0IxNHhaeDBaX0dQQVVodnhhUTlkNlY5Sk9sMUo3YVpFQXVBSGxLNWVabzFta0J3SURJdlZ4S0dPNXlMZUNzWXVmUjhCQ0FoNGRBZFd1ZE5DWkhteWxzaGZkdw?oc=5"
+    },
+    {
      "fecha": "2026-10-21",
      "titulo": "Diputada Ana Luisa Yuffra convoca reunión de trabajo para fortalecer la lucha contra la anemia en Loreto",
      "medio": "Congreso",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcWNELTJMblBERjd6S3RKM2cwNGlRdTJwNkozMmRwcXZJbWRQMXhJY1N1S2k4Q1FlYXdTX0t4NFFRLVhUUXVSY213VVdsWmVJNjJIU2syWWlTUGVtalVzbmhHbXJMVFg3bXZ4ODFfTWp1UzVpSExMa3RvbWNuZGpTOHR2ZGFtR2hIMVhhTUZzM0M1RG9obl9yZllXWnFlandlbk4tblhudlVjX1d4S2NnUmRKN21fN1FrckJsVGZsZFdlSHJZZ3J4VmRwQUNHenVhX2hUZmN6NkxFREFiVWIyMTFaQWtNanVB?oc=5"
-    },
-    {
-     "fecha": "2026-09-23",
-     "titulo": "Diputada Ana Luisa Yuffra lugo visitó el fundo Tamshi y destacó su contribución al desarrollo de la Amazonía",
-     "medio": "Congreso",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQlhoeFdVVmFad0l1YW5FX2RUNExIVTJpeWpQN3V3b1o5M0FPN1hhZkJMSkVMNXVXYU1xeEw4VDZQaTc4X2xZLU1VYVh3UjZMTDZWOGU4SmJQV2JkUDFzQU1xc0lUX2ZjMUxrSnJ4SzFHOThzWk5neXNLTTFKQUZhRG5Sd09iN0x6MTlsSVJza3g1WHpyMUtrREt6WUtyY1dPeU9TT3BWZjRmS3BfMFVHd3ZGc0hsTFhIVkJVa0pCZWZpc0ZTZ0VLNW1OZ3N6elZCN1dxb2FiNFhBdHgwbzhqc0pWTnNEemdDOWt0MVJmUlFrSkpiWHVXdA?oc=5"
     }
    ]
   },
@@ -5478,20 +5471,26 @@
    "total": 3,
    "medios": [
     [
+     "www.apnoticias.pe",
+     1
+    ],
+    [
      "Canal N",
      1
     ],
     [
      "Congreso",
      1
-    ],
-    [
-     "Noticias Piura 3.0",
-     1
     ]
    ],
    "temas": [],
    "items": [
+    {
+     "fecha": "2026-12-12",
+     "titulo": "Dengue en Piura: Diputado Félix Chang anuncia compromiso para el envío de vacunas",
+     "medio": "www.apnoticias.pe",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck9XaHgxYzBPM2diT0xLQXBzY2V1eHhzX2pnUTVIRXBVOUl4aGo3QlB4Zkx1d3VhYVlHR2Z1YmhaLTFQTUdfTGkxam04RHY2NEY5STRMN09BX2dyaUViMUFKWkYzNDVldE5sNjduYUFiOFU2dm5tRVNVUUxlLXphWjFBY2ZJajR4SU1scnEzdjhRM0FJUFNjdm5adGh3N0Q2QU50dzRyNFF6VkxtNEhxY3ZHaUZBMFI5M244?oc=5"
+    },
     {
      "fecha": "2026-11-27",
      "titulo": "Diputado Félix Chang advierte que lluvias e inundaciones dejan a cientos de familias atrapadas en Piura",
@@ -5503,12 +5502,6 @@
      "titulo": "Liga Parlamentaria de Amistad Perú-China eligió al diputado Félix Chang como presidente",
      "medio": "Congreso",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYUxzajExdnBiWnlVTGphQW84Zk5DaE91dEVsSmJUQkJMdnJqWjVrR0FuNEdYcnd5dllGWHNfbkVMYUF2NnFMWVI0cmkxd0lKWjdIQjBrTmtNOGNvLVlPNkVJV2RDcTFVOEJXWVY0X3NZODBsZm1RTVNWUzRJcUJQMV9xTEFYS2JsQi1rR1R4WFRaSWpjamhkTnJGV0t6MzJoSkJBT3pNenB3Uy1IMEU0eFl0QWY2cUdic3paMEo4dkhuU1pKX0VVekhEM1dNSm0yTlE?oc=5"
-    },
-    {
-     "fecha": "2026-10-28",
-     "titulo": "Piura: Diputado Félix Chang se pronuncia y exige justicia para Karolay",
-     "medio": "Noticias Piura 3.0",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVW10RzZNNmtCd21FdlFMTDgtbllqUlY4bzlGSUVUVWJSSEZwYVdobXdvTTNJMGI4aFQ4bEdxV2t5SnE5eDRaVWhCVnhPN1lUMzZMdlNCWEFfaEw4R3pFS3laQllZN1U4WG9RVW4wc2oxSXAxTk5GeHQ4aENxV1RMSXBoWDd3NmJjR29BWXR2M3FWV2dpczNCTURoRjRJZw?oc=5"
     }
    ]
   },
@@ -5563,15 +5556,21 @@
   {
    "camara": "D",
    "nombre": "Salas Rivera, Alexander",
-   "total": 4,
+   "total": 5,
    "medios": [
     [
      "Congreso",
-     4
+     5
     ]
    ],
    "temas": [],
    "items": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Diputado Alexander Salas articula esfuerzos entre niveles de gobierno y sector privado para salvar y recuperar el histórico Castillo Unanue en Cañete",
+     "medio": "Congreso",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNWTZHSDN4c1ZXMVI5LXM4aEZfR3RSTmJCbFZxdVFjdGo2Unp3QUJCN0ZiT2J3bXZmWUhSc09uMmtwSkNQeHhYLWVqUVF4cEZFQ2NzR09jSkwySy00c01KVGlIT3hicnJUcUQzN1lRdTZ5WFJIaUJELXJCOG1zQ2hFLWt3djRBa2JmcnV0RkZqX2RONzZwMmFNOFNiUGdneTJoOFR2cWhoSVo3OEpOZG5wUU5hclpSMzVCaU5NaG1EQS1jeXljVkd1Y21hUG1rV2x5R0wyZ0VBYUF6STVxTXNqOVdkM2RmeGhSUS1ZVlpwWVJGX3BrUGhVdDdDOVhOdG9rajd0V0FXSWg2MVpNak05eVFXUkVkOTNGMTlNSHhIbW5GNElHRWtKQXRCZHhWVjQ?oc=5"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "Diputado Alexander Salas Rivera impulsa convenios en salud y alianzas científicas para Cañete",
@@ -5685,7 +5684,7 @@
   {
    "camara": "D",
    "nombre": "Fernández de la Torre, Hilda Judit",
-   "total": 22,
+   "total": 23,
    "medios": [
     [
      "Sitio Andino",
@@ -5709,6 +5708,7 @@
     ]
    ],
    "temas": [
+    "Denuncias y controversias",
     "Salud y educación"
    ],
    "items": [
@@ -5761,16 +5761,16 @@
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU0Y5VWtBMEh2LW1RMnFaUk00LUg2U2t1MTR3V0RxeTRxajhZOXVCVkw1S2c4R0hfYlpHRjUwVjRXdnBDTnNWR0taVlE2X2wweWJTV2ZtUi05YW1Vd1NCdVhlTXEtdGxpUjA0X3hCN0FaeVNOTlVvd2VERi1DYTNDZUJCQmdIdGdVTV9yMjRUamRGVWE2ODE1UTBiTWxEQ0dxLXl2ZElzR1JnQXBjR2c0dzgzY0l3cUE0aGliU1lVbXFpMjdlaS1pY2RYS08?oc=5"
     },
     {
+     "fecha": "2026-11-11",
+     "titulo": "El PP acusa a Paula Fernández de estar aterrada por las encuestas y bloquear los presupuestos",
+     "medio": "PP Cantabria",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNREtSLVdadHY5S2ROZXF6QnJIamdRVTdFU1FTa09qUng5RUg5dU1WczViWWNnUVVWcmRGOTY5TmZ2YU1uaUFHSTFrVnI2WmxNS1FERmFMOUlUSjlxTnlBYVZMbXpaWEtuY29uU1JmLV9obWd6MVNNNk5qdHdrOTlZd1FrZk5JS0lUZzZEbFB5WDA0bHVLeEp6Sk4xTGkwT2hYOFJ3U1FPMGcyOWNpWkRpcWpsWGtPMi1BYWxtMDRfTGdKT0p6S0xDN1htT0h1VlZRdmpr?oc=5"
+    },
+    {
      "fecha": "2026-11-03",
      "titulo": "Bozzano respaldó la posibilidad de una nueva candidatura de Cristina Fernández de Kirchner",
      "medio": "La Verdad Junín",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXJrUlZ0SVB1aHRRTndZaUZucnpKMm1oTzdvOGF3U294S0dZb0dKNWVFcXVhSF9FQWtLcVBLcE4wRVhJUG8wRmN0TEw5R2tfTUpNRUNaQk9EeDhqa01MTEtIV1czZkxnWXZDbk5SRnNZUjZVN1duMERsOWlYNWlkT3JVYm9MWHJlbk1CNkdlRjJjWFhZZlFROWthVlNtYUVObHpsVG1qRmdvYm9HQUFkRU0yd1U3NEFRYlE?oc=5"
-    },
-    {
-     "fecha": "2026-10-29",
-     "titulo": "Cárdenas y Fernández de Cevallos, los recuerdos del 6 de julio del 88",
-     "medio": "La Silla Rota",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ19Ha2hfSm0wSTNTTFNPSkJNMnZJQUJLY1Z6QU9FYjVQbUd1b01GcWlNMUZaUzhtNzlheVM5SWRCcmRGLWg5VXdwdHZ4MWhKcU1hNjZaWm1PcjVaYmZxM2h6OTRlaGh5NEFPNWMwTF83em1JRGFWTXlxWjNyYzVhZTBnMlJKTkRkNDRmdzI3UXN0eGlZMTBKc0ZNVHlZWGpVblViclJvTUR3QzFiOWIzcnVqaUI4ZmZ4UGhOaGxjMA?oc=5"
     }
    ]
   },
@@ -5827,14 +5827,10 @@
   {
    "camara": "D",
    "nombre": "Muñoz Yurivilca, Kim Tami",
-   "total": 2,
+   "total": 1,
    "medios": [
     [
      "La República",
-     1
-    ],
-    [
-     "La Decana Radio Juliaca",
      1
     ]
    ],
@@ -5845,23 +5841,17 @@
      "titulo": "Fuerza Popular: trabajadora del despacho de la diputada Kim Muñoz figura en el planillón de Movadef",
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZFdrOXlkd2EwU0p2cmx6OUNhaDM4azlkZ0ZCTW9TcjgyS1JWdVpkbjdubE9iNWozQU5Sa3JGN2lHNDdZOUh2OUJWTm80emRmUGJrWXMwcnpMNVRURkZ4WlRkcGxSSEFseENnaTE2N1Z6eXIzMlVkUHFMalNxakk0N0tCUm56VkZTZldITm5xX1lXemhicF9BUHJiV0I2WlJwTVBhVFEwNVVfcUVmUGhpY2pPQ1lVemJFTXY3VUFJbzVCN3Y4dnBpUnQyd1U5eVo1a01fOTUyOVNvM1RuUTRpLUx0UjNrdWhia2930gHwAUFVX3lxTE1mb0ZyVnctdFRxOFlEdEtEcTZjSE10REZPNFpoMGVxblpfN3hxMnJ6VHZONWNTZGZWUVF6cnd3VWV2LXJ6U2g2bV9vamZTSVRlcjVhNUdPM3Fjc0lvaU16eWVLZVNmLVNhWDJ1ckdIMnFyY1l2VVF0X1NrXzRZMnRnVWRvcHdYU2xxT3JlZmhSWlhFV1dUNkpMRDJzZXdtTGlPRlRkVGJrRFRNemZQU0ROaFNYaV9Cclh4cm4yNXE2YjlvTVd4TjlpaDMxdnBMalBWMWlRczlzSjNFR05hb1BQQXBrMHktNW1fdXlXMzdCWA?oc=5"
-    },
-    {
-     "fecha": "2026-09-25",
-     "titulo": "Trabajadora y candidata de Kim Muñoz aparece en planillón del Movadef",
-     "medio": "La Decana Radio Juliaca",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWZPV25aWVRLNks0UVgwbWJ0QmgyNGd3NWlDQVlqVHh2a0Jmdmt0WTVla2M5Q09Gc0V2TGFUMGhJQzdaV3hhc2NZRjJOQXdDWlJBMTBhdUsxVUZfcFppYnpzd1hRRjVzRWJURWhHNGJoMGRXQ0dibllCaGFYVmo0NTBSTF91NzlndmxWSnlITnRBVW1yZ2d3RTBEbVpsTE0zdGY5NzJaMFp5Y1F4SmhqVw?oc=5"
     }
    ]
   },
   {
    "camara": "D",
    "nombre": "Reto Otero, Oscar de Jesús",
-   "total": 20,
+   "total": 19,
    "medios": [
     [
      "Congreso",
-     12
+     11
     ],
     [
      "El Comercio Perú",
@@ -6172,7 +6162,7 @@
   {
    "camara": "S",
    "nombre": "Vásquez Chuquilín, Mirtha Esther",
-   "total": 10,
+   "total": 11,
    "medios": [
     [
      "Exitosa Noticias",
@@ -6235,6 +6225,12 @@
     },
     {
      "fecha": "2026-10-21",
+     "titulo": "Mirtha Vásquez sobre aprobación de la delegación de facultades: \"Se ha desconocido un dictamen emitido por diputados\"",
+     "medio": "RPP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcWZ3N1U2eVQxUzhOTkQ0MWRuRG44TkdjcHdYVGxOVEpmWWw2ZWZKcHhlWVBDbDdmVFN1N0w1eENCYnBNRTRrNXlma0JCNGdKQWZMSDRGSG5FUnA4c3E5amdiVVE0OGVzeDNud1U1VS04ZUMwN0FYSWtuaDA2dzRDUTZ6ZEhRYXBtNGRPMkszQ2hXeWNyT09acUFLWVBnYkVfMnFFY3pQOUF6TUZwWDNBbDZ3UC1YbTRMdHNxd0ZoYS1OaV80cDhNTGRtZ2Jxakc3a2J2YVBaQ0pRczRoeFZCa3RsNEMyRGpjMENOT2NQYUZHYjhGWkE?oc=5"
+    },
+    {
+     "fecha": "2026-10-21",
      "titulo": "Mirtha Vásquez sorprendida por votos del Buen Gobierno: \"Difiere de lo que la bancada ha estado defendiendo\"",
      "medio": "Exitosa Noticias",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMlhlRmlRcHhoaUdIeVg5UFRCbEFiT1Y4YkxCQjBJZWVFakY2cy1udktkOHlwUlZIa3RLUG5QN2luQVpTSW1NNER0Zl8yOWJIUm1ENXFsTjdlaVJNZWxyZFU1dzVfUFM3RUFNVGhVNEdHdTJraXNUTThWWkxQQ215a1N5d2w2NDBONGc5TmNwQS1NbF9CejdYZWhEY2ItTjZQc1NHakFXaGlneHphZXRfckphMDhKM2tqTC1FQ1ZYb3hwb3loN3lJdWdQRmNhV2xf?oc=5"
@@ -6250,12 +6246,6 @@
      "titulo": "Senadora Mirtha Vásquez en análisis de la coyuntura política peruana | Video",
      "medio": "hytimes.pe",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVIzaDBvSWdJSjMyZlkzOEZvX1NqTl9UMG5hWnJpQTR2WjRwWmhyYmdGT0llc2dPWm1kVFc1Vkd3Y2ZuMVRSa1B2UTJpbUZuSmFHSllMY09YdVJCMmg3d3E3QUh5Zl9BRlBDU3BCUzZiY2NQRU5VUWdqaHRVTm5ObC1aS1BDWDdXcnVPRDRMUTVtblhENlRDM0Zn?oc=5"
-    },
-    {
-     "fecha": "2026-09-24",
-     "titulo": "Senadora Mirtha Vásquez, se reúne con dirigentes y gremios afiliados a la CGTP-Loreto",
-     "medio": "La Región: Diario Judicial de Loreto",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRzU1X2NtN2Y1WGNaQUpxWS1MTS1vSU5LV1lLNHVZODdsVlFCTDVfaFZOdkRDam8tQnZ5RVV0QnF6NldWQTlKVmRKTlRIR2t3T2I5T1VaVHdXTWNhUlRrczVqX0hPWk96cmEyS1g5LUpBNkNxd0lCR3RtLWY0M3diSTJGZ2R3SjVFc1BhNkwzQU9rWHFQVG1aaHptNncxQVdSTFppQmxGanNHMlEtUzQ0NjZ3?oc=5"
     }
    ]
   },
@@ -6468,12 +6458,6 @@
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOFVrRTZ6TW9EbnF5SXV1ZkR0QS1MY3NETnhBZ2RXbFRQMDRrd3o2WldNTV9oTTF3MkZBOVdJTUp1RWdUUHdvNUtMQlF2X1VMRVN5S2tHTk9KSEtXWmhwNlZaWlpOUFRLaF9zLWdKWTZrQjg1UzkyQy15Slk2VnU2elB2TklvMzNhNEUxX0dJU0NnU3RNaFhZLXd3U0x1MDc3YV9VbVVVR1VLc1hsMDh6dWNwcnNFV3VVenRhQ1pIcllXSngyd1c1WnpydWY3UmF6TktVcU9aUEFEbmdPaThVS2JDSDZuRl9zMUh3VEFHMjdTQnI3UnlueG5n0gH_AUFVX3lxTE84eXJuTDJfcFZJQjJJQVl1d0VFQy1MOU0zZm44MzFtSGJGb2VtREN5Y0NxdXkwaUJadW9iSzg5ckJBQllXYXhIaV83YVZJVmNaWjVGcTlxVXc4eDBTNUNoZEtKTkw1ZWxlMm1KLW1vU2V2YXBJVkJyZy04SFBKS3R3X2d3bEgyZHlmSGxjWDJ5MTAtQTJyclQzS3VieWNqbEpmbGZkbHY5M244b2dVcHVmQjJVOTc1VURxS013VG1mZUlOQ2pFUTBJdXlaU3UwT29Pczl4Wkp2bHg1aU9HYnpNQ1pjS3d0c1RIQTRtdUp5T3VObGhWXzhJeWdwekx1dw?oc=5"
     },
     {
-     "fecha": "2026-12-10",
-     "titulo": "Ruth Luque señala al Gobierno de buscar disciplinar políticamente a la oposición",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeERmRjN0d3c4TUY5bVlBYUxFWEJ6OEk5RU5ZV0hRQlFTSWZkX3pidFlKTlRSMDRGeFRlVkhvVzlXMWxLb2Q5OFZZaVdFU1ZRdWJYczVMNlJpRDdWTmgzZURWSk1ndHhWeWRFTmlRQVFzYWpmaXpQYWNnYjYwbi1TU0EwVmpBVmJJWU1kb1FIWm9Ndl9hcjRGX1FRby1jYkN4eGZhTnhYVlNHdnNjbmc?oc=5"
-    },
-    {
      "fecha": "2026-12-03",
      "titulo": "Senadora Ruth Luque presenta moción para invitar al premier Luis Galarreta al Senado",
      "medio": "Expreso",
@@ -6496,16 +6480,34 @@
      "titulo": "Ruth Luque presenta invitación a premier Galarreta para explicar temas en el Senado: “Tiene que responder por todo el gabinete”",
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMFhrQnNVaUdfY05tWl9SZjhnTTNXXzcwdmg4bHk3SW9PN0dqWDB1QkpVdWplVXM4QjlQNklzTC1YOEdMNTVtcGo3ZTREdURqRE5kcEcyM19QOEs2X0RrSUx4YkpabmhRNFQyYXk5dFRLaUpHRDNxOUpSTHdYejdsbGN1NGtnUGVEZ3FaSDdFTlZCVHZDY0stZW14ZEg2TVdvRi1fN1JxbFQzWGQ0dWNEN2xsbUJaU0lDRk1BYlEyenY0bDBFdGlTSVpRUzFiMm1NSDZueW0tOHR3cXlqb1dTdEdsWXp3VWsxSXRHYmhzNWs2bXR1My1xUndzdEVJRENMWjRCdVRqQ3ZWWW_SAZACQVVfeXFMTmdDcFZoUXFPdS1YSEFiMUkxQXB6UXJNQmR4c1kzb0pyV2NoLWVfaS1BUGhpakN3a3YyajFXN0RWNXpSR001Z0U0NkdWWHczd0laejdHQ3dqdTlrZU1ya0pwMERfWGtBaHVuYjNidmFtem91aTA0NVpCUlUyNnVzTk93SG5FS2psenRaZUpSTVk5eFA0Z2hiMi1iSjZoZlhxYWROSm5lNDBWMzVVR0E4TllMRnJaOHAxVVhKaV9PRHRPYjA2dkhYdzAyaW1lVE90Y1ZrbXZ4YVZRN1N1TTRKVnVIanVCZ0R5aDB0YXVYQWlFRkt2WHNmeVBFNWZzYmhXQlYwekdQMXFXb3ZYV2ZfbmU?oc=5"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "[EXCLUSIVO] Ruth Luque: “Necesitamos caminar hacia un proceso obligatorio de formalización”",
+     "medio": "Rumbo Minero",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVUZzNkZYaTc4VjZTa2d3UHFDRlVuR2dzelVQeFV2Y2tUTWVSWVg5aHhpWmVLWU1wUkpOTlBGTXFtOXhqVV9aRkoxR3BXOVoxRHNEaUM5d0JLbHQwSGdyOUlGMEQ1eGotVUxOdmtwT21CdVZjdHFWNHdiNy1wSWd5QVBaSTBkUGJvSjRuUGFTMmVXal9qQzNkQmpoUnp3ZFM3blZKN3JWTElGMGZ0bUJxZXVsM1ZFa2lMOFlWbC1XNEJSRVZmaFktM0JWLTZFdTM1VTlR?oc=5"
     }
    ]
   },
   {
    "camara": "S",
    "nombre": "Morales Ramírez, Edyson Humberto",
-   "total": 0,
-   "medios": [],
+   "total": 1,
+   "medios": [
+    [
+     "https://hbanoticias.pe/",
+     1
+    ]
+   ],
    "temas": [],
-   "items": []
+   "items": [
+    {
+     "fecha": "2026-10-13",
+     "titulo": "Senador Edyson Morales exige la renuncia del ministro del Interior tras altercado en el Senado",
+     "medio": "https://hbanoticias.pe/",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXRrbDRMQi0yZGk5Rld0Nl9GR3JiR29wZFg0QlFEX1RiV1pmbHB6ejRCLVBveFgwaVJSN0x3akhlSG9HejEyVWVhSUpiOXdHZG9rOVB3bEd3cXhvTEQ2UzRuZnlLRHBLeU44bVpaUTlkbWlFYnV4cmdYNUFfN3VPU2VzYjZmSUhVTXI5UGhpQ1Mtc0RiU3ZXSm5YaS1OQVRqUTl6d0YzclZGSGZMVU1CR0RzRXZpZU16clE?oc=5"
+    }
+   ]
   },
   {
    "camara": "S",
@@ -6586,7 +6588,7 @@
   {
    "camara": "S",
    "nombre": "Rodrich Ackerman, Jacques Salomón",
-   "total": 2,
+   "total": 3,
    "medios": [
     [
      "Expreso",
@@ -6595,9 +6597,15 @@
     [
      "Panamericana TV",
      1
+    ],
+    [
+     "La Razón",
+     1
     ]
    ],
-   "temas": [],
+   "temas": [
+    "Seguridad"
+   ],
    "items": [
     {
      "fecha": "2026-12-01",
@@ -6610,6 +6618,12 @@
      "titulo": "Senador Jacques Rodrich sobre la delincuencia: “Cada muerto es culpa de la izquierda radical”",
      "medio": "Panamericana TV",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0dueUcxSHdVbGJiN3VEeWRVWHBwUlp1Y3BJY1pyZ2RpY3hELUpnek04U1R5YXp6NFczZHlwWUZlNjhTbk84ZEFSQ0d6ek5mODE1bW5Md21RSUtYT3FsTmZWSHNHdG5LSVQ4V0tUOTFJbEZNblNkQXNHZlg4SjJSRWdzcWdyeWNSYVlxMVVPSlJkemRaRGh5d1BYWmZqSFNqOGNLTkM1ZzdlUTA?oc=5"
+    },
+    {
+     "fecha": "2026-10-15",
+     "titulo": "Jacques Rodrich: “Cada muerto y herido por sicariato y delincuencia es culpa de la izquierda”",
+     "medio": "La Razón",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdTBVeDNSNVFyN053cFhDckZaVjNkYjI1ZXFhXy1QUXZmaTFUSFV2YUtTWmdsTkRrN1Q1VXd3RkluYk41QmxfbVhEVGhOcUo4bFFTWVkwLXhaRXVkcW5IaFFSRFB0ZWEtYWVINkh5eHVZWFc3Njh0Q3pMOUttWkFIVXJLaDVub01XMnRUU3R0cHVXVVktaW1mdW5HV3pKNVYtM2ZqZVlKSG9CZFFFMnU4?oc=5"
     }
    ]
   },
@@ -6706,7 +6720,7 @@
   {
    "camara": "S",
    "nombre": "Ampuero Meza, Katherine Milagros",
-   "total": 28,
+   "total": 29,
    "medios": [
     [
      "Canal N",
@@ -6718,15 +6732,15 @@
     ],
     [
      "Diario Expreso",
-     2
-    ],
-    [
-     "Expreso",
-     2
+     3
     ],
     [
      "CanalB.pe",
      2
+    ],
+    [
+     "DIARIO VIRAL",
+     1
     ]
    ],
    "temas": [
@@ -6749,7 +6763,7 @@
     {
      "fecha": "2026-12-08",
      "titulo": "No permitirán impunidad a prófugos de la justicia tras aprobar modificación de Ley Soto, dice senadora Katherine Ampuero",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMDVTTWswdEFSTlpLQm1fRy1vYWF5bm53MzBzMnZFUGdua2hrQ3Zqaks2cXc0WlBNYm84STZwaUVzVTMyWlc5NE9YSVcwRmFIa0tKQTd6ZFc5Z2pEZnF0ZjdaLXR4TGxvdWtpVjd1VG1zVGZRRGdjdmpkRXRoQWtDWlBrRVpvLXJBN1E3U0NMZ1drSlZ3dGtPWmJSWmZGN3FSSEFEdUpoYXBIVU1xbUZHd2lqLVZyQXRSY2lOR2hpSThjSWVjWlVHU04yaEU0Q2RWSlRlcWJRN0o5MDVxM09feE1mcUhwZksyVzQ1LU9KLWFNd1NwTVV3RUdneFJpT2xWSGc?oc=5"
     },
     {
@@ -6757,6 +6771,12 @@
      "titulo": "Katherine Ampuero cuestiona que las misas del papa en Lima y Cusco costaran casi lo mismo pese a tener servicios distintos: \"Hay indicios de corrupción desde mi punto de vista\"",
      "medio": "Canal N",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSW9HbmxSbjd2clhCTWxCWHltTjc3LVByd3Q4VUxDQVliNFdPdXJBTjlnSWduVGhOTjBVNG5kNlVLQk4zUWw2Xy1IRG9waFJkYkp0VURJTDQ5ZFk5a1ota0FEc0tsZTBDZlZMbVdIZzBCX29JbWtFTkJmcFNndjBlSGt6YnJNQzBUYVk5QmdPZGF1TGd3NGlBeTh6d1NwWXhPcUpsdWw0eTJWZGNPTmVpcFYxWnJ4aVhidlZfQ3ZpZXJGSGgzMk5uckFGMmJTWHB1a0tRejhJSkV1ODQyOUE?oc=5"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Ampuero: «La justicia que tarda ya no es justicia» tras entrega de restos de víctimas de Los Cabitos",
+     "medio": "Jornada",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcGJ4QUROVzRZM3BqZUUxRXEzUnBvRjdzRnRPeGFkSmFDd0V0TjRpLXhDakN3VmhNa3pBUk02R3NCdFpfdGd3TjlhbnphZVFScE9xWlBSZkl2WGY4TVhXSlRRSTRmZWRWY3RxTVZsLTZEcjF3Y1c4TGEyZVZraDZLS2FqU0FrVWxYdEpMU2MwVFpsSmlLSkZUMHdmUFJKWDF4enMxZTYtWnNQamo2TmpvalZfbEw5QldDQjc4ZERn?oc=5"
     },
     {
      "fecha": "2026-11-30",
@@ -6787,12 +6807,6 @@
      "titulo": "Pago por obra no completada: investigan a empresa denunciada por Katherine Ampuero",
      "medio": "Reina de la Selva",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3JkRE0tM0dSa0FrVkM4a0FZTHFkUGF4eFpRdkZ0cVNiUG1BXzNQbHJQcTF3aVJ6SEF4bTV5Wm5ZSTBnQzEyYUxtT3FISUdSQ0d4cy1UaElLOXdIbkswUXhVUHFVdXRiaHo1SUktS3F2SXFnZEF2ZEhBdDBvbGFMOEtJZ1BXcFNGOTdHYU84WHRUcllmRDlPRlpHanVEV3ZKM19JZDdMVGJhSmho?oc=5"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "Denuncian a gobernador de Amazonas por corrupción: senadora Katherine Ampuero lleva caso a Fiscalía",
-     "medio": "Reina de la Selva",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbXZ0cktDZkwwOHYzWTByLUtHMVVQRko2OWZ1dndBX3RmOEtMTkdpanNaaUhaNGVTQVA3Y1pfd0poRFJIb0dxOWc5VE5rdVI2RHc4Y3BMYUhqNUswd1lkYl9oQmxzZ01yMmhURmxXM2FfWnk0MkxOTFJhRTB3TUZOS2tZZnVWeXJqYTZtMllmUnhucExlQTJ3R2FGN0c2RGJxWkoxMnV0UDVjRXJFNnc0cDhPVmhnSWlwcGlyMUJjYW1Cd3M?oc=5"
     }
    ]
   },
@@ -6855,7 +6869,7 @@
   {
    "camara": "S",
    "nombre": "Astucuri Laura, Roger Miguel",
-   "total": 5,
+   "total": 4,
    "medios": [
     [
      "La República",
@@ -6863,10 +6877,6 @@
     ],
     [
      "Congreso",
-     1
-    ],
-    [
-     "RPP Noticias",
      1
     ],
     [
@@ -6893,12 +6903,6 @@
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOGZlTmkxZU14czgzdzZjeXlFWWJfOUItWldmcTRFaDZLa2ZzLVhMbkNlRzN5MzNMVUpWN2N6TW9oM3pycnUtZ2pJeVhGcGpjQTdBdHdwNjdpQ2FXck53N2kzYnRyY2dZOTVjWkpNQkZkMUFrY2M1SEpuNE1ybnp4ZGlrWWZwclN4NnVBdjFfRnUwQXhwUElEcEJtS3dITmViTjduTnVJR3lXVEJqcEozZFNPRDhfRmJTVWNjTW03bXA3WnE2dElpOEh3dXFDbURpeTBPMUpMMWdZTUFjUzF3cHdaYw?oc=5"
     },
     {
-     "fecha": "2026-10-22",
-     "titulo": "Roger Astucuri niega “desnaturalización” en aprobación de pedido de facultades: “No hemos cambiado nada”",
-     "medio": "RPP Noticias",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmx6bjNHMUM0bTR0MG5CZ2g5SmpmSjZzTDBTdUx2blNKN1V1UHVEWC1rcGZiNVlmamF1bUNTRzU0Q2dYMjJHbHhRbV92THFDeUFweEpuNHduaXJGcVhIa2ZCVEJpM0xVWEU4VzdvSjE3clRSZ3pmQmk3VnBuSDUtclM2ZWVoNDM3emNEdHVSSDNGemUzVjRGTHZzanBYQUxwMUREeFY0U0lsOVkyNk50ZVMydXc0dnRkbHZjTlc1VWxZOWhrcDAtaW1hd0NxOFRiUmFGeWR1OU56UmRpWnEtSS1B?oc=5"
-    },
-    {
      "fecha": "2026-10-21",
      "titulo": "¿Quién es Roger Astucuri, senador de Obras que dejó oposición y apoya al fujimorismo?",
      "medio": "Crónica Viva",
@@ -6915,7 +6919,7 @@
   {
    "camara": "S",
    "nombre": "Astudillo Salcedo, César Augusto",
-   "total": 84,
+   "total": 85,
    "medios": [
     [
      "Canal N",
@@ -6930,7 +6934,7 @@
      8
     ],
     [
-     "RPP Noticias",
+     "Exitosa Noticias",
      7
     ],
     [
@@ -7009,11 +7013,11 @@
   {
    "camara": "S",
    "nombre": "Barragán Coloma, Daniel Hugo",
-   "total": 70,
+   "total": 69,
    "medios": [
     [
      "Canal N",
-     16
+     15
     ],
     [
      "El Comercio Perú",
@@ -7025,10 +7029,10 @@
     ],
     [
      "La República",
-     7
+     8
     ],
     [
-     "Perú 21",
+     "Diario Correo",
      5
     ]
    ],
@@ -7039,22 +7043,16 @@
    ],
    "items": [
     {
+     "fecha": "2026-12-22",
+     "titulo": "Daniel Barragán, senador de Obras: “Belmont me pidió ser jefe del Gabinete de Asesores”",
+     "medio": "Diario Correo",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWlh4aWhoV1ZKeEFZMWRBY3F2Ymh2ZWgzODNrRUZkNDQ0UGZ4WFJZYlVYZEc2WTIyRmlLZHM0Wmt3bFFZXzRtZWpqSGxFMnRSV3lkdmNfaDdoREduanEzbnBoSHJRYjlGcXcwY25DYUpZMmpZSU1TWnViX0hUTFVndUVTSmxPTE1CSk9GTEhFQWs5djVZcTFCV2RMNlRqMUQ0S01KajBEdVdFRFVYbXo0elNHZko0MG80dmdMRHpHemppRTTSAdcBQVVfeXFMTjQ5MlVjM2VVeXYyZ05fZUttd2RVQ1lGbkV0YTRlaXd5NklKY0FVeXZKVmxDUkszeUtjaUtBaktzMUM5TWpidmlycFFpNGIwYVBnb3JLWU04S3RLeFRkdjVIOFlZeEZMVVVfcElPbTVVUFBTb2JMa0pIQ0F5dlk2YUFnN0h5U3puSGZrbmlrZDVxeEVoM0p0UE5GTTVGbGw4aWVvcDRDdTBtSy1Ga0UwWlNYcWdzaVFlMEcxZVhYM09SUzcxSFJRUUt2RG9EcnNBS0w1WG1BaVE?oc=5"
+    },
+    {
      "fecha": "2026-12-16",
      "titulo": "Ricardo Belmont habría pedido el 10% de los sueldos de congresistas y trabajadores de Obras, revela senador Daniel Barragán",
      "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOaFdBc2ZpTEhyNGFMTUpRcEFOOHdTaHpadGsxMkVCeF9yZTFjZlMxcy15c0ROZTAxX2V4UlZvaVJmVjFXRE5NMDcxTEtXZE1lak9ENHpaV3F3eXFnSG83Zi03cXBJQnNNUkgxWFdWazRBTE9xV3J6a3IyR0Z2U3F5RVlJdlBsNVpzZFNmTU10Q2JEMmptR2pMM3JjdUFpdHFSQ3ItQXJsUi13ZWtNM2FMSnVaaVkxUnQxd0laalBSdXQzQVFQUFkzR0l0RlAtMkpNLWlKT2NtSWhxSGdsVGZfR3hwWVdQdWNBX3NCb2ptUDBQM1RlRlk2RUJoaFdPUHpRcGpRXzFzN1g1VVppZ016Tw?oc=5"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "Daniel Barragán visitó a diputado Heber López en la comisaría",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVVg1WUozdzBrRzdGUDh3QUh3TlVNNHZaaHFuZlo3dzd4bjREQlE3S0hPbTlWdWtCa2FUbVl3blhRekVSaVB4endncWQ4RzJCR0ViRHE4UWd6aElfeDB1bkZyZ0Z1YWVIX2lZTWRvWGlLcnBOamJFNjhMcHFVaXByQUFMLXZ5WDZwQVNMbGp5Sk1WX1Jl?oc=5"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "Senador Daniel Barragán afirma que Belmont \"dice muchas medias verdades que terminan siendo mentiras\"",
-     "medio": "El Búho.pe",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcDR0MDlqcHh3ejRqbUxLZWxNMDRGSVVOb1FoSVdWT1N5S25KTDdUSzNPQlFReU1pV3plQkNNSFhqRHY1Z2hzdzRXNmJKSEIxZmtEdDd6NzM5bXRIY3lpTjVvWmVVd0ZOMWdKek9EQWZRX29aQ3k3RWZ0QkUzSExtZmFNUHdtNFRWX09Dcm1qTVY3dHR1WkEtNk1rMmRoc2hvd0xGT1FsX2Z5dlNnVk95YWtFUmhySlZudlU3UWNSNDFMTUNw?oc=5"
     },
     {
      "fecha": "2026-12-15",
@@ -7064,21 +7062,9 @@
     },
     {
      "fecha": "2026-12-15",
-     "titulo": "Senador Daniel Barragán sobre aportes de sueldos de trabajadores a Obras: “Algo está fuera de lo normal”",
-     "medio": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTjZncUF2ZTJYV1BjODN1MTFvdUZFcjN6QUZtY25KYnFySS1DNElLaVB2Vi1Ld0hfUzNUaDlGazdBdXgyYmVBR1YxdmFkNW50WFZlVUMwM2FJdDIxZ25kblVNaG94eHROQnhrdkRvN0hUOGJMRmZSN0xPZkoxbDhOa2ktc3ljUHVheVZFM2JJNzlzMi1leld0dVA1Wm9RZkM4UFA0eUQtNHBLbmtUQURFMF9KLWd3b0twQ0lGNnpENktKYUhJeHI5cnF1M2RBWERWMERTeUdUeEppNUo1QlRPT0hTZ3FRd0I1LTRQTE5uZlo1VFgxQVBPeGNpUm9ZZjljbzZkONIBmAJBVV95cUxOZXBtMUFLMmN6N3gwV1F5OHNyRHotZTFCSVdhRTdEY2J6NUZ5eWZsYnl1R0dDTldyT1VhUjNWMXhzQWV5TDRObU9IZ3kyeW96aE1FWGhBM080d1Y4RnZ6X01vOVZJeU9jQnZLR211eWNveEdIUUt3bllNUDgtOVl4c0s0RkRRdGQ3LXB6M09hbVhOTnoxc2NoZWNWdWJRYmlzam5qcDA4OUNrekxENWd1d1I4TGdTd0pmVjN0SWNURllrRS1NRWhiNDVjTUdyZW43cTZVVkp0SS1mTjA5MlhYWkZGTGtNLXUzMWNJQlBPSHpmdGl0MzhuaFdON1h4LWZWbGs5cjJKSUF3dFl3cml6OU9lVG11WExW?oc=5"
-    },
-    {
-     "fecha": "2026-12-15",
      "titulo": "Daniel Barragán niega cambio en la vocería de Obras y asegura que versiones de Ricardo Belmont \"son medias mentiras\"",
      "medio": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRjdPNlBEVVFKOTRuTkc2eXB0RVRkOFY1amIwQjZjT0RLbjZaZU5BOXlSRHRzWWZnYXhyWXpxSm9FNFNaYzBfM0V2ZUMyekYzLWRQNUpEbjlXSjNFM3hmdmhPMDNwSm95aGUxdXk2RTdFeXNCSUhPeWRCQ1dqcDFsbGNsTnd1QldiRGdTZEYzZUFPMG9lSk5fWE5FVnNNU1NUekF3M3MxaVIwNkJoVDJsTHd3cGdlVmNjNTh6N29OSTczNHBLQllYdGxzelZRTzdvbEJib3NFeU9RR0RlRl96MGo4YVRuYWVKMnFtbVF1Ym42T0E2ZUE?oc=5"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "Daniel Barragán cuestiona transferencias de trabajadores del Congreso a Obras: \"Algo está fuera de lo normal\"",
-     "medio": "Diario Altavoz",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZWV6QjhhcmlaYmg1Y1JWUjRZV21iYWd0MlRFd1JCaG81QnlabFU4akVKSURzb2RWX0lReGYwNms5cGY5Z2VVM0hMNlFFNU5WYjNrclpUcTRhUzdxZVh0VlVQZjZIQ0pQYk9WQmcwS2swd2JSWW5STkdXYWRKRy10VzRDMW9NMlJtVk9VbHU0Z1dGY3FIbzVicUljTVdUYm9WMUtwTW1ob0JLSnJFVldTc1ZvQ0RjQnZvdHlJUHEzbmNDWURRc3BvVWhBSW0zODBp?oc=5"
     },
     {
      "fecha": "2026-12-15",
@@ -7093,17 +7079,35 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHFScDUxZUVHMUlUUktpeUwzc2lYVE51WDhuMU45MWZFR0Y1b1lDN243LXZIb2FRUzEybmsyWjVXbXl5UzRoczQ2bmRGZk9GQ3pfYXhxMUZvRTU5UThGdHpLRlpzSUdpNElHbzZFamlKRVRlak9KVjZnUHBCcjh4enY3WlJNU0JfRzdKR1c2T1o?oc=5"
     },
     {
-     "fecha": "2026-12-15",
-     "titulo": "Daniel Barragán denuncia que Obras solicita el 10% del sueldo a trabajadores del Congreso",
-     "medio": "DIARIO VIRAL",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVAtZllnOHJrQ2ExVG1LMHlmWURZWGN6aEhtNXJ0dllBZUJlR3dsZmtJWXVEVGxrUXFYTFNLRTlBRlo0ZTBBcTVvSnQyM0R2b2VmZFM1bFBtWWNwM2s1Q2RYckFhUkotYzZUM3dvQnFYUjVMZTdST01FeVhRNFVUX25VMXRBYzNJdDM2MWRnZXVYQ1Q5MWp5Z0pacmo0Uk5MbXN4Y3ozMFFtWmNmbGZXNHZRaEJJRkh5RzZlNU5xakZUOGc?oc=5"
+     "fecha": "2026-12-14",
+     "titulo": "Senador Daniel Barragán sobre aportes de sueldos de trabajadores a Obras: “Algo está fuera de lo normal”",
+     "medio": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTjZncUF2ZTJYV1BjODN1MTFvdUZFcjN6QUZtY25KYnFySS1DNElLaVB2Vi1Ld0hfUzNUaDlGazdBdXgyYmVBR1YxdmFkNW50WFZlVUMwM2FJdDIxZ25kblVNaG94eHROQnhrdkRvN0hUOGJMRmZSN0xPZkoxbDhOa2ktc3ljUHVheVZFM2JJNzlzMi1leld0dVA1Wm9RZkM4UFA0eUQtNHBLbmtUQURFMF9KLWd3b0twQ0lGNnpENktKYUhJeHI5cnF1M2RBWERWMERTeUdUeEppNUo1QlRPT0hTZ3FRd0I1LTRQTE5uZlo1VFgxQVBPeGNpUm9ZZjljbzZkONIBmAJBVV95cUxOZXBtMUFLMmN6N3gwV1F5OHNyRHotZTFCSVdhRTdEY2J6NUZ5eWZsYnl1R0dDTldyT1VhUjNWMXhzQWV5TDRObU9IZ3kyeW96aE1FWGhBM080d1Y4RnZ6X01vOVZJeU9jQnZLR211eWNveEdIUUt3bllNUDgtOVl4c0s0RkRRdGQ3LXB6M09hbVhOTnoxc2NoZWNWdWJRYmlzam5qcDA4OUNrekxENWd1d1I4TGdTd0pmVjN0SWNURllrRS1NRWhiNDVjTUdyZW43cTZVVkp0SS1mTjA5MlhYWkZGTGtNLXUzMWNJQlBPSHpmdGl0MzhuaFdON1h4LWZWbGs5cjJKSUF3dFl3cml6OU9lVG11WExW?oc=5"
+    },
+    {
+     "fecha": "2026-12-14",
+     "titulo": "Ricardo Belmont denuncia una “traición” en Obras y abre proceso disciplinario contra el senador Daniel Barragán",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTHFiVDNOT1BaV0k5QVFwRFoxeGpKX2d4VUN3M2UxZXRIanVzV3pnQ1ZXMjJEa1E4QlFFYmZzYVp0dFgyUGJySHdkODd0d2lRNTFER2hCTUlNYUZSQ2k5Q0NwN3J1LTRWZ0NUbno4eWRxZy1raTBjcjQzNHpoenhNS1JYek9BcTd0Mmx3LXQzbEVpNXpqSmJxNGU1ay1YY2U2cUMySzlmbldJaWg2VFdQSHNwMDNhVFhVSXVNdmZuZVFDb2xIX01YeWhGU1ZQcWdKQVhvOE9HbzN2OHNiTmQ3Q1NGYzTSAf8BQVVfeXFMTlAzQ2tySEhxOWhCRHNqSjhzVXdoeUxmT2c0YjNZM1UwZXI1cHhPMWpXYWkxWmtHMDhrQ2dhOUtPTTdqN0I2eDlmUHFCRm94NnQ0b0pDcXdBTFNtbHE3ZEw4eE41aU9ZUm1vMHRsR25heXl3RVRXNjFIb190SlRXaE5aU2pLVmVwVkViNHhQM2VnTkN5WTZFZTRkVHB0Wi1FczVOOVhrZThXN3RlN3FvSVJENmlmQzNjY25oU1RnVk9odVl2RFJsR0NIb05kRFA3aDZhRXg4VnlOdFR3dmszdm1TdTB0ZHlVNU1tSWJpSHNLV1lOQ19wRGladXJmTjJN?oc=5"
+    },
+    {
+     "fecha": "2026-12-12",
+     "titulo": "Obras somete a proceso disciplinario a su secretario general Daniel Barragán",
+     "medio": "Perú 21",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS09iNUNwLVlSd1h1LWFGTUdsQ3FXQTIxaWpMdTRUamw2QTY5VGVMZ1N0VjdWUXR6S094QUlxOUZoZ3B3c1U2ZzNKbVFqYVlYREJaZnFlMHJjY0hPbGVvSWVxMGljS3dPa28xaVpSOHExdXZHQk5fYjZfY0RKZE1CVHF1MTlHZUxzRDNoVFp4MW5XZDhWR2tDZVlQNWVNVFNTbWc?oc=5"
+    },
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Entrevista al senador Daniel Barragán",
+     "medio": "Perú 21",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GYnVmUHRTSm9DLXJaLWpYdmJ4Rmd4cEk0VlhKMG03d1ozZFFMc1FxelAtamZ2SGZ1MzlFRVFfTUxWSm1ZZkdnN2pxM3ZhVDlQUWhvMXBlOS1Yd1lhSUItMzdwZUZEYTdJYkV3eG1KdmRlOWfSAXhBVV95cUxPUUxaYnZrTEFjX2JQdXhvUkJaWU1RaUlMSDh4a29FWWlkeUkyOHNXOWxwZWx3bFpLMlBvTnBOREJHV0tpZjhIbDltczZabnRwdm5ieUxoSUdDNkxrM20yWENfdmkta0s3QmZQUmlRZjg0VkNQMHRpSTI?oc=5"
     }
    ]
   },
   {
    "camara": "S",
    "nombre": "Bonifaz Carmona, Nora",
-   "total": 14,
+   "total": 13,
    "medios": [
     [
      "Congreso",
@@ -7261,6 +7265,12 @@
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDBKOV9hVkc0b1lHSFoyaDJjS242TUJNeGhyY0xkNkJQSnlMM01ycHVWOGQ4WlZlRWctOUpYSE9LX2pVVTVFRnJMVmV5V3MydFRRRmJTTlZhM19PRHI3T1JMLS1zQzBZWU5BQV9WV3RDUmoyUkdQWmJEUlFER0NlcExmYzl5d3RuT2xNWFF0M085SWtOZ2ZfQVN4Wm56OXlkWFc3QjNuRHQySjdhUjRJV1R5U2hXcHhqUFdjYm5GMVM4YS1oOWFJOGpSZ3BCQU5ocEdlUQ?oc=5"
     },
     {
+     "fecha": "2026-12-15",
+     "titulo": "Francisco Calisto: “La formalización minera no podía continuar siendo una promesa postergada”",
+     "medio": "Rumbo Minero",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnlQWTVfS3ZKcmhxcG5jYldKYjFsTXVQTERZVmJOTkJqc3VRcW5fSFRRR1MwRXJWcm5uT3F6Y1BXOE4xNG04QjJMOVQ4dnMtejNxTHBlRklnYTd4c2VSSlpQYS0yaW84RlFfQ3ZCWXlCZ05DS1FYMllLanpaTXQyZERTR2VfV3NGVHNveXVpZkotMHplN2RsSHRFaExPMjJ6TmhHd29vZkhKWHpMSEVISXBNTUF2SXVMMVdyMmc4c1ZmVEh2UW0yZV9iUy13WV9hSkJrSWZPSzc?oc=5"
+    },
+    {
      "fecha": "2026-12-14",
      "titulo": "Francisco Calisto Giampietri: “El Perú tiene...",
      "medio": "Panamericana TV",
@@ -7268,21 +7278,15 @@
     },
     {
      "fecha": "2026-12-14",
-     "titulo": "Calisto Giampietri plantea expulsión de Heber López por manejar en estado de ebriedad: \"Que venga el accesitario\"",
-     "medio": "AP Noticias",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWFNoMFBZM2d5dU9RZHpvajg0d0xPLWhFbFVURHV3Q09BY1dwNHU5UVRmM0ZtV1VCNTdvdUJwRFo1ajlBUGtzdGEwbEI4V1hnTkZMRmhPUDFoQklHbk5lZmRyRG1WSEFwMVJuc1RxaXJfVThUM3pUaHhBQ2F5WE80Q1NyQmJiTHAtZVlwc3dqT1NDMGQtcWZOaWM2V3N1MWNZbkw2WEVJeFpqOE1nU2xIY1ktNXlzSXZfSmZrMGRJdzVhUVJ2WXltZmRHd2h4bjFHbURLVVVPc2x1c01h?oc=5"
+     "titulo": "Francisco Calisto Giampietri: La formalización minera no puede ser una promesa postergada",
+     "medio": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbDBPRVNWT0ktU2k3ZzlIX2RRM1lZN21EMGVmTU9iZkhZRDZwNmRPc3RId21lS3dNZE5DaGExS3hpZHRjS2FQMXkzWDM5QWRWblJtV0hBQUFENi1yUklvNXhaMjJWcEZPWkF1ZlBKb3JtNHVNQW12dDNCOWdMeU1BclhoSl95Tk9HbWZrMDNmcUtURGQtNVZCY25OQWRyenNZVENpT1NraHNRQ3Q0NjYxa3lQcGpGTldxSmVOaWoxd01tNzVxX1F3eS05YzhfWFHSAdQBQVVfeXFMT1hiVUoxN2tvTUw1UVlRREUySVBZemRDNkZiaS1peGpGZ1hGOWc0S1JLenlWSUhoaUxpOS1LRlZSU1h3MVJ5RXVfRFV5c1otWWk4RkQ3eWp0Y3NjMzkyR3B5ZVpZRENBU3JVcDVlTjFaMDZxRUptUjdQRnplNTF2N0xaX0NDeXFnMWM1QjVNaGVaaXhyeGdlMS1rWFM2WWt2T0drSEhmUU11UWdXdkxoTUpLZXczLXJ1Y2N4QmtYT0sxeEQzQ1gwTnRnQl96akd2VThUcEY?oc=5"
     },
     {
      "fecha": "2026-12-12",
      "titulo": "Francisco Calisto asegura que el Reinfo terminará este año y descarta una nueva prórroga",
      "medio": "Rumbo Minero",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnB6THQwT1ZEWk52eENSWnB6MEp2RUllSGx4NGxTZXpRQ09IM1pvV21jZjVHOEIyZWduRFAzZTdOTFBWU3ZyTUM4azV5VzRsOXJzQ3kxaGVYZk1UaVZPSGdNZ1dyRFRXakFVcHNsZFAxbU4xUllKZXhwZzdZd2tET2RiaFpILUpGZGRzeHNHNFhKeFRY?oc=5"
-    },
-    {
-     "fecha": "2026-12-10",
-     "titulo": "Ley MAPE: Francisco Calisto confirma cierre del Reinfo al 31 de diciembre y amplía adecuación hasta 2027",
-     "medio": "Canal N",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkRySzlBal9wbWR4bHBoR2N0T1hYbzM3LVVFS090SWpPbHB1M1dQdTZKQ1NjcWtEcC1icTQwMnJXLVMwSHhzaUQzUUpWZm02UVExam9CTUdIR0VHMzJqcUdXLUlqN3pXZ2piQlFCQ1VhQkMwODB6MXRnMjVpbmI5ZVZKTVFOX0h0NXRCVThxQzg1UzNyc05Zb3lmSG5PeWlwNTEyMF91M0wzS293WTZtcnhtRC0zd1VSMmhXcVlfQ0QydXBwdDN0c0dRMV80UQ?oc=5"
     },
     {
      "fecha": "2026-12-10",
@@ -7307,12 +7311,8 @@
   {
    "camara": "S",
    "nombre": "Ccahuana Aymachoque, Hugo Isaac",
-   "total": 13,
+   "total": 15,
    "medios": [
-    [
-     "La República",
-     2
-    ],
     [
      "Canal N",
      2
@@ -7328,15 +7328,21 @@
     [
      "Ideele Radio",
      2
+    ],
+    [
+     "https://micaelas.pe/",
+     1
     ]
    ],
-   "temas": [],
+   "temas": [
+    "Denuncias y controversias"
+   ],
    "items": [
     {
-     "fecha": "2026-12-08",
-     "titulo": "Es falso que el Estado nunca haya promovido tecnologías mineras alternativas al mercurio en Madre de Dios, como afirmó Hugo Ccahuana, senador de JP",
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxObjd2WG9DSGU4WnZsalRGXy16N2xKMTZybjB5VXVVOXo2ZjRRUXFya0hYZVlmY1VVNDJIaDR2T0tBczlqT096b3ZEYzAxaVpha2JwVGd0dkRXMzFFZWRiM0JXU005bm1jYkJDUXNsVlpjVEtEZkNSZ3VFRU84WUF3bFhaVXJyT2ZMdmFrMzVkTE5KV1RwLTY1YzItdy1UQlE0SUJUVGxCZEU1UndhM2FJc3hfVTNVYVZndUdpMnVHdXJHYVdES25SMTZqTER2eUdxX1R2YU1rSGNkbmdGSzlaNUt5QVR0T0hleXdmcnpHSUV1VHRYR1hFeDg4ZVhseU5ZdVIwS0FvV3VSYUN2ZTRNd3BKTjRncUhvYzNDMmYybjU5MFMt0gGqAkFVX3lxTE5zOFhWcDdyeE5RN1ZvTUZ5UXNmQS1zZzYwRlR4NDVDSEo2eTBwZjlDTFhCWldEZEFLRGJFZUFkZEdoZUhjdDNvWDdNTWNncnFmYlRKVmVFXzlKSzdjUjlHaVdkS0lvOEJ2U2NwQnY1V2JKdl9QNVBPR1RJcEtzR3ItOTBHemdDUjEwR3I0Rm9PYlZKeUlCRXJwUTlXdGxZcFgwNmQ4V1hIY29IMjJBb25OVXNkdTZONks0NURIOFNqZHBtT2FMNUVDSDJMMmhZRGhsZUpLZWZiem5kTjE2ZC1rNkRXM3BTZUptdXpoZE9DSExzempRcDJKVlNzNjZxX3N0Nko1cVJQdF9vZFYzSGNqTEZPVFZod195bnBMa08zdjZxOUdPMFB3eUE?oc=5"
+     "fecha": "2026-12-07",
+     "titulo": "Es falso que el Estado nunca promovió tecnologías mineras alternativas al mercurio en Madre de Dios, como afirmó el senador Ccahuana",
+     "medio": "https://micaelas.pe/",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNamlCRWp3bkNzSklyY2xXbVd0VVhUaVBZLW5XRjdFQXJkTDh3LXdSaFdzMlBwTmhFWGVxQmpVY3lQdzZNVnJMN0FOaUU0SXF6UUpXemQyakNxbERqN0l3bDlkU2hzSmxFalk3MF90SUI2LW9EUDk2LUdZdV8yMXhSWGJYeEpuX1ZpaDN5Y1FKalB6cmtMOEhsUjd5SUxTRkliZ1lZTndfbHZ2WjVpZ21OQlRSOVhTNVI0U1FYWjNNcGh6S01XM3hVbnFIdFBhTURJZHB6aUpHZTF6ZFNlR0pIeS1lZEhwRG1YcndCeV9LaWZvd3BaVGtwcWV3?oc=5"
     },
     {
      "fecha": "2026-11-27",
@@ -7349,6 +7355,12 @@
      "titulo": "Hugo Ccahuana, senador de Juntos por el Perú, se queda profundamente dormido en debate de crédito millonario",
      "medio": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTU9nQ2YwVlFCdlpYWDcxR0JhRXVaV25DeDl0YmdvUTlQdUpkWTAtb0d0dVpzc3ZhRE9jRVZlZ3Ywc2hXTTZ1anFMOUozRnhJVVVlcDBZN3VMRnlYUWthMTdmcnEzdENtVjl2UkVyUUFhMEw4a0R0eXBwSDdwQ1ZyR251WTFzbkpjX3FVY2RybEZEQW1XY081bVAtSFNfYWV3cUhwT2Nxa2VQNGYtdi1RQm40cGgyMXdxdWlBM3BnTHpLd29ucWQ1Ykt5Z2F1SEZqaWt6bGhONVVybjdBYkNCUdIB-wFBVV95cUxQdGQ3MXZUdjBSSTZMdGNkYzlQT2xsLVdzT05LeGZyNzYwcDRZZ3dQbmZwMWpMTkhKMGNBZjFVT25uNkJHcHUyOXpTOTkyZm9oOEgzZXFORVZYNVFjcnZsZE81bVFsbUVja0tiQmFwZEx3WTctOFhyNHJXc0tUN2VJdEVqbzlhUmZza3k3TVltUnlKOUZjN2JHaWNBb19LR2lzdVhrZUN6OS11TGJPWFdVdmNfUnphSG5RbkJxejVfV2dnUGpaYTRNZlAxLVBtNGJqVEhDQ24tU013SXRjZTU1UGd4OG1BV0hCVzFiY0NONjdqeFJjdUpmMjItOA?oc=5"
+    },
+    {
+     "fecha": "2026-10-28",
+     "titulo": "Hugo Ccahuana: captan a Senador de Juntos por el Perú durmiendo en plena sesión del Congreso",
+     "medio": "Exitosa Noticias",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTW55RWcxX1d6ZlhfbnJPU3lRWXR3WXFRRHRGdWw4MnktM3dzcEswZGRaYmJGZGlYbExIaTlsNVprWDlicWhzU1RRTHJrVWotWkFKWnlrZEJyOFlwTS1QRTllMk9ybGh6MXU4a2hhaDFHX1AxUFhWZHA1MWoxVWxPMFJlNUt4bFZoMWFuUFFNVjVBYUJQQjRtZVllSFlnbkNSSHVvRWRYY0ZqRXZ6RDFVZXQtNURNdllWZ01tOQ?oc=5"
     },
     {
      "fecha": "2026-10-28",
@@ -7385,12 +7397,6 @@
      "titulo": "“Pensé que me iban a ultimar”: interceptan en carretera, golpean y asaltan al senador de JP Hugo Ccahuana en Madre de Dios",
      "medio": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeGE1QTE2OU85dXVZbWdLMlFMV0xzQ1dYeGhmMENTYXEwb1NUTDI1OVRvcTlZemFKa3Y1ODNfV2U5MEN5WXZDbG12YnhDQU9vMkw1NGpobG1IU0NzV01JUU5yWEp6R1VLWU5BX19RZFNsNDZTcTYzVzdPY0trcHEtem5RMzZYZVRIMnZ5V1Rab3FjaFBTSmRhcWNxQ2lOX3llWUZhUnphRjJibTdzVmU0WXpxcmZkLXNVM01fLVF1Nk9mT0pzTnVydVNCZTQ2UWgtaHhwRFYzZVltSTJzSnVWdWo5bS1GTzhmNi1XYnVaSG_SAYsCQVVfeXFMT2NlVTN5dnQ1UWFGT3ZEb0xBa2dTeXRJOHNuTmRTSk56ZVJCeXdPVWQ0dE9iSW5YanR4N19SUGtnT1dWaUx3SXVUNDk2MUhDTHdTaEVydHpab0NPT21QRjIxekVMc3hVYlBla1YzcDdRQmJmTDdSSEZsMThHUTFZRjMzbjRNOUtHOFY4NXNIUGJFckFldXdtMGh3Z2wzRWw4MnR1eWZSdmFOUTRtMVlkRlByMkc3YmxKOG0xNE1zMVFDUUNUTXpsUzNfNDMySmZlRjJpaVJQZE9CWW14Wml3bE1DdW1MdkFqUy1nejB5Qy1nT2VicTRWMlZSemVKRVJmd0F2UUtLRkZzeE5J?oc=5"
-    },
-    {
-     "fecha": "2026-10-09",
-     "titulo": "Senador de JP Hugo Ccahuana denuncia asalto armado y robo de sus pertenencias en Madre de Dios",
-     "medio": "LP | Pasión por el Derecho",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkVzQWZ3b3kxbU1Ua2swX0tLb0RWQWxrTWJqeTZoMkE4UUxEdEtIdWZDN0NXdDJNbWlqYlMxZEhNQzcxYWZBZlh3M0FSUjdSNTFMYjdBaV9rLTlKbXc3V0R3SG92bTN2MnhiS0pENlZUNWpKWnFCWllCVVV2bG9lRjFkbW9OaVBqd3J3Si1HU1F6MmtlaUwwTmowQ25WQXc?oc=5"
     }
    ]
   },
@@ -7677,18 +7683,18 @@
   {
    "camara": "S",
    "nombre": "Flores Ruiz, Víctor Seferino",
-   "total": 5,
+   "total": 6,
    "medios": [
+    [
+     "Canal N",
+     2
+    ],
     [
      "Macronorte",
      2
     ],
     [
      "Diario Correo",
-     1
-    ],
-    [
-     "Canal N",
      1
     ],
     [
@@ -7700,6 +7706,12 @@
     "Seguridad"
    ],
    "items": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Víctor Flores afirma que caso de Ana Yuffra es omisión y pide investigar a legisladores",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzJRWFBZWVdLLWZURUJmb2hqWEx5c3FiS3pvekxEdGpueC1sS3Y1S1ZjVXlxM3V6X0IxNHhaeDBaX0dQQVVodnhhUTlkNlY5Sk9sMUo3YVpFQXVBSGxLNWVabzFta0J3SURJdlZ4S0dPNXlMZUNzWXVmUjhCQ0FoNGRBZFd1ZE5DWkhteWxzaGZkdw?oc=5"
+    },
     {
      "fecha": "2026-12-21",
      "titulo": "La Libertad: Senador Víctor Flores pide tiempo para que el Ejecutivo frene al hampa",
@@ -7817,7 +7829,7 @@
   {
    "camara": "S",
    "nombre": "Gavidia Rodríguez, Jorge Octavio",
-   "total": 81,
+   "total": 80,
    "medios": [
     [
      "La República",
@@ -7845,6 +7857,12 @@
    ],
    "items": [
     {
+     "fecha": "2026-12-22",
+     "titulo": "Jorge Gavidia señala que la bicameralidad mejora la calidad de las leyes",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRjV6S1lEU1dlTS1oek1xN1pKNnVtR1A1bmJ3Q29ZbzdENzkyM2xhVGtSQUdYU08tX25KaEY4eFU2aUNIblRoWG5XYVZHOXhqVWNhTDJKNlBfSVlpYVpLN0NCMHZ1YjRxTFZldUFpNzRVQ3ZmM1ZyQk54ZHUyQk1uUS1ER0FITW1fN0FiQW9Dcy0tdw?oc=5"
+    },
+    {
      "fecha": "2026-12-01",
      "titulo": "Senador Jorge Gavidia niega acuerdos con Fuerza Popular tras mantenerse en la Comisión de Justicia gracias al fujimorismo (VIDEO)",
      "medio": "El Búho.pe",
@@ -7855,12 +7873,6 @@
      "titulo": "Jorge Gavidia niega intercambio de favores con Fuerza Popular tras ingresar a la Comisión de Justicia",
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTA4ODNqeldhTzUtdFNXZmhMMUw1NERYYmlEU2hMQm5CSDlpYlV5SV9BTjFEaU45eUJEQzhhTU54a2dXaC1LY2M2UDM1S1c3X2czZlN5TDc5YlpybW1JOXNkZTY3SGFiMXlzZnJ5OTdtVmpUUnJhQlVsQ21HdmZNX1A2UW42OHNzRDljVVpJR2s4MlRQTEZDZktKQ3FWOG42MmVqMEQxbENTU1kwMHBqV084XzY0UnNNMEEyNkpucHhyamowcUtaNC1NODBLdk14ZWhJVENNVnROZFN2SmpfYUl0WWVmMDNLQWlLa0tuY9IB9AFBVV95cUxOWFV2SWxsOGFMUDhjY0VzcmNneTcyVmpjZmc5RUNDc2VIZnp0MGJnUG9sU21nNFhBcFZYZTRueExRQlR3MWdvTmpsdGZzZEhtcnVZaUg0WXJvR0JvZHJBYThVT08xbnJGTXlxWE9nRXQzYnc0NE14bFJGQklVNFNUaHYxRDQxOHRSME9lQ3ZIWlpfME9Rc1otdVZSUmR0S3pKdThVZE1MeG81YnFVOHZSeWJZX3QyeTRQYlUwajlZZEFGajBDUlpQZEFuZkxQWWtRaHRCQzlsbnF1VUlrb2x5N05WOXBHVTU1amUxc1J1YXhCR2FI?oc=5"
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "Fuerza Popular cambia a Martha Moyano por Jorge Gavidia en la Comisión de Justicia",
-     "medio": "Revista Caretas",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd21tYTFJUUNneUJtVWdYdWxibUxoeml5ZXk2cE9NTUsxNzBnd3dfNXJicUZqYmdjbnVwMFhMbTF6OElNQU9DbU5rVlB4R2pFa2xDVDhVVFRiVWtkakxHQXpGdHdZckNxbkxKQ1lmNWh4ZXUtdDlPWGdFZU5Xb3djUFZ4eXFVSUY1V3hHQ3R2ZTN1RE80Z096Q1V2WGJYRnZIampVY1BxZU9JcXpzT2hsakE5c2pKWW1ZMUQ0emd0SDhlcnU2MVJwd2ZaWVZuaURDSmVMRHpWSGRkMEN6aWc4MzNsbEI?oc=5"
     },
     {
      "fecha": "2026-11-27",
@@ -8065,8 +8077,8 @@
     {
      "fecha": "2026-12-06",
      "titulo": "López Chau llega a Tacna a respaldar a Anchapuri, pero a Pandia lo ignora: ¿por qué?",
-     "medio": "Pachamama Radio",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFBfUi1yUWdkR0M4NVdQVlBoVW41M1IyUzVXQjJxRnVxMkN5Q21LdHFTSW85VThOV282QnZBQnNfeFFPVDJzZkQyMmltcm5UeTk1VWQ5OEN2MWFLdGhXY2FVQm5vZDlPY3FKN0hjb19JbEFXTmhsSVZaLWYtbjBfbnc0VFF1Y0tYVl9ISFdUSExjcVgzQ0F5dzlfZmpxV3VVN21YMXctWlZnOTR2?oc=5"
+     "medio": "::Radio Marañón::",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQREkzZDdFSHpJNllOTXJWVDhHbWU3RUJaWTdlNjJLVFExanRmU0Mxa0RmRUh5ZUU1T1VLU3lNWXVDaHNONk1hY0FObC1nTXRQMlVEUEtyZUVwclJDS0VPRFY5VGpTT1J6M3RqNTlZT1lKZU5zUU5TSzBTYzZBRk1qYmxQejZMSlgxc3RTbHlxZF8xOFI3V2RRUWFobkFUM2hWWlJJUi1xYTJvN3Q4R1E?oc=5"
     },
     {
      "fecha": "2026-12-03",
@@ -8142,19 +8154,19 @@
    "total": 49,
    "medios": [
     [
-     "Canal N",
-     6
-    ],
-    [
      "Infobae",
      5
     ],
     [
-     "Diario Expreso",
+     "Canal N",
      5
     ],
     [
      "Trome.com",
+     4
+    ],
+    [
+     "Diario Expreso",
      4
     ],
     [
@@ -8222,9 +8234,9 @@
     },
     {
      "fecha": "2026-10-29",
-     "titulo": "Iber Maraví responde a denuncia por incursión terrorista en Vilcashuamán",
-     "medio": "Diario Expreso",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWXV1bnZBOXNyRnFGdzY1ajhUVUViNDhLQ0Z5R3pxcnlaVF90eEJjc3JxbDBXWU9vZEgzR09LWGJyOE5LLWxFcmFFckNrOTU0MlRvUm5DTTc4RFZBSksxQnpzR3IyYWo2b1BvQmZKbE9OQi1sOXVrRVMwM0NpRjkzWndWU2NVNVdoMDNsQVJ5VXNyZlllSnlWb2pqQTB6QVNiUzdIa0VzYU1sYWQzV0tDZGxfYjl1cjNnWXdEWUI3MnlOZ19TR3dIenV5WlkxcVZhc1JrYmxzTkVNVWpPV3NCRzJ4WGtlZllydjdjTmYwbTlyd1hjMDRQVk1MMHBaaDZ3a29GbVdFQTF4SFZxNDlz?oc=5"
+     "titulo": "Iber Maraví culpa a Keiko Fujimori por denuncia de dirigir ataque terrorista en 1982",
+     "medio": "Noticias Trujillo",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHVvWjluYWJHOFd4TVJiMk5EVmx4YWZGQUJWcWVGdDRIbjFFNkRDVWt0UWF4bGF4aHZhMlRuWUZoWjZoRUh4WFQ0VkpRaVlLSlppY3FnSG9YczJZTUR2a1Q4OHdTSHpEd2E1RTlTTGEwb1dHYThtSEd1NkNmYUI5X19EN3RudVNMZ0o5UmFlbmxHQTBBem9iR1A0UzNHYUlWd3JRMVNFei1wd2tVRkt6QXNJRXZtakstbXRkMA?oc=5"
     }
    ]
   },
@@ -8297,7 +8309,7 @@
   {
    "camara": "S",
    "nombre": "Mesía Ramírez, Carlos Fernando",
-   "total": 41,
+   "total": 40,
    "medios": [
     [
      "El Comercio Perú",
@@ -8452,15 +8464,15 @@
     },
     {
      "fecha": "2026-12-18",
-     "titulo": "Martha Moyano juró como ministra de Desarrollo e Inclusión Social en reemplazo de Maritza Canales | PERU",
-     "medio": "Gestión",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT1IyTTBxQTQxNDZnNWdqemVXTk5MN1FHUjlBR1pLaXRZOXBRRk9nS2Q3c2huZGdDYnAxYjVKTnB6blRtQlRZaVItUmVXd3BsWVN6blVHNHpSR2I3eUowZ1F4WEFXWmw3ZWIwUHlSU3lzVl9DM1pRWG9LVjd6ZkxVMnVNcEh4SHdIa2xRT2JoWVhZZjRpUzVsVkprRFJGYlhPMFQ0cmp4QXowVV9rYXdsbWY4Y2s3VU1vdzNVOGdYYkdVUHNUVDlWMzg3YVgtek1DYUlmM1dB?oc=5"
-    },
-    {
-     "fecha": "2026-12-18",
      "titulo": "Senadora Martha Moyano juramentó como nueva ministra de Desarrollo e Inclusión Social ante renuncia de Maritza Canales",
      "medio": "Arequipa Misti Press",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU0h2Z09NQk9saG1VLUR4eGh5c3FWX0s0MUNsWGpNQWdiRVEzcGlyV3NxalZLUHd6UEN5eDJNUXRETHJ2VWdWMmYzX3pWSWoweGVPRFJBSTlsbWEwc2lYcDFHSE14cVdQUjNvTUJmdWxadWJTSEVNMV9obDVOeElucmRvSTBYd2NuU2cwNGtyeFAtTllQN2VPSXF6RmJjVDZiTm1jdzhGWFpYSjBrd1V0d3RFMmdvZ2pYTXJiTHR3T01udF9mNWZ4eTBHc2RTUGc5eExzWE15NW5hc0lta09tajJqeDRWQWdZWEFpS1dWTW40a2M?oc=5"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Martha Moyano juró como ministra de Desarrollo e Inclusión Social en reemplazo de Maritza Canales | PERU",
+     "medio": "Gestión",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT1IyTTBxQTQxNDZnNWdqemVXTk5MN1FHUjlBR1pLaXRZOXBRRk9nS2Q3c2huZGdDYnAxYjVKTnB6blRtQlRZaVItUmVXd3BsWVN6blVHNHpSR2I3eUowZ1F4WEFXWmw3ZWIwUHlSU3lzVl9DM1pRWG9LVjd6ZkxVMnVNcEh4SHdIa2xRT2JoWVhZZjRpUzVsVkprRFJGYlhPMFQ0cmp4QXowVV9rYXdsbWY4Y2s3VU1vdzNVOGdYYkdVUHNUVDlWMzg3YVgtek1DYUlmM1dB?oc=5"
     },
     {
      "fecha": "2026-12-18",
@@ -8470,22 +8482,22 @@
     },
     {
      "fecha": "2026-12-18",
-     "titulo": "Martha Moyano jura como ministra de Desarrollo e Inclusión Social",
-     "medio": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVZMV1F0a3VOVEhGYmRhb2Q0aUJPNHVTOUNTLXF1VWRWSUdsdmxRLU1KSG0wNVpnRDFESkoxQzQ5V2dSaUtQTUdmd2hUOHVjRkpjbkN6Z0ZqclV4MkZkXzlwRTdUVVZ3RXNJc2tRaDh4cG9OQ2kxZWluN3ZQSHZOMDdwNlBLVld3QVN5ZTB0R2JIMmthSjRYVjl0X1JXQlpYM1VKOW9TRE9LdERGWFhSeWpBUXHSAcgBQVVfeXFMTTZDTXdyQVQtVkZfSVlJTUNCZWdQV1luYTBPck1wYVVyRWhwUFFzdFBDMThac1ZvbVZzMDJLc0ktNEp1LXNuSVlsbXUzcDFYVjQ5dkV4d1dHMWtETjdOX2pwaVI4TVpYVms3Q3dqZURRX3pVNlZiOUZ3Z0JvanlVWGhBQXFMbDNrMFRua0xxWTY5elptUmpuQjZ0U0pjVUJIUWMtOVQtVDJPdVVuczBoSVpUWWtPb25TckR3OHBJWjNWZEFLV1FRUlk?oc=5"
+     "titulo": "Miguel Torres destaca designación de Martha Moyano como ministra del Midis",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRlFHdGR0MFRtTWkxZzFxekJPUVhDSlduSm1oZnVDcTBFeFdmcURzZ2xBQktoWTNEQnA2SzB3d2laRlRVQXhiMGdITzRCclVtZUtwLURiZ2ZIRS1yRHVwZkgtUjVCTWNIWG5Ga2g2MTBNOGlUVExrZ1RhaUdlYjhvM1c2ZHVwOWJhRm9jS1Z0a0dzdlh3NjZUUnhBODMyOGxNank2NVAyNA?oc=5"
     },
     {
      "fecha": "2026-12-18",
-     "titulo": "Del Senado al Gabinete: Fujimorista Martha Moyano jura como nueva ministra de Desarrollo, ¿cuál es su hoja de vida?",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXFIRVZYZTBSajVhWWtYOUp3bklMTjlMV3doR3NpZkZ0dXExY05KZ05icmU2WHFzUXczdDQ2Uk1yWlRuTGkxTFJ4bjdncHQ4QVJvWWxwMm05SzdsTHkzbWtLWF9oSVQzR2huTzhLMXAwZE9jV0ZJYU9BdjRnLXJJY1lDckV2S1VuN1BrVjQzalJYLUltajRhYjcxUXNoR1YxbFNuV1JzRGJmUWd6Yk1FQzRDUU9PQWt0VVNrampHWU40My02eGx4MmZXT0hucHhwcWNYTk1CV2RqM2UtcEg3LTRKSGNpLXPSAYICQVVfeXFMTVBjSkFtU3JFQ0VPR29nMVIxbEhjRHRpM0RrMi1MX0pic1E5VGQyNlJFZmF6V3VDYno2N2hLcGhLRERSdWVoTVNBQmp1Nl9BZ2JmZ3paVlpBeUR2TTdwbTlKVHgxN0tuUTdUVThvRW1TMW03cGRuNDVZek9WT0RsekVLLTJaMldzR3l4R1pSNDFCbjZzRFhfaEhpZlREamUwNTlfa0ZJNlUtQ3lHRzhCRGhnV2pPeE9kaHAyU01JTV9TU1ZvRkRPVWJPYVVERmN1VVE5dVVKd3FTRFcwc2tOSG81dzJ6dGpmaDJUb1Rvdy05X2pMV0Y5cFBVMDFNU0wyVVJB?oc=5"
+     "titulo": "Martha Moyano: el perfil de la nueva ministra de Desarrollo e Inclusión Social",
+     "medio": "RPP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTF9PbmJIV3JjVVZUc3Zydnh0TTQtNEt6czRIQVZBcU5pd0gta2x3U2pTRkM4UFJHOFFaQ25BeHlKaTVKWHRWcHJzYmFVSnMzckpSS3RkM0IxSm0wSHZ6cEo1d0NQaV9ZOHo2UXRUUXc5Nlh0Z2xvQjMtTndjbFBOUFZMenpOdnpWdGUxS3lpcFIyZVp0MWM4RC14NHBfUXdjM0NoM1NkRmg5RHJKWmFlZFlTYURtWFVpOUxZSkhEb19qblZxVm1Vc25DdzRlUQ?oc=5"
     }
    ]
   },
   {
    "camara": "S",
    "nombre": "Muñante Barrios, Alejandro",
-   "total": 35,
+   "total": 34,
    "medios": [
     [
      "Congreso",
@@ -8493,7 +8505,7 @@
     ],
     [
      "Diario Expreso",
-     6
+     7
     ],
     [
      "Canal N",
@@ -8510,8 +8522,8 @@
    ],
    "temas": [
     "Elecciones y reformas",
-    "Seguridad",
-    "Denuncias y controversias"
+    "Denuncias y controversias",
+    "Seguridad"
    ],
    "items": [
     {
@@ -8551,12 +8563,6 @@
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcFQ0OVRSZVpqV04xRmZqS0h3ZnFmS2loaTBZUngyX3FmMy1wSUxtTEQzczFoa3JkekhJanJxNnBFSmY1MVk1aUNaaFZKUERuTUdoV0hkNGdlVHl3ak9vNWJibjR2bzFzRFBCcFNORjFYNzZFRk1ybkNLc1p3dkRocjNrYU5DZVNVOVRxUURDVHlkbmMxeF85dHE0WS1aX01hdV9WUGUxSFpUeEZKN2J3dno5cG9jLVZpVDlvdU1rWk53SHh6dGg0cjcwOHRiRlF4WGVVTVhrRHJ2RlhYaEZELTlFQ2pleXIwNTNOeHFocXRhbUQ3RXc?oc=5"
     },
     {
-     "fecha": "2026-12-15",
-     "titulo": "Muñante plantea fortalecer la justicia militar policial en el país",
-     "medio": "Diario EP",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamptdzZXd0s3ZDRRRDc3ZEFCTDdLS1dKYnVfWjVEby1pdjVqWTQtcFoyVkF6bFBCQWt0QmljMEpROWRxYTJGblZLOWRNV1RCMWkteXF1VzZId3BDbHRpbWtIQ0NhMjc3Um5YWmZYWkZHWWluWWttWmdMV3lKb1BPZ3NXSjlQWFppaFptWHlqdnF2S0lPRmhoam93?oc=5"
-    },
-    {
      "fecha": "2026-12-14",
      "titulo": "ALEJANDRO MUÑANTE HUMILLÓ A HUMBERTO MORALES DE «JP»:",
      "medio": "Radio y tv Lider",
@@ -8573,6 +8579,12 @@
      "titulo": "¡Que la historia no se borre! : Alejandro Muñante exige implementar el golpe de Estado de Pedro Castillo en todos los colegios a nivel nacional",
      "medio": "Congreso",
      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNZ2EyOHFQMzUwSTRuTlpDcVJWZDk4UW9VSFd2SVZuNGdQWTNsR240c1UwWGdhSGtZNk9KT1lPN21xWXlnR0FBOC0yYjR2RzQxeWF0aEJEQWJ0QWY2T1RFVkRjNTFGM3NhekJ4TjhiTlFsdTViOEt5dlFXdU1lLW1qVU5WUzdubDdxd0N4Zkd0a0VtT0FzTmZjQnE4VS00SmtCYlcyc083UENtY0FnVVdqOUNmNTJhNXNIMmFQeHhPU2RGWWozektjaVZSZlBlTDdUYTllZU1Xa2lhc3RwTmtDUU1GMjB2UVFaTVVuX1NmOGFEd1NtWDc0YXBCdEJoX0h6ZzBnYUhMcThPTHQzVS1sN1B5Q2NiZkVta2luR1NrX05MUQ?oc=5"
+    },
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Alejandro Muñante no descarta modificaciones al texto de la ley MAPE aprobado por Diputados",
+     "medio": "Canal N",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHNYTzRrZzQ4dkhDTXNLemNDbGc4U1NUVGhlblVURzNOUnpwdlNzbzlQTlZjbVBLZ256NnhMdjdYbVVRMHpCSTk4b1k3Q05TdlFGR0FybFhxZnQ4WDZRTlVRc0JUVTlzam56Y1BDbXVwTkVLNzZ3bHhlcTc3SjVtRy1teHhrSlZTZENEQXRudkp0Smdycy1QVkxFWTBRd3pvN1J1TDg0NWJieFZMU3ZZMlpHaGtLeWZER2c?oc=5"
     }
    ]
   },
@@ -8630,7 +8642,7 @@
    "total": 4,
    "medios": [
     [
-     "Expreso",
+     "Diario Expreso",
      1
     ],
     [
@@ -8651,7 +8663,7 @@
     {
      "fecha": "2026-12-11",
      "titulo": "Andrés Ramos, senador de Juntos por el Perú, presenta denuncia constitucional contra ministro Guillermo Shinno por caso Cálidda",
-     "medio": "Expreso",
+     "medio": "Diario Expreso",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQnBnNkpOTkVLTkZ2UTJleWVlRVp4WVBYdmpvVERkYXZiY3hlN3JNQml3SHhta0tJWm5HQ1lXdmZmTjlVVDBDYkFLMHVwblVIUk41cW9yYTZCbHNiSHk4Rk03bWV2QjJSMkl5WXptaXJUTUpsNHZsS2xwcEh6WEYweUIyMG5rZHlsZGE4QTdmd2VjUlF2aEJUM3JkX2ZIdE5FXzVwZkNlT2pnaHFUV1p1VTZoMlo0dDZ4SmxLQWNkb3NOYnY3WmNGbkZnX2VFUDl2OGpldHJxUi1DaEhjclpLY0NsZnZTM2kyTnpSYmlTZlNrTDBqdXQyMzN6MmwydGplaFoyZnZSNF9pdw?oc=5"
     },
     {
@@ -8677,7 +8689,7 @@
   {
    "camara": "S",
    "nombre": "Rospigliosi Capurro, Fernando Miguel",
-   "total": 43,
+   "total": 41,
    "medios": [
     [
      "Willax",
@@ -8702,7 +8714,8 @@
    ],
    "temas": [
     "Denuncias y controversias",
-    "Seguridad"
+    "Seguridad",
+    "Minería y Reinfo"
    ],
    "items": [
     {
@@ -8724,22 +8737,10 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQlg3dkNYSW5OUDJfdUk1eHFGUGRVM1p2MUpscF85R0VrcVIzLUtRcVptTWk3RUpXTktYZnhsQ2hKUTJNNGtITU93ZFFUNTRqeTg1cGEyQnNzTndtcXdTNElhZTRKYVY0SUdVcHhhdUx6ZzFvTFBNVjFKbkViaDJ2RDd4RW1LaTU5VXJrZHZwS21FUU5MZEdLdF9nQ2V3ODZ6T0dTdkhtZ01qdkthSVdSczVrMDllbVpTYkRneF8tUUZKU19lSmNVUFlMaUFLZHhrM3B1Zk5ka0TSAd4BQVVfeXFMTWNTTVVJTm5mLVJNM0dBUVBNb3ZfNjBJbUNkdUk5V1Jyd1B5Ml9Fd2g0UXktSlRCUEpDSGJ2c05Vc2pYaVNseTlmRVQwY1FMeXkxSVpVaDgtWkpSbFN0bUdBbVpvSWxjTVJGQTNTZTNXaXFsRmRJbDlzMjhwVFBJWXVyMmI0OG9tbVNVSjV0ZUFYWE5ZZF9MNXdUd3hTMVRSdG92aEFZSnhWdGNyUGhHQ0NhMkVkUEI0dkxsUFctcS1WZWFIZEdTMXBOMXRlM0lCcDMzWEYxeElMUVpKY0VR?oc=5"
     },
     {
-     "fecha": "2026-12-17",
-     "titulo": "Fernando Rospigliosi defiende competencias del Tribunal Militar Policial durante ceremonia por el 128.º aniversario de la institución",
-     "medio": "Expreso",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSWNyMEluNjlYY3BnY1JlNlJTcWVpNzhCaTlBUlE5bTBPWTN4amRTcUVibHh5VHU3Y1R5aVlUTzlJbVRkWFlpNkNjR3J6OHRncUl0NW9XZjZkLXJQeVA0SjlzZ00wYVh4eUZULVpqem1acng0MHhLN2hnem1qUFJISUFlcFJYSGJWTEIwcVR5dEtELUdIVDlhUXdCZTNXVWJkbE1uOWo4djdrSGs0TTVSeHNEcE5xdGcyRnZNNUk5RDRQcmJBemMxUnJ3OGpPQllySE9nbzF2ckRSQzFFbUVackNlSXE3bXVWUDM2UTZHbllxLTFCSW9UdXppOGpLZmdMNEFUUDlQNWhOTXlqdjkzWEdYWnQ?oc=5"
-    },
-    {
      "fecha": "2026-12-16",
      "titulo": "Delia Espinoza anuncia nueva acción legal contra Fernando Rospigliosi por difamación: “Soy proderecho, no proterrorista”",
      "medio": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlM4ZkZ4RzJVN1JNNWc1djRySWJfb2MxYTkwcmpod1ZKdHcyQ1R0d2ZfTWpUZU1oMFhYUVZuOVU1THpYZTdBVWxqb3Y2OHplS0toS3NXU2plaGNwX1NuVmJaLVNwWnVXY1lBQ0dmWThwT3AzU0p1VF9DbVlza1NyOGpGZUJJLXdBZkZpNHlhVTNobVRaNWFubUx0TVU1RW5IVWRGQVRJQTFtYUV5clRFWU1VUTZsT1V6d2Jia1RPWndzOVNXczQtTWFzYWJxeGhJcmpmUnRDY2hCREt2c21rZ3ZtMUVsQ0lxTUVTZ3Zn0gGIAkFVX3lxTE50dVhxa3NvX2JLRGx0U19vREpJSHlhSjJWUW5Dck1NR01FY2h2YVRGeHhhV3huNG1hVm9ULWNydWgzZzlaVHNlX1llNlRxMldERkRSTmE0TDhEVF91NTVYWXgzNkdFd1FqNDlLMnYtY2hySXRXTHpNSUIzN0wtbnhTNHFPeTJzNUItQzlhZ0ZDMmlobG9sZXMtWF90UDFMaTNDN1A3VGk3SWtwSENUSEJPLTdfSzZSRnRuTkVWUnBkUGplanNFREdFZVNBRXVEY3pvaHgzUk51SV8tY1R0RDRUU1U5RWxXZ3c4STVmME85M2lvV21kcndxVE01QUNLTUJ2U1JZd0E1dg?oc=5"
-    },
-    {
-     "fecha": "2026-12-16",
-     "titulo": "Delia Espinoza anuncia que interpondrá una nueva acción legal por difamación contra Fernando Rospigliosi",
-     "medio": "Perú Informa",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWNDdVRycVdGdGNyY3FfejNOT29BUXNMR3BkNGl2bGJuLXRTWmhpR1NsdmI4SVJmOFprNlZnRjNfZUFFNmoxTVExVVFMYTdjbTRmTlYzVHljQXd4UHBEcHc1dnoxZjdFa0d1azVJS1RyN3Znbnl2cVZWdnZnOWFrdGZWQWYxRWdJRUNpeDd0R2dkanVudmo3RW5ReGgxX2xOczlnTUVLaEdGelVmbjlNa3pFenpqeTctTzlFQ01WWlZNS0F3YlVVRE1CdmlUUQ?oc=5"
     },
     {
      "fecha": "2026-12-15",
@@ -8764,6 +8765,18 @@
      "titulo": "Fernando Rospigliosi exige sanción drástica contra Heber López: “Puede ser desaforado”",
      "medio": "AP Noticias",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWxEYlhBdDhLdXBRdDNLZzBNcks0TF9rTm10UktMQmgzdXM1MEtQSUhwVTFRU3kyNERwTEZ6UVRacV9wcWNHMXVYZElTaHFlQVVfRUVjU1NneUVVaHZDeV8zZ09VdF9XN28zd09MQUZfTW11ekVaa2E4QjZWVFQ3Tjc0QjJJTnU4UHJUQ0xqS0l0Q1hMcmJRbXh0NGNOWHFBY2dsTmk2SHNKZFJmRHl1OWZSaUkwREo4?oc=5"
+    },
+    {
+     "fecha": "2026-12-13",
+     "titulo": "Fernando Rospigliosi y el reconocimiento tácito del apoyo de Fuerza Popular a la minería ilegal",
+     "medio": "Jornada",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWowTXR4M1BYeUk5clNOM3hCNW1iZktfN2JKNzRKcEdBNjZsc1FOVVEyNjI1cVByQ3ZuNzVxYU1wNW5kZUtrTjQ2OGlMdEVzR01BUUxkVUh2X0dJbF94ckRJbGNEblRxd0lTUmkyLWd4Ri0wSFhLeDJ2UFpkS2dwVDk4NzVRbTRQOHczSG1fNFNKd1AyX2hFck5id1pGVW5ERmFkdVE0V1YzT2QzUTNtS3JoOTYyR3YzZ2Fz?oc=5"
+    },
+    {
+     "fecha": "2026-12-10",
+     "titulo": "Tania Pariona: La Coordinadora Nacional de Derechos Humanos va a interponer una querella contra Fernando Rospigliosi",
+     "medio": "Ideele Radio",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaU5mVUhPTnNMYWFncnNRVzd4WWFFU2ZRUGh1X1N0dVBkWDl3QnBSN3l1THdRYjhGTVFiaTQ2VU5DdTJSeVdjX1dOVVdrZDM1Rm1VT1ZrOWoyblNPY1FxaXBxdEZTN05fQVRQSG5IV2QzeENpcko5ajR3eDkxUmVSOTlGS2N4Tjc4TnQzdkE4UGJrUGtMM29va0ZkMU16azNRVmpmNDFGSk9FYWppcTZaelU1cUdYQXpBZUlSMnRHUy0wV2hZSjFDOGJsMHR6bkFUUWs5OHVqc1drR0ROQ3hRazNkdDcwb08z?oc=5"
     }
    ]
   },
@@ -8785,8 +8798,8 @@
      2
     ],
     [
-     "La República",
-     2
+     "Diario Expreso",
+     1
     ],
     [
      "Latina Noticias",
@@ -8806,6 +8819,12 @@
      "titulo": "Karla Schaefer: “El gobernador nos da...",
      "medio": "Panamericana TV",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYWFDQWpTYTdJLUxvcHMtd3JrNHBEcW9zQWdhSDFpZmoxRDNWMkhRSVZCaHU2ZmVvR252MWlhZUthVHZ1QlZqeERFSzRTV2Qwd2RtYTVaRmhPMjFDTElrY3Jfb2Q2YnlmMVp3dkZFbW54V0o4VmNKZnFHTTJaeXF5NkZ2UDlLbFZsclNsSDdTSUVTME1NWWtGSVlBWHNaUdIBowFBVV95cUxQalZNRXVLNDZXTGZubmFZaHZzV052eGlOWEdiRVB3M3FuZlZwRUY5MUtaRk5UbFpyLTdIZ1FIcWZOc2RZaFJEYzBjeWJreUZMV3dEeTVxbndzOVJyRkpzMTczRXF2a01ZZG1KZWNBbHFqdWtSeng0SmN6OGtRRDQtcUtpdUxiN0ozcFJjYkVodTM0QTdYZG1LTXBuV0JiR3pTYjNr?oc=5"
+    },
+    {
+     "fecha": "2026-12-11",
+     "titulo": "Karla Schaefer reclama a Luis Neyra por inundaciones en Piura y obras pendientes pese a millonaria reconstrucción",
+     "medio": "Diario Expreso",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPUUlhU3d0SDMzQ0U3RlpzM0N1Sl9IUXQ4ZnFSOGFSMVRUcmwwZGtpVXdxMGFwUVRPZmhWMmpLdGZBb2lmNGs2WlZ1U3JSbXlNWUE4RmZRMU05eWVIdVRndWMyMlBCenFXeG1JQ1NZdi00MEFNLVJ1YU5tWnBFNFZIbHRJU0ZncWdPTUNlcUlYSE9odlZqVjhESjE0YS10ZkU0ZnpBTU4tc3otdGY2YVRubjAwRkx2QUZmX1l6VVF5RlhNU1ItRS1GNjB4d09fYmNOZllZam1NVmpURVpvVHdQVUN5aGxhc2d2TUNvZ0x6NV9FWTluZXhuT05sb2tIWFh5RndvOVB1c3dqOS1MejYxcmdCRktZNzdHMk9WQ3RLUjFmNGgzNm1GTw?oc=5"
     },
     {
      "fecha": "2026-12-11",
@@ -8848,12 +8867,6 @@
      "titulo": "Inundaciones en Piura dejaron alrededor de 2 mil casas que \"lo perdieron todo\", afirma senadora Karla Schaefer",
      "medio": "Exitosa Noticias",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNallUMFBZc05oQ2JIaUdDS3p3WEhoMjA4Q3dxQWtfVjA1T0tsaXdKRVVtR0llMVN3OWZ3Q3pXdDhUMmU5aF9aaHl0TUtiZVVfdWdab0VwV3Z2VVRrSWZQRHl3a3RVZE1xSmoxT0ZncHVSRVBfRDFXNFZIUlYtUDJfRmw1UEpVcHFQQldDanhlbFJRUktuXzlEWjZkeEEwTVZmVFVvamIxT3VKazF0NVNEOGJkU3JWNHhDdDFieXVyVF9xR0hnV2N3WlgyMjdqMG9uNkhSRjJlNk1XUHloWTFJNQ?oc=5"
-    },
-    {
-     "fecha": "2026-11-28",
-     "titulo": "Alcalde de Piura arremete contra senadora Karla Schaefer: “No es posible que vengan cada 21 días a criticar”",
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUklELXpNM0kwVHEyNEYzSm1SSFUzcDNCM0hIZXNpSTJ4OTN6TU93ckhPdlRLdkNpTjNuMThVbEtHOWdjbW1tWWFnU0c4WWkxMkN0Y28wcE14S2pQSTU1WFk4em1tUzdueDF4Q2FFa1hPOU1rd0RuNFlRQWgzV2NMMWNpSXNaZW5Nekd5Q3BXQWdVcktMa0VUQld6YjJ4MUtYUTJDcWdxSmFSbXI5TmxfNUF0eEg4MWYxQUtPbW45bFBvUjVybEtibkRILTN2ck1JWHhFd1NlUHNETVl3alJZYlpvU0ZkcGhjc1cxd1pPX2t4Vl9C0gH6AUFVX3lxTE9uVmxVRXZRNWc1VWNQVmlLeGUxVTFmaWVhTUVBRHdQanFQenBVb21lYUpWaVVxWGpSUm83dF9pVWd5S2dkcDlaZ0RqOFBKTjhTeGFGRU5GRHlERUgwcWxXbUZDWXhySlBvM21mY3p0WENXbEpoaG10NEFuS2FaU2xTY20zbWhTckRLVEg0NGUzR0tVT0xxS0NGSkt1NFFqN1lpMGFYNXdxczJHWVQwdWFzNWY3bVlWVHh4NTJfS0V3ZlIxLVZvZjF4UTd6VWRFS0ZoR0lCaV84a2Y1NkEtUkFabWZHamhTMVdOcVlKVDhwOUxad0tKSW5qd2c?oc=5"
     }
    ]
   },
