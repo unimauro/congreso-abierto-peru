@@ -6,22 +6,22 @@
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
-  "proyectos": 1292,
+  "proyectos": 1293,
   "leyes": 26,
   "congresistas": 191
  },
  "camaras": {
   "D": {
    "nombre": "Cámara de Diputados",
-   "proyectos": 1222,
+   "proyectos": 1223,
    "leyes": 2,
    "archivados": 98,
    "por_estado": {
-    "EN COMISIÓN": 897,
+    "EN COMISIÓN": 896,
     "Archivado de Plano": 95,
-    "CON DICTAMEN": 70,
+    "CON DICTAMEN": 71,
     "Expediente de propuesta legislativa remitida al senado de la república": 67,
-    "PRESENTADO": 49,
+    "PRESENTADO": 50,
     "EN AGENDA DEL PLENO": 21,
     "Retirado por su Autor": 15,
     "ARCHIVADO": 3,
@@ -35,10 +35,10 @@
     "2026-09": 361,
     "2026-10": 264,
     "2026-11": 273,
-    "2026-12": 222
+    "2026-12": 223
    },
    "por_proponente": {
-    "Cámara de Diputados": 958,
+    "Cámara de Diputados": 959,
     "PODER EJECUTIVO": 180,
     "Colegios Profesionales": 31,
     "Poder Judicial": 18,
@@ -54,7 +54,7 @@
     "Economía y tributación": 108,
     "Educación": 106,
     "Salud": 103,
-    "Transporte e infraestructura": 89,
+    "Transporte e infraestructura": 90,
     "Seguridad y orden": 70,
     "Declarativa / simbólica": 69,
     "Trabajo y pensiones": 66,
@@ -71,7 +71,7 @@
     "Seguridad y Estado de derecho": 162,
     "Otros": 139,
     "Inclusión y protección social": 75,
-    "Infraestructura y conectividad": 65,
+    "Infraestructura y conectividad": 66,
     "Finanzas públicas y presupuesto": 57,
     "Reforma política e institucional": 50,
     "Gestión del Estado y simplificación": 33,
@@ -131,10 +131,10 @@
     {
      "bancada": "Partido del Buen Gobierno",
      "miembros": 18,
-     "proyectos": 68,
+     "proyectos": 69,
      "por_miembro": 3.8,
      "actualizaciones": 0,
-     "pct_desarrollo": 76.5,
+     "pct_desarrollo": 76.8,
      "pct_simbolico": 0.0
     },
     {
@@ -4940,7 +4940,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/hirache-pizarro-gloria-charito/",
    "principal": 12,
-   "firmas": 53,
+   "firmas": 54,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 10,
@@ -5410,7 +5410,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/garcia-huby-fernando-alberto/",
    "principal": 10,
-   "firmas": 61,
+   "firmas": 62,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 8,
@@ -7027,7 +7027,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/huaman-cornejo-miguel-felix/",
    "principal": 7,
-   "firmas": 51,
+   "firmas": 52,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -7144,7 +7144,7 @@
      "codigo": "00025-2026-2031-CD",
      "fecha": "2026-08-12",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 261 Y 264 DEL CODIGO PROCESAL, INCORPORA REGLAS DE MOTIVACION EN DELITOS ESPECIALES, MODIFICA PLAZOS DE LA DETENCION PRELIMINAR",
-     "estado": "EN COMISIÓN",
+     "estado": "CON DICTAMEN",
      "agenda": "Seguridad y Estado de derecho"
     }
    ]
@@ -7159,7 +7159,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/uribe-saenz-romina-alejandra/",
    "principal": 7,
-   "firmas": 41,
+   "firmas": 42,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -8321,7 +8321,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/benitez-barrionuevo-jessica/",
    "principal": 4,
-   "firmas": 43,
+   "firmas": 44,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -8895,7 +8895,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/gonzales-polar-edgar-dember/",
    "principal": 3,
-   "firmas": 48,
+   "firmas": 49,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -8996,6 +8996,44 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 32108 Y LA LEY 32138, SOBRE EL CRIMEN ORGANIZADO",
      "estado": "EN COMISIÓN",
      "agenda": "Seguridad y Estado de derecho"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Quispe Candia, Luis Eliseo",
+   "bancada": "Partido del Buen Gobierno",
+   "sigla": "PBG",
+   "distrito": "Lima Metropolitana",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/quispe-candia-luis-eliseo/",
+   "principal": 3,
+   "firmas": 50,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 3,
+   "proyectos": [
+    {
+     "codigo": "01223-2026-2031-CD",
+     "fecha": "2026-12-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS CRITERIOS DE CALIFICACIÓN TÉCNICA VEHICULAR PARA MAYOR SEGURIDAD VIAL Y MENOR CONTAMINACIÓN AMBIENTAL.",
+     "estado": "PRESENTADO",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00895-2026-2031-CD",
+     "fecha": "2026-11-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE DE PERSONAS Y MERCANCÍAS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00888-2026-2031-CD",
+     "fecha": "2026-11-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30936, LEY QUE PROMUEVE Y REGULA EL USO DE LA BICICLETA COMO MEDIO DE TRANSPORTE SOSTENIBLE; PARA FOMENTAR EL DESARROLLO DE LA INFRAESTRUCTURA CICLOVIAL SEGURA Y LOS SISTEMAS DE BICICLETAS PÚBLICAS",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
     }
    ]
   },
@@ -9433,37 +9471,6 @@
      "fecha": "2026-11-11",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CAPACIDAD DE RESPUESTA Y DE REHABILITACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES ANTE EL FENÓMENO EL NIÑO.",
      "estado": "Expediente de propuesta legislativa remitida al senado de la república",
-     "agenda": "Infraestructura y conectividad"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Quispe Candia, Luis Eliseo",
-   "bancada": "Partido del Buen Gobierno",
-   "sigla": "PBG",
-   "distrito": "Lima Metropolitana",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/quispe-candia-luis-eliseo/",
-   "principal": 2,
-   "firmas": 49,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 2,
-   "proyectos": [
-    {
-     "codigo": "00895-2026-2031-CD",
-     "fecha": "2026-11-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE DE PERSONAS Y MERCANCÍAS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00888-2026-2031-CD",
-     "fecha": "2026-11-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30936, LEY QUE PROMUEVE Y REGULA EL USO DE LA BICICLETA COMO MEDIO DE TRANSPORTE SOSTENIBLE; PARA FOMENTAR EL DESARROLLO DE LA INFRAESTRUCTURA CICLOVIAL SEGURA Y LOS SISTEMAS DE BICICLETAS PÚBLICAS",
-     "estado": "EN COMISIÓN",
      "agenda": "Infraestructura y conectividad"
     }
    ]
@@ -11038,6 +11045,15 @@
   }
  ],
  "proyectos": [
+  {
+   "codigo": "01223-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-22",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS CRITERIOS DE CALIFICACIÓN TÉCNICA VEHICULAR PARA MAYOR SEGURIDAD VIAL Y MENOR CONTAMINACIÓN AMBIENTAL.",
+   "estado": "PRESENTADO",
+   "agenda": "Infraestructura y conectividad",
+   "autor": "Quispe Candia, Luis Eliseo"
+  },
   {
    "codigo": "01222-2026-2031-CD",
    "camara": "D",
@@ -25203,7 +25219,7 @@
    "camara": "D",
    "fecha": "2026-08-12",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 261 Y 264 DEL CODIGO PROCESAL, INCORPORA REGLAS DE MOTIVACION EN DELITOS ESPECIALES, MODIFICA PLAZOS DE LA DETENCION PRELIMINAR",
-   "estado": "EN COMISIÓN",
+   "estado": "CON DICTAMEN",
    "agenda": "Seguridad y Estado de derecho",
    "autor": "López Letona, Heber",
    "com": [
@@ -26288,6 +26304,16 @@
  ],
  "recientes": [
   {
+   "codigo": "01223-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-22",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS CRITERIOS DE CALIFICACIÓN TÉCNICA VEHICULAR PARA MAYOR SEGURIDAD VIAL Y MENOR CONTAMINACIÓN AMBIENTAL.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Infraestructura y conectividad",
+   "riesgo_fiscal": false
+  },
+  {
    "codigo": "01222-2026-2031-CD",
    "camara": "D",
    "estado": "PRESENTADO",
@@ -26676,16 +26702,6 @@
    "proponente": "Cámara de Diputados",
    "agenda": "Otros",
    "riesgo_fiscal": true
-  },
-  {
-   "codigo": "01183-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-17",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 32412, EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30077 PARA PROHIBIR EL USO DE MERCURIO EN ECOSISTEMAS AMBIENTAL Y SOCIALMENTE VULNERABLES Y TIPIFICAR SU LIBERACIÓN Y USO ILEGAL.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Ambiente y gestión de riesgos",
-   "riesgo_fiscal": false
   }
  ]
 }
