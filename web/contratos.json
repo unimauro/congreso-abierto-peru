@@ -1,17 +1,17 @@
 {
  "meta": {
-  "generado": "2026-12-21",
+  "generado": "2026-12-22",
   "fuente": "Contrataciones Abiertas OECE (OCDS, SEACE v3) · comprador Congreso de la República (PE-CONSUCODE-6)",
   "desde": "2021-07",
   "nota": "Procesos registrados en SEACE por mes de convocatoria. Monto = contratos firmados o, si aún no hay, lo adjudicado. No incluye compras menores a 8 UIT ni las de catálogo electrónico de Perú Compras, que no pasan por este registro; la mayor parte del presupuesto del Congreso es planilla."
  },
  "totales": {
   "procesos": 350,
-  "adjudicados": 257,
-  "monto": 104393550.07,
+  "adjudicados": 258,
+  "monto": 104616440.07,
   "proveedores": 186,
   "postor_unico": 11,
-  "top10_pct": 42.7
+  "top10_pct": 42.6
  },
  "por_anio": {
   "2021": {
@@ -41,7 +41,7 @@
   },
   "2026": {
    "procesos": 75,
-   "monto": 19772479.12,
+   "monto": 19995369.12,
    "postor_unico": 2
   }
  },
@@ -50,7 +50,7 @@
   "Concurso Público": 19954986.44,
   "Licitación Pública": 17925613.1,
   "Contratación Directa": 12173196.71,
-  "Concurso Público Abreviado": 10636252.67,
+  "Concurso Público Abreviado": 10859142.67,
   "Concurso Público de Servicios": 7925670.32,
   "Licitación Pública Abreviada": 3478011.81,
   "Subasta Inversa Electrónica": 1627560.0,
@@ -59,7 +59,7 @@
   "Contratación Internacional": 0
  },
  "por_categoria": {
-  "services": 63172633.42,
+  "services": 63395523.42,
   "goods": 38161261.94
  },
  "proveedores": [
@@ -68,35 +68,35 @@
    "nombre": "ASCENSORES S A",
    "monto": 7781937.22,
    "procesos": 6,
-   "pct": 7.45
+   "pct": 7.44
   },
   {
    "ruc": "20112351150",
    "nombre": "VIDEO BROADCAST S A",
    "monto": 6542379.0,
    "procesos": 4,
-   "pct": 6.27
+   "pct": 6.25
   },
   {
    "ruc": "20553404631",
    "nombre": "DAILY TECHNOLOGY S.A.C.",
    "monto": 6162251.22,
    "procesos": 8,
-   "pct": 5.9
+   "pct": 5.89
   },
   {
    "ruc": "20431217822",
    "nombre": "TELEFÓNICA SERVICIOS AUDIOVISUALES DEL PERÚ SAC",
    "monto": 5240000.0,
    "procesos": 1,
-   "pct": 5.02
+   "pct": 5.01
   },
   {
    "ruc": "20261898706",
    "nombre": "ADEXUS PERU SA",
    "monto": 4625935.34,
    "procesos": 6,
-   "pct": 4.43
+   "pct": 4.42
   },
   {
    "ruc": "20106897914",
@@ -110,7 +110,7 @@
    "nombre": "RIMAC SEGUROS Y REASEGUROS",
    "monto": 2949918.02,
    "procesos": 4,
-   "pct": 2.83
+   "pct": 2.82
   },
   {
    "ruc": "20552075341",
@@ -131,7 +131,7 @@
    "nombre": "JRM SOLUTIONS PERU E.I.R.L.",
    "monto": 2200800.0,
    "procesos": 1,
-   "pct": 2.11
+   "pct": 2.1
   },
   {
    "ruc": "20418896915",
@@ -145,21 +145,21 @@
    "nombre": "CUARZO TRAVEL S.R.LTDA",
    "monto": 1846002.88,
    "procesos": 3,
-   "pct": 1.77
+   "pct": 1.76
   },
   {
    "ruc": "20467534026",
    "nombre": "AMERICA MOVIL PERU S.A.C.",
    "monto": 1814013.7,
    "procesos": 6,
-   "pct": 1.74
+   "pct": 1.73
   },
   {
    "ruc": "20555241811",
    "nombre": "INET PERU S.A.C.",
    "monto": 1802980.0,
    "procesos": 4,
-   "pct": 1.73
+   "pct": 1.72
   },
   {
    "ruc": "20147869887",
@@ -257,14 +257,14 @@
    "nombre": "SOAINT PERU S.A.C.",
    "monto": 820080.0,
    "procesos": 1,
-   "pct": 0.79
+   "pct": 0.78
   },
   {
    "ruc": "20609275252",
    "nombre": "ARQUITECNOLOGIA S.A.C.",
    "monto": 798999.0,
    "procesos": 1,
-   "pct": 0.77
+   "pct": 0.76
   },
   {
    "ruc": "20536429183",
@@ -278,7 +278,7 @@
    "nombre": "RIVERA REGALADO DANIEL ARMANDO",
    "monto": 736474.74,
    "procesos": 3,
-   "pct": 0.71
+   "pct": 0.7
   },
   {
    "ruc": "20120476816",
@@ -292,7 +292,7 @@
    "nombre": "GRUPO ROBERCO CONTRATISTAS Y MULTINVERSIONES S.A.C.",
    "monto": 715363.2,
    "procesos": 1,
-   "pct": 0.69
+   "pct": 0.68
   },
   {
    "ruc": "20100017491",
@@ -320,7 +320,7 @@
    "nombre": "GRUPO C Y J INGENIERIA Y CONSTRUCCION SOCIEDAD ANONIMA",
    "monto": 622096.0,
    "procesos": 1,
-   "pct": 0.6
+   "pct": 0.59
   },
   {
    "ruc": "20603471955",
@@ -358,6 +358,13 @@
    "pct": 0.52
   },
   {
+   "ruc": "20524858518",
+   "nombre": "INSPIRA IT CONSULTING S.A.C.",
+   "monto": 531648.0,
+   "procesos": 3,
+   "pct": 0.51
+  },
+  {
    "ruc": "20475805101",
    "nombre": "INNOVARE E-BUSINESS S.A.C.",
    "monto": 500000.0,
@@ -369,7 +376,7 @@
    "nombre": "ALLIN TELD S.A.C. - ALLTELD S.A.C.",
    "monto": 495976.08,
    "procesos": 3,
-   "pct": 0.48
+   "pct": 0.47
   },
   {
    "ruc": "10407058165",
@@ -411,7 +418,7 @@
    "nombre": "KONFIDI TECHNOLOGIES S.A. - MANDRAWARE S.A.C.",
    "monto": 434120.0,
    "procesos": 1,
-   "pct": 0.42
+   "pct": 0.41
   },
   {
    "ruc": "20502121902",
@@ -519,18 +526,11 @@
    "pct": 0.3
   },
   {
-   "ruc": "20524858518",
-   "nombre": "INSPIRA IT CONSULTING S.A.C.",
-   "monto": 308758.0,
-   "procesos": 2,
-   "pct": 0.3
-  },
-  {
    "ruc": "20553618518",
    "nombre": "MEDICAL CARE SERVICES S.A.C.",
    "monto": 308610.0,
    "procesos": 1,
-   "pct": 0.3
+   "pct": 0.29
   },
   {
    "ruc": "20542590344",
@@ -565,7 +565,7 @@
    "nombre": "CONSORCIO SAN MARTIN",
    "monto": 287102.2,
    "procesos": 1,
-   "pct": 0.28
+   "pct": 0.27
   },
   {
    "ruc": "1675176",
@@ -600,7 +600,7 @@
    "nombre": "INGECORP PERU S.A.C.",
    "monto": 256000.0,
    "procesos": 1,
-   "pct": 0.25
+   "pct": 0.24
   },
   {
    "ruc": "20535536563",
@@ -807,6 +807,7 @@
   "20601476291": "UNITY PERU S.A.C.",
   "20602865721": "CHECK POINT ADVERTAINMENT S.A.C.",
   "20521435357": "XENTIC S.A.C.",
+  "20524858518": "INSPIRA IT CONSULTING S.A.C.",
   "20475805101": "INNOVARE E-BUSINESS S.A.C.",
   "20605222561": "ALLIN TELD S.A.C. - ALLTELD S.A.C.",
   "10407058165": "LOPEZ PEÑALOZA EDSON MAX",
@@ -830,7 +831,6 @@
   "20563317869": "CONSORCIO FRAP S.A.C.",
   "20608345273": "KOTLIN SERVICES S.A.C.",
   "20510944764": "DIRECTV PERU S.R.L.",
-  "20524858518": "INSPIRA IT CONSULTING S.A.C.",
   "20553618518": "MEDICAL CARE SERVICES S.A.C.",
   "20542590344": "EMPRESA 1000 JOBS SOCIEDAD ANONIMA CERRADA - EMPRESA 1000 JOBS S.A.C.",
   "20431115825": "PACIFICO S.A. ENT. PRESTADORA DE SALUD",
@@ -959,13 +959,17 @@
    "objeto": "SERVICIO DE SUSCRIPCIÓN PARA SERVIDOR DE APLICACIONES",
    "metodo": "Concurso Público Abreviado",
    "categoria": "services",
-   "valor_referencial": 0.0,
+   "valor_referencial": 409361.4,
    "convocado": "2026-11-24",
    "postores": 10,
-   "monto": 0,
-   "proveedores": [],
-   "rucs": [],
-   "adjudicado": null,
+   "monto": 222890.0,
+   "proveedores": [
+    "INSPIRA IT CONSULTING S.A.C."
+   ],
+   "rucs": [
+    "20524858518"
+   ],
+   "adjudicado": "2026-12-21",
    "firmado": null
   },
   {
