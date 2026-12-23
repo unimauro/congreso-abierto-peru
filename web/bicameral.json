@@ -1,27 +1,27 @@
 {
  "meta": {
-  "generado": "2026-12-22",
+  "generado": "2026-12-23",
   "periodo": "2026-2031",
   "instalacion": "2026-07-27",
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
-  "proyectos": 1302,
+  "proyectos": 1304,
   "leyes": 27,
   "congresistas": 191
  },
  "camaras": {
   "D": {
    "nombre": "Cámara de Diputados",
-   "proyectos": 1232,
+   "proyectos": 1234,
    "leyes": 3,
    "archivados": 98,
    "por_estado": {
-    "EN COMISIÓN": 896,
+    "EN COMISIÓN": 925,
     "Archivado de Plano": 95,
     "CON DICTAMEN": 71,
     "Expediente de propuesta legislativa remitida al senado de la república": 67,
-    "PRESENTADO": 59,
+    "PRESENTADO": 32,
     "EN AGENDA DEL PLENO": 21,
     "Retirado por su Autor": 15,
     "ARCHIVADO": 3,
@@ -35,10 +35,10 @@
     "2026-09": 361,
     "2026-10": 264,
     "2026-11": 273,
-    "2026-12": 232
+    "2026-12": 234
    },
    "por_proponente": {
-    "Cámara de Diputados": 968,
+    "Cámara de Diputados": 970,
     "PODER EJECUTIVO": 180,
     "Colegios Profesionales": 31,
     "Poder Judicial": 18,
@@ -50,14 +50,14 @@
    },
    "materias": {
     "Otros": 281,
-    "Justicia y penal": 141,
+    "Justicia y penal": 142,
     "Economía y tributación": 108,
     "Educación": 107,
     "Salud": 104,
     "Transporte e infraestructura": 92,
     "Seguridad y orden": 71,
     "Declarativa / simbólica": 69,
-    "Trabajo y pensiones": 66,
+    "Trabajo y pensiones": 67,
     "Ambiente y recursos": 51,
     "Mujer, familia y niñez": 45,
     "Reforma política y electoral": 40,
@@ -65,7 +65,7 @@
     "Agrario, pesca y rural": 23
    },
    "agenda": {
-    "Inversión, empleo y competitividad": 224,
+    "Inversión, empleo y competitividad": 225,
     "Actualización (periodo anterior)": 204,
     "Capital humano: educación y salud": 170,
     "Seguridad y Estado de derecho": 163,
@@ -73,12 +73,12 @@
     "Inclusión y protección social": 75,
     "Infraestructura y conectividad": 69,
     "Finanzas públicas y presupuesto": 57,
-    "Reforma política e institucional": 50,
+    "Reforma política e institucional": 51,
     "Gestión del Estado y simplificación": 33,
     "Simbólico / declarativo": 24,
     "Ambiente y gestión de riesgos": 21
    },
-   "pct_desarrollo": 79.0,
+   "pct_desarrollo": 78.9,
    "pct_simbolico": 2.3,
    "riesgo_fiscal": 74,
    "actualizaciones": 204,
@@ -86,7 +86,7 @@
     {
      "bancada": "Juntos por el Perú",
      "miembros": 32,
-     "proyectos": 309,
+     "proyectos": 310,
      "por_miembro": 9.7,
      "actualizaciones": 0,
      "pct_desarrollo": 77.7,
@@ -131,10 +131,10 @@
     {
      "bancada": "Partido del Buen Gobierno",
      "miembros": 18,
-     "proyectos": 72,
-     "por_miembro": 4.0,
+     "proyectos": 73,
+     "por_miembro": 4.1,
      "actualizaciones": 0,
-     "pct_desarrollo": 77.8,
+     "pct_desarrollo": 76.7,
      "pct_simbolico": 0.0
     },
     {
@@ -150,39 +150,39 @@
    "comisiones": [
     {
      "nombre": "Justicia y Derechos Humanos",
-     "proyectos": 206
+     "proyectos": 208
     },
     {
      "nombre": "Educación, Cultura y Deporte",
-     "proyectos": 149
+     "proyectos": 156
     },
     {
      "nombre": "Economía, Banca, Finanzas e Inteligencia Financiera",
-     "proyectos": 137
+     "proyectos": 142
     },
     {
      "nombre": "Constitución, Reglamento y Relaciones Exteriores",
-     "proyectos": 121
+     "proyectos": 123
     },
     {
      "nombre": "Modernización de la Gestión del Estado y Contraloría",
-     "proyectos": 111
+     "proyectos": 113
     },
     {
      "nombre": "Infraestructura, Vivienda y Transportes",
+     "proyectos": 80
+    },
+    {
+     "nombre": "Salud",
      "proyectos": 77
     },
     {
      "nombre": "Defensa Nacional y Orden Interno",
-     "proyectos": 74
-    },
-    {
-     "nombre": "Salud",
-     "proyectos": 74
+     "proyectos": 76
     },
     {
      "nombre": "Trabajo y Seguridad Social",
-     "proyectos": 69
+     "proyectos": 71
     },
     {
      "nombre": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
@@ -190,19 +190,19 @@
     },
     {
      "nombre": "Desarrollo Agrario",
-     "proyectos": 51
+     "proyectos": 53
     },
     {
      "nombre": "Energía y Minas",
-     "proyectos": 40
+     "proyectos": 42
     },
     {
      "nombre": "Defensa del Consumidor y Regulación de los Servicios Públicos",
-     "proyectos": 25
+     "proyectos": 26
     },
     {
      "nombre": "Medio Ambiente y Sostenibilidad",
-     "proyectos": 24
+     "proyectos": 25
     },
     {
      "nombre": "Producción, Comercio Exterior y Turismo",
@@ -404,7 +404,7 @@
    "condicion": "",
    "link": "https://diputados.congreso.gob.pe/diputado/zunini-yerren-ernesto-alonzo/",
    "principal": 45,
-   "firmas": 217,
+   "firmas": 218,
    "simbolicos": 2,
    "actualizaciones": 0,
    "desarrollo": 34,
@@ -745,28 +745,28 @@
      "codigo": "01203-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL NUMERAL 57.5 DEL ARTÍCULO 57 Y EL ARTÍCULO 75, E INCORPORA EL ARTÍCULO 75-A Y UN PÁRRAFO FINAL EN EL ARTÍCULO 122 DE LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA IMPARCIALIDAD DEL TRIBUNAL DE HONOR UNIVERSITARIO.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Otros"
     },
     {
      "codigo": "01202-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 47-A A LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL AFORO MÁXIMO DE ESTUDIANTES POR HORA EN LAS SESIONES SÍNCRONAS DE LOS CURSOS DE ESPECIALIDAD Y EL AFORO MÁXIMO DE ESTUDIANTES POR SECCIÓN EN LOS CURSOS DE INVESTIGACIÓN EN LAS MODALIDADES SEMIPRESENCIAL Y A DISTANCIA DE LAS UNIVERSIDADES PRIVADAS.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
     },
     {
      "codigo": "01201-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL DERECHO A UNA LICENCIA SIN GOCE DE HABER DE UN AÑO, POR ÚNICA VEZ, A LOS TRABAJADORES DE LOS SECTORES PÚBLICO Y PRIVADO QUE CUMPLAN VEINTE AÑOS DE SERVICIOS CON EL MISMO EMPLEADOR.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Inversión, empleo y competitividad"
     },
     {
      "codigo": "01200-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE PERMITE EL PAGO DIFERIDO DEL DERECHO DE INCORPORACIÓN A LOS COLEGIOS PROFESIONALES.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Otros"
     },
     {
@@ -1070,7 +1070,7 @@
      "codigo": "01199-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PRINCIPIO DE UNIVERSALISMO PROPORCIONAL EN SALUD INFANTIL Y MODIFICA LA LEY 26842, LEY GENERAL DE SALUD, PARA INCORPORAR LA PRESCRIPCIÓN SOCIAL AL ALTA HOSPITALARIA.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -1318,42 +1318,42 @@
      "codigo": "01211-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA ATENCIÓN PREFERENTE E INTEGRAL DE LAS NIÑAS, NIÑOS Y ADOLESCENTES CON VIH EN SALUD, EDUCACIÓN Y PROTECCIÓN SOCIAL",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
     },
     {
      "codigo": "01210-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL DISTRITO DE INDIANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO, AL ÁMBITO DEL PLAN DE CIERRE DE BRECHAS PARA LA POBLACIÓN DEL ÁMBITO PETROLERO Y A SU MUNICIPALIDAD DISTRITAL COMO BENEFICIARIA DEL FIDEICOMISO.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Gestión del Estado y simplificación"
     },
     {
      "codigo": "01209-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTÍCULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, RESPECTO DEL RÉGIMEN TRIBUTARIO DE LAS INSTITUCIONES EDUCATIVAS PRIVADAS CON FINES DE LUCRO.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Finanzas públicas y presupuesto"
     },
     {
      "codigo": "01208-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30977, LEY DE PROMOCIÓN DE LA AMAZONÍA SOSTENIBLE, PARA FORTALECER LA INVERSIÓN SOSTENIBLE E INCLUSIVA EN LA AMAZONÍA.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Inversión, empleo y competitividad"
     },
     {
      "codigo": "01207-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29338, LEY DE RECURSOS HÍDRICOS, PARA PROTEGER LAS CAPTACIONES DE AGUA PARA CONSUMO HUMANO EN LA AMAZONÍA.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Infraestructura y conectividad"
     },
     {
      "codigo": "01206-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TUTORÍA Y ORIENTACIÓN EDUCATIVA MEDIANTE LA REGULACIÓN DE LA FUNCIÓN DEL PROMOTOR DE TUTORÍA Y ORIENTACIÓN EDUCATIVA EN LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -1543,7 +1543,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/marquez-huanca-anali/",
    "principal": 28,
-   "firmas": 72,
+   "firmas": 73,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 21,
@@ -1765,14 +1765,14 @@
      "codigo": "01190-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 39 DE LA LEY 26842, LEY GENERAL DE SALUD, PARA GARANTIZAR LA GESTIÓN DE OFICIO DE LA REFERENCIA Y LA CONTINUIDAD ASISTENCIAL DEL PACIENTE EN SITUACIÓN DE EMERGENCIA.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
     },
     {
      "codigo": "01186-2026-2031-CD",
      "fecha": "2026-12-17",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29230 PARA AGILIZAR LOS PROCEDIMIENTOS DE OBRAS POR IMPUESTOS EN SITUACIONES DE EMERGENCIA Y PRECISAR LA GESTIÓN DE LOS SERVICIOS.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Finanzas públicas y presupuesto"
     },
     {
@@ -2882,14 +2882,14 @@
      "codigo": "01214-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA INSCRIPCIÓN OBLIGATORIA Y CREA EL REGISTRO DE MAQUINARIA PESADA UTILIZADA EN ACTIVIDADES MINERAS.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Inversión, empleo y competitividad"
     },
     {
      "codigo": "01213-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE QUE LAS REQUISITORIAS POR LOS DELITOS DE PARRICIDIO, HOMICIDIO CALIFICADO, HOMICIDIO CALIFICADO POR LA CONDICIÓN DE LA VÍCTIMA Y SECUESTRO NO CADUCAN HASTA LA EFECTIVA DETENCIÓN DEL REQUISITORIADO.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Seguridad y Estado de derecho"
     },
     {
@@ -3309,7 +3309,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/palomino-casavilca-catherin-norma/",
    "principal": 18,
-   "firmas": 103,
+   "firmas": 104,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 14,
@@ -4228,7 +4228,7 @@
      "codigo": "01187-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ÁREA CURRICULAR DE EDUCACIÓN CÍVICA EN LA EDUCACIÓN BÁSICA REGULAR.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -4451,7 +4451,7 @@
      "codigo": "01191-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA TITULACIÓN POR PARTE DE LOS GOBIERNOS REGIONALES A FAVOR DE LOS PEQUEÑOS AGRICULTORES.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Inversión, empleo y competitividad"
     },
     {
@@ -4968,7 +4968,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/hirache-pizarro-gloria-charito/",
    "principal": 12,
-   "firmas": 57,
+   "firmas": 58,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 10,
@@ -5061,100 +5061,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Bazán Calderón, Diego Alonso Fernando",
-   "bancada": "Renovación Popular",
-   "sigla": "RP",
-   "distrito": "La Libertad",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/bazan-calderon-diego-alonso-fernando/",
-   "principal": 11,
-   "firmas": 52,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 6,
-   "proyectos": [
-    {
-     "codigo": "01204-2026-2031-CD",
-     "fecha": "2026-12-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PRESTACIÓN DE SERVICIOS DE ASISTENCIA SOCIAL Y COMUNITARIA MEDIANTE LA CESIÓN EN USO DE PREDIOS ESTATALES.",
-     "estado": "PRESENTADO",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "01053-2026-2031-CD",
-     "fecha": "2026-12-04",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 892 PARA FIJAR EN 7 % LA PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES DE LAS EMPRESAS ELÉCTRICAS Y ESTABLECER NUEVOS CRITERIOS GENERALES DE REPARTO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "01005-2026-2031-CD",
-     "fecha": "2026-12-01",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA E IMPULSA EL DESARROLLO DE LOS DEPORTES ELECTRÓNICOS (ESPORTS)",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00665-2026-2031-CD",
-     "fecha": "2026-10-23",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA DIFUSIÓN DE LA MÚSICA NACIONAL Y PROMUEVE LA PARTICIPACIÓN DEL ARTISTA NACIONAL EN EVENTOS CON ARTISTAS INTERNACIONALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00663-2026-2031-CD",
-     "fecha": "2026-10-23",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA LOS COLEGIOS DE LICENCIADOS EN ADMINISTRACIÓN REGIONALES Y/O DEPARTAMENTALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00430-2026-2031-CD",
-     "fecha": "2026-09-24",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LAS ACCIONES DE ESTERILIZACIÓN DE PERROS Y GATOS A CARGO DE LOS GOBIERNOS LOCALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00152-2026-2031-CD",
-     "fecha": "2026-09-07",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL MECANISMO DE BECAS POR IMPUESTOS (BxI) PARA EL FINANCIAMIENTO DE BECAS DE EDUCACIÓN SUPERIOR",
-     "estado": "EN COMISIÓN",
-     "agenda": "Finanzas públicas y presupuesto"
-    },
-    {
-     "codigo": "00128-2026-2031-CD",
-     "fecha": "2026-09-03",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE UN RÉGIMEN EXCEPCIONAL Y TEMPORAL DE FORMALIZACIÓN Y TRANSFERENCIA DE PREDIOS DE PARQUES INDUSTRIALES PREEXISTENTES AL SISTEMA NACIONAL DE PARQUES INDUSTRIALES",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00112-2026-2031-CD",
-     "fecha": "2026-09-01",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31733, LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ, PARA FORTALECER LA INVESTIGACIÓN Y LA INFRAESTRUCTURA CIENTIFICA EN ASTRONOMÍA.",
-     "estado": "EN AGENDA DEL PLENO",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00097-2026-2031-CD",
-     "fecha": "2026-08-28",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1735, QUE CREA EL SUBSISTEMA ESPECIALIZADO CONTRA LA EXTORSIÓN Y SUS DELITOS CONEXOS, A FIN DE PRECISAR LOS DELITOS QUE SE ENCUENTRAN BAJO LA COMPETENCIA DEL REFERIDO SUBSISTEMA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00071-2026-2031-CD",
-     "fecha": "2026-08-20",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL FONDO SOBERANO DE RIQUEZA (FSR) PARA EL ASEGURAMIENTO DEL BIENESTAR NACIONAL EN EL LARGO PLAZO.",
-     "estado": "CON DICTAMEN",
-     "agenda": "Finanzas públicas y presupuesto"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Lavado Valdivia, Marino Teofilo",
    "bancada": "Juntos por el Perú",
    "sigla": "JP",
@@ -5162,17 +5068,24 @@
    "genero": "masculino",
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/lavado-valdivia-marino-teofilo/",
-   "principal": 11,
-   "firmas": 54,
+   "principal": 12,
+   "firmas": 55,
    "simbolicos": 0,
    "actualizaciones": 0,
-   "desarrollo": 8,
+   "desarrollo": 9,
    "proyectos": [
+    {
+     "codigo": "01234-2026-2031-CD",
+     "fecha": "2026-12-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA PROGRESIVAMENTE AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 LOS TRABAJADORES DEL JURADO NACIONAL DE ELECCIONES (JNE) CONTRATADOS A PLAZO INDETERMINADO BAJO EL DECRETO LEGISLATIVO 1057.",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    },
     {
      "codigo": "01198-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE TERRESTRE DE PERSONAS.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Infraestructura y conectividad"
     },
     {
@@ -5244,6 +5157,100 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 32108 Y LA LEY 32138, SOBRE EL CRIMEN ORGANIZADO",
      "estado": "EN COMISIÓN",
      "agenda": "Seguridad y Estado de derecho"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Bazán Calderón, Diego Alonso Fernando",
+   "bancada": "Renovación Popular",
+   "sigla": "RP",
+   "distrito": "La Libertad",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/bazan-calderon-diego-alonso-fernando/",
+   "principal": 11,
+   "firmas": 52,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 6,
+   "proyectos": [
+    {
+     "codigo": "01204-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PRESTACIÓN DE SERVICIOS DE ASISTENCIA SOCIAL Y COMUNITARIA MEDIANTE LA CESIÓN EN USO DE PREDIOS ESTATALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "01053-2026-2031-CD",
+     "fecha": "2026-12-04",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 892 PARA FIJAR EN 7 % LA PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES DE LAS EMPRESAS ELÉCTRICAS Y ESTABLECER NUEVOS CRITERIOS GENERALES DE REPARTO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01005-2026-2031-CD",
+     "fecha": "2026-12-01",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA E IMPULSA EL DESARROLLO DE LOS DEPORTES ELECTRÓNICOS (ESPORTS)",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00665-2026-2031-CD",
+     "fecha": "2026-10-23",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA DIFUSIÓN DE LA MÚSICA NACIONAL Y PROMUEVE LA PARTICIPACIÓN DEL ARTISTA NACIONAL EN EVENTOS CON ARTISTAS INTERNACIONALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00663-2026-2031-CD",
+     "fecha": "2026-10-23",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA LOS COLEGIOS DE LICENCIADOS EN ADMINISTRACIÓN REGIONALES Y/O DEPARTAMENTALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00430-2026-2031-CD",
+     "fecha": "2026-09-24",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LAS ACCIONES DE ESTERILIZACIÓN DE PERROS Y GATOS A CARGO DE LOS GOBIERNOS LOCALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00152-2026-2031-CD",
+     "fecha": "2026-09-07",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL MECANISMO DE BECAS POR IMPUESTOS (BxI) PARA EL FINANCIAMIENTO DE BECAS DE EDUCACIÓN SUPERIOR",
+     "estado": "EN COMISIÓN",
+     "agenda": "Finanzas públicas y presupuesto"
+    },
+    {
+     "codigo": "00128-2026-2031-CD",
+     "fecha": "2026-09-03",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE UN RÉGIMEN EXCEPCIONAL Y TEMPORAL DE FORMALIZACIÓN Y TRANSFERENCIA DE PREDIOS DE PARQUES INDUSTRIALES PREEXISTENTES AL SISTEMA NACIONAL DE PARQUES INDUSTRIALES",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00112-2026-2031-CD",
+     "fecha": "2026-09-01",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31733, LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ, PARA FORTALECER LA INVESTIGACIÓN Y LA INFRAESTRUCTURA CIENTIFICA EN ASTRONOMÍA.",
+     "estado": "EN AGENDA DEL PLENO",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00097-2026-2031-CD",
+     "fecha": "2026-08-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1735, QUE CREA EL SUBSISTEMA ESPECIALIZADO CONTRA LA EXTORSIÓN Y SUS DELITOS CONEXOS, A FIN DE PRECISAR LOS DELITOS QUE SE ENCUENTRAN BAJO LA COMPETENCIA DEL REFERIDO SUBSISTEMA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00071-2026-2031-CD",
+     "fecha": "2026-08-20",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL FONDO SOBERANO DE RIQUEZA (FSR) PARA EL ASEGURAMIENTO DEL BIENESTAR NACIONAL EN EL LARGO PLAZO.",
+     "estado": "CON DICTAMEN",
+     "agenda": "Finanzas públicas y presupuesto"
     }
    ]
   },
@@ -5438,7 +5445,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/garcia-huby-fernando-alberto/",
    "principal": 10,
-   "firmas": 65,
+   "firmas": 66,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 8,
@@ -6122,7 +6129,7 @@
      "codigo": "01192-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA DE GESTIÓN INTEGRADA DE LA MOVILIDAD EN CONURBACIONES INTERPROVINCIALES Y CORREDORES URBANO-REGIONALES.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Infraestructura y conectividad"
     },
     {
@@ -6289,7 +6296,7 @@
      "codigo": "01215-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE LA LABOR DEL GUARDABOSQUE COMUNAL.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Otros"
     },
     {
@@ -6574,7 +6581,7 @@
      "codigo": "01189-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 25009, LEY DE JUBILACIÓN DE TRABAJADORES MINEROS, PARA PRECISAR LA COBERTURA DEL RÉGIMEN ESPECIAL DE JUBILACIÓN DE LOS TRABAJADORES EXPUESTOS A RIESGOS EN LOS CENTROS DE PRODUCCIÓN MINERA, METALÚRGICOS Y SIDERÚRGICOS.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Inversión, empleo y competitividad"
     },
     {
@@ -6849,6 +6856,79 @@
   },
   {
    "camara": "D",
+   "nombre": "Uribe Saenz, Romina Alejandra",
+   "bancada": "Partido del Buen Gobierno",
+   "sigla": "PBG",
+   "distrito": "Lima Metropolitana",
+   "genero": "femenino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/uribe-saenz-romina-alejandra/",
+   "principal": 8,
+   "firmas": 46,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 4,
+   "proyectos": [
+    {
+     "codigo": "01233-2026-2031-CD",
+     "fecha": "2026-12-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INTERVENCIÓN DEL AMICUS CURIAE Y PROMUEVE LA PARTICIPACIÓN DE LAS CLÍNICAS Y CONSULTORIOS JURÍDICOS EN LOS PROCESOS CONSTITUCIONALES Y JUDICIALES, Y EN LOS PROCEDIMIENTOS ADMINISTRATIVOS.",
+     "estado": "PRESENTADO",
+     "agenda": "Reforma política e institucional"
+    },
+    {
+     "codigo": "01074-2026-2031-CD",
+     "fecha": "2026-12-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE CONSAGRA EL DERECHO AL CUIDADO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Reforma política e institucional"
+    },
+    {
+     "codigo": "01072-2026-2031-CD",
+     "fecha": "2026-12-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL APORTE DE LOS USUARIOS DEL SERVICIO PÚBLICO DE ELECTRICIDAD PARA EL FORTALECIMIENTO DEL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00938-2026-2031-CD",
+     "fecha": "2026-11-25",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30364. LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, A EFECTOS DE FORTALECER LA RESPUESTA INSTITUCIONAL FRENTE A LA VIOLENCIA FACILITADA POR TECNOLOGÍAS DIGITALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00896-2026-2031-CD",
+     "fecha": "2026-11-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA EQUIDAD EN EL ACCESO Y LA PERMANENCIA EN BECA 18 Y OTRAS BECAS ADMINISTRADAS POR EL PROGRAMA NACIONAL DE BECAS Y CRÉDITO EDUCATIVO",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00678-2026-2031-CD",
+     "fecha": "2026-10-27",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31883 PARA AMPLIAR PROGRESIVAMENTE HASTA LOS 26 AÑOS LA VACUNACIÓN CONTRA EL VIRUS DEL PAPILOMA HUMANO Y FORTALECER LA PREVENCIÓN DEL CÁNCER DE CUELLO UTERINO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00676-2026-2031-CD",
+     "fecha": "2026-10-26",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 32301 Y RESTITUYE EL MARCO LEGAL ANTERIOR DE LA AGENCIA DE COOPERACIÓN INTERNACIONAL (APCI).",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00413-2026-2031-CD",
+     "fecha": "2026-09-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY Nº 28044, LEY GENERAL DE EDUCACIÓN, PARA GARANTIZAR LA CONTINUIDAD Y NIVELACIÓN EDUCATIVA DE NIÑAS, NIÑOS Y ADOLESCENTES EN SITUACIÓN DE EXTRAEDAD O ATRASO ESCOLAR.",
+     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
+     "agenda": "Capital humano: educación y salud"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Barbaran Reyes, Rosangella Andrea",
    "bancada": "Fuerza Popular",
    "sigla": "FP",
@@ -7055,7 +7135,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/huaman-cornejo-miguel-felix/",
    "principal": 7,
-   "firmas": 55,
+   "firmas": 56,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -7179,72 +7259,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Uribe Saenz, Romina Alejandra",
-   "bancada": "Partido del Buen Gobierno",
-   "sigla": "PBG",
-   "distrito": "Lima Metropolitana",
-   "genero": "femenino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/uribe-saenz-romina-alejandra/",
-   "principal": 7,
-   "firmas": 45,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 4,
-   "proyectos": [
-    {
-     "codigo": "01074-2026-2031-CD",
-     "fecha": "2026-12-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE CONSAGRA EL DERECHO AL CUIDADO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Reforma política e institucional"
-    },
-    {
-     "codigo": "01072-2026-2031-CD",
-     "fecha": "2026-12-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL APORTE DE LOS USUARIOS DEL SERVICIO PÚBLICO DE ELECTRICIDAD PARA EL FORTALECIMIENTO DEL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00938-2026-2031-CD",
-     "fecha": "2026-11-25",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30364. LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, A EFECTOS DE FORTALECER LA RESPUESTA INSTITUCIONAL FRENTE A LA VIOLENCIA FACILITADA POR TECNOLOGÍAS DIGITALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00896-2026-2031-CD",
-     "fecha": "2026-11-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA EQUIDAD EN EL ACCESO Y LA PERMANENCIA EN BECA 18 Y OTRAS BECAS ADMINISTRADAS POR EL PROGRAMA NACIONAL DE BECAS Y CRÉDITO EDUCATIVO",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00678-2026-2031-CD",
-     "fecha": "2026-10-27",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31883 PARA AMPLIAR PROGRESIVAMENTE HASTA LOS 26 AÑOS LA VACUNACIÓN CONTRA EL VIRUS DEL PAPILOMA HUMANO Y FORTALECER LA PREVENCIÓN DEL CÁNCER DE CUELLO UTERINO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00676-2026-2031-CD",
-     "fecha": "2026-10-26",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 32301 Y RESTITUYE EL MARCO LEGAL ANTERIOR DE LA AGENCIA DE COOPERACIÓN INTERNACIONAL (APCI).",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00413-2026-2031-CD",
-     "fecha": "2026-09-22",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY Nº 28044, LEY GENERAL DE EDUCACIÓN, PARA GARANTIZAR LA CONTINUIDAD Y NIVELACIÓN EDUCATIVA DE NIÑAS, NIÑOS Y ADOLESCENTES EN SITUACIÓN DE EXTRAEDAD O ATRASO ESCOLAR.",
-     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
-     "agenda": "Capital humano: educación y salud"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Albañil Carmona, Henry Antonio",
    "bancada": "Partido Cívico Obras",
    "sigla": "PCO",
@@ -7269,7 +7283,7 @@
      "codigo": "01193-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE ELIMINA LA PARTICIPACIÓN ELECTORAL TERRITORIAL MÍNIMA COMO CAUSAL DE CANCELACIÓN DE LA INSCRIPCIÓN DE LOS PARTIDOS POLÍTICOS.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Reforma política e institucional"
     },
     {
@@ -7371,7 +7385,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/duarte-georgina/",
    "principal": 6,
-   "firmas": 48,
+   "firmas": 49,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -7557,14 +7571,14 @@
      "codigo": "01196-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA POLICIAL, LA SEGURIDAD JURÍDICA DE LAS INTERVENCIONES Y EL RESGUARDO AUDIOVISUAL MEDIANTE EL USO PROGRESIVO DE CÁMARAS CORPORALES EN LA POLICÍA NACIONAL DEL PERÚ",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Seguridad y Estado de derecho"
     },
     {
      "codigo": "01195-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL, EL CÓDIGO PENAL MILITAR POLICIAL Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA SANCIONAR CON CADENA PERPETUA A LOS MIEMBROS DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ QUE INTEGREN ORGANIZACIONES O BANDAS CRIMINALES O LES FACILITEN ARMAS, MUNICIONES Y EXPLOSIVOS, Y ESTABLECE MEDIDAS DE TRAZABILIDAD",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Seguridad y Estado de derecho"
     },
     {
@@ -7843,7 +7857,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/benitez-barrionuevo-jessica/",
    "principal": 5,
-   "firmas": 47,
+   "firmas": 48,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 5,
@@ -7904,7 +7918,7 @@
      "codigo": "01194-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, PARA FORTALECER LA REVOCACIÓN DEL CONSENTIMIENTO PUBLICITARIO, LA PROTECCIÓN DE LAS PERSONAS ADULTAS MAYORES E INSTITUIR EL RÉGIMEN DE EXCLUSIÓN VOLUNTARIA DE COMUNICACIONES COMERCIALES (MODO NO SPAM)",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Inversión, empleo y competitividad"
     },
     {
@@ -8008,7 +8022,7 @@
      "codigo": "01205-2026-2031-CD",
      "fecha": "2026-12-21",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA PARA GARANTIZAR EL ADECUADO FUNCIONAMIENTO DE LAS UNIVERSIDADES ARTÍSTICAS Y LOS SERVICIOS EDUCATIVOS QUE BRINDAN.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Capital humano: educación y salud"
     },
     {
@@ -8311,7 +8325,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/quispe-candia-luis-eliseo/",
    "principal": 5,
-   "firmas": 53,
+   "firmas": 54,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 5,
@@ -8319,7 +8333,7 @@
     {
      "codigo": "01226-2026-2031-CD",
      "fecha": "2026-12-22",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DIPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
      "estado": "PRESENTADO",
      "agenda": "Infraestructura y conectividad"
     },
@@ -8415,7 +8429,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/varas-seguin-daniel-jefferson/",
    "principal": 5,
-   "firmas": 57,
+   "firmas": 58,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -8467,7 +8481,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/alayza-maccera-rossana-herminia/",
    "principal": 4,
-   "firmas": 56,
+   "firmas": 57,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 1,
@@ -8996,7 +9010,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/gonzales-polar-edgar-dember/",
    "principal": 3,
-   "firmas": 51,
+   "firmas": 52,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -9340,7 +9354,7 @@
      "codigo": "01188-2026-2031-CD",
      "fecha": "2026-12-18",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27506, “LEY DE CANON”, PARA PERMITIR LA UTILIZACIÓN DEL CANON EN LA MODALIDAD SERVICIOS POR IMPUESTOS DENTRO DEL MECANISMO DE OBRAS POR IMPUESTOS.",
-     "estado": "PRESENTADO",
+     "estado": "EN COMISIÓN",
      "agenda": "Finanzas públicas y presupuesto"
     },
     {
@@ -11109,6 +11123,24 @@
  ],
  "proyectos": [
   {
+   "codigo": "01234-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-22",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA PROGRESIVAMENTE AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 LOS TRABAJADORES DEL JURADO NACIONAL DE ELECCIONES (JNE) CONTRATADOS A PLAZO INDETERMINADO BAJO EL DECRETO LEGISLATIVO 1057.",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Lavado Valdivia, Marino Teofilo"
+  },
+  {
+   "codigo": "01233-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-22",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INTERVENCIÓN DEL AMICUS CURIAE Y PROMUEVE LA PARTICIPACIÓN DE LAS CLÍNICAS Y CONSULTORIOS JURÍDICOS EN LOS PROCESOS CONSTITUCIONALES Y JUDICIALES, Y EN LOS PROCEDIMIENTOS ADMINISTRATIVOS.",
+   "estado": "PRESENTADO",
+   "agenda": "Reforma política e institucional",
+   "autor": "Uribe Saenz, Romina Alejandra"
+  },
+  {
    "codigo": "01232-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-22",
@@ -11166,7 +11198,7 @@
    "codigo": "01226-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-22",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE DIPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
    "estado": "PRESENTADO",
    "agenda": "Infraestructura y conectividad",
    "autor": "Quispe Candia, Luis Eliseo"
@@ -11266,27 +11298,36 @@
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE LA LABOR DEL GUARDABOSQUE COMUNAL.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Otros",
-   "autor": "Alvaron de la Cruz, Edgar Adrián"
+   "autor": "Alvaron de la Cruz, Edgar Adrián",
+   "com": [
+    13
+   ]
   },
   {
    "codigo": "01214-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA INSCRIPCIÓN OBLIGATORIA Y CREA EL REGISTRO DE MAQUINARIA PESADA UTILIZADA EN ACTIVIDADES MINERAS.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Inversión, empleo y competitividad",
-   "autor": "Segura Figueroa, Gustavo Alexander"
+   "autor": "Segura Figueroa, Gustavo Alexander",
+   "com": [
+    11
+   ]
   },
   {
    "codigo": "01213-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE QUE LAS REQUISITORIAS POR LOS DELITOS DE PARRICIDIO, HOMICIDIO CALIFICADO, HOMICIDIO CALIFICADO POR LA CONDICIÓN DE LA VÍCTIMA Y SECUESTRO NO CADUCAN HASTA LA EFECTIVA DETENCIÓN DEL REQUISITORIADO.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Seguridad y Estado de derecho",
-   "autor": "Segura Figueroa, Gustavo Alexander"
+   "autor": "Segura Figueroa, Gustavo Alexander",
+   "com": [
+    0
+   ]
   },
   {
    "codigo": "01212-2026-2031-CD",
@@ -11303,126 +11344,169 @@
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA ATENCIÓN PREFERENTE E INTEGRAL DE LAS NIÑAS, NIÑOS Y ADOLESCENTES CON VIH EN SALUD, EDUCACIÓN Y PROTECCIÓN SOCIAL",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Capital humano: educación y salud",
-   "autor": "Isla Rojas, Azucena"
+   "autor": "Isla Rojas, Azucena",
+   "com": [
+    6
+   ]
   },
   {
    "codigo": "01210-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL DISTRITO DE INDIANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO, AL ÁMBITO DEL PLAN DE CIERRE DE BRECHAS PARA LA POBLACIÓN DEL ÁMBITO PETROLERO Y A SU MUNICIPALIDAD DISTRITAL COMO BENEFICIARIA DEL FIDEICOMISO.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Gestión del Estado y simplificación",
-   "autor": "Isla Rojas, Azucena"
+   "autor": "Isla Rojas, Azucena",
+   "com": [
+    2
+   ]
   },
   {
    "codigo": "01209-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTÍCULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, RESPECTO DEL RÉGIMEN TRIBUTARIO DE LAS INSTITUCIONES EDUCATIVAS PRIVADAS CON FINES DE LUCRO.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Finanzas públicas y presupuesto",
-   "autor": "Isla Rojas, Azucena"
+   "autor": "Isla Rojas, Azucena",
+   "com": [
+    3
+   ]
   },
   {
    "codigo": "01208-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30977, LEY DE PROMOCIÓN DE LA AMAZONÍA SOSTENIBLE, PARA FORTALECER LA INVERSIÓN SOSTENIBLE E INCLUSIVA EN LA AMAZONÍA.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Inversión, empleo y competitividad",
-   "autor": "Isla Rojas, Azucena"
+   "autor": "Isla Rojas, Azucena",
+   "com": [
+    2
+   ]
   },
   {
    "codigo": "01207-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29338, LEY DE RECURSOS HÍDRICOS, PARA PROTEGER LAS CAPTACIONES DE AGUA PARA CONSUMO HUMANO EN LA AMAZONÍA.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Infraestructura y conectividad",
-   "autor": "Isla Rojas, Azucena"
+   "autor": "Isla Rojas, Azucena",
+   "com": [
+    1,
+    10
+   ]
   },
   {
    "codigo": "01206-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TUTORÍA Y ORIENTACIÓN EDUCATIVA MEDIANTE LA REGULACIÓN DE LA FUNCIÓN DEL PROMOTOR DE TUTORÍA Y ORIENTACIÓN EDUCATIVA EN LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Capital humano: educación y salud",
-   "autor": "Isla Rojas, Azucena"
+   "autor": "Isla Rojas, Azucena",
+   "com": [
+    1
+   ]
   },
   {
    "codigo": "01205-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA PARA GARANTIZAR EL ADECUADO FUNCIONAMIENTO DE LAS UNIVERSIDADES ARTÍSTICAS Y LOS SERVICIOS EDUCATIVOS QUE BRINDAN.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Capital humano: educación y salud",
-   "autor": "Figari Mendoza, Pier Paolo"
+   "autor": "Figari Mendoza, Pier Paolo",
+   "com": [
+    1
+   ]
   },
   {
    "codigo": "01204-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PRESTACIÓN DE SERVICIOS DE ASISTENCIA SOCIAL Y COMUNITARIA MEDIANTE LA CESIÓN EN USO DE PREDIOS ESTATALES.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Otros",
-   "autor": "Bazán Calderón, Diego Alonso Fernando"
+   "autor": "Bazán Calderón, Diego Alonso Fernando",
+   "com": [
+    5
+   ]
   },
   {
    "codigo": "01203-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL NUMERAL 57.5 DEL ARTÍCULO 57 Y EL ARTÍCULO 75, E INCORPORA EL ARTÍCULO 75-A Y UN PÁRRAFO FINAL EN EL ARTÍCULO 122 DE LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA IMPARCIALIDAD DEL TRIBUNAL DE HONOR UNIVERSITARIO.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Otros",
-   "autor": "Villanueva Calderón, Juan Amilcar"
+   "autor": "Villanueva Calderón, Juan Amilcar",
+   "com": [
+    1
+   ]
   },
   {
    "codigo": "01202-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 47-A A LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL AFORO MÁXIMO DE ESTUDIANTES POR HORA EN LAS SESIONES SÍNCRONAS DE LOS CURSOS DE ESPECIALIDAD Y EL AFORO MÁXIMO DE ESTUDIANTES POR SECCIÓN EN LOS CURSOS DE INVESTIGACIÓN EN LAS MODALIDADES SEMIPRESENCIAL Y A DISTANCIA DE LAS UNIVERSIDADES PRIVADAS.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Capital humano: educación y salud",
-   "autor": "Villanueva Calderón, Juan Amilcar"
+   "autor": "Villanueva Calderón, Juan Amilcar",
+   "com": [
+    1
+   ]
   },
   {
    "codigo": "01201-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL DERECHO A UNA LICENCIA SIN GOCE DE HABER DE UN AÑO, POR ÚNICA VEZ, A LOS TRABAJADORES DE LOS SECTORES PÚBLICO Y PRIVADO QUE CUMPLAN VEINTE AÑOS DE SERVICIOS CON EL MISMO EMPLEADOR.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Inversión, empleo y competitividad",
-   "autor": "Villanueva Calderón, Juan Amilcar"
+   "autor": "Villanueva Calderón, Juan Amilcar",
+   "com": [
+    8
+   ]
   },
   {
    "codigo": "01200-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PERMITE EL PAGO DIFERIDO DEL DERECHO DE INCORPORACIÓN A LOS COLEGIOS PROFESIONALES.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Otros",
-   "autor": "Villanueva Calderón, Juan Amilcar"
+   "autor": "Villanueva Calderón, Juan Amilcar",
+   "com": [
+    1
+   ]
   },
   {
    "codigo": "01199-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PRINCIPIO DE UNIVERSALISMO PROPORCIONAL EN SALUD INFANTIL Y MODIFICA LA LEY 26842, LEY GENERAL DE SALUD, PARA INCORPORAR LA PRESCRIPCIÓN SOCIAL AL ALTA HOSPITALARIA.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Capital humano: educación y salud",
-   "autor": "De Paz Lancho, Leo Miguel"
+   "autor": "De Paz Lancho, Leo Miguel",
+   "com": [
+    6
+   ]
   },
   {
    "codigo": "01198-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE TERRESTRE DE PERSONAS.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Infraestructura y conectividad",
-   "autor": "Lavado Valdivia, Marino Teofilo"
+   "autor": "Lavado Valdivia, Marino Teofilo",
+   "com": [
+    5
+   ]
   },
   {
    "codigo": "01197-2026-2031-CD",
@@ -11438,99 +11522,135 @@
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA POLICIAL, LA SEGURIDAD JURÍDICA DE LAS INTERVENCIONES Y EL RESGUARDO AUDIOVISUAL MEDIANTE EL USO PROGRESIVO DE CÁMARAS CORPORALES EN LA POLICÍA NACIONAL DEL PERÚ",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Seguridad y Estado de derecho",
-   "autor": "Pacheco Quispe, Marco Antonio"
+   "autor": "Pacheco Quispe, Marco Antonio",
+   "com": [
+    7
+   ]
   },
   {
    "codigo": "01195-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL, EL CÓDIGO PENAL MILITAR POLICIAL Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA SANCIONAR CON CADENA PERPETUA A LOS MIEMBROS DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ QUE INTEGREN ORGANIZACIONES O BANDAS CRIMINALES O LES FACILITEN ARMAS, MUNICIONES Y EXPLOSIVOS, Y ESTABLECE MEDIDAS DE TRAZABILIDAD",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Seguridad y Estado de derecho",
-   "autor": "Pacheco Quispe, Marco Antonio"
+   "autor": "Pacheco Quispe, Marco Antonio",
+   "com": [
+    0,
+    7
+   ]
   },
   {
    "codigo": "01194-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, PARA FORTALECER LA REVOCACIÓN DEL CONSENTIMIENTO PUBLICITARIO, LA PROTECCIÓN DE LAS PERSONAS ADULTAS MAYORES E INSTITUIR EL RÉGIMEN DE EXCLUSIÓN VOLUNTARIA DE COMUNICACIONES COMERCIALES (MODO NO SPAM)",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Inversión, empleo y competitividad",
-   "autor": "Bobadilla Galindo, Angel Bruno"
+   "autor": "Bobadilla Galindo, Angel Bruno",
+   "com": [
+    12
+   ]
   },
   {
    "codigo": "01193-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ELIMINA LA PARTICIPACIÓN ELECTORAL TERRITORIAL MÍNIMA COMO CAUSAL DE CANCELACIÓN DE LA INSCRIPCIÓN DE LOS PARTIDOS POLÍTICOS.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Reforma política e institucional",
-   "autor": "Albañil Carmona, Henry Antonio"
+   "autor": "Albañil Carmona, Henry Antonio",
+   "com": [
+    3
+   ]
   },
   {
    "codigo": "01192-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA DE GESTIÓN INTEGRADA DE LA MOVILIDAD EN CONURBACIONES INTERPROVINCIALES Y CORREDORES URBANO-REGIONALES.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Infraestructura y conectividad",
-   "autor": "Peralta Jorpa, Máximo"
+   "autor": "Peralta Jorpa, Máximo",
+   "com": [
+    4,
+    5
+   ]
   },
   {
    "codigo": "01191-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA TITULACIÓN POR PARTE DE LOS GOBIERNOS REGIONALES A FAVOR DE LOS PEQUEÑOS AGRICULTORES.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Inversión, empleo y competitividad",
-   "autor": "Gonzales Delgado, Gabriel Robertino"
+   "autor": "Gonzales Delgado, Gabriel Robertino",
+   "com": [
+    4,
+    10
+   ]
   },
   {
    "codigo": "01190-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 39 DE LA LEY 26842, LEY GENERAL DE SALUD, PARA GARANTIZAR LA GESTIÓN DE OFICIO DE LA REFERENCIA Y LA CONTINUIDAD ASISTENCIAL DEL PACIENTE EN SITUACIÓN DE EMERGENCIA.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Capital humano: educación y salud",
-   "autor": "Yonz Nuñez, Mady Veronica"
+   "autor": "Yonz Nuñez, Mady Veronica",
+   "com": [
+    6
+   ]
   },
   {
    "codigo": "01189-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 25009, LEY DE JUBILACIÓN DE TRABAJADORES MINEROS, PARA PRECISAR LA COBERTURA DEL RÉGIMEN ESPECIAL DE JUBILACIÓN DE LOS TRABAJADORES EXPUESTOS A RIESGOS EN LOS CENTROS DE PRODUCCIÓN MINERA, METALÚRGICOS Y SIDERÚRGICOS.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Inversión, empleo y competitividad",
-   "autor": "Manay Pillaca, Alejandro José"
+   "autor": "Manay Pillaca, Alejandro José",
+   "com": [
+    8
+   ]
   },
   {
    "codigo": "01188-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27506, “LEY DE CANON”, PARA PERMITIR LA UTILIZACIÓN DEL CANON EN LA MODALIDAD SERVICIOS POR IMPUESTOS DENTRO DEL MECANISMO DE OBRAS POR IMPUESTOS.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Finanzas públicas y presupuesto",
-   "autor": "Infantes Castañeda, Mery Eliana"
+   "autor": "Infantes Castañeda, Mery Eliana",
+   "com": [
+    2
+   ]
   },
   {
    "codigo": "01187-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-18",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ÁREA CURRICULAR DE EDUCACIÓN CÍVICA EN LA EDUCACIÓN BÁSICA REGULAR.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Capital humano: educación y salud",
-   "autor": "Hancco Hancco, Dina Irene"
+   "autor": "Hancco Hancco, Dina Irene",
+   "com": [
+    1
+   ]
   },
   {
    "codigo": "01186-2026-2031-CD",
    "camara": "D",
    "fecha": "2026-12-17",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29230 PARA AGILIZAR LOS PROCEDIMIENTOS DE OBRAS POR IMPUESTOS EN SITUACIONES DE EMERGENCIA Y PRECISAR LA GESTIÓN DE LOS SERVICIOS.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Finanzas públicas y presupuesto",
-   "autor": "Yonz Nuñez, Mady Veronica"
+   "autor": "Yonz Nuñez, Mady Veronica",
+   "com": [
+    2
+   ]
   },
   {
    "codigo": "01185-2026-2031-CD",
@@ -11591,7 +11711,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Marquez Huanca, Anali",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -11616,7 +11736,7 @@
    "autor": "Baella Malca, José Isidro",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -11723,9 +11843,13 @@
    "camara": "D",
    "fecha": "2026-12-16",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30321, LEY QUE CREA EL FONDO DE CONTINGENCIA PARA REMEDIACIÓN AMBIENTAL.",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "agenda": "Ambiente y gestión de riesgos",
-   "proponente": "PODER EJECUTIVO"
+   "proponente": "PODER EJECUTIVO",
+   "com": [
+    2,
+    11
+   ]
   },
   {
    "codigo": "01169-2026-2031-CD",
@@ -11848,7 +11972,7 @@
    "agenda": "Otros",
    "proponente": "Colegios Profesionales",
    "com": [
-    6,
+    7,
     11
    ]
   },
@@ -11922,7 +12046,7 @@
    "agenda": "Inclusión y protección social",
    "autor": "De Paz Lancho, Leo Miguel",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -11958,7 +12082,7 @@
    "agenda": "Reforma política e institucional",
    "autor": "De Paz Lancho, Leo Miguel",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -12021,7 +12145,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Arminta Valencia, Marleny Bibiana",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -12119,7 +12243,7 @@
    "agenda": "Ambiente y gestión de riesgos",
    "autor": "Manrique Olivera, Bernardino Jair",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -12229,7 +12353,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Guillen Valencia, Héctor",
    "com": [
-    7,
+    6,
     15
    ]
   },
@@ -12279,7 +12403,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Colchado Huamani, Harvey Julio",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -12339,7 +12463,7 @@
    "agenda": "Simbólico / declarativo",
    "autor": "Arminta Valencia, Marleny Bibiana",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -12400,7 +12524,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -12714,7 +12838,7 @@
    "agenda": "Otros",
    "autor": "Baella Malca, José Isidro",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -12833,7 +12957,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Zegarra Sánchez, Carlos Alberto",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -13064,7 +13188,7 @@
    "agenda": "Inclusión y protección social",
    "autor": "Huamán Cornejo, Miguel Felix",
    "com": [
-    7,
+    6,
     12
    ]
   },
@@ -13256,7 +13380,7 @@
    "agenda": "Otros",
    "autor": "Peralta Jorpa, Máximo",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -13341,7 +13465,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Fernández Gonzalez, Svieta Valia",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -13484,7 +13608,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -13605,7 +13729,7 @@
    "autor": "Baella Malca, José Isidro",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -14059,7 +14183,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Baella Malca, José Isidro",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -14296,7 +14420,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Aguirre Ramos, Marlon Alberto",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -14580,7 +14704,7 @@
    "autor": "Martínez Paitán, Paola Isabel",
    "com": [
     4,
-    7
+    6
    ]
   },
   {
@@ -14593,7 +14717,7 @@
    "autor": "Palomino Pacheco, Amalia Emilia",
    "com": [
     2,
-    6
+    7
    ]
   },
   {
@@ -14740,7 +14864,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Segura Figueroa, Gustavo Alexander",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -14765,7 +14889,7 @@
    "autor": "Colchado Huamani, Harvey Julio",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -14790,7 +14914,7 @@
    "autor": "Colchado Huamani, Harvey Julio",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -14827,7 +14951,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Cabrera Nieto, Juan César",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -14901,7 +15025,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Espinoza Huillca, Edwin",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -14914,7 +15038,7 @@
    "autor": "Camargo Porta, Raúl Jesús",
    "com": [
     2,
-    7
+    6
    ]
   },
   {
@@ -14988,7 +15112,7 @@
    "agenda": "Otros",
    "autor": "Huamán Cornejo, Miguel Felix",
    "com": [
-    7
+    6
    ],
    "riesgo_fiscal": true
   },
@@ -15097,7 +15221,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Yataco Torrealva, José Ricardo",
    "com": [
-    7,
+    6,
     8
    ]
   },
@@ -15134,7 +15258,7 @@
    "agenda": "Otros",
    "autor": "Martínez Paitán, Paola Isabel",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -15207,7 +15331,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Hirache Pizarro, Gloria Charito",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -15305,7 +15429,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Hirache Pizarro, Gloria Charito",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -15414,7 +15538,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -15523,7 +15647,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Andrade Salguero de Alvarez, Gladys Griselda",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -15559,7 +15683,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Marquez Huanca, Anali",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -15632,7 +15756,7 @@
    "agenda": "Ambiente y gestión de riesgos",
    "autor": "Yarrow Lumbreras, Norma Martina",
    "com": [
-    6,
+    7,
     10
    ]
   },
@@ -15706,7 +15830,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Martínez Paitán, Paola Isabel",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -15779,7 +15903,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Zegarra Sánchez, Carlos Alberto",
    "com": [
-    7,
+    6,
     14
    ]
   },
@@ -15828,7 +15952,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Marcelo Salazar, José Miguel",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -16047,7 +16171,7 @@
    "agenda": "Infraestructura y conectividad",
    "autor": "Baella Malca, José Isidro",
    "com": [
-    6
+    7
    ],
    "riesgo_fiscal": true
   },
@@ -16096,7 +16220,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "De Paz Lancho, Leo Miguel",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -16109,7 +16233,7 @@
    "autor": "De Paz Lancho, Leo Miguel",
    "com": [
     1,
-    7
+    6
    ]
   },
   {
@@ -16121,7 +16245,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Gonzales Delgado, Gabriel Robertino",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -16133,7 +16257,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Jibaja Ramos, Luis Angel",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -16182,7 +16306,7 @@
    "autor": "Barbaran Reyes, Rosangella Andrea",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -16470,7 +16594,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Martínez Paitán, Paola Isabel",
    "com": [
-    7,
+    6,
     9
    ]
   },
@@ -16495,7 +16619,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Zegarra Sánchez, Carlos Alberto",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -16597,7 +16721,7 @@
    "autor": "Segura Figueroa, Gustavo Alexander",
    "com": [
     5,
-    6
+    7
    ]
   },
   {
@@ -16675,7 +16799,7 @@
    "agenda": "Inclusión y protección social",
    "autor": "De Paz Lancho, Leo Miguel",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -16797,7 +16921,7 @@
    "agenda": "Otros",
    "autor": "Meza Rivera, Flor de Jesús",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -16955,7 +17079,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Fernández Gonzalez, Svieta Valia",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -16968,7 +17092,7 @@
    "autor": "Guillen Valencia, Héctor",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -17028,7 +17152,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Lavado Valdivia, Marino Teofilo",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -17076,7 +17200,7 @@
    "agenda": "Ambiente y gestión de riesgos",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -17137,7 +17261,7 @@
    "agenda": "Gestión del Estado y simplificación",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -17201,7 +17325,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Cabrera Nieto, Juan César",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -17404,7 +17528,7 @@
    "agenda": "Gestión del Estado y simplificación",
    "autor": "Segura Figueroa, Gustavo Alexander",
    "com": [
-    6
+    7
    ],
    "riesgo_fiscal": true
   },
@@ -17417,7 +17541,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Silupu Inga, María Luisa",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -17477,7 +17601,7 @@
    "agenda": "Otros",
    "autor": "Bravo Quispe, Aldo Antonio",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -17489,7 +17613,7 @@
    "agenda": "Capital humano: educación y salud",
    "proponente": "Colegios Profesionales",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -17574,7 +17698,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Segura Figueroa, Gustavo Alexander",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -17699,7 +17823,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Uribe Saenz, Romina Alejandra",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -17809,7 +17933,7 @@
    "agenda": "Infraestructura y conectividad",
    "autor": "Perez Quispe, Jessica Sadith",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -17821,7 +17945,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Huamán Cornejo, Miguel Felix",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -17990,7 +18114,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Hirache Pizarro, Gloria Charito",
    "com": [
-    7,
+    6,
     10
    ]
   },
@@ -18004,7 +18128,7 @@
    "autor": "Guillen Valencia, Héctor",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -18028,7 +18152,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Guillen Valencia, Héctor",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -18052,7 +18176,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Krklec Torres, Frank",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -18125,7 +18249,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Zegarra Sánchez, Carlos Alberto",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -18210,7 +18334,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Yonz Nuñez, Mady Veronica",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -18271,7 +18395,7 @@
    "proponente": "Colegios Profesionales",
    "com": [
     1,
-    7
+    6
    ],
    "riesgo_fiscal": true
   },
@@ -18479,7 +18603,7 @@
    "autor": "Villanueva Calderón, Juan Amilcar",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -18737,7 +18861,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Dominguez Herrera, Carlos Alberto",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -18869,7 +18993,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Zegarra Sánchez, Carlos Alberto",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -19204,7 +19328,7 @@
    "autor": "Arminta Valencia, Marleny Bibiana",
    "com": [
     1,
-    7
+    6
    ]
   },
   {
@@ -19241,7 +19365,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -19424,7 +19548,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Arminta Valencia, Marleny Bibiana",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -19509,7 +19633,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Marquez Huanca, Anali",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -19570,7 +19694,7 @@
    "autor": "Hancco Hancco, Dina Irene",
    "com": [
     1,
-    7
+    6
    ]
   },
   {
@@ -19618,7 +19742,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Segura Figueroa, Gustavo Alexander",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -19729,7 +19853,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Salas Rivera, Alexander",
    "com": [
-    7,
+    6,
     10
    ]
   },
@@ -20204,7 +20328,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Rocha Gallegos, Roxana María",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -20229,7 +20353,7 @@
    "autor": "Yarrow Lumbreras, Norma Martina",
    "com": [
     4,
-    7
+    6
    ]
   },
   {
@@ -20254,7 +20378,7 @@
    "agenda": "Inclusión y protección social",
    "autor": "Chipana Condori, Graciela",
    "com": [
-    6
+    7
    ],
    "riesgo_fiscal": true
   },
@@ -20267,7 +20391,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Palomino Casavilca, Catherin Norma",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -20291,7 +20415,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Benitez Barrionuevo, Jessica",
    "com": [
-    7,
+    6,
     8
    ]
   },
@@ -20329,7 +20453,7 @@
    "agenda": "Otros",
    "autor": "Obando Morgan, Auristela Ana",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -20501,7 +20625,7 @@
    "autor": "De Paz Lancho, Leo Miguel",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -20574,7 +20698,7 @@
    "proponente": "Colegios Profesionales",
    "com": [
     1,
-    7
+    6
    ]
   },
   {
@@ -20586,7 +20710,7 @@
    "agenda": "Capital humano: educación y salud",
    "proponente": "Colegios Profesionales",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -20635,7 +20759,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Dodero Jovich, Pierangeli Daniela",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -20719,7 +20843,7 @@
    "agenda": "Otros",
    "autor": "Bazán Calderón, Diego Alonso Fernando",
    "com": [
-    7,
+    6,
     10
    ]
   },
@@ -20746,7 +20870,7 @@
    "autor": "Pérez Mallqui, Julián Luis",
    "com": [
     1,
-    6
+    7
    ]
   },
   {
@@ -20831,7 +20955,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Dominguez Herrera, Carlos Alberto",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -20843,7 +20967,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -20891,7 +21015,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -20915,7 +21039,7 @@
    "agenda": "Capital humano: educación y salud",
    "proponente": "Colegios Profesionales",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -20939,7 +21063,7 @@
    "agenda": "Capital humano: educación y salud",
    "proponente": "Colegios Profesionales",
    "com": [
-    7,
+    6,
     8
    ]
   },
@@ -20952,7 +21076,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Colchado Huamani, Harvey Julio",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -21087,7 +21211,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -21267,7 +21391,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -21478,7 +21602,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -21679,7 +21803,7 @@
    "agenda": "Simbólico / declarativo",
    "proponente": "Colegios Profesionales",
    "com": [
-    7,
+    6,
     8
    ]
   },
@@ -21692,7 +21816,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "proponente": "Colegios Profesionales",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -21917,7 +22041,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    7,
+    6,
     10
    ]
   },
@@ -22051,7 +22175,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -22369,7 +22493,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    7,
+    6,
     12
    ]
   },
@@ -22509,7 +22633,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -22748,7 +22872,7 @@
    "autor": "Arminta Valencia, Marleny Bibiana",
    "com": [
     4,
-    7
+    6
    ]
   },
   {
@@ -22791,7 +22915,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -22914,7 +23038,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Poma Huamaní, Haydee Celinda",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -22948,7 +23072,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -23015,7 +23139,7 @@
    "agenda": "Actualización (periodo anterior)",
    "proponente": "PODER EJECUTIVO",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -23087,7 +23211,7 @@
    "agenda": "Ambiente y gestión de riesgos",
    "autor": "Yonz Nuñez, Mady Veronica",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -23124,7 +23248,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Yalta Sotelo, Carlos Alberto",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -23161,7 +23285,7 @@
    "autor": "Bravo Quispe, Aldo Antonio",
    "com": [
     4,
-    6
+    7
    ]
   },
   {
@@ -23223,7 +23347,7 @@
    "autor": "Peralta Jorpa, Máximo",
    "com": [
     4,
-    7
+    6
    ]
   },
   {
@@ -23235,7 +23359,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Baella Malca, José Isidro",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -23368,7 +23492,7 @@
    "agenda": "Inclusión y protección social",
    "autor": "Colchado Huamani, Harvey Julio",
    "com": [
-    6
+    7
    ],
    "riesgo_fiscal": true
   },
@@ -23381,7 +23505,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Ambrosio Dominguez, Yuli Liliana",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -23394,7 +23518,7 @@
    "autor": "Camargo Porta, Raúl Jesús",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -23452,7 +23576,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Columbus Murata, Diethell",
    "com": [
-    7,
+    6,
     12
    ]
   },
@@ -23601,7 +23725,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Prado Vallejos, Lila Marianela",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -23613,7 +23737,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Buitron Martínez, Freshman",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -23637,7 +23761,7 @@
    "agenda": "Ambiente y gestión de riesgos",
    "autor": "Yonz Nuñez, Mady Veronica",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -23687,7 +23811,7 @@
    "autor": "Figari Mendoza, Pier Paolo",
    "com": [
     3,
-    6
+    7
    ]
   },
   {
@@ -23699,7 +23823,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Yonz Nuñez, Mady Veronica",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -23723,7 +23847,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Baella Malca, José Isidro",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -23819,7 +23943,7 @@
    "agenda": "Otros",
    "autor": "Silupu Inga, María Luisa",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -23868,7 +23992,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Revilla Villanueva, César Manuel",
    "com": [
-    7,
+    6,
     8
    ]
   },
@@ -24047,7 +24171,7 @@
    "autor": "Segura Figueroa, Gustavo Alexander",
    "com": [
     4,
-    6
+    7
    ]
   },
   {
@@ -24170,7 +24294,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Colchado Huamani, Harvey Julio",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -24376,7 +24500,7 @@
    "agenda": "Otros",
    "autor": "Yarrow Lumbreras, Norma Martina",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -24460,7 +24584,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Marquez Huanca, Anali",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -24473,7 +24597,7 @@
    "autor": "Yonz Nuñez, Mady Veronica",
    "com": [
     0,
-    6
+    7
    ]
   },
   {
@@ -24509,7 +24633,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Palomino Casavilca, Catherin Norma",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -24612,7 +24736,7 @@
    "agenda": "Infraestructura y conectividad",
    "autor": "Yalta Sotelo, Carlos Alberto",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -24649,7 +24773,7 @@
    "agenda": "Capital humano: educación y salud",
    "autor": "Yalta Sotelo, Carlos Alberto",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -24821,7 +24945,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Takayama Jimenez, Liliana Milagros",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -24858,7 +24982,7 @@
    "autor": "Barbaran Reyes, Rosangella Andrea",
    "com": [
     2,
-    6
+    7
    ]
   },
   {
@@ -24957,7 +25081,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Muedas Balbiese, Cesar Augusto",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -25124,7 +25248,7 @@
    "agenda": "Inversión, empleo y competitividad",
    "autor": "Martínez Paitán, Paola Isabel",
    "com": [
-    7
+    6
    ]
   },
   {
@@ -25355,7 +25479,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Zunini Yerren, Ernesto Alonzo",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -25391,7 +25515,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Chipana Condori, Graciela",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -25452,7 +25576,7 @@
    "agenda": "Seguridad y Estado de derecho",
    "autor": "Gonzales Delgado, Gabriel Robertino",
    "com": [
-    6
+    7
    ]
   },
   {
@@ -26448,6 +26572,26 @@
  ],
  "recientes": [
   {
+   "codigo": "01234-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-22",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA PROGRESIVAMENTE AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 LOS TRABAJADORES DEL JURADO NACIONAL DE ELECCIONES (JNE) CONTRATADOS A PLAZO INDETERMINADO BAJO EL DECRETO LEGISLATIVO 1057.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01233-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-22",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INTERVENCIÓN DEL AMICUS CURIAE Y PROMUEVE LA PARTICIPACIÓN DE LAS CLÍNICAS Y CONSULTORIOS JURÍDICOS EN LOS PROCESOS CONSTITUCIONALES Y JUDICIALES, Y EN LOS PROCEDIMIENTOS ADMINISTRATIVOS.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Reforma política e institucional",
+   "riesgo_fiscal": false
+  },
+  {
    "codigo": "01232-2026-2031-CD",
    "camara": "D",
    "estado": "PRESENTADO",
@@ -26512,7 +26656,7 @@
    "camara": "D",
    "estado": "PRESENTADO",
    "fecha": "2026-12-22",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE DIPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
    "proponente": "Cámara de Diputados",
    "agenda": "Infraestructura y conectividad",
    "riesgo_fiscal": false
@@ -26620,7 +26764,7 @@
   {
    "codigo": "01215-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE LA LABOR DEL GUARDABOSQUE COMUNAL.",
    "proponente": "Cámara de Diputados",
@@ -26630,7 +26774,7 @@
   {
    "codigo": "01214-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA INSCRIPCIÓN OBLIGATORIA Y CREA EL REGISTRO DE MAQUINARIA PESADA UTILIZADA EN ACTIVIDADES MINERAS.",
    "proponente": "Cámara de Diputados",
@@ -26640,7 +26784,7 @@
   {
    "codigo": "01213-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE QUE LAS REQUISITORIAS POR LOS DELITOS DE PARRICIDIO, HOMICIDIO CALIFICADO, HOMICIDIO CALIFICADO POR LA CONDICIÓN DE LA VÍCTIMA Y SECUESTRO NO CADUCAN HASTA LA EFECTIVA DETENCIÓN DEL REQUISITORIADO.",
    "proponente": "Cámara de Diputados",
@@ -26660,7 +26804,7 @@
   {
    "codigo": "01211-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA ATENCIÓN PREFERENTE E INTEGRAL DE LAS NIÑAS, NIÑOS Y ADOLESCENTES CON VIH EN SALUD, EDUCACIÓN Y PROTECCIÓN SOCIAL",
    "proponente": "Cámara de Diputados",
@@ -26670,7 +26814,7 @@
   {
    "codigo": "01210-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL DISTRITO DE INDIANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO, AL ÁMBITO DEL PLAN DE CIERRE DE BRECHAS PARA LA POBLACIÓN DEL ÁMBITO PETROLERO Y A SU MUNICIPALIDAD DISTRITAL COMO BENEFICIARIA DEL FIDEICOMISO.",
    "proponente": "Cámara de Diputados",
@@ -26680,7 +26824,7 @@
   {
    "codigo": "01209-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTÍCULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, RESPECTO DEL RÉGIMEN TRIBUTARIO DE LAS INSTITUCIONES EDUCATIVAS PRIVADAS CON FINES DE LUCRO.",
    "proponente": "Cámara de Diputados",
@@ -26690,7 +26834,7 @@
   {
    "codigo": "01208-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30977, LEY DE PROMOCIÓN DE LA AMAZONÍA SOSTENIBLE, PARA FORTALECER LA INVERSIÓN SOSTENIBLE E INCLUSIVA EN LA AMAZONÍA.",
    "proponente": "Cámara de Diputados",
@@ -26700,7 +26844,7 @@
   {
    "codigo": "01207-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29338, LEY DE RECURSOS HÍDRICOS, PARA PROTEGER LAS CAPTACIONES DE AGUA PARA CONSUMO HUMANO EN LA AMAZONÍA.",
    "proponente": "Cámara de Diputados",
@@ -26710,7 +26854,7 @@
   {
    "codigo": "01206-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TUTORÍA Y ORIENTACIÓN EDUCATIVA MEDIANTE LA REGULACIÓN DE LA FUNCIÓN DEL PROMOTOR DE TUTORÍA Y ORIENTACIÓN EDUCATIVA EN LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA.",
    "proponente": "Cámara de Diputados",
@@ -26720,7 +26864,7 @@
   {
    "codigo": "01205-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA PARA GARANTIZAR EL ADECUADO FUNCIONAMIENTO DE LAS UNIVERSIDADES ARTÍSTICAS Y LOS SERVICIOS EDUCATIVOS QUE BRINDAN.",
    "proponente": "Cámara de Diputados",
@@ -26730,7 +26874,7 @@
   {
    "codigo": "01204-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PRESTACIÓN DE SERVICIOS DE ASISTENCIA SOCIAL Y COMUNITARIA MEDIANTE LA CESIÓN EN USO DE PREDIOS ESTATALES.",
    "proponente": "Cámara de Diputados",
@@ -26740,7 +26884,7 @@
   {
    "codigo": "01203-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL NUMERAL 57.5 DEL ARTÍCULO 57 Y EL ARTÍCULO 75, E INCORPORA EL ARTÍCULO 75-A Y UN PÁRRAFO FINAL EN EL ARTÍCULO 122 DE LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA IMPARCIALIDAD DEL TRIBUNAL DE HONOR UNIVERSITARIO.",
    "proponente": "Cámara de Diputados",
@@ -26750,7 +26894,7 @@
   {
    "codigo": "01202-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 47-A A LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL AFORO MÁXIMO DE ESTUDIANTES POR HORA EN LAS SESIONES SÍNCRONAS DE LOS CURSOS DE ESPECIALIDAD Y EL AFORO MÁXIMO DE ESTUDIANTES POR SECCIÓN EN LOS CURSOS DE INVESTIGACIÓN EN LAS MODALIDADES SEMIPRESENCIAL Y A DISTANCIA DE LAS UNIVERSIDADES PRIVADAS.",
    "proponente": "Cámara de Diputados",
@@ -26760,7 +26904,7 @@
   {
    "codigo": "01201-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL DERECHO A UNA LICENCIA SIN GOCE DE HABER DE UN AÑO, POR ÚNICA VEZ, A LOS TRABAJADORES DE LOS SECTORES PÚBLICO Y PRIVADO QUE CUMPLAN VEINTE AÑOS DE SERVICIOS CON EL MISMO EMPLEADOR.",
    "proponente": "Cámara de Diputados",
@@ -26770,7 +26914,7 @@
   {
    "codigo": "01200-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE PERMITE EL PAGO DIFERIDO DEL DERECHO DE INCORPORACIÓN A LOS COLEGIOS PROFESIONALES.",
    "proponente": "Cámara de Diputados",
@@ -26780,7 +26924,7 @@
   {
    "codigo": "01199-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PRINCIPIO DE UNIVERSALISMO PROPORCIONAL EN SALUD INFANTIL Y MODIFICA LA LEY 26842, LEY GENERAL DE SALUD, PARA INCORPORAR LA PRESCRIPCIÓN SOCIAL AL ALTA HOSPITALARIA.",
    "proponente": "Cámara de Diputados",
@@ -26790,7 +26934,7 @@
   {
    "codigo": "01198-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE TERRESTRE DE PERSONAS.",
    "proponente": "Cámara de Diputados",
@@ -26810,7 +26954,7 @@
   {
    "codigo": "01196-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA POLICIAL, LA SEGURIDAD JURÍDICA DE LAS INTERVENCIONES Y EL RESGUARDO AUDIOVISUAL MEDIANTE EL USO PROGRESIVO DE CÁMARAS CORPORALES EN LA POLICÍA NACIONAL DEL PERÚ",
    "proponente": "Cámara de Diputados",
@@ -26820,31 +26964,11 @@
   {
    "codigo": "01195-2026-2031-CD",
    "camara": "D",
-   "estado": "PRESENTADO",
+   "estado": "EN COMISIÓN",
    "fecha": "2026-12-21",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL, EL CÓDIGO PENAL MILITAR POLICIAL Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA SANCIONAR CON CADENA PERPETUA A LOS MIEMBROS DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ QUE INTEGREN ORGANIZACIONES O BANDAS CRIMINALES O LES FACILITEN ARMAS, MUNICIONES Y EXPLOSIVOS, Y ESTABLECE MEDIDAS DE TRAZABILIDAD",
    "proponente": "Cámara de Diputados",
    "agenda": "Seguridad y Estado de derecho",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01194-2026-2031-CD",
-   "camara": "D",
-   "estado": "PRESENTADO",
-   "fecha": "2026-12-18",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, PARA FORTALECER LA REVOCACIÓN DEL CONSENTIMIENTO PUBLICITARIO, LA PROTECCIÓN DE LAS PERSONAS ADULTAS MAYORES E INSTITUIR EL RÉGIMEN DE EXCLUSIÓN VOLUNTARIA DE COMUNICACIONES COMERCIALES (MODO NO SPAM)",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Inversión, empleo y competitividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01193-2026-2031-CD",
-   "camara": "D",
-   "estado": "PRESENTADO",
-   "fecha": "2026-12-18",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE ELIMINA LA PARTICIPACIÓN ELECTORAL TERRITORIAL MÍNIMA COMO CAUSAL DE CANCELACIÓN DE LA INSCRIPCIÓN DE LOS PARTIDOS POLÍTICOS.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Reforma política e institucional",
    "riesgo_fiscal": false
   }
  ]

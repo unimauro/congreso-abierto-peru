@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-22",
+  "generado": "2026-12-23",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,8 +8,8 @@
   "perfiles": 190,
   "con_foto": 189,
   "con_comisiones": 190,
-  "informes_representacion": 706,
-  "viajes": 11
+  "informes_representacion": 731,
+  "viajes": 12
  },
  "perfiles": [
   {
@@ -49,7 +49,7 @@
     {
      "fecha": "2026-11-30",
      "lugar": "Peruanos en el Extranjero",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MENDOZA-BERNEDO_30-11-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MENDOZA-BERNEDO_21-12-2026-NUEVO.pdf"
     },
     {
      "fecha": "2026-11-03",
@@ -274,7 +274,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Navas-Sanchez-Jessica-Lizbeth-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -538,7 +538,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -632,7 +632,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -727,6 +727,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-22",
+     "lugar": "San Martín",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ALEGRIA-GARCIA_22-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-10",
      "lugar": "San Martín",
@@ -1154,7 +1159,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -1196,6 +1201,11 @@
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/TITO-ROJAS_21-12-2026.pdf"
     },
     {
+     "fecha": "2026-12-21",
+     "lugar": "Puno",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/TITO-ROJAS_21-12-2026-1.pdf"
+    },
+    {
      "fecha": "2026-11-11",
      "lugar": "Puno",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/TITO-REYES_11-11-2026.pdf"
@@ -1222,7 +1232,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -1302,7 +1312,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-09-10",
@@ -1345,6 +1355,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Piura",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ALBANIL-CARMONA_21-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-17",
      "lugar": "Piura",
@@ -1475,7 +1490,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -1609,7 +1624,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Paucar-paxi-carmela-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -1707,12 +1722,17 @@
     {
      "fecha": "2026-12-04",
      "lugar": "Piura",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CASTILLO-RIVAS_04-12-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CASTILLO-RIVAS_04-12-2026-1.pdf"
     },
     {
      "fecha": "2026-10-15",
      "lugar": "Piura",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/CASTILLO-RIVAS_15-10-2026.pdf"
+    },
+    {
+     "fecha": "2026-10-07",
+     "lugar": "Piura",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CASTILLO-RIVAS_07-10-2026.pdf"
     },
     {
      "fecha": "2026-09-22",
@@ -1729,7 +1749,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Revilla-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -2315,6 +2335,11 @@
    ],
    "viajes": [
     {
+     "fecha": "2026-12-21",
+     "detalle": "Informe 2 · Ver sumilla · Acuerdo 54-2026-2027/COMi · PDF",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/Informe-viaje-Panama-dic26.pdf"
+    },
+    {
      "fecha": "2026-11-04",
      "detalle": "Informe 1 · Ver sumilla · Acuerdo 14-2026-2027/MESA · PDF",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/Informe-viaje-Armenia-Oct26.pdf"
@@ -2430,6 +2455,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Loreto",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/VIDAURRE-FLORIDAS_21-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-13",
      "lugar": "Loreto",
@@ -2554,7 +2584,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -2914,7 +2944,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-10-06",
@@ -3047,7 +3077,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Pinan-Mamani-Victor-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -3172,7 +3202,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -3636,7 +3666,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -3841,7 +3871,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/08/Molina-Soto-Nathaly-Milagros-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -4196,7 +4226,7 @@
     {
      "fecha": "2026-12-21",
      "lugar": "Lima",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/FIGARI-MENDOZA_21-12-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/FIGARI-MENDOZA_21-12-2026-NUEVO.pdf"
     },
     {
      "fecha": "2026-11-16",
@@ -4593,6 +4623,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-21",
+     "lugar": "LIma Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/DE-PAZ-LANCHO_21-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-13",
      "lugar": "LIma Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/DE-PAZ-LANCHO_13-11-2026.pdf"
@@ -4982,6 +5017,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-21",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/BAELLA-MALCA_21-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-27",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/BAELLA-MALCA_27-10-2026.pdf"
@@ -5107,6 +5147,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-22",
+     "lugar": "Lambayeque",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CASTREJON-FERNANDEZ_22-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-21",
      "lugar": "Lambayeque",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/CASTREJON-FERNANDEZ_21-10-2026.pdf"
@@ -5131,7 +5176,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Zunini-Yerren-Ernesto-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Vicepresidente",
      "desde": "2026-08-20",
@@ -5227,7 +5272,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -5293,7 +5338,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -5493,6 +5538,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-21",
+     "lugar": "La Libertad",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/LLAQUE-LINARES_21-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-17",
      "lugar": "La Libertad",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/LLAQUE-LINARES_17-11-2026.pdf"
@@ -5597,7 +5647,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -5795,7 +5845,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -6212,7 +6262,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Prado-Vallejos-Lila-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -6322,7 +6372,13 @@
      "hasta": "2027-07-26"
     }
    ],
-   "representacion": [],
+   "representacion": [
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Ica",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YATACO-TORREALVA_22-12-2026.pdf"
+    }
+   ],
    "viajes": []
   },
   {
@@ -6332,7 +6388,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Zegarra-Sanchez-Carlos-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -6398,7 +6454,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Yonz-Veronica-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -6485,7 +6541,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -6521,6 +6577,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Huánuco",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/BETETA-RUBIN_21-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-04",
      "lugar": "Huánuco",
@@ -6650,7 +6711,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Guillen-Valencia-Hector-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -6779,7 +6840,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Lopez-Letona-Heber-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suspendido",
      "desde": "2026-10-06",
@@ -7206,7 +7267,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -7235,6 +7296,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Callao",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GARCIA-HUBY_21-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-17",
      "lugar": "Callao",
@@ -7286,7 +7352,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -7301,6 +7367,16 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Callao",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YALTA-SOTELO_22-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Callao",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YALTA-SOTELO_22-12-2026-1.pdf"
+    },
     {
      "fecha": "2026-10-12",
      "lugar": "Callao",
@@ -7357,6 +7433,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Callao",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/BOBADILLO-GALINDO_21-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-17",
      "lugar": "Callao",
@@ -7460,7 +7541,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -7653,6 +7734,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-21",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GUEVARA-RAMIREZ_21-12-2026.pdf"
+    },
+    {
      "fecha": "2026-10-29",
      "lugar": "Cajamarca",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/GUEVARA-RAMIREZ_29-10-2026.pdf"
@@ -7706,6 +7792,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GONZALES-DELGADO_21-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-17",
      "lugar": "Cajamarca",
@@ -7779,6 +7870,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PAREDES-NAVARRO_21-12-2026.pdf"
+    },
     {
      "fecha": "2026-12-09",
      "lugar": "Cajamarca",
@@ -8293,7 +8389,7 @@
    "foto": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Hirache-Pizarro-Gloria-300x300.png",
    "comisiones": [
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Titular",
      "desde": "2026-08-18",
@@ -8643,7 +8739,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -8672,6 +8768,16 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Áncash",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MARCELO-SALAZAR_21-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-11-12",
+     "lugar": "Áncash",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MARCELO-SALAZAR_12-11-2026.pdf"
+    },
     {
      "fecha": "2026-10-20",
      "lugar": "Áncash",
@@ -8748,6 +8854,21 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-22",
+     "lugar": "Áncash",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/VARAS-SEGUIN_22-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Áncash",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/VARAS-SEGUIN_22-12-2026-1.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Áncash",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/VARAS-SEGUIN_22-12-2026-2.pdf"
+    },
+    {
      "fecha": "2026-09-07",
      "lugar": "Áncash",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/IR_Varas-Daniel_07_09.pdf"
@@ -8790,7 +8911,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -8943,7 +9064,7 @@
      "hasta": "2027-07-26"
     },
     {
-     "organo": "Comisión Bicamenral de Presupuesto y Cuenta General de la República",
+     "organo": "Comisión Bicameral de Presupuesto y Cuenta General de la República",
      "tipo": "Bicameral",
      "cargo": "Suplente",
      "desde": "2026-08-18",
@@ -12805,6 +12926,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-21",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/BONIFAZ-CARMONA_21-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-13",
      "lugar": "Noviembre",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/BONIFAZ-CARMONA_13-11-2026.pdf"
@@ -13183,7 +13309,13 @@
      "hasta": "2027-07-26"
     }
    ],
-   "representacion": [],
+   "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Agosto",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FIGALLO-RIVADENEYRA_21-12-2026.pdf"
+    }
+   ],
    "viajes": []
   },
   {
