@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generado": "2026-12-22",
+  "generado": "2026-12-23",
   "desde": "2026-07-27",
   "fuente": "Registro de visitas del Congreso de la República (wb2server.congreso.gob.pe/regvisitastransparencia)",
   "nota": "Visitas registradas en el ingreso. Se atribuyen a un congresista cuando lo visitan a él o ella o a su despacho (asesores). No se publica el DNI de los visitantes."
  },
  "totales": {
-  "visitas": 99272,
-  "a_despachos": 56087,
+  "visitas": 99424,
+  "a_despachos": 56112,
   "congresistas_con_visitas": 189
  },
  "top_entidades": [
@@ -6657,6 +6657,479 @@
    ]
   },
   {
+   "camara": "D",
+   "nombre": "Benitez Barrionuevo, Jessica",
+   "sigla": "PBG",
+   "total": 718,
+   "al_congresista": 656,
+   "dias": 57,
+   "por_mes": {
+    "2026-08": 35,
+    "2026-09": 471,
+    "2026-10": 55,
+    "2026-11": 88,
+    "2026-12": 69
+   },
+   "top_entidades": [
+    [
+     "ESSALUD",
+     10
+    ],
+    [
+     "ENTIDAD PÚBLICA - ASOCION PERUANA DE FISIOTERAPIA",
+     6
+    ],
+    [
+     "ENTIDAD PÚBLICA - SINDICATO DE FISIOTERAPEUTAS DE ESSALUD",
+     5
+    ],
+    [
+     "MINEDU",
+     5
+    ],
+    [
+     "COLECTIVO OPED",
+     5
+    ],
+    [
+     "OPED",
+     5
+    ],
+    [
+     "MUNICIPALIDAD DE HUALLOPATA",
+     5
+    ],
+    [
+     "CONATPTAAS- CONFEDERACION NACIONAL DE TRABAJADORES PROFE",
+     5
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Eventos y ceremonias",
+     428
+    ],
+    [
+     "Normal",
+     277
+    ],
+    [
+     "Sesión de comisión",
+     9
+    ],
+    [
+     "Mantenimiento",
+     3
+    ],
+    [
+     "Coordinador parlamentario",
+     1
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:04",
+     "salida": "09:39",
+     "visitante": "TELLO AGUIRRE , TEODOMIRO PATRICIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:03",
+     "salida": "09:39",
+     "visitante": "ROCA HUAMANI, GUMERCINDO CARLOS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "15:27",
+     "salida": "16:02",
+     "visitante": "VARGAS ANDONAYRE , FRANCISCO",
+     "entidad": "INDUSTRIAL GORAK",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PARI PARIAPAZA, MARTHA DORIS"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "09:08",
+     "salida": "09:35",
+     "visitante": "PALPA DIAZ, DENISSE FIORELLA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CARNICA CANALES, JUAN EVANGELO"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:25",
+     "salida": "17:21",
+     "visitante": "MORALES DAVILA , MANUEL",
+     "entidad": "",
+     "motivo": "ENTREGA DE DOCUMENTOS",
+     "tipo": "Normal",
+     "anfitrion": "PARI PARIAPAZA, MARTHA DORIS"
+    },
+    {
+     "fecha": "2026-12-16",
+     "hora": "15:57",
+     "salida": "16:20",
+     "visitante": "REYES CARRASCO, NATHALI CIRA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "17:01",
+     "salida": "17:07",
+     "visitante": "BERNABE DOLORES, FIORELLA PATRICIA",
+     "entidad": "ENTIDAD PÚBLICA - ASOCION PERUANA DE FISIOTERAPIA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BERROA MENDIETA, TALIA FLOR"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "16:58",
+     "salida": "17:17",
+     "visitante": "CHACON BARROZ, GERSON",
+     "entidad": "ENTIDAD PÚBLICA - SINDICATO DE FISIOTERAPEUTAS DE ESSALUD",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BERROA MENDIETA, TALIA FLOR"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "15:27",
+     "salida": "16:16",
+     "visitante": "RUIZ POMALAYA, CAMILA AMBAR",
+     "entidad": "COLEGIO QUIMICO FARMACEUTICO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "15:27",
+     "salida": "16:16",
+     "visitante": "SEGOVIA REGALADO, ABNER MARTIN",
+     "entidad": "ENTIDAD PÚBLICA - COLEGIO TECNOLOGO MEDICO DEL PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "15:27",
+     "salida": "16:16",
+     "visitante": "DIAZ ROBLES, ANIBAL MAXIMO",
+     "entidad": "ENTIDAD PÚBLICA - COLEGIO DE QUIMICOS FARMACEUTICOS DEL PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "12:43",
+     "salida": "14:10",
+     "visitante": "PALPA DIAZ, DENISSE FIORELLA",
+     "entidad": "MINSA DGAN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "12:36",
+     "salida": "14:13",
+     "visitante": "PALPA DIAZ, DENISSE FIORELLA",
+     "entidad": "MINSA DGAN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "15:33",
+     "salida": "16:23",
+     "visitante": "PLASENCIA AMOROS, OSCAR ALBERTO",
+     "entidad": "CTE - PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PARI PARIAPAZA, MARTHA DORIS"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:06",
+     "salida": "09:21",
+     "visitante": "ESPINOZA OLMEDO , GIANCARLO DIAGOS TINNI",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "YARO ESPINOZA, RUBEN DARIO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "14:57",
+     "salida": "15:56",
+     "visitante": "VENERO BOCANGEL, EDITH GUADALUPE",
+     "entidad": "ENTIDAD PRIVADA - MINSA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "10:04",
+     "salida": "10:41",
+     "visitante": "REQUENA CANCHANYA, JOSE CARLOS",
+     "entidad": "CREDICOR",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "10:03",
+     "salida": "10:41",
+     "visitante": "MOLINA PRADEL, ERICKSON",
+     "entidad": "BANCO DE CREDITO DEL PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "10:02",
+     "salida": "10:41",
+     "visitante": "CASTELLANOS SANCHEZ, LUIS FERNANDO",
+     "entidad": "BANCO DE CREDITO DEL PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "10:35",
+     "salida": "13:57",
+     "visitante": "LEZAMA DIAZ, FELIX PAUL",
+     "entidad": "ENTIDAD PÚBLICA - AUTORIDAD NACIONAL DEL SERVICIO CIVIL-SERVIR",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:48",
+     "salida": "13:57",
+     "visitante": "DELGADO SOLANO, YONGEL JOSE",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:46",
+     "salida": "13:57",
+     "visitante": "CRUZ ROMERO, EDMUNDO MARTIN",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:45",
+     "salida": "13:57",
+     "visitante": "COHEN MORENO , ISABEL",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:44",
+     "salida": "13:57",
+     "visitante": "NEPO LINARES, EDGARDO",
+     "entidad": "USAID",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:44",
+     "salida": "13:57",
+     "visitante": "CHAVEZ CARRANZA, YESENIA LINA",
+     "entidad": "EMPRENDEDORES SIN LIMITES",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:43",
+     "salida": "13:57",
+     "visitante": "ZAMBRANO JOYA, HANS DENNIS ARTURO",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:42",
+     "salida": "13:57",
+     "visitante": "CACERES MERINO, ROSSANA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:42",
+     "salida": "13:57",
+     "visitante": "MURO ORTIZ, LUZMILA DINET",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:41",
+     "salida": "13:57",
+     "visitante": "ALVA BURGA, GUILLERMO ANTONIO",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:40",
+     "salida": "13:57",
+     "visitante": "PALMA SALINAS, ENRIQUE BRUNO",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:40",
+     "salida": "13:57",
+     "visitante": "QUEPUY IZARRA, MAGDALENA DEL ROSARIO",
+     "entidad": "MINSA",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:39",
+     "salida": "13:57",
+     "visitante": "FLORES VILLEGAS, ROSA ANGELA",
+     "entidad": "SI",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:39",
+     "salida": "13:57",
+     "visitante": "CHAVEZ ALBARRAN, OLGA TERESA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:34",
+     "salida": "13:57",
+     "visitante": "SOYER VERRI , ADRIANA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:33",
+     "salida": "13:57",
+     "visitante": "VILLALOBOS MANRIQUE, OLGA MERCEDES",
+     "entidad": "CONADIS (PRESIDENTA)",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:33",
+     "salida": "13:57",
+     "visitante": "HERNANDEZ MONTALVO, GERMAN CESAR",
+     "entidad": "MINEDU",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:32",
+     "salida": "13:57",
+     "visitante": "TORCELLO ROMERO, YLIANA VIRGINIA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:31",
+     "salida": "13:57",
+     "visitante": "MENDIETA ARESTEGUI, MILAGROS JESSICA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:30",
+     "salida": "13:57",
+     "visitante": "RAMOS CARHUARICRA, CARLOS ENRIQUE",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "09:30",
+     "salida": "13:57",
+     "visitante": "RAMON OJEDA, FABIOLA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
+    }
+   ]
+  },
+  {
    "camara": "S",
    "nombre": "Barragán Coloma, Daniel Hugo",
    "sigla": "PCO",
@@ -7131,479 +7604,6 @@
    ]
   },
   {
-   "camara": "D",
-   "nombre": "Benitez Barrionuevo, Jessica",
-   "sigla": "PBG",
-   "total": 716,
-   "al_congresista": 654,
-   "dias": 56,
-   "por_mes": {
-    "2026-08": 35,
-    "2026-09": 471,
-    "2026-10": 55,
-    "2026-11": 88,
-    "2026-12": 67
-   },
-   "top_entidades": [
-    [
-     "ESSALUD",
-     10
-    ],
-    [
-     "ENTIDAD PÚBLICA - ASOCION PERUANA DE FISIOTERAPIA",
-     6
-    ],
-    [
-     "ENTIDAD PÚBLICA - SINDICATO DE FISIOTERAPEUTAS DE ESSALUD",
-     5
-    ],
-    [
-     "MINEDU",
-     5
-    ],
-    [
-     "COLECTIVO OPED",
-     5
-    ],
-    [
-     "OPED",
-     5
-    ],
-    [
-     "MUNICIPALIDAD DE HUALLOPATA",
-     5
-    ],
-    [
-     "CONATPTAAS- CONFEDERACION NACIONAL DE TRABAJADORES PROFE",
-     5
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Eventos y ceremonias",
-     428
-    ],
-    [
-     "Normal",
-     275
-    ],
-    [
-     "Sesión de comisión",
-     9
-    ],
-    [
-     "Mantenimiento",
-     3
-    ],
-    [
-     "Coordinador parlamentario",
-     1
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "15:27",
-     "salida": "16:02",
-     "visitante": "VARGAS ANDONAYRE , FRANCISCO",
-     "entidad": "INDUSTRIAL GORAK",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PARI PARIAPAZA, MARTHA DORIS"
-    },
-    {
-     "fecha": "2026-12-22",
-     "hora": "09:08",
-     "salida": "09:35",
-     "visitante": "PALPA DIAZ, DENISSE FIORELLA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "CARNICA CANALES, JUAN EVANGELO"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "16:25",
-     "salida": "17:21",
-     "visitante": "MORALES DAVILA , MANUEL",
-     "entidad": "",
-     "motivo": "ENTREGA DE DOCUMENTOS",
-     "tipo": "Normal",
-     "anfitrion": "PARI PARIAPAZA, MARTHA DORIS"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "15:57",
-     "salida": "16:20",
-     "visitante": "REYES CARRASCO, NATHALI CIRA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "17:01",
-     "salida": "17:07",
-     "visitante": "BERNABE DOLORES, FIORELLA PATRICIA",
-     "entidad": "ENTIDAD PÚBLICA - ASOCION PERUANA DE FISIOTERAPIA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BERROA MENDIETA, TALIA FLOR"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "16:58",
-     "salida": "17:17",
-     "visitante": "CHACON BARROZ, GERSON",
-     "entidad": "ENTIDAD PÚBLICA - SINDICATO DE FISIOTERAPEUTAS DE ESSALUD",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BERROA MENDIETA, TALIA FLOR"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:27",
-     "salida": "16:16",
-     "visitante": "RUIZ POMALAYA, CAMILA AMBAR",
-     "entidad": "COLEGIO QUIMICO FARMACEUTICO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:27",
-     "salida": "16:16",
-     "visitante": "SEGOVIA REGALADO, ABNER MARTIN",
-     "entidad": "ENTIDAD PÚBLICA - COLEGIO TECNOLOGO MEDICO DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:27",
-     "salida": "16:16",
-     "visitante": "DIAZ ROBLES, ANIBAL MAXIMO",
-     "entidad": "ENTIDAD PÚBLICA - COLEGIO DE QUIMICOS FARMACEUTICOS DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "12:43",
-     "salida": "14:10",
-     "visitante": "PALPA DIAZ, DENISSE FIORELLA",
-     "entidad": "MINSA DGAN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "12:36",
-     "salida": "14:13",
-     "visitante": "PALPA DIAZ, DENISSE FIORELLA",
-     "entidad": "MINSA DGAN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "15:33",
-     "salida": "16:23",
-     "visitante": "PLASENCIA AMOROS, OSCAR ALBERTO",
-     "entidad": "CTE - PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PARI PARIAPAZA, MARTHA DORIS"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:06",
-     "salida": "09:21",
-     "visitante": "ESPINOZA OLMEDO , GIANCARLO DIAGOS TINNI",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "YARO ESPINOZA, RUBEN DARIO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "14:57",
-     "salida": "15:56",
-     "visitante": "VENERO BOCANGEL, EDITH GUADALUPE",
-     "entidad": "ENTIDAD PRIVADA - MINSA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "10:04",
-     "salida": "10:41",
-     "visitante": "REQUENA CANCHANYA, JOSE CARLOS",
-     "entidad": "CREDICOR",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "10:03",
-     "salida": "10:41",
-     "visitante": "MOLINA PRADEL, ERICKSON",
-     "entidad": "BANCO DE CREDITO DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "10:02",
-     "salida": "10:41",
-     "visitante": "CASTELLANOS SANCHEZ, LUIS FERNANDO",
-     "entidad": "BANCO DE CREDITO DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENRIQUEZ RAMIREZ, RENZON ABEL"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "10:35",
-     "salida": "13:57",
-     "visitante": "LEZAMA DIAZ, FELIX PAUL",
-     "entidad": "ENTIDAD PÚBLICA - AUTORIDAD NACIONAL DEL SERVICIO CIVIL-SERVIR",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:48",
-     "salida": "13:57",
-     "visitante": "DELGADO SOLANO, YONGEL JOSE",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:46",
-     "salida": "13:57",
-     "visitante": "CRUZ ROMERO, EDMUNDO MARTIN",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:45",
-     "salida": "13:57",
-     "visitante": "COHEN MORENO , ISABEL",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:44",
-     "salida": "13:57",
-     "visitante": "NEPO LINARES, EDGARDO",
-     "entidad": "USAID",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:44",
-     "salida": "13:57",
-     "visitante": "CHAVEZ CARRANZA, YESENIA LINA",
-     "entidad": "EMPRENDEDORES SIN LIMITES",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:43",
-     "salida": "13:57",
-     "visitante": "ZAMBRANO JOYA, HANS DENNIS ARTURO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:42",
-     "salida": "13:57",
-     "visitante": "CACERES MERINO, ROSSANA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:42",
-     "salida": "13:57",
-     "visitante": "MURO ORTIZ, LUZMILA DINET",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:41",
-     "salida": "13:57",
-     "visitante": "ALVA BURGA, GUILLERMO ANTONIO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:40",
-     "salida": "13:57",
-     "visitante": "PALMA SALINAS, ENRIQUE BRUNO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:40",
-     "salida": "13:57",
-     "visitante": "QUEPUY IZARRA, MAGDALENA DEL ROSARIO",
-     "entidad": "MINSA",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:39",
-     "salida": "13:57",
-     "visitante": "FLORES VILLEGAS, ROSA ANGELA",
-     "entidad": "SI",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:39",
-     "salida": "13:57",
-     "visitante": "CHAVEZ ALBARRAN, OLGA TERESA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:34",
-     "salida": "13:57",
-     "visitante": "SOYER VERRI , ADRIANA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:33",
-     "salida": "13:57",
-     "visitante": "VILLALOBOS MANRIQUE, OLGA MERCEDES",
-     "entidad": "CONADIS (PRESIDENTA)",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:33",
-     "salida": "13:57",
-     "visitante": "HERNANDEZ MONTALVO, GERMAN CESAR",
-     "entidad": "MINEDU",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:32",
-     "salida": "13:57",
-     "visitante": "TORCELLO ROMERO, YLIANA VIRGINIA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:31",
-     "salida": "13:57",
-     "visitante": "MENDIETA ARESTEGUI, MILAGROS JESSICA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:30",
-     "salida": "13:57",
-     "visitante": "RAMOS CARHUARICRA, CARLOS ENRIQUE",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:30",
-     "salida": "13:57",
-     "visitante": "RAMON OJEDA, FABIOLA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:27",
-     "salida": "13:57",
-     "visitante": "VALENCIA OLIVERA, AUSMENIA",
-     "entidad": "MINEDU",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "09:26",
-     "salida": "13:57",
-     "visitante": "ZAVALETA MEJIA, JESUS LUIS",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - FORO: \"DIA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BENITEZ BARRIONUEVO, JESSICA"
-    }
-   ]
-  },
-  {
    "camara": "S",
    "nombre": "Quito Sarmiento, Bernardo Jaime",
    "sigla": "JP",
@@ -8068,15 +8068,15 @@
    "camara": "D",
    "nombre": "Bazán Calderón, Diego Alonso Fernando",
    "sigla": "RP",
-   "total": 686,
-   "al_congresista": 623,
-   "dias": 64,
+   "total": 687,
+   "al_congresista": 624,
+   "dias": 65,
    "por_mes": {
     "2026-08": 71,
     "2026-09": 244,
     "2026-10": 175,
     "2026-11": 149,
-    "2026-12": 47
+    "2026-12": 48
    },
    "top_entidades": [
     [
@@ -8085,7 +8085,7 @@
     ],
     [
      "GWD SERVICIOS GENERALES S.R.L",
-     6
+     7
     ],
     [
      "SINDICATO REGISTROS PUBLICOS",
@@ -8123,7 +8123,7 @@
     ],
     [
      "Mantenimiento",
-     10
+     11
     ],
     [
      "Coordinador parlamentario",
@@ -8131,6 +8131,16 @@
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:41",
+     "salida": "",
+     "visitante": "CURO VELASQUEZ, CARLOS ALBERTO",
+     "entidad": "GWD SERVICIOS GENERALES S.R.L",
+     "motivo": "MANTENIMIENTO PROGRAMADO",
+     "tipo": "Mantenimiento",
+     "anfitrion": "BAZAN CALDERON, DIEGO ALFONSO FERNANDO"
+    },
     {
      "fecha": "2026-12-22",
      "hora": "11:33",
@@ -8520,16 +8530,6 @@
      "motivo": "MANTENIMIENTO PROGRAMADO",
      "tipo": "Mantenimiento",
      "anfitrion": "DIAZ MENDOZA, ELSY PAOLA"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "15:16",
-     "salida": "17:02",
-     "visitante": "MELENDEZ VICENTE, KAREN LISBETH",
-     "entidad": "POLICLINICO SAN JOSEMARIA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BAZAN CALDERON, DIEGO ALFONSO FERNANDO"
     }
    ]
   },
@@ -11792,16 +11792,16 @@
    "camara": "D",
    "nombre": "Baella Malca, José Isidro",
    "sigla": "RP",
-   "total": 582,
-   "al_congresista": 515,
-   "dias": 58,
+   "total": 585,
+   "al_congresista": 518,
+   "dias": 59,
    "por_mes": {
     "2026-07": 1,
     "2026-08": 25,
     "2026-09": 57,
     "2026-10": 206,
     "2026-11": 177,
-    "2026-12": 116
+    "2026-12": 119
    },
    "top_entidades": [
     [
@@ -11844,10 +11844,40 @@
     ],
     [
      "Normal",
-     232
+     235
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:17",
+     "salida": "",
+     "visitante": "MEDINA RAMIREZ, ESTHER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:11",
+     "salida": "",
+     "visitante": "ZUÑIGA CUCHO , ROBERTO MARTIN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:11",
+     "salida": "",
+     "visitante": "ZAPATA FERNANDEZ , CARLOS ENRIQUE",
+     "entidad": "CORONEL PNP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
+    },
     {
      "fecha": "2026-12-22",
      "hora": "12:48",
@@ -12213,36 +12243,6 @@
      "hora": "14:58",
      "salida": "16:57",
      "visitante": "ALONZO HUAYANAY, BRAICE SAIN",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - ROL DE LA POLICIA NACIONAL EN LA LUCHA CONTRA LA CRIMINALIDAD EXTORCIONES",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "14:58",
-     "salida": "16:57",
-     "visitante": "NIÑO DE GUZMAN BERROCAL DE VASQUEZ, OLGA YOLANDA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - ROL DE LA POLICIA NACIONAL EN LA LUCHA CONTRA LA CRIMINALIDAD EXTORCIONES",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "14:57",
-     "salida": "16:57",
-     "visitante": "SILVA ZARATE, ABEL NAZARENO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "14:57",
-     "salida": "16:57",
-     "visitante": "CALLE VIGO, CESAR DAVID",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - ROL DE LA POLICIA NACIONAL EN LA LUCHA CONTRA LA CRIMINALIDAD EXTORCIONES",
      "tipo": "Eventos y Ceremonias",
@@ -22944,6 +22944,476 @@
   },
   {
    "camara": "D",
+   "nombre": "Marcelo Salazar, José Miguel",
+   "sigla": "AN",
+   "total": 385,
+   "al_congresista": 346,
+   "dias": 65,
+   "por_mes": {
+    "2026-07": 1,
+    "2026-08": 57,
+    "2026-09": 85,
+    "2026-10": 129,
+    "2026-11": 75,
+    "2026-12": 38
+   },
+   "top_entidades": [
+    [
+     "BANCO CENTRAL DE RESERVA",
+     8
+    ],
+    [
+     "MEF",
+     7
+    ],
+    [
+     "SUPERINTENDENCIA NACIONAL DE ADUANAS Y DE ADMINISTRACION TRIBUTARIA - SUNAT",
+     7
+    ],
+    [
+     "MINISTERIO DE TRANSPORTE Y COMUNICACIONES",
+     6
+    ],
+    [
+     "INDECI",
+     6
+    ],
+    [
+     "ENTIDAD PÚBLICA - BCR",
+     5
+    ],
+    [
+     "SINDICATO MINISTERIO DE AGRICULTURA",
+     5
+    ],
+    [
+     "MTC",
+     5
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     332
+    ],
+    [
+     "Sesión de comisión",
+     23
+    ],
+    [
+     "Sesión de comisión diputado",
+     21
+    ],
+    [
+     "Coordinador parlamentario",
+     9
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:15",
+     "salida": "",
+     "visitante": "OLSEN CANDIOTTI, FIORELLA FRANCESCA",
+     "entidad": "INDECOPI",
+     "motivo": "INVITADO SESION DE COMISION",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:11",
+     "salida": "",
+     "visitante": "POZO ASCUÑA , MILAGROS CECILIA",
+     "entidad": "INDECOPI",
+     "motivo": "VISITA PROTOCOLAR",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:10",
+     "salida": "",
+     "visitante": "DELGADO CAPCHA , RODRIGO",
+     "entidad": "INDECOPI",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:03",
+     "salida": "",
+     "visitante": "BASSO WINFFEL, OSCAR ANTONIO",
+     "entidad": "SUPERINTENDENCIA DE BANCA",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:03",
+     "salida": "",
+     "visitante": "OTINIANO ARANDA, WALTER ARMANDO",
+     "entidad": "BANCO CENTRAL DE RESERVA",
+     "motivo": "INVITADO SESION DE COMISION",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:58",
+     "salida": "",
+     "visitante": "NAVARRO BERNAL, CARLOS ANDRES",
+     "entidad": "BCR",
+     "motivo": "INVITADO A EVENTO - PRIMERA SESION EXTRAORDINARIA DE ECONOMIA",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:57",
+     "salida": "",
+     "visitante": "ROJAS BLAS, JHONNY ALBINO",
+     "entidad": "BCR",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:56",
+     "salida": "",
+     "visitante": "VEGA BERNAL , MILTON GONZALO",
+     "entidad": "ENTIDAD PÚBLICA - BANCO CENTRAL DE RESERVA",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:36",
+     "salida": "",
+     "visitante": "ROCA BUIZA, VICTOR ABEL",
+     "entidad": "BANCO CENTRAL DE RESERVA",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:33",
+     "salida": "",
+     "visitante": "BECERRA ECHANDIA , CELSO ADRIAN",
+     "entidad": "SBS",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:28",
+     "salida": "",
+     "visitante": "FERNANDEZ CALVO, LOURDES IVONNE",
+     "entidad": "EL COMERCIO",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:27",
+     "salida": "",
+     "visitante": "ZARATE ROMAN, HUMBERTO CARLOS",
+     "entidad": "SUPERINTENCIA DE BANCA Y SEGUROS",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:24",
+     "salida": "",
+     "visitante": "CUEVA MORALES, CARLOS",
+     "entidad": "SBS",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "08:21",
+     "salida": "",
+     "visitante": "DEL CARPIO FLORES, ALEXANDRA LIZETTE.",
+     "entidad": "SUPERINTENDENCIA DE BANCA Y SEGUROS Y AFP",
+     "motivo": "NORMAL",
+     "tipo": "SESIÓN DE COMISIÓN",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "11:09",
+     "salida": "11:55",
+     "visitante": "VILCAPOMA IGNACIO, JOSE CARLOS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "11:09",
+     "salida": "11:55",
+     "visitante": "PERALES FLORES, ROXANA ELIZABETH",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:04",
+     "salida": "11:20",
+     "visitante": "PALACIOS OBREGON, RUBEN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:03",
+     "salida": "11:20",
+     "visitante": "PALACIOS TANTAS, NICOLE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "15:25",
+     "salida": "16:59",
+     "visitante": "PINTO VALDIVIA, ANA LUCÍA",
+     "entidad": "ASOMIF",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "15:25",
+     "salida": "16:59",
+     "visitante": "MASIAS BARREDA, PAOLA PATRICIA",
+     "entidad": "ASOMIF",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "09:20",
+     "salida": "10:03",
+     "visitante": "GALLARDO GARRATH, MARTIN",
+     "entidad": "MEF",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:54",
+     "salida": "09:52",
+     "visitante": "MAGUIÑA BRACAMONTE, BRUNO ALFONSO",
+     "entidad": "SUPERINTENDENCIA DE BANCA , SEGUROS Y AFP",
+     "motivo": "COORDINADOR PARLAMENTARIO",
+     "tipo": "COORDINADOR PARLAMENTARIO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:36",
+     "salida": "10:02",
+     "visitante": "UCEDA BELOUNIS, DAHLIA ANAIS",
+     "entidad": "ENTIDAD PÚBLICA - ASOCIACION DE ADMINISTRADORAS DE FONDO DE PENSIONES",
+     "motivo": "COORDINADOR PARLAMENTARIO",
+     "tipo": "COORDINADOR PARLAMENTARIO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:34",
+     "salida": "10:02",
+     "visitante": "MENDIETA LUDEÑA, ALBERTO FRANCO",
+     "entidad": "ENTIDAD PÚBLICA - BCR",
+     "motivo": "COORDINADOR PARLAMENTARIO",
+     "tipo": "COORDINADOR PARLAMENTARIO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:34",
+     "salida": "10:06",
+     "visitante": "ARANDA MOSCOL, IVAN",
+     "entidad": "ENTIDAD PÚBLICA - AGAP-AFIN",
+     "motivo": "COORDINADOR PARLAMENTARIO",
+     "tipo": "COORDINADOR PARLAMENTARIO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:27",
+     "salida": "10:03",
+     "visitante": "ROCA BUIZA, VICTOR ABEL",
+     "entidad": "BANCO CENTRAL DE RESERVA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:26",
+     "salida": "10:02",
+     "visitante": "URDAY ZEGARRA, SERGIO JUAN PEDRO",
+     "entidad": "MEF",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:22",
+     "salida": "10:03",
+     "visitante": "ROMERO TINEO, GEENADY",
+     "entidad": "ENTIDAD PÚBLICA - MEF",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:21",
+     "salida": "10:03",
+     "visitante": "PALMI PADILLA , MANUEL FRANCISCO",
+     "entidad": "MINISTERIO DE ECONOMIA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:20",
+     "salida": "10:03",
+     "visitante": "NEYRA LÓPEZ, DOMINGO",
+     "entidad": "MEF",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:20",
+     "salida": "10:03",
+     "visitante": "CALLE CASTRO, ZULEMA ANTUANE",
+     "entidad": "ENTIDAD PÚBLICA - MINISTERIO DE ECONOMIA Y FINANZAS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "08:08",
+     "salida": "09:36",
+     "visitante": "CALLE CASTRO, ZULEMA ANTUANE",
+     "entidad": "MINISTERIO DE ECONOMIA Y FINANZAS",
+     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
+     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "07:52",
+     "salida": "08:13",
+     "visitante": "ROCA BUIZA, VICTOR ABEL",
+     "entidad": "BANCO CENTRAL DE RESERVA DEL PERU",
+     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
+     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-09",
+     "hora": "12:19",
+     "salida": "14:58",
+     "visitante": "VIDAL SECLEN, ABNER BENJAMIN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "15:20",
+     "salida": "16:49",
+     "visitante": "SANTIBAÑEZ GARCIA, CARLOS ALONSO",
+     "entidad": "ORGANISMO ESPECIALIZADO PARA LAS CONTRATACIONES PUBLICAS EFICIENTES - OECE",
+     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
+     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "15:08",
+     "salida": "16:39",
+     "visitante": "ROCA BUIZA, VICTOR ABEL",
+     "entidad": "",
+     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
+     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-04",
+     "hora": "17:05",
+     "salida": "17:20",
+     "visitante": "RUIZ NICOLAS, NICOLE LUANA",
+     "entidad": "ENTIDAD PRIVADA - ARQUIMUEBLES PERU SAC",
+     "motivo": "VISITA TÉCNICA",
+     "tipo": "Normal",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "13:09",
+     "salida": "14:34",
+     "visitante": "DAVILA BARBARAN, ANDRES",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-11-30",
+     "hora": "12:55",
+     "salida": "15:08",
+     "visitante": "CASTRO LOPEZ, JOE DANIEL",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "12:38",
+     "salida": "13:57",
+     "visitante": "NORIEGA BARRON, HELI MISAEL",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Varas Seguin, Daniel Jefferson",
    "sigla": "JP",
    "total": 371,
@@ -23400,476 +23870,6 @@
      "motivo": "INVITADO A EVENTO - CEREMONIA:\"RECONOCIMIENTO A LOS LICENCIADOS DE LAS FUERZAS ARMADAS Y ENTREGA DE DIPLOMAS\"",
      "tipo": "Eventos y Ceremonias",
      "anfitrion": "VARAS SEGUIN, DANIEL JEFFERSON"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Marcelo Salazar, José Miguel",
-   "sigla": "AN",
-   "total": 371,
-   "al_congresista": 332,
-   "dias": 64,
-   "por_mes": {
-    "2026-07": 1,
-    "2026-08": 57,
-    "2026-09": 85,
-    "2026-10": 129,
-    "2026-11": 75,
-    "2026-12": 24
-   },
-   "top_entidades": [
-    [
-     "MEF",
-     7
-    ],
-    [
-     "SUPERINTENDENCIA NACIONAL DE ADUANAS Y DE ADMINISTRACION TRIBUTARIA - SUNAT",
-     7
-    ],
-    [
-     "BANCO CENTRAL DE RESERVA",
-     6
-    ],
-    [
-     "MINISTERIO DE TRANSPORTE Y COMUNICACIONES",
-     6
-    ],
-    [
-     "INDECI",
-     6
-    ],
-    [
-     "ENTIDAD PÚBLICA - BCR",
-     5
-    ],
-    [
-     "SINDICATO MINISTERIO DE AGRICULTURA",
-     5
-    ],
-    [
-     "MTC",
-     5
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     332
-    ],
-    [
-     "Sesión de comisión diputado",
-     21
-    ],
-    [
-     "Coordinador parlamentario",
-     9
-    ],
-    [
-     "Sesión de comisión",
-     9
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "11:09",
-     "salida": "11:55",
-     "visitante": "VILCAPOMA IGNACIO, JOSE CARLOS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "11:09",
-     "salida": "11:55",
-     "visitante": "PERALES FLORES, ROXANA ELIZABETH",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "10:04",
-     "salida": "11:20",
-     "visitante": "PALACIOS OBREGON, RUBEN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "10:03",
-     "salida": "11:20",
-     "visitante": "PALACIOS TANTAS, NICOLE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "15:25",
-     "salida": "16:59",
-     "visitante": "PINTO VALDIVIA, ANA LUCÍA",
-     "entidad": "ASOMIF",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "15:25",
-     "salida": "16:59",
-     "visitante": "MASIAS BARREDA, PAOLA PATRICIA",
-     "entidad": "ASOMIF",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "09:20",
-     "salida": "10:03",
-     "visitante": "GALLARDO GARRATH, MARTIN",
-     "entidad": "MEF",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:54",
-     "salida": "09:52",
-     "visitante": "MAGUIÑA BRACAMONTE, BRUNO ALFONSO",
-     "entidad": "SUPERINTENDENCIA DE BANCA , SEGUROS Y AFP",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:36",
-     "salida": "10:02",
-     "visitante": "UCEDA BELOUNIS, DAHLIA ANAIS",
-     "entidad": "ENTIDAD PÚBLICA - ASOCIACION DE ADMINISTRADORAS DE FONDO DE PENSIONES",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:34",
-     "salida": "10:02",
-     "visitante": "MENDIETA LUDEÑA, ALBERTO FRANCO",
-     "entidad": "ENTIDAD PÚBLICA - BCR",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:34",
-     "salida": "10:06",
-     "visitante": "ARANDA MOSCOL, IVAN",
-     "entidad": "ENTIDAD PÚBLICA - AGAP-AFIN",
-     "motivo": "COORDINADOR PARLAMENTARIO",
-     "tipo": "COORDINADOR PARLAMENTARIO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:27",
-     "salida": "10:03",
-     "visitante": "ROCA BUIZA, VICTOR ABEL",
-     "entidad": "BANCO CENTRAL DE RESERVA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:26",
-     "salida": "10:02",
-     "visitante": "URDAY ZEGARRA, SERGIO JUAN PEDRO",
-     "entidad": "MEF",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:22",
-     "salida": "10:03",
-     "visitante": "ROMERO TINEO, GEENADY",
-     "entidad": "ENTIDAD PÚBLICA - MEF",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:21",
-     "salida": "10:03",
-     "visitante": "PALMI PADILLA , MANUEL FRANCISCO",
-     "entidad": "MINISTERIO DE ECONOMIA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:20",
-     "salida": "10:03",
-     "visitante": "NEYRA LÓPEZ, DOMINGO",
-     "entidad": "MEF",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:20",
-     "salida": "10:03",
-     "visitante": "CALLE CASTRO, ZULEMA ANTUANE",
-     "entidad": "ENTIDAD PÚBLICA - MINISTERIO DE ECONOMIA Y FINANZAS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "08:08",
-     "salida": "09:36",
-     "visitante": "CALLE CASTRO, ZULEMA ANTUANE",
-     "entidad": "MINISTERIO DE ECONOMIA Y FINANZAS",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "07:52",
-     "salida": "08:13",
-     "visitante": "ROCA BUIZA, VICTOR ABEL",
-     "entidad": "BANCO CENTRAL DE RESERVA DEL PERU",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-09",
-     "hora": "12:19",
-     "salida": "14:58",
-     "visitante": "VIDAL SECLEN, ABNER BENJAMIN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "15:20",
-     "salida": "16:49",
-     "visitante": "SANTIBAÑEZ GARCIA, CARLOS ALONSO",
-     "entidad": "ORGANISMO ESPECIALIZADO PARA LAS CONTRATACIONES PUBLICAS EFICIENTES - OECE",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "15:08",
-     "salida": "16:39",
-     "visitante": "ROCA BUIZA, VICTOR ABEL",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-04",
-     "hora": "17:05",
-     "salida": "17:20",
-     "visitante": "RUIZ NICOLAS, NICOLE LUANA",
-     "entidad": "ENTIDAD PRIVADA - ARQUIMUEBLES PERU SAC",
-     "motivo": "VISITA TÉCNICA",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "13:09",
-     "salida": "14:34",
-     "visitante": "DAVILA BARBARAN, ANDRES",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-30",
-     "hora": "12:55",
-     "salida": "15:08",
-     "visitante": "CASTRO LOPEZ, JOE DANIEL",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:38",
-     "salida": "13:57",
-     "visitante": "NORIEGA BARRON, HELI MISAEL",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:38",
-     "salida": "13:57",
-     "visitante": "ORTIZ TORRES, JAVIER WALTER",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:38",
-     "salida": "13:57",
-     "visitante": "SANTOS ESPARZA, EDWIN FRANCK",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:38",
-     "salida": "13:57",
-     "visitante": "ROMERO PONTE, LEONCIO HERMILIO",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "13:06",
-     "salida": "13:57",
-     "visitante": "LOPEZ SEVILLANO, GERONIMO",
-     "entidad": "SINDICATO DE LA CGTP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "13:06",
-     "salida": "14:00",
-     "visitante": "MELENDEZ ARISTA, GEIDY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:42",
-     "salida": "14:53",
-     "visitante": "SOSA VALLE, JUAN CARLOS",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:42",
-     "salida": "14:53",
-     "visitante": "GANIKO MATSUMURA, GUSTAVO ALBERTO",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:42",
-     "salida": "14:53",
-     "visitante": "HUARCA GARAY, ROY FRANZ",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:42",
-     "salida": "14:53",
-     "visitante": "NAJARRO CHUCHON, RICARDO",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:42",
-     "salida": "14:54",
-     "visitante": "HERRADA VARGAS, RAFAEL FRANCISCO",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:42",
-     "salida": "14:54",
-     "visitante": "MARTINEZ ORTIZ, ARTURO MANUEL",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:33",
-     "salida": "14:54",
-     "visitante": "SEGURA VASI, ALONSO ARTURO",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "13:27",
-     "salida": "14:37",
-     "visitante": "ROCA BUIZA, VICTOR ABEL",
-     "entidad": "",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "13:26",
-     "salida": "14:51",
-     "visitante": "SANTIBAÑEZ GARCIA, CARLOS ALONSO",
-     "entidad": "ORGANISMO ESPECIALIZADO PARA LAS CONTRATACIONES PUBLICAS EFICIENTES - OECE",
-     "motivo": "INVITADO A SESIÓN DE COMISIÓN",
-     "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
-     "anfitrion": "MARCELO SALAZAR, JOSE MIGUEL"
     }
    ]
   },
@@ -25278,15 +25278,15 @@
    "camara": "S",
    "nombre": "Yamashiro Oré, Rafael Gustavo",
    "sigla": "FP",
-   "total": 346,
+   "total": 348,
    "al_congresista": 328,
-   "dias": 44,
+   "dias": 45,
    "por_mes": {
     "2026-08": 4,
     "2026-09": 23,
     "2026-10": 217,
     "2026-11": 84,
-    "2026-12": 18
+    "2026-12": 20
    },
    "top_entidades": [
     [
@@ -25325,7 +25325,7 @@
    "top_tipos": [
     [
      "Normal",
-     229
+     231
     ],
     [
      "Eventos y ceremonias",
@@ -25337,6 +25337,26 @@
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:18",
+     "salida": "",
+     "visitante": "QUISPE PEVE, WILMER WILTON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ORTEGA MIRANDA, SILVIA MIRIAM"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:17",
+     "salida": "",
+     "visitante": "QUISPE PEREZ, PEDRO ROBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ORTEGA MIRANDA, SILVIA MIRIAM"
+    },
     {
      "fecha": "2026-12-22",
      "hora": "15:38",
@@ -25712,26 +25732,6 @@
      "hora": "09:51",
      "salida": "12:56",
      "visitante": "CANCHIHUAMAN LUCEN, AMPARO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - CONFERENCIA NACIONAL MUJER EMPRENDEDORA Y EMPRESARIA WARMI TINKUY",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "YAMASHIRO ORE, RAFAEL GUSTAVO"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "09:50",
-     "salida": "12:56",
-     "visitante": "HUAMAN RAMOS, CHRISTIAN",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - CONFERENCIA NACIONAL: \"MUJER EMPRENDEDORA Y EMPRESARIA - WARMI TINKUY\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "YAMASHIRO ORE, RAFAEL GUSTAVO"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "09:47",
-     "salida": "12:56",
-     "visitante": "BAZAN DEZA, JUANA MARIA",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - CONFERENCIA NACIONAL MUJER EMPRENDEDORA Y EMPRESARIA WARMI TINKUY",
      "tipo": "Eventos y Ceremonias",
@@ -41938,6 +41938,464 @@
   },
   {
    "camara": "D",
+   "nombre": "Manay Pillaca, Alejandro José",
+   "sigla": "JP",
+   "total": 221,
+   "al_congresista": 86,
+   "dias": 50,
+   "por_mes": {
+    "2026-07": 1,
+    "2026-08": 28,
+    "2026-09": 67,
+    "2026-10": 56,
+    "2026-11": 37,
+    "2026-12": 32
+   },
+   "top_entidades": [
+    [
+     "ENTIDAD PÚBLICA - MUNICIPALIDAD DE CENTRO POBLADO DE POMACOCHA - AYACUCHO",
+     6
+    ],
+    [
+     "REPRESENTANTE DE LOS PROFESORES",
+     5
+    ],
+    [
+     "FENDUP",
+     3
+    ],
+    [
+     "COLEGIO ODONTOLOGICO DEL PERU",
+     3
+    ],
+    [
+     "SINTRA RENIEC",
+     3
+    ],
+    [
+     "FEDERACION MINERA",
+     3
+    ],
+    [
+     "FRENTE UNICO MAGISTERIAL",
+     3
+    ],
+    [
+     "ENTIDAD PÚBLICA - FENATBISSA, TRABAJADORES CAS COVID",
+     3
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     221
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:38",
+     "salida": "",
+     "visitante": "DURAND VILLA, CECILIA JACINTA",
+     "entidad": "FADEMACOP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:55",
+     "salida": "12:06",
+     "visitante": "SANTY RAMOS, LEOPOLDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:54",
+     "salida": "12:06",
+     "visitante": "HUYHUA HUAMANI, SEGUNDO SANTOS",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE UPAHUACHO - AYACUCHO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:53",
+     "salida": "12:06",
+     "visitante": "SANTI MALDONADO, RAUL FRIOLAN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:53",
+     "salida": "12:06",
+     "visitante": "HUALLANI RAMOS , BACILIO FERNAN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "15:55",
+     "salida": "16:13",
+     "visitante": "GUILLEN RETAMOZO , REY SIXTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GAMANIEL ANAYA, ROXANA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:45",
+     "salida": "10:46",
+     "visitante": "EYZAGUIRRE CONTRERAS, LUISA ELENA",
+     "entidad": "SUTESAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:37",
+     "salida": "10:46",
+     "visitante": "MENDOZA CARUZO, JORGE ANTONIO",
+     "entidad": "FRENTE UNITARIO LOS PUEBLOS DEL PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:37",
+     "salida": "10:46",
+     "visitante": "GUARDIA RENE, ESTHER GABRIELA",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:37",
+     "salida": "10:46",
+     "visitante": "MIRONES MENDOZA, ALEJANDRO MARTIN",
+     "entidad": "COPERACCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:58",
+     "salida": "15:10",
+     "visitante": "MAMANI HUANCA, TERESA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:51",
+     "salida": "15:28",
+     "visitante": "GOMEZ ROJAS, FIDENCIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:28",
+     "salida": "15:10",
+     "visitante": "CHANCOS LLOCCLLA, MARTIN ENRIQUE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:28",
+     "salida": "15:10",
+     "visitante": "TINEO BODAJOZ, VICTOR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:27",
+     "salida": "15:10",
+     "visitante": "APAICO DE GOMEZ, JUANA FRANCISCA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:27",
+     "salida": "15:10",
+     "visitante": "JORGE YARANGA , JOHNNY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:27",
+     "salida": "15:10",
+     "visitante": "ALFARO GOMEZ, CLOTILDE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "14:26",
+     "salida": "15:10",
+     "visitante": "PALOMINO SIANCAS, NANCY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "16:17",
+     "salida": "16:49",
+     "visitante": "QUINTANILLA GOMEZ, GUIDO",
+     "entidad": "ANACOPRE",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "15:35",
+     "salida": "16:32",
+     "visitante": "NOVOA JARA, RAFAEL FERNANDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ACHALMA MENDOZA, ELMER EDISON"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "14:02",
+     "salida": "16:04",
+     "visitante": "PANTA CHUNGA , MARY INOCENCIA",
+     "entidad": "SI",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:51",
+     "salida": "14:19",
+     "visitante": "ROBLES CARRION, ELOY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:51",
+     "salida": "14:07",
+     "visitante": "REQUENA FLORES, RIGO FELIX",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:50",
+     "salida": "14:07",
+     "visitante": "CARCAUSTO QUISPE, CARLOS",
+     "entidad": "FENDUP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:50",
+     "salida": "14:07",
+     "visitante": "Peña Martinez, Pablo",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:50",
+     "salida": "14:19",
+     "visitante": "BOBADILLA CORNELIO, JUANA",
+     "entidad": "FENDUP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:49",
+     "salida": "14:07",
+     "visitante": "QUISPE NEYRA, JUAN IGNACIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:49",
+     "salida": "14:07",
+     "visitante": "SANTOS FLORES, TEODOMIRO",
+     "entidad": "ENTIDAD PÚBLICA - FENDUP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:49",
+     "salida": "14:07",
+     "visitante": "SIFUENTES MONTES, AYAX MANUEL",
+     "entidad": "FENDUP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:48",
+     "salida": "14:07",
+     "visitante": "ALBURQUEQUE LAPOUBLE, EVARISTO JOSE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:48",
+     "salida": "14:07",
+     "visitante": "LANDA MACHERO, VICOR MANUEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE NAJARRO, RENAN"
+    },
+    {
+     "fecha": "2026-12-01",
+     "hora": "09:59",
+     "salida": "10:05",
+     "visitante": "GARNIQUE CHUMIOQUE, WALTER",
+     "entidad": "SERMAX",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GAMANIEL ANAYA, ROXANA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "14:25",
+     "salida": "15:03",
+     "visitante": "CASIANO POLO, EDUARDO ROLANDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "14:24",
+     "salida": "15:03",
+     "visitante": "RAMOS SILVA , MAXIMO TEODORO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "14:23",
+     "salida": "15:03",
+     "visitante": "SOTOMAYOR QUIROZ, SEBASTIAN DAID",
+     "entidad": "SERPOST",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "14:23",
+     "salida": "15:03",
+     "visitante": "RIMARACHIN OLIVERA, GUSTAVO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "14:22",
+     "salida": "15:03",
+     "visitante": "FRANCIA VEGA, FRANCISCO ASIS",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "16:55",
+     "salida": "17:02",
+     "visitante": "AMORIN CARTOLIN, CARMEN ROSA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "16:54",
+     "salida": "17:02",
+     "visitante": "CHATI PEREZ, VICTOR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "16:54",
+     "salida": "17:02",
+     "visitante": "ORTEGA ROJAS, JUDITH CAROLA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Zeballos Aponte, Jorge Arturo",
    "sigla": "RP",
    "total": 221,
@@ -42395,464 +42853,6 @@
      "motivo": "INVITADO A EVENTO - DIA DEL PERUANO EN EL EXTRANJERO",
      "tipo": "Eventos y Ceremonias",
      "anfitrion": "ZEBALLOS APONTE, JORGE ARTURO"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Manay Pillaca, Alejandro José",
-   "sigla": "JP",
-   "total": 220,
-   "al_congresista": 86,
-   "dias": 49,
-   "por_mes": {
-    "2026-07": 1,
-    "2026-08": 28,
-    "2026-09": 67,
-    "2026-10": 56,
-    "2026-11": 37,
-    "2026-12": 31
-   },
-   "top_entidades": [
-    [
-     "ENTIDAD PÚBLICA - MUNICIPALIDAD DE CENTRO POBLADO DE POMACOCHA - AYACUCHO",
-     6
-    ],
-    [
-     "REPRESENTANTE DE LOS PROFESORES",
-     5
-    ],
-    [
-     "FENDUP",
-     3
-    ],
-    [
-     "COLEGIO ODONTOLOGICO DEL PERU",
-     3
-    ],
-    [
-     "SINTRA RENIEC",
-     3
-    ],
-    [
-     "FEDERACION MINERA",
-     3
-    ],
-    [
-     "FRENTE UNICO MAGISTERIAL",
-     3
-    ],
-    [
-     "ENTIDAD PÚBLICA - FENATBISSA, TRABAJADORES CAS COVID",
-     3
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     220
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "10:55",
-     "salida": "12:06",
-     "visitante": "SANTY RAMOS, LEOPOLDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "10:54",
-     "salida": "12:06",
-     "visitante": "HUYHUA HUAMANI, SEGUNDO SANTOS",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE UPAHUACHO - AYACUCHO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "10:53",
-     "salida": "12:06",
-     "visitante": "SANTI MALDONADO, RAUL FRIOLAN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "10:53",
-     "salida": "12:06",
-     "visitante": "HUALLANI RAMOS , BACILIO FERNAN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:55",
-     "salida": "16:13",
-     "visitante": "GUILLEN RETAMOZO , REY SIXTO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GAMANIEL ANAYA, ROXANA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:45",
-     "salida": "10:46",
-     "visitante": "EYZAGUIRRE CONTRERAS, LUISA ELENA",
-     "entidad": "SUTESAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:37",
-     "salida": "10:46",
-     "visitante": "MENDOZA CARUZO, JORGE ANTONIO",
-     "entidad": "FRENTE UNITARIO LOS PUEBLOS DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:37",
-     "salida": "10:46",
-     "visitante": "GUARDIA RENE, ESTHER GABRIELA",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:37",
-     "salida": "10:46",
-     "visitante": "MIRONES MENDOZA, ALEJANDRO MARTIN",
-     "entidad": "COPERACCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:58",
-     "salida": "15:10",
-     "visitante": "MAMANI HUANCA, TERESA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:51",
-     "salida": "15:28",
-     "visitante": "GOMEZ ROJAS, FIDENCIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:28",
-     "salida": "15:10",
-     "visitante": "CHANCOS LLOCCLLA, MARTIN ENRIQUE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:28",
-     "salida": "15:10",
-     "visitante": "TINEO BODAJOZ, VICTOR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:27",
-     "salida": "15:10",
-     "visitante": "APAICO DE GOMEZ, JUANA FRANCISCA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:27",
-     "salida": "15:10",
-     "visitante": "JORGE YARANGA , JOHNNY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:27",
-     "salida": "15:10",
-     "visitante": "ALFARO GOMEZ, CLOTILDE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "14:26",
-     "salida": "15:10",
-     "visitante": "PALOMINO SIANCAS, NANCY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "16:17",
-     "salida": "16:49",
-     "visitante": "QUINTANILLA GOMEZ, GUIDO",
-     "entidad": "ANACOPRE",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "15:35",
-     "salida": "16:32",
-     "visitante": "NOVOA JARA, RAFAEL FERNANDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ACHALMA MENDOZA, ELMER EDISON"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "14:02",
-     "salida": "16:04",
-     "visitante": "PANTA CHUNGA , MARY INOCENCIA",
-     "entidad": "SI",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:51",
-     "salida": "14:19",
-     "visitante": "ROBLES CARRION, ELOY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:51",
-     "salida": "14:07",
-     "visitante": "REQUENA FLORES, RIGO FELIX",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:50",
-     "salida": "14:07",
-     "visitante": "CARCAUSTO QUISPE, CARLOS",
-     "entidad": "FENDUP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:50",
-     "salida": "14:07",
-     "visitante": "Peña Martinez, Pablo",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:50",
-     "salida": "14:19",
-     "visitante": "BOBADILLA CORNELIO, JUANA",
-     "entidad": "FENDUP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:49",
-     "salida": "14:07",
-     "visitante": "QUISPE NEYRA, JUAN IGNACIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:49",
-     "salida": "14:07",
-     "visitante": "SANTOS FLORES, TEODOMIRO",
-     "entidad": "ENTIDAD PÚBLICA - FENDUP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:49",
-     "salida": "14:07",
-     "visitante": "SIFUENTES MONTES, AYAX MANUEL",
-     "entidad": "FENDUP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:48",
-     "salida": "14:07",
-     "visitante": "ALBURQUEQUE LAPOUBLE, EVARISTO JOSE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:48",
-     "salida": "14:07",
-     "visitante": "LANDA MACHERO, VICOR MANUEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE NAJARRO, RENAN"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "09:59",
-     "salida": "10:05",
-     "visitante": "GARNIQUE CHUMIOQUE, WALTER",
-     "entidad": "SERMAX",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GAMANIEL ANAYA, ROXANA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:25",
-     "salida": "15:03",
-     "visitante": "CASIANO POLO, EDUARDO ROLANDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:24",
-     "salida": "15:03",
-     "visitante": "RAMOS SILVA , MAXIMO TEODORO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:23",
-     "salida": "15:03",
-     "visitante": "SOTOMAYOR QUIROZ, SEBASTIAN DAID",
-     "entidad": "SERPOST",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:23",
-     "salida": "15:03",
-     "visitante": "RIMARACHIN OLIVERA, GUSTAVO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "14:22",
-     "salida": "15:03",
-     "visitante": "FRANCIA VEGA, FRANCISCO ASIS",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "16:55",
-     "salida": "17:02",
-     "visitante": "AMORIN CARTOLIN, CARMEN ROSA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "16:54",
-     "salida": "17:02",
-     "visitante": "CHATI PEREZ, VICTOR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "16:54",
-     "salida": "17:02",
-     "visitante": "ORTEGA ROJAS, JUDITH CAROLA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "16:54",
-     "salida": "17:02",
-     "visitante": "SALAS CONDOUCUYA, JHON NAZARIO",
-     "entidad": "S/I",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MANAY PILLACA, ALEJANDRO JOSE"
     }
    ]
   },
@@ -63588,16 +63588,16 @@
    "camara": "S",
    "nombre": "Rospigliosi Capurro, Fernando Miguel",
    "sigla": "FP",
-   "total": 127,
-   "al_congresista": 121,
-   "dias": 31,
+   "total": 128,
+   "al_congresista": 122,
+   "dias": 32,
    "por_mes": {
     "2026-07": 1,
     "2026-08": 1,
     "2026-09": 5,
     "2026-10": 56,
     "2026-11": 23,
-    "2026-12": 41
+    "2026-12": 42
    },
    "top_entidades": [
     [
@@ -63636,7 +63636,7 @@
    "top_tipos": [
     [
      "Normal",
-     97
+     98
     ],
     [
      "Eventos y ceremonias",
@@ -63648,6 +63648,16 @@
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:08",
+     "salida": "09:20",
+     "visitante": "MUÑOZ SANDOVAL, VANIA MELISSA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ROSPIGLIOSI CAPURRO, FERNANDO MIGUEL"
+    },
     {
      "fecha": "2026-12-17",
      "hora": "14:26",
@@ -64037,16 +64047,6 @@
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "ROSPIGLIOSI CAPURRO, FERNANDO MIGUEL"
-    },
-    {
-     "fecha": "2026-12-01",
-     "hora": "10:14",
-     "salida": "11:14",
-     "visitante": "LUCIONI STRUQUE, GUIDO RODRIGO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ROSPIGLIOSI CAPURRO, FERNANDO MIGUEL"
     }
    ]
   },
@@ -64054,16 +64054,16 @@
    "camara": "D",
    "nombre": "Revilla Villanueva, César Manuel",
    "sigla": "FP",
-   "total": 124,
+   "total": 125,
    "al_congresista": 109,
-   "dias": 31,
+   "dias": 32,
    "por_mes": {
     "2026-07": 16,
     "2026-08": 50,
     "2026-09": 35,
     "2026-10": 15,
     "2026-11": 5,
-    "2026-12": 3
+    "2026-12": 4
    },
    "top_entidades": [
     [
@@ -64102,10 +64102,20 @@
    "top_tipos": [
     [
      "Normal",
-     124
+     125
     ]
    ],
    "ultimas": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "09:41",
+     "salida": "",
+     "visitante": "CALVO DIAZ, LUIS GUILLERMO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINARIO RODRIGUEZ, MARIA BEATRIZ"
+    },
     {
      "fecha": "2026-12-10",
      "hora": "12:14",
@@ -64491,16 +64501,6 @@
      "hora": "16:16",
      "salida": "16:47",
      "visitante": "BAUTISTA VARGAS, ADRIANA LUCIA",
-     "entidad": "COLEGIO ODONTOLOGICO DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "REVILLA VILLANUEVA, CESAR MANUEL"
-    },
-    {
-     "fecha": "2026-09-14",
-     "hora": "16:15",
-     "salida": "16:47",
-     "visitante": "ESTELA LA ROSA, JOSE GUILLERMO",
      "entidad": "COLEGIO ODONTOLOGICO DEL PERU",
      "motivo": "NORMAL",
      "tipo": "Normal",
