@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generado": "2026-12-23",
+  "generado": "2026-12-24",
   "periodo": "2026-2031",
   "instalacion": "2026-07-27",
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
   "proyectos": 1310,
-  "leyes": 27,
+  "leyes": 30,
   "congresistas": 190
  },
  "camaras": {
@@ -216,14 +216,13 @@
   "S": {
    "nombre": "Senado",
    "proyectos": 63,
-   "leyes": 18,
+   "leyes": 21,
    "archivados": 0,
    "por_estado": {
-    "EN COMISIÓN": 38,
+    "EN COMISIÓN": 39,
     "Publicada en el Diario Oficial El Peruano": 17,
-    "Orden del Día": 3,
-    "APROBADO": 3,
-    "AUTÓGRAFA": 1,
+    "AUTÓGRAFA": 4,
+    "APROBADO": 2,
     "Retirado por su Autor": 1
    },
    "por_mes": {
@@ -26091,7 +26090,7 @@
    "camara": "S",
    "fecha": "2026-12-11",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY QUE MODIFICA LA LEY 30580 PARA GARANTIZAR LA CONTINUIDAD DE LA CADENA LOGÍSTICA Y FACILITAR EL CABOTAJE MARÍTIMO EN SITUACIONES DE EMERGENCIA",
-   "estado": "Orden del Día",
+   "estado": "APROBADO",
    "agenda": "Otros",
    "proponente": "Cámara de Diputados",
    "com": [
@@ -26124,7 +26123,7 @@
    "camara": "S",
    "fecha": "2026-12-11",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY QUE MODIFICA LA LEY DEL IMPUESTO A LA RENTA",
-   "estado": "APROBADO",
+   "estado": "AUTÓGRAFA",
    "agenda": "Finanzas públicas y presupuesto",
    "proponente": "Cámara de Diputados",
    "com": [
@@ -26136,7 +26135,7 @@
    "camara": "S",
    "fecha": "2026-12-10",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY QUE DISPONE LA APLICACIÓN DE LA CLÁUSULA DE EXCEPCIÓN A LAS REGLAS MACROFISCALES DEL SECTOR PÚBLICO NO FINANCIERO Y DISPONE SU RETORNO GRADUA",
-   "estado": "APROBADO",
+   "estado": "AUTÓGRAFA",
    "agenda": "Inversión, empleo y competitividad",
    "proponente": "Cámara de Diputados",
    "com": [
@@ -26172,7 +26171,7 @@
    "camara": "S",
    "fecha": "2026-12-10",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY QUE AUTORIZA EL AUMENTO DE LA CUOTA DEL PERÚ EN EL FONDO MONETARIO INTERNACIONAL",
-   "estado": "APROBADO",
+   "estado": "AUTÓGRAFA",
    "agenda": "Finanzas públicas y presupuesto",
    "proponente": "Cámara de Diputados",
    "com": [
@@ -26277,7 +26276,7 @@
    "camara": "S",
    "fecha": "2026-12-01",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY QUE PROMUEVE LA ENTREGA VOLUNTARIA DE ARMAS DE FUEGO ILEGALES O IRREGULARES DE USO CIVIL Y DE ARMAS DE FUEGO DE USO POLICIAL O MILITAR, MUNICIONES, EXPLOSIVOS Y GRANADAS, A FIN DE CONTRIBUIR AL FORTALECIMIENTO DE LA SEGURIDAD CIUDADANA",
-   "estado": "Orden del Día",
+   "estado": "APROBADO",
    "agenda": "Seguridad y Estado de derecho",
    "proponente": "Cámara de Diputados",
    "com": [
@@ -26394,7 +26393,7 @@
    "camara": "S",
    "fecha": "2026-11-17",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS – PROYECTO DE LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, Y DEROGA LA LEY 32104, LEY QUE PRECISA LA APLICACIÓN DEL PÁRRAFO SEGUNDO DEL ARTÍCULO 84 DEL CÓDIGO PENAL, MODIFICADO POR LA LEY 31751, LEY QUE MODIFICA EL CÓDIGO PENAL Y EL NUEVO CÓDIGO PROCESAL PENAL PARA MODIFICAR LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN, A FIN DE ESTABLECER UN LÍMITE PROPORCIONAL A LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN DE LA ACCIÓN PENAL",
-   "estado": "Orden del Día",
+   "estado": "EN COMISIÓN",
    "agenda": "Inclusión y protección social",
    "proponente": "Cámara de Diputados",
    "com": [
