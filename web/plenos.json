@@ -16,7 +16,7 @@
        "si": 10
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "sin_resp": 1,
        "ausente": 3
       },
@@ -38,9 +38,6 @@
       "RP": {
        "ausente": 1,
        "si": 14
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -49,10 +46,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "abst",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSAXSLSSSSSSSSSSASASSSSSLSASSSSSSSSSLLSSSLSSSSSSANSASSSRALSSSSNASSSSXALSSSSSSLSSXSXSSASSSLXLSLSSS-SSSXLSSSLSSSSASSASLSSSSASSSSS"
+     "votos": "SSSSSAXSLSSSSSSSSSSASASSSSSLSASSSSSSSSSLLSSSLSSSSSSANSASSSRALSSSSNASSSSXALSSSSSSLSSXSXSSASSSLXLSLSSS-SSSXLSSSLSSSSASSASLSSSSASSSSS"
     },
     {
      "id": "D-20261211-1233",
@@ -69,7 +65,7 @@
        "ausente": 1
       },
       "FP": {
-       "no": 39,
+       "no": 40,
        "ausente": 1
       },
       "JP": {
@@ -89,9 +85,6 @@
       "RP": {
        "no": 13,
        "ausente": 2
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -100,10 +93,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NSSNSSNNNSNNNSNNNSSSSNSNNNLXXLSNSNNNSSSSSXNSNSNLSXSXSSSASNXSNSNSSSSSSNSXNSNSSNNNNNSXLNNLLXNLSSXXNSN-NNNXSNNLSLNSNLNSSNSNXNNSNNNNS"
+     "votos": "NNSSNSSNNNSNNNSNNNSSSSNSNNNLXXLSNSNNNSSSSSXNSNSNLSXSXSSSASNXSNSNSSSSSSNSXNSNSSNNNNNSXLNNLLXNLSSXXNSN-NNNXSNNLSLNSNLNSSNSNXNNSNNNNS"
     },
     {
      "id": "D-20261211-1117",
@@ -119,7 +111,7 @@
        "ausente": 3
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 3
       },
       "JP": {
@@ -139,9 +131,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -150,10 +139,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSXSSSSSSSSSSSSSSSSSSSSSSLSXLSSSSSSSSSRSSSSSSSLSXSSSSSSSSSSLSSSSSXSSSRSSSSXXSSSSSXRSSSLLSSLSSXXSSS-SSSSSSSLSLXSSLSSXSSSXXSSSSSSS"
+     "votos": "SSSSXSSSSSSSSSSSSSSSSSSSSSSLSXLSSSSSSSSSRSSSSSSSLSXSSSSSSSSSSLSSSSSXSSSRSSSSXXSSSSSXRSSSLLSSLSSXXSSS-SSSSSSSLSLXSSLSSXSSSXXSSSSSSS"
     },
     {
      "id": "D-20261211-1046",
@@ -169,7 +157,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "sin_resp": 1,
        "ausente": 3
       },
@@ -192,9 +180,6 @@
        "sin_resp": 1,
        "si": 12,
        "ausente": 2
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -203,10 +188,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSRSSSSSSSSSSSSRSSSXSLSXLSSSSSSLSSSSSSASSSXSXSSSSSSSSSSLSSSSSXSSSSSSSSSSSSSSSXSSSSLLSSLSSXXSSS-SSRSSSSSRLSSSLSSRSSSLSSSSXSSS"
+     "votos": "SSSSSSSSRSSSSSSSSSSSSRSSSXSLSXLSSSSSSLSSSSSSASSSXSXSSSSSSSSSSLSSSSSXSSSSSSSSSSSSSSSXSSSSLLSSLSSXXSSS-SSRSSSSSRLSSSLSSRSSSLSSSSXSSS"
     },
     {
      "id": "D-20261211-1936",
@@ -222,8 +206,8 @@
        "ausente": 2
       },
       "FP": {
-       "si": 34,
-       "ausente": 6
+       "ausente": 7,
+       "si": 34
       },
       "JP": {
        "si": 19,
@@ -241,9 +225,6 @@
        "si": 11,
        "sin_resp": 1,
        "ausente": 3
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -254,7 +235,7 @@
       "PCO": "si",
       "RP": "si"
      },
-     "votos": "X-SSSSSSSSSXSSRSSSSSSSSSSSSSLSXLSSSXSSSSSSSSSSSSSXXLSLXSXSSXXSSXXSSSSSSSXSXSSSSSSXSSXSLXSLLSSLSSSXSSS-SSSXSSSLSLSSSLSSSSSSXSLSSSSSS"
+     "votos": "XSSSSSSSSSXSSRSSSSSSSSSSSSSLSXLSSSXSSSSSSSSSSSSSXXLSLXSXSSXXSSXXSSSSSSSXSXSSSSSSXSSXSLXSLLSSLSSSXSSS-SSSXSSSLSLSSSLSSSSSSXSLSSSSSS"
     },
     {
      "id": "D-20261211-1819",
@@ -270,8 +251,8 @@
        "ausente": 4
       },
       "FP": {
-       "no": 36,
-       "ausente": 4
+       "ausente": 5,
+       "no": 36
       },
       "JP": {
        "si": 20,
@@ -291,9 +272,6 @@
        "no": 11,
        "sin_resp": 1,
        "ausente": 3
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -303,7 +281,7 @@
       "PBG": "no",
       "RP": "no"
      },
-     "votos": "X-SNNNNSNNNXNXRNXNNNASSNNNNNLNXLXNSXNNNNASNNNSNNNSXXSLXSXNNNXSNSNLSSXNSNSNXNNNNNNNNNXSLNNLLSNLSNLXNNN-NNNNNNNLSLNSNLNNSNSNXNLXNNNNS"
+     "votos": "XSNNNNSNNNXNXRNXNNNASSNNNNNLNXLXNSXNNNNASNNNSNNNSXXSLXSXNNNXSNSNLSSXNSNSNXNNNNNNNNNXSLNNLLSNLSNLXNNN-NNNNNNNLSLNSNLNNSNSNXNLXNNNNS"
     },
     {
      "id": "D-20261210-1915",
@@ -319,7 +297,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "ausente": 4
       },
       "JP": {
@@ -336,9 +314,6 @@
       "RP": {
        "ausente": 1,
        "si": 14
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -347,10 +322,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSLSSSSSSSSSSSLSSXXXSLSXSSSSSSSSSSSSSSSSSSSSXSSSSSSSSXSSSSSSXSXSSSSSSSSSSSSSSSSLSSSLXSSSSXXSSS-SSXSSSSSSXSSSXSSSSSSSSSSSSSSS"
+     "votos": "SSSSSSSSLSSSSSSSSSSSLSSXXXSLSXSSSSSSSSSSSSSSSSSSSSXSSSSSSSSXSSSSSSXSXSSSSSSSSSSSSSSSSLSSSLXSSSSXXSSS-SSXSSSSSSXSSSXSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261210-1650",
@@ -366,7 +340,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 30,
+       "si": 31,
        "ausente": 10
       },
       "JP": {
@@ -387,9 +361,6 @@
       "RP": {
        "ausente": 2,
        "si": 13
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -398,10 +369,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "abst",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-NSSSSNSLSASXSASSSSALASSSXXLXNSSXNSSSASANASSNSSSNSNNAANSSSXNNSNSNANXSNSASSSSSSSSSSXNNNSSALNSSNSNRSSS-XSXSSSSSNNSNXNSSASNSNSSSSSSSN"
+     "votos": "SNSSSSNSLSASXSASSSSALASSSXXLXNSSXNSSSASANASSNSSSNSNNAANSSSXNNSNSNANXSNSASSSSSSSSSSXNNNSSALNSSNSNRSSS-XSXSSSSSNNSNXNSSASNSNSSSSSSSN"
     },
     {
      "id": "D-20261209-1240",
@@ -417,7 +387,7 @@
        "abst": 3
       },
       "FP": {
-       "si": 39,
+       "si": 40,
        "ausente": 1
       },
       "JP": {
@@ -439,9 +409,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -450,10 +417,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSLSSNSSSNSSXSSSLSSLSSSSSSSSXSSSASSSSSSNSSSASXSASANLSAASASNASASSANASNLASSSSSSSSSSSNNXSSSLASSNANLSSS-SSSSSSSSAASNSNSSSLSSASSSSSSSA"
+     "votos": "SSSLSSNSSSNSSXSSSLSSLSSSSSSSSXSSSASSSSSSNSSSASXSASANLSAASASNASASSANASNLASSSSSSSSSSSNNXSSSLASSNANLSSS-SSSSSSSSAASNSNSSSLSSASSSSSSSA"
     },
     {
      "id": "D-20261209-1130",
@@ -470,7 +436,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 39,
+       "si": 40,
        "sin_resp": 1
       },
       "JP": {
@@ -489,9 +455,6 @@
        "si": 12,
        "ausente": 2,
        "sin_resp": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -500,10 +463,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSLSSSSSRSSSXSSSLSSLSSSSSSSSSSSSSSSSSSSSSSSSSSSSSRSLSSSSSSSSRSSSSSSSSSSSSSSSXSSSSSSSSSSSLSSSSSSLSSS-SSSSSSSSSSSSSSSSSRSSSSSSSSSSS"
+     "votos": "SSSLSSSSSRSSSXSSSLSSLSSSSSSSSSSSSSSSSSSSSSSSSSSSSSRSLSSSSSSSSRSSSSSSSSSSSSSSSXSSSSSSSSSSSLSSSSSSLSSS-SSSSSSSSSSSSSSSSSRSSSSSSSSSSS"
     },
     {
      "id": "D-20261209-1811",
@@ -519,7 +481,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 33,
+       "si": 34,
        "ausente": 4,
        "sin_resp": 3
       },
@@ -538,9 +500,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -549,10 +508,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSLXSSSSSSSSXSSSSSSLSSSRSSLSSSSLSSSSSSXSSSSSSSSSXSSLSSSSSSSSSSSSSSSXXSSSSSSSSSRSSSSSLRSSLSSXSSSLSSS-SSSSSSSSXSSSSSSSSSSLSSSSSSSSS"
+     "votos": "SSSLXSSSSSSSSXSSSSSSLSSSRSSLSSSSLSSSSSSXSSSSSSSSSXSSLSSSSSSSSSSSSSSSXXSSSSSSSSSRSSSSSLRSSLSSXSSSLSSS-SSSSSSSSXSSSSSSSSSSLSSSSSSSSS"
     },
     {
      "id": "D-20261209-1804",
@@ -568,7 +526,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 39,
+       "si": 40,
        "ausente": 1
       },
       "JP": {
@@ -587,9 +545,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -598,10 +553,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSLSSSSSSSSSXSSSSSSLSSXSSSLSSSSSSSSSSSSSSSSRSSSSXSSLSSSSSSSSSSSSSSSXSSSSSSSSSSSSSSSSLSSSLSSXSSSLSSS-SSSSSSSSXSSSSSSSSSSSSSSSSSSSS"
+     "votos": "SSSLSSSSSSSSSXSSSSSSLSSXSSSLSSSSSSSSSSSSSSSSRSSSSXSSLSSSSSSSSSSSSSSSXSSSSSSSSSSSSSSSSLSSSLSSXSSSLSSS-SSSSSSSSXSSSSSSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261209-1627",
@@ -616,7 +570,7 @@
        "si": 10
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 3
       },
       "JP": {
@@ -634,9 +588,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -645,10 +596,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSLSSSSSSSSSXSSSSSSLSSSSSSLSSSSSSSSSSSSSSSSSSXSSXSSLSSSSSSXSSSSSSSSSSSSSSSSSSSSSSSSSLSSSLSSSSSSLSSS-SSXSSSSSXSSSSSSSSSSSSSSSSXSSS"
+     "votos": "SSSLSSSSSSSSSXSSSSSSLSSSSSSLSSSSSSSSSSSSSSSSSSXSSXSSLSSSSSSXSSSSSSSSSSSSSSSSSSSSSSSSSLSSSLSSSSSSLSSS-SSXSSSSSXSSSSSSSSSSSSSSSSXSSS"
     },
     {
      "id": "D-20261209-1535",
@@ -665,8 +615,8 @@
        "si": 7
       },
       "FP": {
-       "si": 33,
-       "ausente": 7
+       "ausente": 8,
+       "si": 33
       },
       "JP": {
        "si": 25,
@@ -683,9 +633,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -696,7 +643,7 @@
       "PCO": "si",
       "RP": "si"
      },
-     "votos": "X-SSLSSSSSLSSSXSSSSSSLSSSSSSXXSSSSSSLSXSSSSSSSSSSSXSSLSXXSRSXSSSSSSSSSSSSSSSSXSSSSSSSSLXSSLSXSSSSLSSS-XSSSSSSSXSSSSSSSSLSSSSSSXXSSS"
+     "votos": "XSSLSSSSSLSSSXSSSSSSLSSSSSSXXSSSSSSLSXSSSSSSSSSSSXSSLSXXSRSXSSSSSSSSSSSSSSSSXSSSSSSSSLXSSLSXSSSSLSSS-XSSSSSSSXSSSSSSSSLSSSSSSXXSSS"
     },
     {
      "id": "D-20261209-1522",
@@ -712,7 +659,7 @@
        "si": 8
       },
       "FP": {
-       "si": 35,
+       "si": 36,
        "ausente": 5
       },
       "JP": {
@@ -731,9 +678,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -742,10 +686,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSLSSSSSLSSSXSSSSSSLSSSSSSXXXSSSSSSSSSSXSSSSSXSSXXSLSSXSSSXSSSSSSXSSSSSSSSSXSSSSSSXALXXSLSSXSSSLSSS-XSSSSSSSXSSSSSSSSSSSSSSSSXXSS"
+     "votos": "SSSLSSSSSLSSSXSSSSSSLSSSSSSXXXSSSSSSSSSSXSSSSSXSSXXSLSSXSSSXSSSSSSXSSSSSSSSSXSSSSSSXALXXSLSSXSSSLSSS-XSSSSSSSXSSSSSSSSSSSSSSSSXXSS"
     },
     {
      "id": "D-20261209-1310",
@@ -761,7 +704,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 39,
+       "si": 40,
        "sin_resp": 1
       },
       "JP": {
@@ -778,9 +721,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -789,10 +729,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSLSSSSSSSSSXSSSLSSLSRSSSSSSXSSSSSSSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSSSLXSSSSSSSSSSSXSLSSSLSSXSSSLSSS-SSSSSSSXSSSSSSSSSSSSSSSSSSSSS"
+     "votos": "SSSLSSSSSSSSSXSSSLSSLSRSSSSSSXSSSSSSSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSSSLXSSSSSSSSSSSXSLSSSLSSXSSSLSSS-SSSSSSSXSSSSSSSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261204-1120",
@@ -809,7 +748,7 @@
        "ausente": 1
       },
       "FP": {
-       "no": 35,
+       "no": 36,
        "ausente": 4,
        "sin_resp": 1
       },
@@ -831,9 +770,6 @@
       "RP": {
        "no": 14,
        "ausente": 1
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -842,10 +778,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "no",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NSNNLXNNASNNNXXNNSSSSNSNNNNXSNSNSNNNSNNSSLNSNSNSSLSLXSSSSNSSNSNSNSSXSNNNNSNLSNNNNNXSSNNSLSNXSNSXNLL-NNNNSNNASLNSNSXSSNSNSNNSNLNRS"
+     "votos": "NNSNNLXNNASNNNXXNNSSSSNSNNNNXSNSNSNNNSNNSSLNSNSNSSLSLXSSSSNSSNSNSNSSXSNNNNSNLSNNNNNXSSNNSLSNXSNSXNLL-NNNNSNNASLNSNSXSSNSNSNNSNLNRS"
     },
     {
      "id": "D-20261204-1513",
@@ -862,7 +797,7 @@
        "ausente": 2
       },
       "FP": {
-       "no": 35,
+       "no": 36,
        "ausente": 5
       },
       "JP": {
@@ -880,9 +815,6 @@
       },
       "RP": {
        "no": 15
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -891,10 +823,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-SSSXSXXNNSNNNLNNNSSSSNSNNNNNSNXNSNNNSSSSSLNSNSNSSLSLSXSSSNXSNSNSSXSXSNSSNSNSSNNNNNXSSNNXLSNSSSSXNLL-XNNXSNNSSLNSNXNSSNSNNNNSNNNXS"
+     "votos": "NSSSXSXXNNSNNNLNNNSSSSNSNNNNNSNXNSNNNSSSSSLNSNSNSSLSLSXSSSNXSNSNSSXSXSNSSNSNSSNNNNNXSSNNXLSNSSSSXNLL-XNNXSNNSSLNSNXNSSNSNNNNSNNNXS"
     },
     {
      "id": "D-20261204-1510",
@@ -910,7 +841,7 @@
        "ausente": 2
       },
       "FP": {
-       "no": 35,
+       "no": 36,
        "ausente": 5
       },
       "JP": {
@@ -929,9 +860,6 @@
       },
       "RP": {
        "no": 15
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -940,10 +868,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "no",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NSNXNXXNSSNNNLNNNSSSSNSNNNNNSNXNSNNNSSNSSLNSNSNSSLSLSXSSSNXSNSNSSXSXSNSNNSNSSNNNNNXSSNNXLSNNSSSXNLL-XNNXSNNSSLNSNXNSNNSNNNNSNNNXS"
+     "votos": "NNSNXNXXNSSNNNLNNNSSSSNSNNNNNSNXNSNNNSSNSSLNSNSNSSLSLSXSSSNXSNSNSSXSXSNSNNSNSSNNNNNXSSNNXLSNNSSSXNLL-XNNXSNNSSLNSNXNSNNSNNNNSNNNXS"
     },
     {
      "id": "D-20261204-1451",
@@ -960,7 +887,7 @@
        "ausente": 2
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 2,
        "sin_resp": 1
       },
@@ -983,9 +910,6 @@
       },
       "RP": {
        "si": 15
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -994,10 +918,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSXSSAASSSLSSSANNNSSSSSSSXSNSXSSSSSSXSLSNSSSNSLNLSNNSXSXNSXSSAXNXRSXSSNSSASSSSSXXXSSXLNSSXSXXSLL-XSSSSSSNXLSNSXSSSSASXSSNSSSRX"
+     "votos": "SSSSSSXSSAASSSLSSSANNNSSSSSSSXSNSXSSSSSSXSLSNSSSNSLNLSNNSXSXNSXSSAXNXRSXSSNSSASSSSSXXXSSXLNSSXSXXSLL-XSSSSSSNXLSNSXSSSSASXSSNSSSRX"
     },
     {
      "id": "D-20261204-1447",
@@ -1015,7 +938,7 @@
        "ausente": 1
       },
       "FP": {
-       "no": 36,
+       "no": 37,
        "ausente": 3,
        "sin_resp": 1
       },
@@ -1039,9 +962,6 @@
       "RP": {
        "no": 14,
        "sin_resp": 1
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -1049,10 +969,9 @@
       "FP": "no",
       "PBG": "no",
       "PCO": "no",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NNNNNXNNAANNNLNNNNSNSNNNNXNRRNNNRNNNNNNXNLNANNNNNLNLNSANNNXNNXNNAXNXXNXNNSNNANNNNNXXXNNXLANNRNRXNLL-XNNNNNNSXLNANXNNNNANRNNSNNNRX"
+     "votos": "NNNNNNXNNAANNNLNNNNSNSNNNNXNRRNNNRNNNNNNXNLNANNNNNLNLNSANNNXNNXNNAXNXXNXNNSNNANNNNNXXXNNXLANNRNRXNLL-XNNNNNNSXLNANXNNNNANRNNSNNNRX"
     },
     {
      "id": "D-20261204-1411",
@@ -1069,7 +988,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 38,
+       "si": 39,
        "ausente": 1,
        "sin_resp": 1
       },
@@ -1091,9 +1010,6 @@
       },
       "RP": {
        "si": 15
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1102,10 +1018,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSXSSSNSSSLSSSNNNNSSSSSSSNSNSNSSSSSSNSLSNSSSNSLNLSNNSNSXNSNSSANNXNSNSSSSSSSSSSSXNNSSNLNSSNSNXSLL-SSSSSSSSNLSNSXSSRSNSNSSXSSSRN"
+     "votos": "SSSSSSXSSSNSSSLSSSNNNNSSSSSSSNSNSNSSSSSSNSLSNSSSNSLNLSNNSNSXNSNSSANNXNSNSSSSSSSSSSSXNNSSNLNSSNSNXSLL-SSSSSSSSNLSNSXSSRSNSNSSXSSSRN"
     },
     {
      "id": "D-20261204-1408",
@@ -1122,7 +1037,7 @@
        "ausente": 1
       },
       "FP": {
-       "no": 38,
+       "no": 39,
        "ausente": 1,
        "sin_resp": 1
       },
@@ -1144,9 +1059,6 @@
       },
       "RP": {
        "no": 15
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -1155,10 +1067,9 @@
       "JP": "si",
       "PBG": "no",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NNNNNXNNNSNNNLNNNSSSSNNNNNNNSNSNSNNNNNASNLNSNNNSNLSLNSSNSNXSNANNAANXSNSNNSNNSNNNNNXSSNNSLSNASNSXNLL-NNNNNNNSSLNSNXNNSNANSNNXNNNRS"
+     "votos": "NNNNNNXNNNSNNNLNNNSSSSNNNNNNNSNSNSNNNNNASNLNSNNNSNLSLNSSNSNXSNANNAANXSNSNNSNNSNNNNNXSSNNSLSNASNSXNLL-NNNNNNNSSLNSNXNNSNANSNNXNNNRS"
     },
     {
      "id": "D-20261203-1235",
@@ -1175,7 +1086,7 @@
        "ausente": 2
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 3
       },
       "JP": {
@@ -1199,9 +1110,6 @@
       "RP": {
        "si": 13,
        "ausente": 2
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1210,10 +1118,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "no",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SRSSLXSSSNSSSLSSSSALSSXSSSSLNSSSNSSSAAXNSSXLSASNSXANSNASXSNNXSSSXNLSNSNSSSSSSSSSSSNNXSSNLNSANSNLSLL-SSXSXSSSNXSNSNSSNSSSNSSNSSSSN"
+     "votos": "SSRSSLXSSSNSSSLSSSSALSSXSSSSLNSSSNSSSAAXNSSXLSASNSXANSNASXSNNXSSSXNLSNSNSSSSSSSSSSSNNXSSNLNSANSNLSLL-SSXSXSSSNXSNSNSSNSSSNSSNSSSSN"
     },
     {
      "id": "D-20261203-1159",
@@ -1231,7 +1138,7 @@
        "sin_resp": 1
       },
       "FP": {
-       "no": 38,
+       "no": 39,
        "ausente": 2
       },
       "JP": {
@@ -1251,9 +1158,6 @@
       "RP": {
        "no": 12,
        "ausente": 3
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -1262,10 +1166,9 @@
       "JP": "si",
       "PBG": "no",
       "PCO": "no",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NNNNLXNNNSNNNLNNNXNLNNNNNNXLSNSNSNNNNNXSNNNLNNNSNXSNNSSNSNSSNSNNXSLRSXXNNSNNXNNNNNSSSNNNLLNNSNSLNLL-NNNNXNNSSXNSNSNNNNSNXXNSNNNNS"
+     "votos": "NNNNNLXNNNSNNNLNNNXNLNNNNNNXLSNSNSNNNNNXSNNNLNNNSNXSNNSSNSNSSNSNNXSLRSXXNNSNNXNNNNNSSSNNNLLNNSNSLNLL-NNNNXNNSSXNSNSNNNNSNXXNSNNNNS"
     },
     {
      "id": "D-20261203-1134",
@@ -1281,7 +1184,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "ausente": 4
       },
       "JP": {
@@ -1300,9 +1203,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1311,10 +1211,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSLXXSSSSSSLSSSSSLSXSSSSXXRSSSSSSSSSXSXSSLSSSSSXSSSSSSSSXSSSSSXSLSSSXSSSSLSSSSSSSSXSSSLSSXXSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSSSS"
+     "votos": "SSSSSLXXSSSSSSLSSSSSLSXSSSSXXRSSSSSSSSSXSXSSLSSSSSXSSSSSSSSXSSSSSXSLSSSXSSSSLSSSSSSSSXSSSLSSXXSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261203-2124",
@@ -1330,7 +1229,7 @@
        "ausente": 2
       },
       "FP": {
-       "si": 38,
+       "si": 39,
        "ausente": 2
       },
       "JP": {
@@ -1348,9 +1247,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1359,10 +1255,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSXLXSSSSSSSSSSSSXLSSSSSSSLSSSSSSSSXSSXSXSLSSSSXXSSSSSSLSSSSSSLSSLSSSSSSSSSSSSSSSSSSSSXLLSXSSSLSLL-SSSXXSSSSXSSSSSSSSSSSSSSSSSSS"
+     "votos": "SSSSXLXSSSSSSSSSSSSXLSSSSSSSLSSSSSSSSXSSXSXSLSSSSXXSSSSSSLSSSSSSLSSLSSSSSSSSSSSSSSSSSSSSXLLSXSSSLSLL-SSSXXSSSSXSSSSSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261203-2049",
@@ -1378,7 +1273,7 @@
        "ausente": 3
       },
       "FP": {
-       "si": 39,
+       "si": 40,
        "ausente": 1
       },
       "JP": {
@@ -1398,9 +1293,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1409,10 +1301,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-ASSSLXSSSASSSSSSSSXLSSSSSSSLNSSSNSSSXSSXSXSLSSSNXXNSSSXSLSNASASLSNLSASSSSSSSSSSSSSNNNSSXLLSXNSALSLL-SSSXXSSSNXSASNSSSSASNSSSSSSSA"
+     "votos": "SASSSLXSSSASSSSSSSSXLSSSSSSSLNSSSNSSSXSSXSXSLSSSNXXNSSSXSLSNASASLSNLSASSSSSSSSSSSSSNNNSSXLLSXNSALSLL-SSSXXSSSNXSASNSSSSASNSSSSSSSA"
     },
     {
      "id": "D-20261203-2038",
@@ -1428,7 +1319,7 @@
        "ausente": 2
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 3
       },
       "JP": {
@@ -1447,9 +1338,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1458,10 +1346,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSLXSSSASSSSSSSSXLSSSSSSSLSSSSSSSSSSSASXSLSSSSXXSSSSSSLSSSSSSLSSLSSSSSSSLSSSSSSSSSSSSSLLSXSSSLSLL-XSSXXSSSSXSSSSSSSSSSSSSSSSSSS"
+     "votos": "SSSSSLXSSSASSSSSSSSXLSSSSSSSLSSSSSSSSSSSASXSLSSSSXXSSSSSSLSSSSSSLSSLSSSSSSSLSSSSSSSSSSSSSLLSXSSSLSLL-XSSXXSSSSXSSSSSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261203-1904",
@@ -1477,8 +1364,8 @@
        "ausente": 3
       },
       "FP": {
-       "no": 34,
-       "ausente": 6
+       "ausente": 7,
+       "no": 34
       },
       "JP": {
        "ausente": 9,
@@ -1498,9 +1385,6 @@
       "RP": {
        "no": 13,
        "ausente": 2
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -1511,7 +1395,7 @@
       "PCO": "si",
       "RP": "no"
      },
-     "votos": "X-ASAXLXNNSSNXNSNNNSXLSXSNNNNLSNSNSNNNSSASSXNLNSNSXXSXSSSSLNSSNSNLSSLXSNSXNSNSSNLNNNSXSNNSLSNXSSXLNLL-NNNXXNNSSXNSNSNSSNSNNNNSNLXNS"
+     "votos": "XASAXLXNNSSNXNSNNNSXLSXSNNNNLSNSNSNNNSSASSXNLNSNSXXSXSSSSLNSSNSNLSSLXSNSXNSNSSNLNNNSXSNNSLSNXSSXLNLL-NNNXXNNSSXNSNSNSSNSNNNNSNLXNS"
     },
     {
      "id": "D-20261203-1850",
@@ -1527,8 +1411,8 @@
        "ausente": 2
       },
       "FP": {
+       "ausente": 5,
        "si": 34,
-       "ausente": 4,
        "sin_resp": 2
       },
       "JP": {
@@ -1546,9 +1430,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -1559,7 +1440,7 @@
       "PCO": "si",
       "RP": "si"
      },
-     "votos": "X-SSSXLXSSSSSSSSSSSSXLSSSSSXSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSLSSSSSSLSSLSSSSSSSSSSRSSSSSXSSSSLSSXSXSLRLL-SSSSXSSSSXSSSSSSSLSSSSSSSSSSS"
+     "votos": "XSSSXLXSSSSSSSSSSSSXLSSSSSXSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSLSSSSSSLSSLSSSSSSSSSSRSSSSSXSSSSLSSXSXSLRLL-SSSSXSSSSXSSSSSSSLSSSSSSSSSSS"
     },
     {
      "id": "D-20261203-1828",
@@ -1575,8 +1456,8 @@
        "ausente": 2
       },
       "FP": {
-       "si": 35,
-       "ausente": 5
+       "ausente": 6,
+       "si": 35
       },
       "JP": {
        "ausente": 11,
@@ -1593,9 +1474,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -1606,7 +1484,7 @@
       "PCO": "si",
       "RP": "si"
      },
-     "votos": "X-SSSXLXSSSSSSSSXSSSXLSSXXSSSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSLSSSSSSXSXLSSXSSSSSSSSSLSSXXSSSSLSSXSSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSXSX"
+     "votos": "XSSSXLXSSSSSSSSXSSSXLSSXXSSSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSLSSSSSSXSXLSSXSSSSSSSSSLSSXXSSSSLSSXSSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSXSX"
     },
     {
      "id": "D-20261203-1718",
@@ -1622,7 +1500,7 @@
        "ausente": 3
       },
       "FP": {
-       "si": 35,
+       "si": 36,
        "sin_resp": 1,
        "ausente": 4
       },
@@ -1643,9 +1521,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1654,10 +1529,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSXRLXSSSSXXXSXSSSXLSSSSSSSLSSSSSSSSSSXSSSSLSSSSRXSSSSSSXSSSSSSSSSLXSSRSSSSSSSSLSSXXSSSSLSSSSSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSSSS"
+     "votos": "SSSXRLXSSSSXXXSXSSSXLSSSSSSSLSSSSSSSSSSXSSSSLSSSSRXSSSSSSXSSSSSSSSSLXSSRSSSSSSSSLSSXXSSSSLSSSSSSLSLL-SSSSXSSSSXSSSSSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261203-1655",
@@ -1673,7 +1547,7 @@
        "ausente": 2
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 2
       },
       "JP": {
@@ -1691,9 +1565,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1702,10 +1573,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSLXSSSSSSSSSSSSSLXSSSSSSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSXXSSSSLSSSSXSLSLLXSSSSXSSXSXSS-SSSSSSSSSSSSSSXS"
+     "votos": "SSSSSLXSSSSSSSSSSSSSLXSSSSSSLSSSSSSSSSSSSSSSLSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSXXSSSSLSSSSXSLSLLXSSSSXSSXSXSS-SSSSSSSSSSSSSSXS"
     },
     {
      "id": "D-20261203-1630",
@@ -1721,7 +1591,7 @@
        "ausente": 2
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "ausente": 3
       },
       "JP": {
@@ -1739,9 +1609,6 @@
       "RP": {
        "si": 13,
        "ausente": 2
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1750,10 +1617,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSLXSSSSSSXSSSSSSLSSSSSSSLSSSSSSSXSSSSSSSLSSSSSXSSSSSSSSSSSSSSSXLSSSSSSSSSSSSSSSSXSSSSLSSSSSSLXLLXSSSSXSSXSXSS-SSSSSSSSSSSSSSSS"
+     "votos": "SSSSSLXSSSSSSXSSSSSSLSSSSSSSLSSSSSSSXSSSSSSSLSSSSSXSSSSSSSSSSSSSSSXLSSSSSSSSSSSSSSSSXSSSSLSSSSSSLXLLXSSSSXSSXSXSS-SSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261203-1546",
@@ -1769,7 +1635,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 35,
+       "si": 36,
        "ausente": 4
       },
       "JP": {
@@ -1787,9 +1653,6 @@
       "RP": {
        "si": 13,
        "ausente": 2
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1798,10 +1661,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSLXSSSSSSXSXSSSSLSXSSSSSLSSSSSSSSSSSXSSSLSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSXSXSSSSLSSSSSSLSLLXSSSSXSSSSXSS-SSSSSSSSSSSSSSSS"
+     "votos": "SSSSSLXSSSSSSXSXSSSSLSXSSSSSLSSSSSSSSSSSXSSSLSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSXSXSSSSLSSSSSSLSLLXSSSSXSSSSXSS-SSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261201-2000",
@@ -1818,7 +1680,7 @@
        "si": 5
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 3
       },
       "JP": {
@@ -1839,9 +1701,6 @@
       "RP": {
        "ausente": 5,
        "si": 10
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1850,10 +1709,9 @@
       "JP": "no",
       "PBG": "no",
       "PCO": "no",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-NNNSLNSLXNSSSNSLSSNLNSNSSSSLNSSSNSSSNSSNNSSNSLSLNXNNSNNSNSNLXNSNNNLXXXNASSSSSSSSSSNNNSSNLNSXNSNNSLL-SSSXXSSSNLSNSNSNNLNSNSLNSSSSN"
+     "votos": "SNNNSLNSLXNSSSNSLSSNLNSNSSSSLNSSSNSSSNSSNNSSNSLSLNXNNSNNSNSNLXNSNNNLXXXNASSSSSSSSSSNNNSSNLNSXNSNNSLL-SSSXXSSSNLSNSNSNNLNSNSLNSSSSN"
     },
     {
      "id": "D-20261126-1150",
@@ -1870,7 +1728,7 @@
        "ausente": 1
       },
       "FP": {
-       "no": 36,
+       "no": 37,
        "ausente": 4
       },
       "JP": {
@@ -1890,9 +1748,6 @@
       "RP": {
        "si": 14,
        "abst": 1
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -1901,10 +1756,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "no"
+      "RP": "si"
      },
-     "votos": "N-NSSNSSNSNSSNSXNXSSSSSNSNNNNSSSSNSSNNSLLSSSNSNSNSSSSSSSSSSNLSSSNSSXSSXSLANSNSSNXNNNSSXNLSSSNLSSSXNLN-NSNSSSNXSSNSNSNSSLSNSSALSNSNS"
+     "votos": "NNSSNSSNSNSSNSXNXSSSSSNSNNNNSSSSNSSNNSLLSSSNSNSNSSSSSSSSSSNLSSSNSSXSSXSLANSNSSNXNNNSSXNLSSSNLSSSXNLN-NSNSSSNXSSNSNSNSSLSNSSALSNSNS"
     },
     {
      "id": "D-20261126-1829",
@@ -1920,7 +1774,7 @@
        "si": 7
       },
       "FP": {
-       "si": 34,
+       "si": 35,
        "ausente": 5,
        "sin_resp": 1
       },
@@ -1942,9 +1796,6 @@
       "RP": {
        "ausente": 2,
        "si": 13
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -1953,10 +1804,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSXSXSSLLASSSRSXSSSRSSLSRSSSSSSLSSSSSLLLSSSSSXSSSXSSXSSSSSLXSSSSSSSXLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSXSLSLSSS"
+     "votos": "SSSXSXSSLLASSSRSXSSSRSSLSRSSSSSSLSSSSSLLLSSSSSXSSSXSSXSSSSSLXSSSSSSSXLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSXSLSLSSS"
     },
     {
      "id": "D-20261126-1737",
@@ -1972,7 +1822,7 @@
        "si": 8
       },
       "FP": {
-       "si": 34,
+       "si": 35,
        "ausente": 6
       },
       "JP": {
@@ -1990,9 +1840,6 @@
       "RP": {
        "ausente": 1,
        "si": 14
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2001,10 +1848,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSXSSLLSSSSSSXSSSSSSLSLSSSSSSLSSSSSLLLSSSSSSSSSXSSSSSSSSLSSSSSSSSSLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSSSLSLSSS"
+     "votos": "SSSSSXSSLLSSSSSSXSSSSSSLSLSSSSSSLSSSSSLLLSSSSSSSSSXSSSSSSSSLSSSSSSSSSLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSSSLSLSSS"
     },
     {
      "id": "D-20261126-1701",
@@ -2020,7 +1866,7 @@
        "si": 6
       },
       "FP": {
-       "si": 33,
+       "si": 34,
        "ausente": 7
       },
       "JP": {
@@ -2038,9 +1884,6 @@
       "RP": {
        "ausente": 1,
        "si": 14
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2049,10 +1892,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSLXSSSSSSXSXSSSXLSSSSSSSSSSSSXLLLXSSSSSSLSSXSSSSSSSSLSSSSSXSXSLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSSSLSLSSS"
+     "votos": "SSSSSSSSLXSSSSSSXSXSSSXLSSSSSSSSSSSSXLLLXSSSSSSLSSXSSSSSSSSLSSSSSXSXSLSLSSSSSSSSSSSSSLSLSSSSLSSSLSLS-SSSSSSSXSSSSSSSSSLSSSSSLSLSSS"
     },
     {
      "id": "D-20261126-1629",
@@ -2068,7 +1910,7 @@
        "ausente": 2
       },
       "FP": {
-       "si": 33,
+       "si": 34,
        "ausente": 7
       },
       "JP": {
@@ -2086,9 +1928,6 @@
       "RP": {
        "ausente": 2,
        "si": 13
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2097,10 +1936,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSLSSSSSSXXSSSSSSLSSSSSXSSXSSSSSLLSSSSSSSLSSXSSSSSSSSLSSSSSSSXSXSLXSSSSSSSSSSSSLSLXSSSLSSSLSLS-SXSXSSSXSXSSSSSSSLSSSSSLSLSSS"
+     "votos": "SSSSSSSSLSSSSSSXXSSSSSSLSSSSSXSSXSSSSSLLSSSSSSSLSSXSSSSSSSSLSSSSSSSXSXSLXSSSSSSSSSSSSLSLXSSSLSSSLSLS-SXSXSSSXSXSSSSSSSLSSSSSLSLSSS"
     },
     {
      "id": "D-20261126-1516",
@@ -2117,7 +1955,7 @@
        "ausente": 3
       },
       "FP": {
-       "no": 33,
+       "no": 34,
        "ausente": 7
       },
       "JP": {
@@ -2136,9 +1974,6 @@
       "RP": {
        "ausente": 1,
        "si": 14
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -2147,10 +1982,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "no"
+      "RP": "si"
      },
-     "votos": "N-ASSNSSNLNSSNSSNXSSSSSXLNNNNSSSSNSSNNLLLSSSNSNSXSSXSSSSSSSNLSSSNSSSXXXSLXNSNSSNNNNNSSLNLSSSXLSSSLNLN-NSNSXSNXSSNSNSNSSLSNSSSLSLSNS"
+     "votos": "NASSNSSNLNSSNSSNXSSSSSXLNNNNSSSSNSSNNLLLSSSNSNSXSSXSSSSSSSNLSSSNSSSXXXSLXNSNSSNNNNNSSLNLSSSXLSSSLNLN-NSNSXSNXSSNSNSNSSLSNSSSLSLSNS"
     },
     {
      "id": "D-20261126-1305",
@@ -2167,7 +2001,7 @@
        "si": 7
       },
       "FP": {
-       "no": 37,
+       "no": 38,
        "ausente": 3
       },
       "JP": {
@@ -2187,9 +2021,6 @@
       "RP": {
        "ausente": 1,
        "si": 14
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -2198,10 +2029,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "no"
+      "RP": "si"
      },
-     "votos": "N-NSSNSSNXNSSNSLNXSSSSSNLNNNNSSSSNSSNNSLLSSSNSNSNSSXSSSSXSSNLSSSNSSSSSXSLANSNSSNNNNNSSLNLSSSNLSSSXNLN-NSNSSSNXSSNSNSNSSLSNSSSLSNSNS"
+     "votos": "NNSSNSSNXNSSNSLNXSSSSSNLNNNNSSSSNSSNNSLLSSSNSNSNSSXSSSSXSSNLSSSNSSSSSXSLANSNSSNNNNNSSLNLSSSNLSSSXNLN-NSNSSSNXSSNSNSNSSLSNSSSLSNSNS"
     },
     {
      "id": "D-20261117-1134",
@@ -2217,7 +2047,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 28,
+       "si": 29,
        "ausente": 10,
        "sin_resp": 2
       },
@@ -2238,9 +2068,6 @@
       "RP": {
        "si": 11,
        "ausente": 4
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2249,10 +2076,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSXSSSSSSXSXXXSSSSSSSSLSSSLSSLSSSSRSSSSSSSSSSSSSSASSSSSSSSSXLSSSSXXSSLSSLSSXSRSXXSSSSSSSSSSSSSSSXSS-XSXSSSSSSXXSSSSSSSSXNSSLSSSSS"
+     "votos": "SSSXSSSSSSXSXXXSSSSSSSSLSSSLSSLSSSSRSSSSSSSSSSSSSSASSSSSSSSSXLSSSSXXSSLSSLSSXSRSXXSSSSSSSSSSSSSSSXSS-XSXSSSSSSXXSSSSSSSSXNSSLSSSSS"
     },
     {
      "id": "D-20261110-2246",
@@ -2268,8 +2094,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 17,
-       "abst": 23
+       "abst": 24,
+       "ausente": 17
       },
       "JP": {
        "si": 31,
@@ -2287,9 +2113,6 @@
       "RP": {
        "abst": 10,
        "ausente": 5
-      },
-      "—": {
-       "abst": 1
       }
      },
      "posicion": {
@@ -2298,10 +2121,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "abst",
-      "—": "abst"
+      "RP": "abst"
      },
-     "votos": "A-SSSAXSXASSALLSAAASSSSLXALLLXSASASAAASSSSSSASLXLSSSSSSSSSSASSLXLSSSSXSASALSLSSAAXLASSSALSSSASSSSSASA-LLAXSAASSSASXSASSASXSAALXAAAS"
+     "votos": "ASSSAXSXASSALLSAAASSSSLXALLLXSASASAAASSSSSSASLXLSSSSSSSSSSASSLXLSSSSXSASALSLSSAAXLASSSALSSSASSSSSASA-LLAXSAASSSASXSASSASXSAALXAAAS"
     },
     {
      "id": "D-20261110-2143",
@@ -2317,8 +2139,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 16,
-       "si": 24
+       "si": 25,
+       "ausente": 16
       },
       "JP": {
        "si": 31,
@@ -2336,9 +2158,6 @@
       "RP": {
        "si": 10,
        "ausente": 5
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2347,10 +2166,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSASXSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLSSSSSSSSSSSSSLXLSASSXSSSSLSLSSSSXLSSSSSLSSSSSSSSSSSS-LLSXSSSSSSSSXSSSSSSSSSSLXSSSS"
+     "votos": "SSSASXSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLSSSSSSSSSSSSSLXLSASSXSSSSLSLSSSSXLSSSSSLSSSSSSSSSSSS-LLSXSSSSSSSSXSSSSSSSSSSLXSSSS"
     },
     {
      "id": "D-20261110-2133",
@@ -2366,8 +2184,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 17,
-       "abst": 23
+       "abst": 24,
+       "ausente": 17
       },
       "JP": {
        "si": 31,
@@ -2384,9 +2202,6 @@
       "RP": {
        "si": 10,
        "ausente": 5
-      },
-      "—": {
-       "abst": 1
       }
      },
      "posicion": {
@@ -2395,10 +2210,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "abst"
+      "RP": "si"
      },
-     "votos": "A-SSSXXSXSSSSLLSAASSSSSLXALLLXSSSASSAASSSSSSASLSLSSSSSSSSSSASSLXLSSSSXSSSSLSLSSAAXLASSSALSSSASSSSSASA-LLAXSSASSSASXSASSASASSSLXASAS"
+     "votos": "ASSSXXSXSSSSLLSAASSSSSLXALLLXSSSASSAASSSSSSASLSLSSSSSSSSSSASSLXLSSSSXSSSSLSLSSAAXLASSSALSSSASSSSSASA-LLAXSSASSSASXSASSASASSSLXASAS"
     },
     {
      "id": "D-20261110-2020",
@@ -2414,8 +2228,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 17,
-       "si": 23
+       "si": 24,
+       "ausente": 17
       },
       "JP": {
        "si": 29,
@@ -2432,9 +2246,6 @@
       "RP": {
        "si": 8,
        "ausente": 7
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2443,10 +2254,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLXSSSSSSSSSSSSLXLSSXSSSXSSLSLSXSXXLSSSSSLSSSSSSSSSSSS-LXSXSSSSSSSSXSSXSSSSSSSLXSXSS"
+     "votos": "SSSSSSSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLXSSSSSSSSSSSSLXLSSXSSSXSSLSLSXSXXLSSSSSLSSSSSSSSSSSS-LXSXSSSSSSSSXSSXSSSSSSSLXSXSS"
     },
     {
      "id": "D-20261110-1952",
@@ -2462,8 +2272,8 @@
        "si": 8
       },
       "FP": {
-       "ausente": 15,
-       "si": 25
+       "si": 26,
+       "ausente": 15
       },
       "JP": {
        "si": 23,
@@ -2483,9 +2293,6 @@
        "ausente": 4,
        "sin_resp": 1,
        "si": 2
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2494,10 +2301,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "abst",
-      "—": "si"
+      "RP": "abst"
      },
-     "votos": "S-SSSSSSXAAAALLSSSASSSSLXSLLLXSSSSSSSSSXSASSSSLSLSSSXSSSSSSSSSLXLSSXASSASSSSXSSSSXLSSASSLSAASSSSASSSS-LRSXSASSSSSSXSSSSSSSSAALXSASS"
+     "votos": "SSSSSSSXAAAALLSSSASSSSLXSLLLXSSSSSSSSSXSASSSSLSLSSSXSSSSSSSSSLXLSSXASSASSSSXSSSSXLSSASSLSAASSSSASSSS-LRSXSASSSSSSXSSSSSSSSAALXSASS"
     },
     {
      "id": "D-20261110-1918",
@@ -2513,8 +2319,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 15,
-       "si": 25
+       "si": 26,
+       "ausente": 15
       },
       "JP": {
        "si": 31,
@@ -2531,9 +2337,6 @@
       "RP": {
        "si": 11,
        "ausente": 4
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2542,10 +2345,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLSSSSSSSSSSSSSLXLSSSSSSSSSSSXSSSSXLSSSSSLSSSSSSSSSSSS-LSSXSSSXSSSSXSSSSSSSSSSLXSSSS"
+     "votos": "SSSSSSSXSSSSLLSSSSSSSSLXSLLLXSSSSSSSSSSSSSSSSLSLSSSSSSSSSSSSSLXLSSSSSSSSSSSXSSSSXLSSSSSLSSSSSSSSSSSS-LSSXSSSXSSSSXSSSSSSSSSSLXSSSS"
     },
     {
      "id": "D-20261110-1906",
@@ -2562,8 +2364,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 15,
-       "si": 25
+       "si": 26,
+       "ausente": 15
       },
       "JP": {
        "si": 32
@@ -2580,9 +2382,6 @@
       "RP": {
        "no": 11,
        "ausente": 4
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2591,10 +2390,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "no",
-      "—": "si"
+      "RP": "no"
      },
-     "votos": "S-SSSSSSXNASNLLSSSNSSSSLXSLLLXSNASSNSSSSSSSSSSLSLSSSSSSSSSSSSSLSLSSSAASNSASSSSSSSXLSSSSSLSSSSSSSSSSSX-LNSSSNSXSSSSXSSSSSSSSNNLXSNSS"
+     "votos": "SSSSSSSXNASNLLSSSNSSSSLXSLLLXSNASSNSSSSSSSSSSLSLSSSSSSSSSSSSSLSLSSSAASNSASSSSSSSXLSSSSSLSSSSSSSSSSSX-LNSSSNSXSSSSXSSSSSSSSNNLXSNSS"
     },
     {
      "id": "D-20261110-1900",
@@ -2610,8 +2408,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 15,
-       "si": 25
+       "si": 26,
+       "ausente": 15
       },
       "JP": {
        "no": 32
@@ -2628,9 +2426,6 @@
       "RP": {
        "si": 11,
        "ausente": 4
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2639,10 +2434,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "no",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-NSNSNNXSANSLLSSSSANNNLXSLLLXNSASNSSSRSNNSSSNLSLNSNNNSNASASNNLNLSNNAANSNNLASSASSXLSNNNSLNNNSNNSNNSSS-LSSNSSSXNNSNXNSSNSNSNSSLXSSSN"
+     "votos": "SNSNSNNXSANSLLSSSSANNNLXSLLLXNSASNSSSRSNNSSSNLSLNSNNNSNASASNNLNLSNNAANSNNLASSASSXLSNNNSLNNNSNNSNNSSS-LSSNSSSXNNSNXNSSNSNSNSSLXSSSN"
     },
     {
      "id": "D-20261110-1854",
@@ -2658,8 +2452,8 @@
        "ausente": 1
       },
       "FP": {
-       "ausente": 14,
-       "si": 26
+       "si": 27,
+       "ausente": 14
       },
       "JP": {
        "no": 32
@@ -2677,9 +2471,6 @@
       "RP": {
        "si": 11,
        "ausente": 4
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2688,10 +2479,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "no",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-NSNSNNXSANSLLSSSSANNNLXSLLLXNSASNSSSSXNNSSSNLSLNSNNNSNASASNNLNLSNNAANSNASASSASSXLSNNNSLNNNSNNSNNSSS-LSSARSSXNNSNXNSSNSNSNSSLXSSSN"
+     "votos": "SNSNSNNXSANSLLSSSSANNNLXSLLLXNSASNSSSSXNNSSSNLSLNSNNNSNASASNNLNLSNNAANSNASASSASSXLSNNNSLNNNSNNSNNSSS-LSSARSSXNNSNXNSSNSNSNSSLXSSSN"
     },
     {
      "id": "D-20261029-1156",
@@ -2707,7 +2497,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "ausente": 3,
        "sin_resp": 1
       },
@@ -2726,9 +2516,6 @@
       "RP": {
        "ausente": 2,
        "si": 13
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2737,10 +2524,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-LSSSSSSLSSSSSSSSSSSSSSSSSLSLSSSSSSSSXSSSSSSASSSSSSSSSSSSSRLSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSL-SSSSSSSLSSSSXSSSSSSSSSSSSSSSS"
+     "votos": "SLSSSSSSLSSSSSSSSSSSSSSSSSLSLSSSSSSSSXSSSSSSASSSSSSSSSSSSSRLSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSL-SSSSSSSLSSSSXSSSSSSSSSSSSSSSS"
     },
     {
      "id": "D-20261029-1143",
@@ -2756,7 +2542,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "ausente": 4
       },
       "JP": {
@@ -2776,9 +2562,6 @@
       "RP": {
        "ausente": 2,
        "si": 13
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2787,10 +2570,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-LSSSSSSLSSSSSSSSSSSSSSRSSLSLSSSSSSSSXSSSSSSASSSXSXSSSSSSSSLSSSSSSSSSSSXSSSSSSSSSSSXXXSSSSSSSSSXSSSL-SSSSSSSLSXSSXSSSSSSSXSSSSXSSS"
+     "votos": "SLSSSSSSLSSSSSSSSSSSSSSRSSLSLSSSSSSSSXSSSSSSASSSXSXSSSSSSSSLSSSSSSSSSSSXSSSSSSSSSSSXXXSSSSSSSSSXSSSL-SSSSSSSLSXSSXSSSSSSSXSSSSXSSS"
     },
     {
      "id": "D-20261022-1149",
@@ -2806,8 +2588,8 @@
        "ausente": 2
       },
       "FP": {
-       "si": 30,
-       "ausente": 10
+       "ausente": 11,
+       "si": 30
       },
       "JP": {
        "si": 29,
@@ -2824,9 +2606,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -2837,7 +2616,7 @@
       "PCO": "si",
       "RP": "si"
      },
-     "votos": "L-SSLSSSSSSSSXSLSSSSSXSSSSSSXSLSSLSSSSSSSSSSSSSSSSSSSSSSSLSSSSSLSSSSXSSSSSSSXSSSSXSSSSSSXSSSSSSSSSSSS-SSXSXSLLSSXSSSSLSLSSSSSSSSLSS"
+     "votos": "LSSLSSSSSSSSXSLSSSSSXSSSSSSXSLSSLSSSSSSSSSSSSSSSSSSSSSSSLSSSSSLSSSSXSSSSSSSXSSSSXSSSSSSXSSSSSSSSSSSS-SSXSXSLLSSXSSSSLSLSSSSSSSSLSS"
     },
     {
      "id": "D-20261022-1323",
@@ -2853,8 +2632,8 @@
        "ausente": 1
       },
       "FP": {
-       "si": 33,
-       "ausente": 7
+       "ausente": 8,
+       "si": 33
       },
       "JP": {
        "si": 28,
@@ -2871,9 +2650,6 @@
       "RP": {
        "si": 12,
        "ausente": 3
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -2884,7 +2660,7 @@
       "PCO": "si",
       "RP": "si"
      },
-     "votos": "L-SSLSXSSSSSSSXLSSSSSXSSSSSSXSLSSLSSSSSSSSSSSSSSSSSSSSSSSLSSSSSLSSSSSSSSSSSSSSSSSXSSSSXSLSSSLSSSSSSSS-SSSSXSLLSSSSSSSLSLSSSSLSSSLSS"
+     "votos": "LSSLSXSSSSSSSXLSSSSSXSSSSSSXSLSSLSSSSSSSSSSSSSSSSSSSSSSSLSSSSSLSSSSSSSSSSSSSSSSSXSSSSXSLSSSLSSSSSSSS-SSSSXSLLSSSSSSSLSLSSSSLSSSLSS"
     },
     {
      "id": "D-20261006-2313",
@@ -2901,8 +2677,8 @@
        "si": 5
       },
       "FP": {
-       "si": 34,
-       "abst": 6
+       "abst": 7,
+       "si": 34
       },
       "JP": {
        "no": 29,
@@ -2919,9 +2695,6 @@
       },
       "RP": {
        "si": 15
-      },
-      "—": {
-       "abst": 1
       }
      },
      "posicion": {
@@ -2930,10 +2703,9 @@
       "JP": "no",
       "PBG": "abst",
       "PCO": "si",
-      "RP": "si",
-      "—": "abst"
+      "RP": "si"
      },
-     "votos": "A-AASASNSSXNSSSAASSSSNSSASSSASNSSSNSSSAALXAAANSASNANNSANNANSNNSNSASNNSNSSSSSSASSSSASNNNSSSNNSSNANXSAS-ASSXXSSNNNSNSNSASSNSNSSSSSSSN"
+     "votos": "AAASASNSSXNSSSAASSSSNSSASSSASNSSSNSSSAALXAAANSASNANNSANNANSNNSNSASNNSNSSSSSSASSSSASNNNSSSNNSSNANXSAS-ASSXXSSNNNSNSNSASSNSNSSSSSSSN"
     },
     {
      "id": "D-20261006-2241",
@@ -2950,7 +2722,7 @@
        "si": 6
       },
       "FP": {
-       "si": 40
+       "si": 41
       },
       "JP": {
        "no": 30,
@@ -2967,9 +2739,6 @@
       },
       "RP": {
        "si": 15
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -2978,10 +2747,9 @@
       "JP": "no",
       "PBG": "abst",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SASSSNSSXNSSSASSSSSNSSASSSSSNSSSNSSSAALNAASNSASNANNSANNANSNNSNSASNNSNSSSSSSASSSSSSNNNSSSNNSSNANXSAS-SSSXXSSSNNSNSNSASSNSNSSSSSSSN"
+     "votos": "SSASSSNSSXNSSSASSSSSNSSASSSSSNSSSNSSSAALNAASNSASNANNSANNANSNNSNSASNNSNSSSSSSASSSSSSNNNSSSNNSSNANXSAS-SSSXXSSSNNSNSNSASSNSNSSSSSSSN"
     },
     {
      "id": "D-20261006-2232",
@@ -2998,7 +2766,7 @@
        "no": 7
       },
       "FP": {
-       "no": 40
+       "no": 41
       },
       "JP": {
        "si": 30,
@@ -3016,9 +2784,6 @@
       },
       "RP": {
        "no": 15
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -3027,10 +2792,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "no",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NSNNNSNNXSNNNSNNNNNSNNSNNNNNSNNNSNNNSSLSSSNSNSNSSSSSSSSSSNSSNSNSNSNNSNNNNNNSNNNNNNSSSNNNSSNNSSSXNSN-NNNXXNNNSSNSNSNSNNSNSNNNNNNNS"
+     "votos": "NNSNNNSNNXSNNNSNNNNNSNNSNNNNNSNNNSNNNSSLSSSNSNSNSSSSSSSSSSNSSNSNSNSNNSNNNNNNSNNNNNNSSSNNNSSNNSSSXNSN-NNNXXNNNSSNSNSNSNNSNSNNNNNNNS"
     },
     {
      "id": "D-20261006-1032",
@@ -3046,7 +2810,7 @@
        "si": 9
       },
       "FP": {
-       "si": 40
+       "si": 41
       },
       "JP": {
        "si": 31,
@@ -3062,9 +2826,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -3073,10 +2834,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSSXSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSXSSSSSSSSSSSSSSSSSSXSSSSSSSSSSSSSSS-SSSSSSSSSSSSSSSSSSSSSSSSSSXSS"
+     "votos": "SSSSSSSSSXSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSXSSSSSSSSSSSSSSSSSSXSSSSSSSSSSSSSSS-SSSSSSSSSSSSSSSSSSSSSSSSSSXSS"
     },
     {
      "id": "D-20261006-2223",
@@ -3092,7 +2852,7 @@
        "no": 9
       },
       "FP": {
-       "ausente": 39,
+       "ausente": 40,
        "sin_resp": 1
       },
       "JP": {
@@ -3112,9 +2872,6 @@
       "RP": {
        "ausente": 14,
        "sin_resp": 1
-      },
-      "—": {
-       "ausente": 1
       }
      },
      "posicion": {
@@ -3123,7 +2880,7 @@
       "PBG": "no",
       "PCO": "no"
      },
-     "votos": "X-ANAXXNXXXNXXXNXXXNNNNXNXXXXLNRNXNXXXNNLNNNRNXNXNNNNNNNNNNXNNXNXNNNNNNXNAXNXNNXXXXXNNNXXNNNXNNNNXXNX-XXXXXXXNNNXNXNXNNXNXNXXNXXXXN"
+     "votos": "XANAXXNXXXNXXXNXXXNNNNXNXXXXLNRNXNXXXNNLNNNRNXNXNNNNNNNNNNXNNXNXNNNNNNXNAXNXNNXXXXXNNNXXNNNXNNNNXXNX-XXXXXXXNNNXNXNXNNXNXNXXNXXXXN"
     },
     {
      "id": "D-20261006-2142",
@@ -3139,7 +2896,7 @@
        "si": 9
       },
       "FP": {
-       "no": 40
+       "no": 41
       },
       "JP": {
        "si": 30,
@@ -3157,9 +2914,6 @@
       },
       "RP": {
        "no": 15
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -3168,10 +2922,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-NSANSSNNXSNNNSNNNSSSSNSNNNNNSNSNSNNNSSLSSSNSNSNSSSSSSSSSSNSSNSNSSSSSSNSSNSNSSNNNNNSSSNNSSSNSSSSXNXN-NNNXXNNSSSNSNSNSSNSNSNNSNNNNS"
+     "votos": "NNSANSSNNXSNNNSNNNSSSSNSNNNNNSNSNSNNNSSLSSSNSNSNSSSSSSSSSSNSSNSNSSSSSSNSSNSNSSNNNNNSSSNNSSSNSSSSXNXN-NNNXXNNSSSNSNSNSSNSNSNNSNNNNS"
     },
     {
      "id": "D-20261006-1851",
@@ -3188,7 +2941,7 @@
        "si": 7
       },
       "FP": {
-       "no": 40
+       "no": 41
       },
       "JP": {
        "no": 30,
@@ -3205,9 +2958,6 @@
       "RP": {
        "si": 14,
        "ausente": 1
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -3216,10 +2966,9 @@
       "JP": "no",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "no"
+      "RP": "si"
      },
-     "votos": "N-XSANANNSXNSNSSNNSSSNSNSNNNNSNSSNNXNNSSSNSSNNNSNNSNNSSNNSNNNNSNNSSNSSNSSSNSNSSNNNNNNNNNNSNNNSNSNXNSN-NSNSXSNSNNNNNNNSSNNNNSSSSNSNN"
+     "votos": "NXSANANNSXNSNSSNNSSSNSNSNNNNSNSSNNXNNSSSNSSNNNSNNSNNSSNNSNNNNSNNSSNSSNSSSNSNSSNNNNNNNNNNSNNNSNSNXNSN-NSNSXSNSNNNNNNNSSNNNNSSSSNSNN"
     },
     {
      "id": "D-20260910-1224",
@@ -3235,7 +2984,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 37,
+       "si": 38,
        "ausente": 3
       },
       "JP": {
@@ -3251,9 +3000,6 @@
       "RP": {
        "ausente": 2,
        "si": 13
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -3262,10 +3008,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSLSSSSSSSSSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS-SSSSSSSSLSSSSSSSSSSSSSSSSSS-SSXSSSSXSSSSSSSS-SSSSSLSSSSSS"
+     "votos": "SSSSSSSSLSSSSSSSSSSSSSXSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS-SSSSSSSSLSSSSSSSSSSSSSSSSSS-SSXSSSSXSSSSSSSS-SSSSSLSSSSSS"
     },
     {
      "id": "D-20260910-1110",
@@ -3281,7 +3026,7 @@
        "ausente": 1
       },
       "FP": {
-       "si": 36,
+       "si": 37,
        "ausente": 4
       },
       "JP": {
@@ -3300,9 +3045,6 @@
       "RP": {
        "si": 11,
        "ausente": 4
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -3311,10 +3053,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSSSSSXXSSSSSSSSSSSSSSLSSSSSSSXXRLSS-SSSSSS-SS-SSSSSSSXSSSSSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSSSL-SSS-SSSXSSSSSSSSSSSSSSLSSSXSS"
+     "votos": "SSSSSSSSSSSSXXSSSSSSSSSSSSSSLSSSSSSSXXRLSS-SSSSSS-SS-SSSSSSSXSSSSSSSSSSSSSSSSSSSSLSSSSSSSSSSSSSSSSSL-SSS-SSSXSSSSSSSSSSSSSSLSSSXSS"
     },
     {
      "id": "D-20260910-1042",
@@ -3330,7 +3071,7 @@
        "ausente": 1
       },
       "FP": {
-       "no": 36,
+       "no": 37,
        "ausente": 3
       },
       "JP": {
@@ -3347,9 +3088,6 @@
       "RP": {
        "ausente": 3,
        "no": 12
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -3358,10 +3096,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-SSSNSSNLSSNXNSNNNSNSSNSNNNNXSNSNSNNNSSXSSSNSNSNSSSSSSSSSSNSSNS-SSSSSSNSSNSNSSNNNLNSSSNNSSSNSSSSSNSX-NNNSSNNXS-NSNSNSSNSNSNLSNNNNS"
+     "votos": "NSSSNSSNLSSNXNSNNNSNSSNSNNNNXSNSNSNNNSSXSSSNSNSNSSSSSSSSSSNSSNS-SSSSSSNSSNSNSSNNNLNSSSNNSSSNSSSSSNSX-NNNSSNNXS-NSNSNSSNSNSNLSNNNNS"
     },
     {
      "id": "D-20260910-1033",
@@ -3377,7 +3114,7 @@
        "ausente": 1
       },
       "FP": {
-       "no": 33,
+       "no": 34,
        "ausente": 6,
        "sin_resp": 1
       },
@@ -3394,9 +3131,6 @@
       "RP": {
        "ausente": 4,
        "no": 11
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -3405,10 +3139,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-SSSNSSNLSSNXNSNNNSSSSRSNNNXXSNSNSNNXSSXSS-NSNSNSSSSSSSSSSNSSNSNSSSSSSNSSNSNSSNNNLNSSSNNSSSNSSSSSNSX-NNNSSNNXSSXSNSNSXNSNSNLSNNXNS"
+     "votos": "NSSSNSSNLSSNXNSNNNSSSSRSNNNXXSNSNSNNXSSXSS-NSNSNSSSSSSSSSSNSSNSNSSSSSSNSSNSNSSNNNLNSSSNNSSSNSSSSSNSX-NNNSSNNXSSXSNSNSXNSNSNLSNNXNS"
     },
     {
      "id": "D-20260910-1552",
@@ -3424,7 +3157,7 @@
        "si": 8
       },
       "FP": {
-       "no": 36,
+       "no": 37,
        "ausente": 4
       },
       "JP": {
@@ -3443,9 +3176,6 @@
       "RP": {
        "ausente": 3,
        "no": 12
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -3454,10 +3184,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-SSSNSLNLXSNNNSNNNSSSSXSNNNNLSNSNSNNNSALSS-NSNSNSXSSSSSSSSNSSNSNSSSSSSNSSNSNSSNNNLNSSSNNSSSNSSSSSNSN-NNXXSNNXSSXSNSNSSNSNSNLSNNNNS"
+     "votos": "NSSSNSLNLXSNNNSNNNSSSSXSNNNNLSNSNSNNNSALSS-NSNSNSXSSSSSSSSNSSNSNSSSSSSNSSNSNSSNNNLNSSSNNSSSNSSSSSNSN-NNXXSNNXSSXSNSNSSNSNSNLSNNNNS"
     },
     {
      "id": "D-20260910-1549",
@@ -3473,7 +3202,7 @@
        "si": 8
       },
       "FP": {
-       "no": 36,
+       "no": 37,
        "ausente": 4
       },
       "JP": {
@@ -3492,9 +3221,6 @@
       "RP": {
        "ausente": 3,
        "no": 11
-      },
-      "—": {
-       "no": 1
       }
      },
      "posicion": {
@@ -3503,10 +3229,9 @@
       "JP": "si",
       "PBG": "no",
       "PCO": "si",
-      "RP": "no",
-      "—": "no"
+      "RP": "no"
      },
-     "votos": "N-ANSNSLNLXSNNNNNNNSSSSXNNNNNLSNSNS-NNNNLSN-NSNNNSXSSSNSSNSNSSNSNNSSSSSNSSNSNNSNNNLNSSSNNSSSNSSNSSNNN-NNXXNNNXSSXSNSNNSNSNSNLSNNNNS"
+     "votos": "NANSNSLNLXSNNNNNNNSSSSXNNNNNLSNSNS-NNNNLSN-NSNNNSXSSSNSSNSNSSNSNNSSSSSNSSNSNNSNNNLNSSSNNSSSNSSNSSNNN-NNXXNNNXSSXSNSNNSNSNSNLSNNNNS"
     },
     {
      "id": "D-20260813-1721",
@@ -3522,7 +3247,7 @@
        "si": 9
       },
       "FP": {
-       "si": 38,
+       "si": 39,
        "ausente": 2
       },
       "JP": {
@@ -3541,9 +3266,6 @@
       "RP": {
        "ausente": 2,
        "si": 12
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -3552,10 +3274,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSXSLLSSSSSSSSSSSSSSSSLSSSSSSSSSSLSASSSSSSSSSSSSSSSSSSSSSSSSSSSSSSLLSSSS-SSSSSSSSSSSS--SSSSSSSSX-SSSSSSSSSSSSSSSS-SSS-S-SSSSSS"
+     "votos": "SSSSSSXSLLSSSSSSSSSSSSSSSSLSSSSSSSSSSLSASSSSSSSSSSSSSSSSSSSSSSSSSSSSSSLLSSSS-SSSSSSSSSSSS--SSSSSSSSX-SSSSSSSSSSSSSSSS-SSS-S-SSSSSS"
     },
     {
      "id": "D-20260805-1653",
@@ -3570,7 +3291,7 @@
        "si": 10
       },
       "FP": {
-       "si": 33,
+       "si": 34,
        "ausente": 5,
        "sin_resp": 1
       },
@@ -3587,9 +3308,6 @@
       },
       "RP": {
        "si": 15
-      },
-      "—": {
-       "si": 1
       }
      },
      "posicion": {
@@ -3598,10 +3316,9 @@
       "JP": "si",
       "PBG": "si",
       "PCO": "si",
-      "RP": "si",
-      "—": "si"
+      "RP": "si"
      },
-     "votos": "S-SSSSSSSSSSSLSSSSSSSXSSSRSSSSSSSXSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSRSSSSSSLSSSSSSSSXSSSSS-SSSSSSSSSSS-SSSSSSSSSSSSSSLSSSS-SSSSSSSSS"
+     "votos": "SSSSSSSSSSSSLSSSSSSSXSSSRSSSSSSSXSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSRSSSSSSLSSSSSSSSXSSSSS-SSSSSSSSSSS-SSSSSSSSSSSSSSLSSSS-SSSSSSSSS"
     }
    ],
    "sesiones": [
@@ -3769,8 +3486,7 @@
     }
    ],
    "nominal_orden": [
-    "Abensur Pinasco, Jaime Américo",
-    "Abensuro Pinasco, Jaimesss Américo",
+    "Abensur Pinasco, Jaime Americo",
     "Aguirre Ramos, Marlon Alberto",
     "Alayza Maccera, Rossana Herminia",
     "Albañil Carmona, Henry Antonio",
@@ -6758,8 +6474,8 @@
  "miembros": [
   {
    "camara": "D",
-   "nombre": "Abensur Pinasco, Jaime Américo",
-   "sigla": "—",
+   "nombre": "Abensur Pinasco, Jaime Americo",
+   "sigla": "FP",
    "pases": 100,
    "presente": 89,
    "ausente": 8,
@@ -6769,26 +6485,9 @@
    "no": 17,
    "abst": 3,
    "no_voto": 9,
-   "con_bancada": 64,
-   "contra_bancada": 0,
+   "con_bancada": 63,
+   "contra_bancada": 1,
    "pct_asistencia": 91.8
-  },
-  {
-   "camara": "D",
-   "nombre": "Abensuro Pinasco, Jaimesss Américo",
-   "sigla": "FP",
-   "pases": 0,
-   "presente": 0,
-   "ausente": 0,
-   "licencia": 0,
-   "votaciones": 0,
-   "si": 0,
-   "no": 0,
-   "abst": 0,
-   "no_voto": 0,
-   "con_bancada": 0,
-   "contra_bancada": 0,
-   "pct_asistencia": null
   },
   {
    "camara": "D",
