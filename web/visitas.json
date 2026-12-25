@@ -6,8 +6,8 @@
   "nota": "Visitas registradas en el ingreso. Se atribuyen a un congresista cuando lo visitan a él o ella o a su despacho (asesores). No se publica el DNI de los visitantes."
  },
  "totales": {
-  "visitas": 99659,
-  "a_despachos": 56666,
+  "visitas": 99664,
+  "a_despachos": 56667,
   "congresistas_con_visitas": 190
  },
  "top_entidades": [
@@ -53017,6 +53017,464 @@
   },
   {
    "camara": "D",
+   "nombre": "Gonzales Polar, Edgar Dember",
+   "sigla": "PBG",
+   "total": 181,
+   "al_congresista": 146,
+   "dias": 39,
+   "por_mes": {
+    "2026-07": 2,
+    "2026-08": 11,
+    "2026-09": 104,
+    "2026-10": 14,
+    "2026-11": 34,
+    "2026-12": 16
+   },
+   "top_entidades": [
+    [
+     "CONFECAS",
+     11
+    ],
+    [
+     "FESADEP - REGION AREQUIPA",
+     6
+    ],
+    [
+     "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
+     5
+    ],
+    [
+     "SUNAFIL",
+     4
+    ],
+    [
+     "FESADEP- REGION AREQUIPA",
+     3
+    ],
+    [
+     "SINDICATO SUNAT",
+     3
+    ],
+    [
+     "COLEGIO ODONTOLOGICO DEL PERU",
+     3
+    ],
+    [
+     "GEDEMIN",
+     2
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     181
+    ]
+   ],
+   "ultimas": [
+    {
+     "fecha": "2026-12-24",
+     "hora": "09:44",
+     "salida": "",
+     "visitante": "NUÑEZ PATIÑO, JORGE ALBERTO",
+     "entidad": "",
+     "motivo": "NORMAL - AUT DE INGRESO POR CORREO DEL DIPUTADO GONZALES POLAR",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "12:38",
+     "salida": "14:03",
+     "visitante": "NUÑEZ PATIÑO, JORGE ALBERTO",
+     "entidad": "EPA NOTICIAS - AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "13:03",
+     "salida": "14:13",
+     "visitante": "GONZALES DÌAZ, FERNANDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CALDERON DELGADO, BLANCA CAROLINA BELEN"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "13:03",
+     "salida": "14:13",
+     "visitante": "CASTRO VILELA , KEMBERLY BRENDA",
+     "entidad": "SINDICATO C AS CONTRALORIA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CALDERON DELGADO, BLANCA CAROLINA BELEN"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "13:03",
+     "salida": "14:13",
+     "visitante": "MORALES DAVILA, MARIANELA",
+     "entidad": "SINDICATO CAS CONTRALORIA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CALDERON DELGADO, BLANCA CAROLINA BELEN"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "12:05",
+     "salida": "14:12",
+     "visitante": "CONDORI ESPIRILLA, EDGAR",
+     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "12:05",
+     "salida": "14:12",
+     "visitante": "ARQQUE SURCO, SANTIAGO",
+     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "12:05",
+     "salida": "14:12",
+     "visitante": "TUTACANO CCARHUANI, EDELFINA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "12:02",
+     "salida": "14:12",
+     "visitante": "PUMA CALLO, JUAN CARLOS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "12:01",
+     "salida": "14:12",
+     "visitante": "CUSI CACERES, VICENTE",
+     "entidad": "GEDEMIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "12:01",
+     "salida": "14:12",
+     "visitante": "MARTINEZ CHAVEZ, ORIOL JOSE",
+     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "12:00",
+     "salida": "14:12",
+     "visitante": "ALVARADO TACO, SANTOS",
+     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "11:59",
+     "salida": "14:12",
+     "visitante": "AÑANCA CACHARI, MILAGROS DEL CVALLE",
+     "entidad": "GEDEMIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "11:58",
+     "salida": "14:12",
+     "visitante": "SECCA CHECCA, TEOFILO",
+     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "11:56",
+     "salida": "14:12",
+     "visitante": "ORTEGA MARTINEZ, JESUS SAUL",
+     "entidad": "FEDERACION MINERA DE MADRE DE DIOS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-12-03",
+     "hora": "12:13",
+     "salida": "12:34",
+     "visitante": "ANGULO ESPINOZA, JULIO",
+     "entidad": "SIN INSTITUCIÓN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "14:54",
+     "salida": "15:44",
+     "visitante": "GALVEZ ESCUDERO , TULIO EDGARDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "11:44",
+     "salida": "12:30",
+     "visitante": "GIRALDEZ PIZARRO , LUIS MIGUEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-26",
+     "hora": "11:37",
+     "salida": "14:12",
+     "visitante": "BRAVO SILVA, RUBEN MOISES",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "12:05",
+     "salida": "13:02",
+     "visitante": "SANCHEZ HUIRSE, MARCELO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "12:05",
+     "salida": "13:02",
+     "visitante": "FLORES ESPINAL, LUCIO JAIME",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "12:03",
+     "salida": "13:02",
+     "visitante": "CHIRAPO ROQUE, ROGER MARIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "11:39",
+     "salida": "13:07",
+     "visitante": "BLANCO YUPANQUI, EVA CLARA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "11:30",
+     "salida": "13:07",
+     "visitante": "ALVITEZ VIDARTE, HILDA MAGNA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "12:53",
+     "salida": "14:07",
+     "visitante": "GIANELLI FLORES, PIETRO ANGELO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "12:51",
+     "salida": "14:07",
+     "visitante": "FLORES CHAVEZ, PASTOR TIMOTEO",
+     "entidad": "INDUSTRIA DE TRANSPORTE",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "12:51",
+     "salida": "14:07",
+     "visitante": "FLORES VILDOSO, SERGIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-20",
+     "hora": "12:09",
+     "salida": "12:31",
+     "visitante": "MAMANI ATAMARI, MARCOS HERMINIO",
+     "entidad": "FESADEP - REGION AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-20",
+     "hora": "12:08",
+     "salida": "12:31",
+     "visitante": "GARCIA CUARITE, JOSE LUIS",
+     "entidad": "FESADEP- REGION AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-20",
+     "hora": "12:08",
+     "salida": "12:31",
+     "visitante": "VALDEZ YANQUI, SILVIA HAYDEE",
+     "entidad": "FESADEP - REGION AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-18",
+     "hora": "11:01",
+     "salida": "11:19",
+     "visitante": "MONJA CORNEJO , WENCESLAO IBAN",
+     "entidad": "SINDICATO SUNAT",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-11-18",
+     "hora": "11:00",
+     "salida": "11:19",
+     "visitante": "ALEMAN SANCHEZ, JUAN PABLO",
+     "entidad": "SINDICATO DE SUNAT",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
+    },
+    {
+     "fecha": "2026-11-18",
+     "hora": "09:43",
+     "salida": "10:02",
+     "visitante": "VENEGAS MAYMA, AMADOR TOMAS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-18",
+     "hora": "09:13",
+     "salida": "10:02",
+     "visitante": "GARCIA RAMIREZ, ALVARO MALQUIADES",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "14:57",
+     "salida": "15:22",
+     "visitante": "COLQUE CONZA, LEONARDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "14:55",
+     "salida": "15:22",
+     "visitante": "MAMANI ATAMARI, MARCOS HERMINIO",
+     "entidad": "FESADEP - REGION AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "14:54",
+     "salida": "15:22",
+     "visitante": "VALDEZ YANQUI, SILVIA HAYDEE",
+     "entidad": "FESADEP - REGION AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "14:54",
+     "salida": "15:22",
+     "visitante": "GARCIA CUARITE, JOSE LUIS",
+     "entidad": "FESADEP- REGION AREQUIPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "12:31",
+     "salida": "12:35",
+     "visitante": "LOPEZ ROJAS, FRANCISCO JAVIER",
+     "entidad": "EMPRESA PROMINCO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    },
+    {
+     "fecha": "2026-11-10",
+     "hora": "15:35",
+     "salida": "15:43",
+     "visitante": "LOPEZ ROJAS, FRANCISCO JAVIER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ARROYO SUAREZ, SAMARA"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Muedas Balbiese, Cesar Augusto",
    "sigla": "AN",
    "total": 180,
@@ -53469,464 +53927,6 @@
      "motivo": "NORMAL - MESA DE TRABAJO PMO VIAS",
      "tipo": "Normal",
      "anfitrion": "MUEDAS BALBIESE, CESAR AUGUSTO"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Gonzales Polar, Edgar Dember",
-   "sigla": "PBG",
-   "total": 180,
-   "al_congresista": 145,
-   "dias": 38,
-   "por_mes": {
-    "2026-07": 2,
-    "2026-08": 11,
-    "2026-09": 104,
-    "2026-10": 14,
-    "2026-11": 34,
-    "2026-12": 15
-   },
-   "top_entidades": [
-    [
-     "CONFECAS",
-     11
-    ],
-    [
-     "FESADEP - REGION AREQUIPA",
-     6
-    ],
-    [
-     "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
-     5
-    ],
-    [
-     "SUNAFIL",
-     4
-    ],
-    [
-     "FESADEP- REGION AREQUIPA",
-     3
-    ],
-    [
-     "SINDICATO SUNAT",
-     3
-    ],
-    [
-     "COLEGIO ODONTOLOGICO DEL PERU",
-     3
-    ],
-    [
-     "GEDEMIN",
-     2
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     180
-    ]
-   ],
-   "ultimas": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "12:38",
-     "salida": "14:03",
-     "visitante": "NUÑEZ PATIÑO, JORGE ALBERTO",
-     "entidad": "EPA NOTICIAS - AREQUIPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "13:03",
-     "salida": "14:13",
-     "visitante": "GONZALES DÌAZ, FERNANDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "CALDERON DELGADO, BLANCA CAROLINA BELEN"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "13:03",
-     "salida": "14:13",
-     "visitante": "CASTRO VILELA , KEMBERLY BRENDA",
-     "entidad": "SINDICATO C AS CONTRALORIA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "CALDERON DELGADO, BLANCA CAROLINA BELEN"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "13:03",
-     "salida": "14:13",
-     "visitante": "MORALES DAVILA, MARIANELA",
-     "entidad": "SINDICATO CAS CONTRALORIA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "CALDERON DELGADO, BLANCA CAROLINA BELEN"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "12:05",
-     "salida": "14:12",
-     "visitante": "CONDORI ESPIRILLA, EDGAR",
-     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "12:05",
-     "salida": "14:12",
-     "visitante": "ARQQUE SURCO, SANTIAGO",
-     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "12:05",
-     "salida": "14:12",
-     "visitante": "TUTACANO CCARHUANI, EDELFINA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "12:02",
-     "salida": "14:12",
-     "visitante": "PUMA CALLO, JUAN CARLOS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "12:01",
-     "salida": "14:12",
-     "visitante": "CUSI CACERES, VICENTE",
-     "entidad": "GEDEMIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "12:01",
-     "salida": "14:12",
-     "visitante": "MARTINEZ CHAVEZ, ORIOL JOSE",
-     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "12:00",
-     "salida": "14:12",
-     "visitante": "ALVARADO TACO, SANTOS",
-     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "11:59",
-     "salida": "14:12",
-     "visitante": "AÑANCA CACHARI, MILAGROS DEL CVALLE",
-     "entidad": "GEDEMIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "11:58",
-     "salida": "14:12",
-     "visitante": "SECCA CHECCA, TEOFILO",
-     "entidad": "FEDERACION MINERA DE MADRE DE DIOS -FEDEMIN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "11:56",
-     "salida": "14:12",
-     "visitante": "ORTEGA MARTINEZ, JESUS SAUL",
-     "entidad": "FEDERACION MINERA DE MADRE DE DIOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-12-03",
-     "hora": "12:13",
-     "salida": "12:34",
-     "visitante": "ANGULO ESPINOZA, JULIO",
-     "entidad": "SIN INSTITUCIÓN",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "14:54",
-     "salida": "15:44",
-     "visitante": "GALVEZ ESCUDERO , TULIO EDGARDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "11:44",
-     "salida": "12:30",
-     "visitante": "GIRALDEZ PIZARRO , LUIS MIGUEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "11:37",
-     "salida": "14:12",
-     "visitante": "BRAVO SILVA, RUBEN MOISES",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "12:05",
-     "salida": "13:02",
-     "visitante": "SANCHEZ HUIRSE, MARCELO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "12:05",
-     "salida": "13:02",
-     "visitante": "FLORES ESPINAL, LUCIO JAIME",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "12:03",
-     "salida": "13:02",
-     "visitante": "CHIRAPO ROQUE, ROGER MARIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "11:39",
-     "salida": "13:07",
-     "visitante": "BLANCO YUPANQUI, EVA CLARA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "11:30",
-     "salida": "13:07",
-     "visitante": "ALVITEZ VIDARTE, HILDA MAGNA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "12:53",
-     "salida": "14:07",
-     "visitante": "GIANELLI FLORES, PIETRO ANGELO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "12:51",
-     "salida": "14:07",
-     "visitante": "FLORES CHAVEZ, PASTOR TIMOTEO",
-     "entidad": "INDUSTRIA DE TRANSPORTE",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "12:51",
-     "salida": "14:07",
-     "visitante": "FLORES VILDOSO, SERGIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "12:09",
-     "salida": "12:31",
-     "visitante": "MAMANI ATAMARI, MARCOS HERMINIO",
-     "entidad": "FESADEP - REGION AREQUIPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "12:08",
-     "salida": "12:31",
-     "visitante": "GARCIA CUARITE, JOSE LUIS",
-     "entidad": "FESADEP- REGION AREQUIPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "12:08",
-     "salida": "12:31",
-     "visitante": "VALDEZ YANQUI, SILVIA HAYDEE",
-     "entidad": "FESADEP - REGION AREQUIPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-18",
-     "hora": "11:01",
-     "salida": "11:19",
-     "visitante": "MONJA CORNEJO , WENCESLAO IBAN",
-     "entidad": "SINDICATO SUNAT",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-11-18",
-     "hora": "11:00",
-     "salida": "11:19",
-     "visitante": "ALEMAN SANCHEZ, JUAN PABLO",
-     "entidad": "SINDICATO DE SUNAT",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "RAMOS PALOMINO, ALDO MARCELO"
-    },
-    {
-     "fecha": "2026-11-18",
-     "hora": "09:43",
-     "salida": "10:02",
-     "visitante": "VENEGAS MAYMA, AMADOR TOMAS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-18",
-     "hora": "09:13",
-     "salida": "10:02",
-     "visitante": "GARCIA RAMIREZ, ALVARO MALQUIADES",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "GONZALES POLAR, EDGAR DEMBER"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "14:57",
-     "salida": "15:22",
-     "visitante": "COLQUE CONZA, LEONARDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "14:55",
-     "salida": "15:22",
-     "visitante": "MAMANI ATAMARI, MARCOS HERMINIO",
-     "entidad": "FESADEP - REGION AREQUIPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "14:54",
-     "salida": "15:22",
-     "visitante": "VALDEZ YANQUI, SILVIA HAYDEE",
-     "entidad": "FESADEP - REGION AREQUIPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "14:54",
-     "salida": "15:22",
-     "visitante": "GARCIA CUARITE, JOSE LUIS",
-     "entidad": "FESADEP- REGION AREQUIPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "12:31",
-     "salida": "12:35",
-     "visitante": "LOPEZ ROJAS, FRANCISCO JAVIER",
-     "entidad": "EMPRESA PROMINCO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-10",
-     "hora": "15:35",
-     "salida": "15:43",
-     "visitante": "LOPEZ ROJAS, FRANCISCO JAVIER",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
-    },
-    {
-     "fecha": "2026-11-10",
-     "hora": "15:35",
-     "salida": "15:43",
-     "visitante": "MONASTERIOS ZAMBRANO , BEIKER ALFREDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ARROYO SUAREZ, SAMARA"
     }
    ]
   },
