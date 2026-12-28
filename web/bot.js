@@ -81,7 +81,7 @@
 
   /* ───────────── datos ───────────── */
   const FILES = { bi: "bicameral.json", pl: "plenos.json", mov: "movimientos.json", con: "contratos.json", integ: "integridad.json",
-    pf: "perfiles.json", vis: "visitas.json", ase: "asesores.json", hist: "data.json", ctx: "context.json", int: "intereses.json" };
+    pf: "perfiles.json", vis: "visitas.json", ase: "asesores.json", hist: "data.json", ctx: "context.json", int: "intereses.json", vj: "viajes.json" };
   let DATA = null, loading = null, loadingT = null, WANT_T = false;
   const getJSON = f => fetch(f, { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).catch(() => null);
   function load() {
@@ -109,7 +109,8 @@
 
   function index(R) {
     const D = { R, cong: [], proy: [], prov: [], com: [], org: [], vot: [], byName: {}, byNom: {}, bySlug: {} };
-    const asis = {}, desp = {}, perf = {}, visi = {}, ases = {};
+    const asis = {}, desp = {}, perf = {}, visi = {}, ases = {}, viaj = {};
+    (R.vj?.congresistas || []).forEach(m => { viaj[m.camara + "|" + m.nombre] = m; });
     (R.pl?.miembros || []).forEach(m => { asis[m.camara + "|" + m.nombre] = m; });
     (R.mov?.despachos || []).forEach(m => { desp[m.camara + "|" + m.nombre] = m; });
     (R.pf?.perfiles || []).forEach(m => { perf[m.camara + "|" + m.nombre] = m; });
@@ -120,7 +121,7 @@
     ["D", "S"].forEach(cam => (R.pl?.camaras?.[cam]?.nominal_orden || []).forEach((n, i) => { nomIdx[cam + "|" + n] = i; }));
     (R.bi?.congresistas || []).forEach(c => {
       const k = c.camara + "|" + c.nombre;
-      const it = { type: "cong", c, a: asis[k] || null, d: desp[k] || null, pf: perf[k] || null, vi: visi[k] || null, ase: ases[k] || [], slug: slug(c.nombre), ni: nomIdx[k] };
+      const it = { type: "cong", c, a: asis[k] || null, d: desp[k] || null, pf: perf[k] || null, vi: visi[k] || null, vj: viaj[k] || null, ase: ases[k] || [], slug: slug(c.nombre), ni: nomIdx[k] };
       it.ws = words(c.nombre + " " + c.distrito + " " + c.bancada + " " + (c.sigla || ""));
       it.nameWs = words(c.nombre).filter(w => w.length >= 3 && !NAME_STOP.has(w));
       it.hay = it.ws.join(" ");
@@ -266,7 +267,7 @@
     "quien cuanto cuantos contrato contrataron contratos proveedor proveedores sancionado sancionados sobre tiene tienen hay dime info informacion datos ficha " +
     "perfil buscar busca muestra muestrame ver lista mayor menor primero primeros contra firma firmas autor autoria caro caros cara costoso costosos " +
     "promedio vigente vigentes mejor peor nunca siempre veces cuantas ultimo ultima ultimos ultimas recientes reciente comision comisiones preside presiden presidente presidenta " +
-    "miembros integrantes integra esta estan forma visita visitas visitan visito visitaron recibe reciben instituciones entidades representacion semana viaje viajes viajo " +
+    "miembros integrantes integra esta estan forma visita visitas visitan visito visitaron recibe reciben instituciones entidades representacion semana viaje viajes viajo viajaron viajan viaticos pasajes exterior extranjero " +
     "resumen compara comparar comparacion versus trayectoria equipo trabajaron trabajo riesgo fiscal favor abstuvo abstencion dijo tema " +
     "empresa empresas negocio negocios socio socia socios accionista conflicto conflictos interes intereses posible posibles tratan trata temas terminos " +
     "modificar modifica modifican modificar busca buscan quiere propone normas texto textos pdf objeto expediente sumilla reconoce reconocen irroga irrogan " +
@@ -421,6 +422,7 @@
       if (k === "integ" && R.integ) parts.push(`Sanciones: OECE datos abiertos · corte ${c(R.integ.meta?.generado)}`);
       if (k === "pf" && R.pf) parts.push(`Perfiles y comisiones: webs oficiales de Diputados y Senado · corte ${c(R.pf.meta?.generado)}`);
       if (k === "vis" && R.vis) parts.push(`Visitas: registro de visitas del Congreso desde ${esc(fecha(R.vis.meta?.desde))} · corte ${c(R.vis.meta?.generado)}`);
+      if (k === "vj" && R.vj) parts.push(`Viajes: pasajes y viáticos del Portal de Transparencia (${esc((R.vj.meta?.meses || []).join(", "))}) · corte ${c(R.vj.meta?.generado)}`);
       if (k === "ase" && R.ase) parts.push(`Trayectoria: cruce por nombre (sin DNI) con planillas PTE, DJ de intereses, El Peruano y OCDS; pueden existir homónimos · corte ${c(R.ase.meta?.generado)}`);
       if (k === "hist" && R.hist) parts.push(`Periodo 2021–2026: API del Congreso (spley) · corte ${c(R.hist.meta?.generado)}`);
       if (k === "ctx" && R.ctx) parts.push(`Presupuesto: MEF – Consulta Amigable (SIAF), pliego 028 Congreso de la República`);
@@ -480,7 +482,8 @@
     // 8) asesores y trayectoria
     if (has(/asesor|trayectoria|trabajaron en|trabajo en|vienen de|provienen de|pasaron por|equipo de/)) { const r = asesores(q, qn, cam, n); if (r) return r; }
 
-    // 9) semana de representación / viajes
+    // 9) viajes pagados (PTE: pasajes y viáticos) / semana de representación
+    if (has(/viaj|viatico|pasaje/) && !has(/informe/) && DATA.R.vj) { const r = viajesPTE(q, qn, cam, n); if (r) return r; }
     if (has(/representacion|semana de rep|viaj/)) { const r = representacion(q, qn, cam, n); if (r) return r; }
 
     // 10) sanciones
@@ -595,7 +598,9 @@
     licencias: { lab: "licencias en el Pleno", get: it => it.a && it.a.pases ? it.a.licencia : null, f: fmt, src: ["pl"] },
     asistencia: { lab: "asistencia al Pleno", get: it => it.a && it.a.pases ? it.a.pct_asistencia : null, f: pct, src: ["pl"], max: 100, sub: it => `${fmt(it.a.ausente)} ausencias · ${fmt(it.a.licencia)} licencias · ${fmt(it.a.pases)} pases`, tie: it => it.a.ausente },
     visitas: { lab: "visitas recibidas", get: it => it.vi ? it.vi.total : null, f: fmt, src: ["vis"], sub: it => `${fmt(it.vi.al_congresista)} al congresista · ${fmt(it.vi.dias)} días con visitas` },
-    viajes: { lab: "informes de viaje", get: it => it.pf ? (it.pf.viajes || []).length : null, f: fmt, src: ["pf"], nz: true },
+    viajes: { lab: "viajes pagados por el Congreso", get: it => it.vj ? it.vj.propios.viajes : null, f: fmt, src: ["vj"], sub: it => `${soles(it.vj.propios.total)} · ${fmt(it.vj.propios.internacionales)} al exterior · su equipo: ${fmt(it.vj.despacho.viajes)} viajes` },
+    gastoviajes: { lab: "gasto en pasajes y viáticos (propios + despacho)", get: it => it.vj ? it.vj.propios.total + it.vj.despacho.total : null, f: soles, src: ["vj"], sub: it => `${fmt(it.vj.propios.viajes)} viajes propios · ${fmt(it.vj.despacho.viajes)} de su equipo` },
+    exterior: { lab: "viajes al exterior pagados por el Congreso", get: it => it.vj ? it.vj.propios.internacionales : null, f: fmt, src: ["vj"], nz: true },
     representacion: { lab: "informes de semana de representación", get: it => it.pf ? (it.pf.representacion || []).length : null, f: fmt, src: ["pf"], nz: true },
     comisiones: { lab: "comisiones y órganos (activos)", get: it => it.pf ? comCount(it) : null, f: fmt, src: ["pf"] },
     firmas: { lab: "proyectos firmados como coautor", get: it => it.c.firmas, f: fmt, src: ["bi"] },
@@ -611,6 +616,8 @@
     if (/falta|falton|inasist|asist|faltan/.test(qn)) { const m = K("asistencia"); if (/falta|falton|inasist|faltan/.test(qn)) m.dir = /(menos|nunca|no) falta/.test(qn) ? "desc" : "asc"; return m; }
     if (/licencia/.test(qn)) return K("licencias");
     if (/visit/.test(qn)) return K("visitas");
+    if (/viaj.*(exterior|extranjero|internacional)|(exterior|extranjero|internacional).*viaj/.test(qn)) return K("exterior");
+    if (/(gasto|gasta|cuesta|costo|plata|soles|dinero).*viaj|viaj.*(gasto|gasta|cuesta|costo|plata|soles|dinero)|viatico|pasaje/.test(qn)) return K("gastoviajes");
     if (/viaj/.test(qn)) return K("viajes");
     if (/representacion/.test(qn)) return K("representacion");
     if (/\bcomisiones\b/.test(qn)) return K("comisiones");
@@ -636,7 +643,7 @@
       rankList(rows, m.f, m.max != null ? m.max : Math.max(...L.map(m.get))), m.src, follow, null);
   }
   function rankMenu() {
-    const ch = ["Top 10 diputados con más proyectos", "¿Quién falta más al Pleno en el Senado?", "Ranking de visitas recibidas", "Despachos más caros del Senado", "¿Quién vota más contra su bancada?", "Top 5 senadores con más comisiones", "Ranking de informes de viaje", "Despachos con más personal"];
+    const ch = ["Top 10 diputados con más proyectos", "¿Quién falta más al Pleno en el Senado?", "Ranking de visitas recibidas", "Despachos más caros del Senado", "¿Quién vota más contra su bancada?", "Top 5 senadores con más comisiones", "¿Quién gasta más en viajes?", "Despachos con más personal"];
     return A("Puedo ordenar a los congresistas por proyectos, firmas, asistencia, ausencias, licencias, votos contra su bancada, visitas, costo o personal del despacho, comisiones, viajes y semana de representación — por cámara o en ambas, con el número que quieras (p. ej. «top 10 senadores con más visitas»).", "", ["bi", "pl"], ch);
   }
 
@@ -665,8 +672,10 @@
     if (a && a.votaciones) { const tt = a.con_bancada + a.contra_bancada; T.push(tile(tt ? pct(a.con_bancada / tt * 100) : "—", "vota con su bancada", `${fmt(a.contra_bancada)} veces en contra de ${fmt(a.votaciones)}`)); }
     if (vi) T.push(tile(fmt(vi.total), "visitas recibidas", `${fmt(vi.al_congresista)} al congresista`));
     if (d) T.push(tile(soles(d.masa), "despacho al mes", `${fmt(d.personal)} personas en planilla`));
+    const vjx = it.vj;
+    if (vjx && (vjx.propios.viajes || vjx.despacho.viajes)) T.push(tile(fmt(vjx.propios.viajes), "viajes pagados", `${soles(vjx.propios.total)} · equipo: ${fmt(vjx.despacho.viajes)} (${soles(vjx.despacho.total)})`));
     let body = tiles(T);
-    const srcK = ["bi", "pl", "pf", "vis", "mov"];
+    const srcK = ["bi", "pl", "pf", "vis", "mov", "vj"];
     // temas (texto completo) y empresas vinculadas por DNI
     const TX = getT(), tc = TX ? TX.byCong[c.camara + "|" + c.nombre] : null;
     if (tc && tc.terminos?.length) { body += h5(`Temas (texto de ${fmt(tc.n_textos)} proyecto${tc.n_textos === 1 ? "" : "s"})`) + termsRow(tc.terminos.slice(0, 8)); srcK.push("tx"); }
@@ -1079,6 +1088,33 @@
       ["mov", "ase"], [`¿Cuánto gasta el despacho de ${fu(it)}?`, `Resumen de ${fu(it)}`, "Asesores que trabajaron en Essalud"], it);
   }
 
+  /* ── viajes pagados por el Congreso (PTE: pasajes y viáticos) ── */
+  function viajesPTE(q, qn, cam, n) {
+    const V = DATA.R.vj, meses = (V.meta?.meses || []).map(mesTxt).join(", ");
+    const per = findPerson(q);
+    if (per) {
+      if (per.all.length > 1 && per.score < 5) return ambiguous(per, q);
+      const it = per.best, v = it.vj;
+      if (!v || !(v.propios.viajes || v.despacho.viajes)) return nada(`${congLink(it)} no tiene pasajes ni viáticos registrados (${esc(meses)}).`, ["vj"]);
+      const p = v.propios, d = v.despacho;
+      return A(`${congLink(it)} ${congTag(it)} hizo <b>${fmt(p.viajes)} viaje${p.viajes === 1 ? "" : "s"}</b> pagados por el Congreso (${soles(p.total)}${p.internacionales ? `, ${fmt(p.internacionales)} al exterior` : ""}). Su despacho pidió <b>${fmt(d.viajes)}</b> más para su equipo (${soles(d.total)}).`,
+        tiles([tile(soles(p.pasajes), "pasajes propios", ""), tile(soles(p.viaticos), "viáticos propios", ""), tile(soles(d.total), "viajes de su equipo", `${fmt(v.viajeros_despacho || 0)} personas`)]) +
+        table(["Salida", "Ruta", "Quién", "Total"], (v.detalle || []).slice(0, 15).map(x => [esc(fecha(x.salida)), (x.internacional ? "🌎 " : "") + esc(x.ruta), x.tipo === "propio" ? "Él/ella" : esc(x.usuario), soles(x.total)])),
+        ["vj"], [`Resumen de ${fu(it)}`, "¿Quién gasta más en viajes?", "Viajes al exterior"], it);
+    }
+    if (/\b(ranking|top|mas|menos|quien|quienes|mayor)\b/.test(qn)) {
+      const m = metricOf(qn);
+      const k = m && ["viajes", "gastoviajes", "exterior"].includes(m.key) ? m : Object.assign({ key: "viajes" }, METRICS.viajes);
+      return ranking(k, cam, n, /\bmenos\b/.test(qn), qn);
+    }
+    const L = (V.internacionales || []).filter(x => x.congresista);
+    const pm = Object.entries(V.por_mes || {});
+    return A(`El Congreso pagó <b>${soles(pm.reduce((s, [, x]) => s + x.monto, 0))}</b> en pasajes y viáticos (${esc(meses)}), en ${fmt(pm.reduce((s, [, x]) => s + x.registros, 0))} registros. Estos son los viajes al exterior más recientes de congresistas:`,
+      table(["Salida", "Congresista", "Destino", "Total"], L.slice(0, 15).map(x => { const it = DATA.byNom[x.congresista]; return [esc(fecha(x.salida)), it ? congLink(it) : esc(x.congresista), esc(x.ruta), soles(x.total)]; })) +
+      h5("Por mes") + table(["Mes", "Registros", "Monto", "Exterior"], pm.map(([k, x]) => [esc(mesTxt(k)), fmt(x.registros), soles(x.monto), soles(x.monto_internacional)])),
+      ["vj"], ["¿Quién gasta más en viajes?", "Top 10 con más viajes al exterior", "Ranking de viajes del Senado"]);
+  }
+
   /* ── representación y viajes ── */
   function representacion(q, qn, cam, n) {
     const P = DATA.R.pf;
@@ -1094,7 +1130,7 @@
       return A(`${congLink(it)} ${congTag(it)} tiene <b>${fmt(rp.length)} informe${rp.length === 1 ? "" : "s"} de semana de representación</b> y <b>${fmt(vj.length)} informe${vj.length === 1 ? "" : "s"} de viaje</b> publicados.`,
         (rp.length ? h5("Semana de representación") + table(["Fecha", "Lugar", "Informe"], rp.map(r => [esc(fecha(r.fecha)), esc(r.lugar || "—"), link(r.pdf, "PDF")])) : `<p class="capb-mut">Sin informes de representación publicados.</p>`) +
         (vj.length ? h5("Viajes") + table(["Fecha", "Detalle", "Informe"], vj.map(r => [esc(fecha(r.fecha)), esc(r.detalle || "—"), link(r.pdf, "PDF")])) : `<p class="capb-mut">Sin informes de viaje publicados.</p>`),
-        ["pf"], [`Resumen de ${fu(it)}`, "Ranking de informes de viaje", "Ranking de semana de representación"], it);
+        ["pf"], [`Resumen de ${fu(it)}`, "¿Quién gasta más en viajes?", "Ranking de semana de representación"], it);
     }
     if (viaje && /\b(ranking|top|mas|menos|quien|quienes)\b/.test(qn)) return ranking(Object.assign({ key: "viajes" }, METRICS.viajes), cam, n, false, qn);
     if (viaje) {

@@ -104,6 +104,9 @@ python3 -m pipeline.scrapers.visitas || echo "[!] visitas falló; se mantiene el
 echo "[*] Integridad de proveedores (sanciones OECE)..."
 python3 -m pipeline.scrapers.integridad_osce || echo "[!] integridad falló; se mantiene el integridad.json anterior"
 # Titulares de prensa por congresista (Google Noticias RSS; solo titular, medio, fecha y enlace).
+# Pasajes y viáticos (PTE): viajes de cada congresista y de su despacho; re-baja los 3 meses recientes.
+echo "[*] Viajes (pasajes y viáticos del PTE)..."
+python3 -m pipeline.scrapers.viajes_pte || echo "[!] viajes falló; se mantiene el viajes.json anterior"
 echo "[*] Noticias de cada congresista..."
 python3 -m pipeline.scrapers.noticias || echo "[!] noticias falló; se mantiene el noticias.json anterior"
 
@@ -126,8 +129,8 @@ def limpio(x):
 a = json.load(sys.stdin); b = json.load(open(sys.argv[1], encoding="utf-8"))
 sys.exit(0 if limpio(a) == limpio(b) else 1)' "$1"
 }
-guardia web/plenos.json web/textos.json web/contratos.json web/visitas.json web/integridad.json web/noticias.json
-DATOS="web/movimientos.json web/plenos.json web/contratos.json web/integridad.json web/visitas.json web/textos.json web/asesores.json web/noticias.json"
+guardia web/plenos.json web/textos.json web/contratos.json web/visitas.json web/integridad.json web/noticias.json web/viajes.json
+DATOS="web/movimientos.json web/plenos.json web/contratos.json web/integridad.json web/visitas.json web/textos.json web/asesores.json web/noticias.json web/viajes.json"
 for f in $DATOS; do
   if ! git diff --quiet -- "$f" 2>/dev/null && solo_fecha "$f"; then git checkout -- "$f"; fi
 done

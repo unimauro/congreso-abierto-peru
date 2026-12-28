@@ -117,6 +117,41 @@ class Matcher:
         return r
 
 
+TIPOS_ENTIDAD = [  # orden = prioridad (lo público y los colegios profesionales antes que las palabras de empresa)
+    ("Sector público", r"\b(MINISTERIO|MUNICIPALIDAD|GOBIERNO REGIONAL|GORE|PODER JUDICIAL|FISCALIA|CONTRALORIA|DEFENSORIA|SUNAT|SUNEDU|ESSALUD|PRESIDENCIA|PCM|JNE|ONPE|RENIEC|UNIVERSIDAD NACIONAL|HOSPITAL|DIRESA|UGEL|POLICIA|PNP|EJERCITO|MARINA DE GUERRA|FUERZA AEREA|SUPERINTENDENCIA|ORGANISMO|PROGRAMA NACIONAL|INSTITUTO NACIONAL|EMBAJADA|CONSULADO|BANCO CENTRAL|BANCO DE LA NACION|AUTORIDAD|DIRECCION REGIONAL|PRONABEC|PROVIAS|SEDAPAL|ENTIDAD PUBLICA|CONGRESO)\b"),
+    ("Empresa", r"(\bS\.?\s?A\.?\s?C\.?\b|\bS\.?\s?R\.?\s?L\.?\b|\bE\.?\s?I\.?\s?R\.?\s?L\.?\b|\bS\.A\.(A\.)?|\bSAC\b|\bSRL\b|\bEIRL\b)"),
+    ("Gremio o sindicato", r"\b(SINDICATO|SUTE|FEDERACION|CONFEDERACION|GREMIO|CAMARA DE COMERCIO|SOCIEDAD NACIONAL|CGTP|FENTUP|TRABAJADORES|CONAFOVICER|ASOCIACION DE (PRODUCTORES|EMPRESARIOS|COMERCIANTES|TRANSPORTISTAS|MINEROS))\b"),
+    ("Sociedad civil", r"\b(ASOCIACION|ONG|FUNDACION|COLEGIO|COMITE|FRENTE DE DEFENSA|COMUNIDAD|RONDA|CLUB|COLECTIVO|MOVIMIENTO|IGLESIA|PARROQUIA|UNIVERSIDAD|INSTITUTO|JUNTA|COOPERATIVA)\b"),
+    ("Empresa", r"\b(CORPORACION|CONSORCIO|INVERSIONES|COMPANY|GROUP|HOLDING|CONSTRUCTORA|CONSULTORA|INMOBILIARIA|MINERA|EMPRESA|NEGOCIACIONES|INDUSTRIAS|COMERCIAL)\b"),
+]
+
+
+def tipo_entidad(e: str) -> str:
+    t = " ".join(tokens(e)) if e else ""
+    t2 = unicodedata.normalize("NFKD", (e or "").upper()).encode("ascii", "ignore").decode()
+    if not entidad_real(e):
+        return "Sin entidad / particular"
+    for nombre, pat in TIPOS_ENTIDAD:
+        if re.search(pat, t2) or re.search(pat, t):
+            return nombre
+    return "Otros"
+
+
+def clave_empresa(e: str) -> str:
+    t = " ".join(tokens(e))
+    t = re.sub(r"\b(S ?A ?C|S ?A ?A|S ?R ?L|E ?I ?R ?L|SAC|SRL|EIRL|S A|SA|LTDA|PERU|DEL PERU)\b", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def fuera_de_horario(v: dict) -> bool:
+    try:
+        d = date.fromisoformat(v["fecha"])
+    except ValueError:
+        return False
+    h = (v.get("hora") or "00:00")[:5]
+    return d.weekday() >= 5 or h < "07:30" or h >= "20:00"
+
+
 def build() -> dict:
     congresistas = json.load(open(os.path.join(WEB, "bicameral.json"), encoding="utf-8"))["congresistas"]
     mt = Matcher(congresistas)
@@ -140,6 +175,11 @@ def build() -> dict:
             if m:
                 por[(m["camara"], m["nombre"])].append({**v, "directo": directo})
 
+    try:
+        prov = {clave_empresa(n): n for n in json.load(open(os.path.join(WEB, "contratos.json"), encoding="utf-8")).get("nombres", {}).values()}
+        prov = {k: v for k, v in prov.items() if len(k) >= 6}
+    except (FileNotFoundError, ValueError, AttributeError):
+        prov = {}
     salida = []
     for m in congresistas:
         vs = sorted(por.get((m["camara"], m["nombre"]), []), key=lambda v: (v["fecha"], v["hora"]), reverse=True)
@@ -151,6 +191,13 @@ def build() -> dict:
             "por_mes": dict(sorted(Counter(v["fecha"][:7] for v in vs).items())),
             "top_entidades": ents.most_common(8),
             "top_tipos": Counter(v["tipo"].capitalize() for v in vs if v["tipo"]).most_common(5),
+            "por_tipo_entidad": Counter(tipo_entidad(v["entidad"]) for v in vs).most_common(),
+            "empresas": Counter(v["entidad"] for v in vs if tipo_entidad(v["entidad"]) == "Empresa").most_common(8),
+            "proveedores_congreso": sorted({prov[clave_empresa(v["entidad"])] for v in vs if clave_empresa(v["entidad"]) in prov}),
+            "frecuentes": [{"visitante": n, "visitas": c, "entidad": next((v["entidad"] for v in vs if v["visitante"] == n and entidad_real(v["entidad"])), ""),
+                            "ultima": next(v["fecha"] for v in vs if v["visitante"] == n)}
+                           for n, c in Counter(v["visitante"] for v in vs if v["visitante"]).most_common(8) if c >= 3],
+            "fuera_de_horario": sum(1 for v in vs if fuera_de_horario(v)),
             "ultimas": [{k: v[k] for k in ("fecha", "hora", "salida", "visitante", "entidad", "motivo", "tipo", "anfitrion")}
                         for v in vs[:ULTIMAS]],
         })
@@ -168,6 +215,8 @@ def build() -> dict:
         "totales": {"visitas": total, "a_despachos": asignadas,
                     "congresistas_con_visitas": sum(1 for x in salida if x["total"])},
         "top_entidades": ent_glob.most_common(25),
+        "top_empresas": Counter(v["entidad"] for vs in por.values() for v in vs if tipo_entidad(v["entidad"]) == "Empresa").most_common(25),
+        "por_tipo_entidad": Counter(tipo_entidad(v["entidad"]) for vs in por.values() for v in vs).most_common(),
         "sin_cruce": sin_match.most_common(10),
         "congresistas": sorted(salida, key=lambda x: -x["total"]),
     }

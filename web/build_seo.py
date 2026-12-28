@@ -320,7 +320,10 @@ def seccion_equipo(dp: dict | None, ases: dict) -> str:
     filas = ""
     for x in dp["equipo"]:
         tray = ases.get(x["nombre"])
-        t = ("".join(f'<div class="note">🧾 {e((h.get("cargo") or "").lower())} en {e(h["entidad"])} {e(per(h))} <span class="tag">{e(h["fuente"])}</span></div>'
+        t = ("".join(f'<div class="note">🧾 {e((h.get("cargo") or "").lower())}'
+                     + (f' en {e(h["entidad"])}' if h.get("entidad") else "")
+                     + (f' <a href="{e(h["url"])}" target="_blank" rel="noopener">resolución ↗</a>' if str(h.get("url", "")).startswith("http") else "")
+                     + f' {e(per(h))} <span class="tag">{e(h.get("fuente") or "")}</span></div>'
                      for h in tray["historial"][:3]) if tray else "")
         ap = (f' <span class="tag{" red" if any(a.get("raro") for a in x["apellido"]) else ""}" title="Comparte apellido con el congresista; no prueba parentesco">apellido en común</span>'
               if x.get("apellido") else "")
@@ -357,6 +360,57 @@ def seccion_intereses(vs: list[dict]) -> str:
 
 
 NOTI: dict = {}  # (cámara, nombre) → titulares de noticias.json (lo llena build())
+VIAJ: dict = {}  # (cámara, nombre) → viajes.json (pasajes y viáticos del PTE)
+VIAJ_META: dict = {}
+
+
+def seccion_viajes(vj: dict | None) -> str:
+    if not vj or not (vj["propios"]["viajes"] or vj["despacho"]["viajes"]):
+        if VIAJ_META.get("meses"):
+            return ('<section class="card s"><h2>✈️ Viajes pagados por el Congreso</h2><p class="note">Sin pasajes ni viáticos a su nombre '
+                    f'o de su despacho en {e(", ".join(VIAJ_META["meses"]))} según el Portal de Transparencia.</p></section>')
+        return ""
+    p, d = vj["propios"], vj["despacho"]
+    filas = "".join(
+        f'<tr><td class="note" style="white-space:nowrap">{e(v["salida"] or "")}</td><td>{"🌎 " if v["internacional"] else ""}{e(v["ruta"])}'
+        f'<div class="note">{"Él/ella" if v["tipo"] == "propio" else e(v["usuario"]) + " (despacho)"}</div></td>'
+        f'<td class="num">{soles(v["total"])}</td></tr>' for v in vj["detalle"][:15])
+    dest = ", ".join(f"{x} ({n})" for x, n in vj.get("destinos") or [])
+    return (f'<section class="card s"><h2>✈️ Viajes pagados por el Congreso</h2>'
+            f'<div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 12px">'
+            f'<div class="card kpi" style="--kc:var(--accent-2)"><div class="l">Sus viajes</div><div class="v">{p["viajes"]}</div><div class="c">{soles(p["total"])}'
+            + (f' · {p["internacionales"]} al exterior' if p["internacionales"] else "") + '</div></div>'
+            f'<div class="card kpi" style="--kc:var(--purple)"><div class="l">De su equipo</div><div class="v">{d["viajes"]}</div><div class="c">{soles(d["total"])}</div></div></div>'
+            + (f'<p class="note" style="margin-top:0">Destinos: {e(dest)}.</p>' if dest else "")
+            + f'<div class="scroll"><table><thead><tr><th>Salida</th><th>Ruta</th><th class="num">Pasaje + viáticos</th></tr></thead><tbody>{filas}</tbody></table></div>'
+            f'<p class="note">Portal de Transparencia del Congreso (pasajes y viáticos), {e(", ".join(VIAJ_META.get("meses", [])))}. '
+            'Se publica con unos 2 meses de rezago; los viajes de comisiones o de la Mesa Directiva no se atribuyen aquí.</p></section>')
+
+
+def seccion_quien_visita(vi: dict | None) -> str:
+    if not vi or not vi.get("total") or not vi.get("por_tipo_entidad"):
+        return ""
+    col = {"Empresa": "var(--amber)", "Sector público": "var(--accent-2)", "Gremio o sindicato": "var(--purple)",
+           "Sociedad civil": "var(--green)", "Otros": "#94a3b8", "Sin entidad / particular": "#cbd5e1"}
+    tipos = [(t, n, col.get(t, "#94a3b8")) for t, n in vi["por_tipo_entidad"]]
+    out = f'<section class="card s"><h2>🏢 Quiénes lo visitan</h2>{barras(tipos)}'
+    if vi.get("top_entidades"):
+        out += '<p style="margin:12px 0 4px"><b>Entidades más frecuentes</b></p><ul class="clean">' + "".join(
+            f'<li>{e(n)} <span class="note">· {c}</span></li>' for n, c in vi["top_entidades"][:5]) + "</ul>"
+    if vi.get("empresas"):
+        out += '<p style="margin:12px 0 4px"><b>Empresas</b></p><ul class="clean">' + "".join(
+            f'<li>{e(n)} <span class="note">· {c} visita{"s" if c > 1 else ""}</span></li>' for n, c in vi["empresas"][:6]) + "</ul>"
+    if vi.get("proveedores_congreso"):
+        out += ('<p style="margin:12px 0 4px"><span class="tag warn">A revisar</span> Recibió visitas de entidades cuyo nombre coincide con '
+                f'proveedores del Congreso: <b>{e(", ".join(vi["proveedores_congreso"]))}</b>.</p>')
+    if vi.get("frecuentes"):
+        out += '<p style="margin:12px 0 4px"><b>Visitantes frecuentes</b></p><ul class="clean">' + "".join(
+            f'<li>{e(x["visitante"].title())} <span class="note">· {x["visitas"]} visitas'
+            + (f' · {e(x["entidad"])}' if x["entidad"] else "") + f' · última {e(x["ultima"])}</span></li>' for x in vi["frecuentes"][:6]) + "</ul>"
+    if vi.get("fuera_de_horario"):
+        out += f'<p class="note">{vi["fuera_de_horario"]} visitas en fin de semana o fuera del horario habitual (antes de 7:30 o desde las 20:00).</p>'
+    return out + '<p class="note">Tipo de entidad estimado por el nombre que anota el visitante al ingresar. Una visita no implica gestión de intereses.</p></section>'
+
 
 
 def seccion_noticias(nt: dict | None) -> str:
@@ -434,14 +488,30 @@ def seccion_en_que_anda(m: dict, pl: dict | None, vi: dict | None, pf: dict | No
         frentes.append(("📰", "En los medios", f'<b>{nt["total"]}</b> nota{"s" if nt["total"] > 1 else ""} en 90 días'
                         + (f' (sobre todo {e(", ".join(t.lower() for t in nt["temas"][:2]))})' if nt.get("temas") else "")
                         + f'. Última: «{e(corto(x["titulo"], 90))}» ({e(x["medio"])}, {e(x["fecha"])}).'))
-    # 7. Equipo
+    # 7. Viajes
+    vj = VIAJ.get((m["camara"], m["nombre"]))
+    if vj and (vj["propios"]["viajes"] or vj["despacho"]["viajes"]):
+        pv, dv = vj["propios"], vj["despacho"]
+        dest = ", ".join(x for x, _ in (vj.get("destinos") or [])[:3])
+        frentes.append(("✈️", "Sus viajes", f'<b>{pv["viajes"]}</b> viajes propios ({soles(pv["total"])})'
+                        + (f', {pv["internacionales"]} al exterior' if pv["internacionales"] else "")
+                        + (f'; a {e(dest)}' if dest else "") + f'. Su equipo: {dv["viajes"]} ({soles(dv["total"])}).'))
+    # 8. Equipo y costo
     if dp and dp.get("personal"):
-        frentes.append(("👥", "Su equipo", f'{dp["personal"]} personas en planilla ({soles(dp["masa"])} al mes).'))
+        costo = f'{dp["personal"]} personas en planilla ({soles(dp["masa"])} al mes).'
+        if vj and VIAJ_META.get("meses"):
+            n_meses = max(1, len([x for x in VIAJ_META["meses"] if x >= "2026-08"]))
+            viaj_mes = (vj["propios"]["total"] + vj["despacho"]["total"]) / n_meses
+            if viaj_mes:
+                costo += f' Con pasajes y viáticos, unos <b>{soles(dp["masa"] + viaj_mes)}</b> al mes.'
+        frentes.append(("👥", "Su equipo y su costo", costo))
 
     # Actividad reciente: proyectos, votos, semanas de representación y visitas (últimos 30 días con datos)
     ev = [(p["fecha"], "📄", f'Presentó <a href="{e(url_expediente(p["codigo"]) or "#")}" target="_blank" rel="noopener">{e(p["codigo"].split("-")[0].lstrip("0"))}</a>: {e(corto(p["titulo"]))}') for p in pr[:12]]
     ev += [(x["fecha"], "🗳️", f'Votó <b>{VOTO_TXT[x["voto"]]}</b>{" (contra su bancada)" if x.get("contra") else ""}: {e(corto(x["asunto"], 90))}')
            for x in cv[:10] if x["voto"] in ("S", "N", "A")]
+    ev += [(v["salida"], "✈️", f'{"Viajó" if v["tipo"] == "propio" else e(v["usuario"]) + " viajó"}: {e(v["ruta"])} ({soles(v["total"])})')
+           for v in ((VIAJ.get((m["camara"], m["nombre"])) or {}).get("detalle") or [])[:5] if v.get("salida")]
     ev += [(r["fecha"], "📍", f'Semana de representación: {e(r["lugar"] or "—")}') for r in ((pf or {}).get("representacion") or [])[:4]]
     ev += [(x["fecha"], "📰", f'<a href="{e(x["url"])}" target="_blank" rel="noopener nofollow">{e(corto(x["titulo"], 100))}</a> <span class="note">· {e(x["medio"])}</span>')
            for x in ((NOTI.get((m["camara"], m["nombre"])) or {}).get("items") or [])[:4]]
@@ -567,7 +637,7 @@ def ficha(m: dict, pl: dict | None, dp: dict | None, generado: str, vi: dict | N
     anda = seccion_en_que_anda(m, pl, vi, pf, cv or [], it or [], tc, dp, generado)
     cuerpo = f"""{hero}{kpis}{anda}
 <div class="cols"><div class="stack">{tematicas}{seccion_textos(tc)}{proyectos}{seccion_equipo(dp, ases or {})}{seccion_como_voto(m, cv or [])}{comis}{visitas}</div>
-<aside class="stack">{seccion_intereses(it or [])}{seccion_noticias(NOTI.get((m["camara"], m["nombre"])))}{pleno}{gasto}{ents}{agenda}</aside></div>
+<aside class="stack">{seccion_intereses(it or [])}{seccion_noticias(NOTI.get((m["camara"], m["nombre"])))}{pleno}{gasto}{seccion_viajes(VIAJ.get((m["camara"], m["nombre"])))}{seccion_quien_visita(vi)}{agenda}</aside></div>
 <p class="note" style="margin-top:16px">Datos al {e(generado)}.</p>"""
     ld = [{"@context": "https://schema.org", "@type": "Person", "name": nombre, "jobTitle": f"{cargo} 2026–2031",
            "memberOf": [{"@type": "GovernmentOrganization", "name": CAMARA[m["camara"]] + " del Perú"},
@@ -646,6 +716,11 @@ def build() -> list[str]:
     tx = cargar("textos.json") or {}
     txp = {x["codigo"]: x for x in tx.get("proyectos", [])}
     txc = {(x["camara"], x["nombre"]): x for x in tx.get("congresistas", [])}
+    vj = cargar("viajes.json") or {}
+    VIAJ.clear()
+    VIAJ.update({(x["camara"], x["nombre"]): x for x in vj.get("congresistas", [])})
+    VIAJ_META.clear()
+    VIAJ_META.update(vj.get("meta") or {})
     NOTI.clear()
     NOTI.update({(x["camara"], x["nombre"]): x for x in (cargar("noticias.json") or {}).get("congresistas", [])})
     ase_por_desp = {}
@@ -773,6 +848,7 @@ Todas las cifras salen de fuentes oficiales (API del Congreso, actas del Pleno, 
 - [personal.json]({BASE}personal.json): planilla nominal del Congreso (PTE)
 - [contratos.json]({BASE}contratos.json): procesos de contratación y proveedores (OCDS/SEACE)
 - [visitas.json]({BASE}visitas.json): visitas registradas a cada despacho congresal (sin DNI)
+- [viajes.json]({BASE}viajes.json): pasajes y viáticos pagados por el Congreso a cada congresista y su despacho (PTE)
 - [noticias.json]({BASE}noticias.json): titulares de prensa recientes sobre cada congresista (Google Noticias, con enlace al medio)
 - [integridad.json]({BASE}integridad.json): proveedores con sanciones del Tribunal de Contrataciones
 - [data.json]({BASE}data.json): proyectos de ley 2021–2026 y producción por bancada
