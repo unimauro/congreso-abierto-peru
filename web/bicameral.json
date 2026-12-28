@@ -6,14 +6,14 @@
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
-  "proyectos": 1310,
-  "leyes": 30,
+  "proyectos": 1318,
+  "leyes": 32,
   "congresistas": 190
  },
  "camaras": {
   "D": {
    "nombre": "Cámara de Diputados",
-   "proyectos": 1240,
+   "proyectos": 1248,
    "leyes": 3,
    "archivados": 98,
    "por_estado": {
@@ -21,7 +21,7 @@
     "Archivado de Plano": 95,
     "CON DICTAMEN": 71,
     "Expediente de propuesta legislativa remitida al senado de la república": 67,
-    "PRESENTADO": 21,
+    "PRESENTADO": 29,
     "EN AGENDA DEL PLENO": 21,
     "Retirado por su Autor": 15,
     "Publicada en el Diario Oficial El Peruano": 3,
@@ -34,12 +34,12 @@
     "2026-09": 361,
     "2026-10": 264,
     "2026-11": 273,
-    "2026-12": 240
+    "2026-12": 248
    },
    "por_proponente": {
-    "Cámara de Diputados": 976,
+    "Cámara de Diputados": 983,
     "PODER EJECUTIVO": 180,
-    "Colegios Profesionales": 31,
+    "Colegios Profesionales": 32,
     "Poder Judicial": 18,
     "Instituciones Públicas Autónomas": 15,
     "CÁMARA DE DIPUTADOS - ACTUALIZACIÓN": 11,
@@ -48,36 +48,36 @@
     "Senado de la República": 2
    },
    "materias": {
-    "Otros": 281,
+    "Otros": 283,
     "Justicia y penal": 142,
+    "Educación": 108,
     "Economía y tributación": 108,
-    "Educación": 107,
-    "Salud": 106,
+    "Salud": 107,
     "Transporte e infraestructura": 93,
-    "Seguridad y orden": 71,
+    "Seguridad y orden": 72,
     "Declarativa / simbólica": 69,
     "Trabajo y pensiones": 68,
-    "Ambiente y recursos": 51,
+    "Ambiente y recursos": 52,
     "Mujer, familia y niñez": 46,
     "Reforma política y electoral": 40,
-    "Descentralización y regiones": 35,
-    "Agrario, pesca y rural": 23
+    "Descentralización y regiones": 36,
+    "Agrario, pesca y rural": 24
    },
    "agenda": {
-    "Inversión, empleo y competitividad": 226,
+    "Inversión, empleo y competitividad": 228,
     "Actualización (periodo anterior)": 204,
-    "Capital humano: educación y salud": 171,
+    "Capital humano: educación y salud": 173,
     "Seguridad y Estado de derecho": 163,
-    "Otros": 142,
+    "Otros": 144,
     "Inclusión y protección social": 77,
-    "Infraestructura y conectividad": 69,
+    "Infraestructura y conectividad": 70,
     "Finanzas públicas y presupuesto": 57,
     "Reforma política e institucional": 51,
-    "Gestión del Estado y simplificación": 35,
+    "Gestión del Estado y simplificación": 36,
     "Simbólico / declarativo": 24,
     "Ambiente y gestión de riesgos": 21
    },
-   "pct_desarrollo": 79.1,
+   "pct_desarrollo": 79.0,
    "pct_simbolico": 2.3,
    "riesgo_fiscal": 74,
    "actualizaciones": 204,
@@ -94,38 +94,38 @@
     {
      "bancada": "Renovación Popular",
      "miembros": 15,
-     "proyectos": 221,
-     "por_miembro": 14.7,
+     "proyectos": 223,
+     "por_miembro": 14.9,
      "actualizaciones": 0,
-     "pct_desarrollo": 79.6,
+     "pct_desarrollo": 79.8,
      "pct_simbolico": 2.7
     },
     {
      "bancada": "Ahora Nación",
      "miembros": 10,
-     "proyectos": 134,
-     "por_miembro": 13.4,
+     "proyectos": 135,
+     "por_miembro": 13.5,
      "actualizaciones": 0,
-     "pct_desarrollo": 79.1,
+     "pct_desarrollo": 79.3,
      "pct_simbolico": 3.0
     },
     {
      "bancada": "Fuerza Popular",
      "miembros": 41,
-     "proyectos": 128,
-     "por_miembro": 3.1,
+     "proyectos": 130,
+     "por_miembro": 3.2,
      "actualizaciones": 1,
-     "pct_desarrollo": 87.4,
+     "pct_desarrollo": 86.0,
      "pct_simbolico": 0.8
     },
     {
      "bancada": "Partido Cívico Obras",
      "miembros": 14,
-     "proyectos": 97,
-     "por_miembro": 6.9,
+     "proyectos": 99,
+     "por_miembro": 7.1,
      "actualizaciones": 0,
-     "pct_desarrollo": 72.2,
-     "pct_simbolico": 3.1
+     "pct_desarrollo": 72.7,
+     "pct_simbolico": 3.0
     },
     {
      "bancada": "Partido del Buen Gobierno",
@@ -216,13 +216,12 @@
   "S": {
    "nombre": "Senado",
    "proyectos": 63,
-   "leyes": 21,
+   "leyes": 23,
    "archivados": 0,
    "por_estado": {
     "EN COMISIÓN": 39,
-    "Publicada en el Diario Oficial El Peruano": 17,
-    "AUTÓGRAFA": 4,
-    "APROBADO": 2,
+    "Publicada en el Diario Oficial El Peruano": 18,
+    "AUTÓGRAFA": 5,
     "Retirado por su Autor": 1
    },
    "por_mes": {
@@ -327,7 +326,7 @@
    "comisiones": [
     {
      "nombre": "Constitución, Reglamento y Relaciones Exteriores",
-     "proyectos": 19
+     "proyectos": 20
     },
     {
      "nombre": "Asuntos de Gestión del Estado y Contraloría",
@@ -734,7 +733,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/villanueva-calderon-juan-amilcar/",
    "principal": 42,
-   "firmas": 107,
+   "firmas": 108,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 30,
@@ -1045,7 +1044,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/paz-lancho-leo-miguel-de/",
    "principal": 33,
-   "firmas": 194,
+   "firmas": 195,
    "simbolicos": 3,
    "actualizaciones": 0,
    "desarrollo": 24,
@@ -1746,6 +1745,219 @@
   },
   {
    "camara": "D",
+   "nombre": "Muedas Balbiese, Cesar Augusto",
+   "bancada": "Ahora Nación",
+   "sigla": "AN",
+   "distrito": "Junin",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/muedas-balbiese-cesar-augusto/",
+   "principal": 28,
+   "firmas": 108,
+   "simbolicos": 2,
+   "actualizaciones": 0,
+   "desarrollo": 21,
+   "proyectos": [
+    {
+     "codigo": "01246-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO DE URGENCIA N° 002-2020 PARA ESTABLECER UN PLAZO EXCEPCIONAL Y CONDICIONADO DE ADECUACIÓN PROFESIONAL DE DOCENTES DE INSTITUCIONES EDUCATIVAS PRIVADAS DE EDUCACIÓN BÁSICA.",
+     "estado": "PRESENTADO",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "01169-2026-2031-CD",
+     "fecha": "2026-12-16",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA MEDIANTE LA INCORPORACIÓN DE UNA AGRAVANTE POR ABUSO DE LA FUNCIÓN POLICIAL Y MILITAR.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "01163-2026-2031-CD",
+     "fecha": "2026-12-15",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 4 Y 6, Y DEROGA EL ARTÍCULO 9 DE LA LEY 30204, LEY QUE REGULA LA TRANSFERENCIA DE LA GESTIÓN ADMINISTRATIVA DE GOBIERNOS REGIONALES Y GOBIERNOS LOCALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "01156-2026-2031-CD",
+     "fecha": "2026-12-14",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 195 Y 222-A DEL CÓDIGO PENAL PARA INCORPORAR AGRAVANTES POR RECEPTACIÓN Y ADULTERACIÓN SISTEMÁTICA DE EQUIPOS TERMINALES MÓVILES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "01128-2026-2031-CD",
+     "fecha": "2026-12-11",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY DEL SERVICIO CIVIL, LA LEY ORGÁNICA DE GOBIERNOS REGIONALES, LA LEY ORGÁNICA DE MUNICIPALIDADES Y LA LEY 31433, PARA REGULAR LA DESIGNACIÓN Y EL FUNCIONAMIENTO DE LAS SECRETARÍAS TÉCNICAS DE LOS PROCEDIMIENTOS ADMINISTRATIVOS DISCIPLINARIOS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "01043-2026-2031-CD",
+     "fecha": "2026-12-03",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS PARA LA REDUCCIÓN PROGRESIVA DEL CONSUMO DE PAPEL Y LA OPTIMIZACIÓN DEL GASTO PÚBLICO EN LAS ENTIDADES DE LA ADMINISTRACIÓN PÚBLICA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "01029-2026-2031-CD",
+     "fecha": "2026-12-02",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 27 Y 28 DEL DECRETO LEGISLATIVO 1326, QUE REESTRUCTURA EL SISTEMA ADMINISTRATIVO DE DEFENSA JURÍDICA DEL ESTADO Y CREA LA PROCURADURÍA GENERAL DEL ESTADO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "01028-2026-2031-CD",
+     "fecha": "2026-12-02",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 189-A Y 189-B DEL CÓDIGO PENAL PARA FORTALECER LA SANCIÓN DEL HURTO DEL GANADO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00986-2026-2031-CD",
+     "fecha": "2026-11-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE AUTORIZA EL RETIRO EXTRAORDINARIO Y FACULTATIVO DE HASTA CUATRO UNIDADES IMPOSITIVAS TRIBUTARIAS (4 UIT) DE LOS FONDOS DE LOS AFILIADOS AL SISTEMA PRIVADO DE PENSIONES ANTE LOS EFECTOS DEL FENÓMENO DEL NIÑO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Finanzas públicas y presupuesto"
+    },
+    {
+     "codigo": "00779-2026-2031-CD",
+     "fecha": "2026-11-05",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MECANISMOS DE CONTROL, TRAZABILIDAD Y FISCALIZACIÓN DE LA COMERCIALIZACIÓN DE EQUIPOS TERMINALES MÓVILES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00760-2026-2031-CD",
+     "fecha": "2026-11-05",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE OTORGA EL TÍTULO HONORÍFICO DE “PROVINCIA HEROICA DE CONCEPCIÓN” A LA PROVINCIA DE CONCEPCIÓN, DEPARTAMENTO DE JUNÍN Y ESTABLECE MEDIDAS PARA SU PUESTA EN VALOR, EDUCACIÓN Y DESARROLLO HISTÓRICO – CULTURAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00759-2026-2031-CD",
+     "fecha": "2026-11-05",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 30 DE LA LEY 32069, LEY GENERAL DE CONTRATACIONES PÚBLICAS, PARA IMPEDIR QUE LAS PERSONAS NATURALES Y JURÍDICAS QUE MANTENGAN DEUDAS TRIBUTARIAS CONTRATEN CON EL ESTADO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Finanzas públicas y presupuesto"
+    },
+    {
+     "codigo": "00758-2026-2031-CD",
+     "fecha": "2026-11-04",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30057, LEY DEL SERVICIO CIVIL, PARA REGULAR LA ASUNCIÓN Y REEMBOLSO DE SERVIDORES Y EXSERVIDORES CIVILES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "00757-2026-2031-CD",
+     "fecha": "2026-11-04",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTICULO 23° DE LA LEY DE ELECCIONES MUNICIPALES Y ESTABLECE LA SEGUNDA VUELTA PARA LA ELECCION DE ALCALDE Y REGIDORES EN LA MUNICIPALIDAD METROPOLITANA DE LIMA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "00756-2026-2031-CD",
+     "fecha": "2026-11-04",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 95 DE LEY 30057, LEY DEL SERVICIO CIVIL, RESPECTO A LOS EFECTOS CON QUE SE CONCEDE UN MEDIO IMPUGNATORIO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "00741-2026-2031-CD",
+     "fecha": "2026-11-03",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO Nº 1280 PARA REGULAR LA SEPARACIÓN EXCEPCIONAL DE EMPRESAS PRESTADORAS PÚBLICAS DE ACCIONARIADO MUNICIPAL Y ESTABLECER LA RUTA DE EVALUACIÓN DE UNA EPS PROPIA PARA SATIPO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00735-2026-2031-CD",
+     "fecha": "2026-11-03",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS PARA PRIORIZAR LA PROTECCIÓN DE LAS VÍCTIMAS DE ACOSO Y VIOLENCIA ESCOLAR.",
+     "estado": "CON DICTAMEN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00734-2026-2031-CD",
+     "fecha": "2026-11-03",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY Nº 30220, PARA AMPLIAR LA VIGENCIA DEL CARNÉ UNIVERSITARIO, FORTALECER SUS BENEFICIOS Y FACILITAR SU ACREDITACIÓN DIGITAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "00717-2026-2031-CD",
+     "fecha": "2026-10-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL CONTEO RÁPIDO DE VOTOS OFICIAL A CARGO DE LA OFICINA NACIONAL DE PROCESOS ELECTORALES PARA LAS ELECCIONES GENERALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Reforma política e institucional"
+    },
+    {
+     "codigo": "00715-2026-2031-CD",
+     "fecha": "2026-10-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA LA COMISIÓN MULTISECTORIAL PARA EL REGISTRO COMO PATRIMONIO CULTURAL INMATERIAL DE LA DANZA DE LOS CHINCHILPOS Y GAMONALES EN HONOR AL TAYTA NIÑO, EN EL DISTRITO DE HUAYUCACHI, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNÍN.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Simbólico / declarativo"
+    },
+    {
+     "codigo": "00587-2026-2031-CD",
+     "fecha": "2026-10-15",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA FORTALECER LA FISCALIZACIÓN EN GOBIERNOS LOCALES Y LA PUBLICIDAD DE LAS SESIONES DEL CONCEJO MUNICIPAL",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "00546-2026-2031-CD",
+     "fecha": "2026-10-07",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL FONDO SOLIDARIO CERVECERO A FAVOR DE LAS POBLACIONES VULNERABLES ACOGIDAS POR LAS SOCIEDADES DE BENEFICENCIA",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inclusión y protección social"
+    },
+    {
+     "codigo": "00545-2026-2031-CD",
+     "fecha": "2026-10-07",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA EJECUCIÓN DE PROYECTOS DE INVERSIÓN EN INFRAESTRUCTURA DE RIEGO Y LA GESTIÓN SOSTENIBLE DEL AGUA EN LAS PROVINCIAS DE JAUJA, CONCEPCIÓN, HUANCAYO Y CHUPACA DEL DEPARTAMENTO DE JUNÍN",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00500-2026-2031-CD",
+     "fecha": "2026-10-02",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN, CONSERVACIÓN DE FUENTES DE AGUA, GLACIARES Y ECOSISTEMAS DE MONTAÑA",
+     "estado": "CON DICTAMEN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00198-2026-2031-CD",
+     "fecha": "2026-09-11",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PREVIENE Y SANCIONA LAS OPERACIONES DIGITALES COORDINADAS ILÍCITAS DENOMINADAS GRANJAS DE TROLLS Y BOTS, FORTALECIENDO LA INTEGRIDAD DE LOS PROCESOS ELECTORALES",
+     "estado": "EN COMISIÓN",
+     "agenda": "Simbólico / declarativo"
+    },
+    {
+     "codigo": "00115-2026-2031-CD",
+     "fecha": "2026-09-02",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA GESTIÓN VIAL DESCENTRALIZADA MEDIANTE LA TRANSFERENCIA PROGRESIVA DE FUNCIONES OPERATIVAS A LOS GOBIERNOS LOCALES PROVINCIALES",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00059-2026-2031-CD",
+     "fecha": "2026-08-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO II DEL TÍTULO PRELIMINAR DEL CÓDIGO PENAL MILITAR POLICIAL, DECRETO LEGISLATIVO 1094, MODIFICA EL ARTÍCULO III DEL TÍTULO PRELIMINAR Y EL ARTÍCULO 26 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, Y DEROGA LA DISPOSICIÓN COMPLEMENTARIA FINAL ÚNICA DE LA LEY 32735, A FIN DE PRECISAR LA COMPETENCIA DEL FUERO COMÚN EN CASOS DE INFRACCIONES PENALES Y DELITOS COMUNES COMETIDOS POR PERSONAL MILITAR Y POLICIAL",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00021-2026-2031-CD",
+     "fecha": "2026-08-12",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA REELECCIÓN ENCUBIERTA DE GOBERNADORES REGIONALES Y ALCALDES, EN EL MARCO DE LO DISPUESTO EN LOS ARTÍCULOS 191° Y 194° DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ",
+     "estado": "EN COMISIÓN",
+     "agenda": "Reforma política e institucional"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Yonz Nuñez, Mady Veronica",
    "bancada": "Renovación Popular",
    "sigla": "RP",
@@ -1754,7 +1966,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/yonz-nunez-mady-veronica/",
    "principal": 28,
-   "firmas": 141,
+   "firmas": 142,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 24,
@@ -2165,212 +2377,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Muedas Balbiese, Cesar Augusto",
-   "bancada": "Ahora Nación",
-   "sigla": "AN",
-   "distrito": "Junin",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/muedas-balbiese-cesar-augusto/",
-   "principal": 27,
-   "firmas": 107,
-   "simbolicos": 2,
-   "actualizaciones": 0,
-   "desarrollo": 20,
-   "proyectos": [
-    {
-     "codigo": "01169-2026-2031-CD",
-     "fecha": "2026-12-16",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA MEDIANTE LA INCORPORACIÓN DE UNA AGRAVANTE POR ABUSO DE LA FUNCIÓN POLICIAL Y MILITAR.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "01163-2026-2031-CD",
-     "fecha": "2026-12-15",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 4 Y 6, Y DEROGA EL ARTÍCULO 9 DE LA LEY 30204, LEY QUE REGULA LA TRANSFERENCIA DE LA GESTIÓN ADMINISTRATIVA DE GOBIERNOS REGIONALES Y GOBIERNOS LOCALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "01156-2026-2031-CD",
-     "fecha": "2026-12-14",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 195 Y 222-A DEL CÓDIGO PENAL PARA INCORPORAR AGRAVANTES POR RECEPTACIÓN Y ADULTERACIÓN SISTEMÁTICA DE EQUIPOS TERMINALES MÓVILES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "01128-2026-2031-CD",
-     "fecha": "2026-12-11",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY DEL SERVICIO CIVIL, LA LEY ORGÁNICA DE GOBIERNOS REGIONALES, LA LEY ORGÁNICA DE MUNICIPALIDADES Y LA LEY 31433, PARA REGULAR LA DESIGNACIÓN Y EL FUNCIONAMIENTO DE LAS SECRETARÍAS TÉCNICAS DE LOS PROCEDIMIENTOS ADMINISTRATIVOS DISCIPLINARIOS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "01043-2026-2031-CD",
-     "fecha": "2026-12-03",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS PARA LA REDUCCIÓN PROGRESIVA DEL CONSUMO DE PAPEL Y LA OPTIMIZACIÓN DEL GASTO PÚBLICO EN LAS ENTIDADES DE LA ADMINISTRACIÓN PÚBLICA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "01029-2026-2031-CD",
-     "fecha": "2026-12-02",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 27 Y 28 DEL DECRETO LEGISLATIVO 1326, QUE REESTRUCTURA EL SISTEMA ADMINISTRATIVO DE DEFENSA JURÍDICA DEL ESTADO Y CREA LA PROCURADURÍA GENERAL DEL ESTADO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "01028-2026-2031-CD",
-     "fecha": "2026-12-02",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 189-A Y 189-B DEL CÓDIGO PENAL PARA FORTALECER LA SANCIÓN DEL HURTO DEL GANADO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00986-2026-2031-CD",
-     "fecha": "2026-11-30",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE AUTORIZA EL RETIRO EXTRAORDINARIO Y FACULTATIVO DE HASTA CUATRO UNIDADES IMPOSITIVAS TRIBUTARIAS (4 UIT) DE LOS FONDOS DE LOS AFILIADOS AL SISTEMA PRIVADO DE PENSIONES ANTE LOS EFECTOS DEL FENÓMENO DEL NIÑO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Finanzas públicas y presupuesto"
-    },
-    {
-     "codigo": "00779-2026-2031-CD",
-     "fecha": "2026-11-05",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MECANISMOS DE CONTROL, TRAZABILIDAD Y FISCALIZACIÓN DE LA COMERCIALIZACIÓN DE EQUIPOS TERMINALES MÓVILES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00760-2026-2031-CD",
-     "fecha": "2026-11-05",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE OTORGA EL TÍTULO HONORÍFICO DE “PROVINCIA HEROICA DE CONCEPCIÓN” A LA PROVINCIA DE CONCEPCIÓN, DEPARTAMENTO DE JUNÍN Y ESTABLECE MEDIDAS PARA SU PUESTA EN VALOR, EDUCACIÓN Y DESARROLLO HISTÓRICO – CULTURAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00759-2026-2031-CD",
-     "fecha": "2026-11-05",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 30 DE LA LEY 32069, LEY GENERAL DE CONTRATACIONES PÚBLICAS, PARA IMPEDIR QUE LAS PERSONAS NATURALES Y JURÍDICAS QUE MANTENGAN DEUDAS TRIBUTARIAS CONTRATEN CON EL ESTADO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Finanzas públicas y presupuesto"
-    },
-    {
-     "codigo": "00758-2026-2031-CD",
-     "fecha": "2026-11-04",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30057, LEY DEL SERVICIO CIVIL, PARA REGULAR LA ASUNCIÓN Y REEMBOLSO DE SERVIDORES Y EXSERVIDORES CIVILES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "00757-2026-2031-CD",
-     "fecha": "2026-11-04",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTICULO 23° DE LA LEY DE ELECCIONES MUNICIPALES Y ESTABLECE LA SEGUNDA VUELTA PARA LA ELECCION DE ALCALDE Y REGIDORES EN LA MUNICIPALIDAD METROPOLITANA DE LIMA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "00756-2026-2031-CD",
-     "fecha": "2026-11-04",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 95 DE LEY 30057, LEY DEL SERVICIO CIVIL, RESPECTO A LOS EFECTOS CON QUE SE CONCEDE UN MEDIO IMPUGNATORIO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "00741-2026-2031-CD",
-     "fecha": "2026-11-03",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO Nº 1280 PARA REGULAR LA SEPARACIÓN EXCEPCIONAL DE EMPRESAS PRESTADORAS PÚBLICAS DE ACCIONARIADO MUNICIPAL Y ESTABLECER LA RUTA DE EVALUACIÓN DE UNA EPS PROPIA PARA SATIPO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00735-2026-2031-CD",
-     "fecha": "2026-11-03",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS PARA PRIORIZAR LA PROTECCIÓN DE LAS VÍCTIMAS DE ACOSO Y VIOLENCIA ESCOLAR.",
-     "estado": "CON DICTAMEN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00734-2026-2031-CD",
-     "fecha": "2026-11-03",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY Nº 30220, PARA AMPLIAR LA VIGENCIA DEL CARNÉ UNIVERSITARIO, FORTALECER SUS BENEFICIOS Y FACILITAR SU ACREDITACIÓN DIGITAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "00717-2026-2031-CD",
-     "fecha": "2026-10-30",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL CONTEO RÁPIDO DE VOTOS OFICIAL A CARGO DE LA OFICINA NACIONAL DE PROCESOS ELECTORALES PARA LAS ELECCIONES GENERALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Reforma política e institucional"
-    },
-    {
-     "codigo": "00715-2026-2031-CD",
-     "fecha": "2026-10-30",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA LA COMISIÓN MULTISECTORIAL PARA EL REGISTRO COMO PATRIMONIO CULTURAL INMATERIAL DE LA DANZA DE LOS CHINCHILPOS Y GAMONALES EN HONOR AL TAYTA NIÑO, EN EL DISTRITO DE HUAYUCACHI, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNÍN.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Simbólico / declarativo"
-    },
-    {
-     "codigo": "00587-2026-2031-CD",
-     "fecha": "2026-10-15",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA FORTALECER LA FISCALIZACIÓN EN GOBIERNOS LOCALES Y LA PUBLICIDAD DE LAS SESIONES DEL CONCEJO MUNICIPAL",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "00546-2026-2031-CD",
-     "fecha": "2026-10-07",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL FONDO SOLIDARIO CERVECERO A FAVOR DE LAS POBLACIONES VULNERABLES ACOGIDAS POR LAS SOCIEDADES DE BENEFICENCIA",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inclusión y protección social"
-    },
-    {
-     "codigo": "00545-2026-2031-CD",
-     "fecha": "2026-10-07",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA EJECUCIÓN DE PROYECTOS DE INVERSIÓN EN INFRAESTRUCTURA DE RIEGO Y LA GESTIÓN SOSTENIBLE DEL AGUA EN LAS PROVINCIAS DE JAUJA, CONCEPCIÓN, HUANCAYO Y CHUPACA DEL DEPARTAMENTO DE JUNÍN",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00500-2026-2031-CD",
-     "fecha": "2026-10-02",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN, CONSERVACIÓN DE FUENTES DE AGUA, GLACIARES Y ECOSISTEMAS DE MONTAÑA",
-     "estado": "CON DICTAMEN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00198-2026-2031-CD",
-     "fecha": "2026-09-11",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PREVIENE Y SANCIONA LAS OPERACIONES DIGITALES COORDINADAS ILÍCITAS DENOMINADAS GRANJAS DE TROLLS Y BOTS, FORTALECIENDO LA INTEGRIDAD DE LOS PROCESOS ELECTORALES",
-     "estado": "EN COMISIÓN",
-     "agenda": "Simbólico / declarativo"
-    },
-    {
-     "codigo": "00115-2026-2031-CD",
-     "fecha": "2026-09-02",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA GESTIÓN VIAL DESCENTRALIZADA MEDIANTE LA TRANSFERENCIA PROGRESIVA DE FUNCIONES OPERATIVAS A LOS GOBIERNOS LOCALES PROVINCIALES",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00059-2026-2031-CD",
-     "fecha": "2026-08-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO II DEL TÍTULO PRELIMINAR DEL CÓDIGO PENAL MILITAR POLICIAL, DECRETO LEGISLATIVO 1094, MODIFICA EL ARTÍCULO III DEL TÍTULO PRELIMINAR Y EL ARTÍCULO 26 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, Y DEROGA LA DISPOSICIÓN COMPLEMENTARIA FINAL ÚNICA DE LA LEY 32735, A FIN DE PRECISAR LA COMPETENCIA DEL FUERO COMÚN EN CASOS DE INFRACCIONES PENALES Y DELITOS COMUNES COMETIDOS POR PERSONAL MILITAR Y POLICIAL",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00021-2026-2031-CD",
-     "fecha": "2026-08-12",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA REELECCIÓN ENCUBIERTA DE GOBERNADORES REGIONALES Y ALCALDES, EN EL MARCO DE LO DISPUESTO EN LOS ARTÍCULOS 191° Y 194° DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ",
-     "estado": "EN COMISIÓN",
-     "agenda": "Reforma política e institucional"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Martínez Paitán, Paola Isabel",
    "bancada": "Renovación Popular",
    "sigla": "RP",
@@ -2379,7 +2385,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/martinez-paitan-paola-isabel/",
    "principal": 23,
-   "firmas": 152,
+   "firmas": 153,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 21,
@@ -2713,6 +2719,163 @@
   },
   {
    "camara": "D",
+   "nombre": "Segura Figueroa, Gustavo Alexander",
+   "bancada": "Renovación Popular",
+   "sigla": "RP",
+   "distrito": "Lima Metropolitana",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/segura-figueroa-gustavo-alexander/",
+   "principal": 20,
+   "firmas": 75,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 19,
+   "proyectos": [
+    {
+     "codigo": "01248-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FOMENTA Y REGULA LA COLABORACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES A FAVOR DE LAS FUERZAS ARMADAS PARA EL FORTALECIMIENTO DE LA CAPACIDAD OPERATIVA, LA DEFENSA NACIONAL, LA SEGURIDAD Y LA ATENCIÓN DE EMERGENCIAS",
+     "estado": "PRESENTADO",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "01214-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA INSCRIPCIÓN OBLIGATORIA Y CREA EL REGISTRO DE MAQUINARIA PESADA UTILIZADA EN ACTIVIDADES MINERAS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01213-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE QUE LAS REQUISITORIAS POR LOS DELITOS DE PARRICIDIO, HOMICIDIO CALIFICADO, HOMICIDIO CALIFICADO POR LA CONDICIÓN DE LA VÍCTIMA Y SECUESTRO NO CADUCAN HASTA LA EFECTIVA DETENCIÓN DEL REQUISITORIADO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "01014-2026-2031-CD",
+     "fecha": "2026-12-01",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE EL COBRO DE RECARGOS, COMISIONES O MONTOS ADICIONALES POR EL PAGO CON TARJETA DE CRÉDITO, TARJETA DE DÉBITO U OTROS MEDIOS DE PAGO ELECTRÓNICOS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01013-2026-2031-CD",
+     "fecha": "2026-12-01",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA EL USO GRATUITO DE LOS SERVICIOS HIGIÉNICOS DESTINADOS AL PÚBLICO EN CENTROS COMERCIALES, TIENDAS POR DEPARTAMENTO, SUPERMERCADOS Y TERMINALES TERRESTRES DE TRANSPORTE DE PASAJEROS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00951-2026-2031-CD",
+     "fecha": "2026-11-26",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL USO GRATUITO DE LOS ESTACIONAMIENTOS EN LOS CENTROS COMERCIALES, TIENDAS POR DEPARTAMENTOS Y SUPERMERCADOS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00922-2026-2031-CD",
+     "fecha": "2026-11-23",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1141 PARA INCORPORAR AL COMANDO DE INTELIGENCIA Y OPERACIONES ESPECIALES CONJUNTAS -CIOEC AL SISTEMA DE INTELIGENCIA NACIONAL -SINA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00859-2026-2031-CD",
+     "fecha": "2026-11-17",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS EXTRAORDINARIAS Y TEMPORALES DE ALIVIO TRIBUTARIO Y PROTECCIÓN CREDITICIA PARA LAS MICRO Y PEQUEÑAS EMPRESAS AFECTADAS POR EL FENÓMENO EL NIÑO 2026-2027.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Finanzas públicas y presupuesto"
+    },
+    {
+     "codigo": "00769-2026-2031-CD",
+     "fecha": "2026-11-05",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE LOS PREDIOS E INMUEBLES DESTINADOS A LA DEFENSA Y SEGURIDAD NACIONAL",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00702-2026-2031-CD",
+     "fecha": "2026-10-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PRORROGA LAS AUTORIZACIONES OPERATIVAS DE LA COMISIÓN NACIONAL PARA EL DESARROLLO Y VIDA SIN DROGAS (DEVIDA) Y ESTABLECE DISPOSICIONES SOBRE INFORMACIÓN Y TRANSPARENCIA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "00688-2026-2031-CD",
+     "fecha": "2026-10-27",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL TIEMPO DE SERVICIO MILITAR VOLUNTARIO COMO EXPERIENCIA FORMATIVA VALORABLE PARA EL ACCESO AL EMPLEO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00560-2026-2031-CD",
+     "fecha": "2026-10-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, A FIN DE ESTABLECER LA OBLIGATORIEDAD DE LA PRESTACIÓN DE SERVICIOS A LA COMUNIDAD CUANDO LA PENA SEA SUSPENDIDA",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00559-2026-2031-CD",
+     "fecha": "2026-10-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA RESPONSABILIDAD PENAL DE ADULTOS PARA ADOLESCENTES DE 14 A 17 AÑOS POR DELITOS GRAVES",
+     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
+     "agenda": "Inclusión y protección social"
+    },
+    {
+     "codigo": "00522-2026-2031-CD",
+     "fecha": "2026-10-06",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y ADOLESCENTE.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00521-2026-2031-CD",
+     "fecha": "2026-10-06",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL DESARME VOLUNTARIO Y REDUCE LA CIRCULACIÓN DE ARMAS ILEGALES.",
+     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00170-2026-2031-CD",
+     "fecha": "2026-09-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL DELITO DE CLONACIÓN, FALSFICACIÓN, ALTERACIÓN, USO Y COMERCIALIZACIÓN DE PLACAS DE RODAJE EN EL CÓDIGO PENAL.",
+     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00134-2026-2031-CD",
+     "fecha": "2026-09-04",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS CENTROS DE VIDEOVIGILANCIA DE LOS GOBIERNOS REGIONALES, MUNICIPALIDADES PROVINCIALES Y MUNICIPALIDADES DISTRITALES, CON MIEMBROS DE LA POLICIA NACIONAL DEL PERÚ.",
+     "estado": "EN AGENDA DEL PLENO",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00081-2026-2031-CD",
+     "fecha": "2026-08-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL RÉGIMEN PENITENCIARIO CERRADO ESPECIAL DE SEGURIDAD EXTREMA PARA CONDENADOS POR DELITOS DE EXTREMA VIOLENCIA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inclusión y protección social"
+    },
+    {
+     "codigo": "00069-2026-2031-CD",
+     "fecha": "2026-08-20",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, CON LA FINALIDAD DE ESTABLECER LA INSTRUCCIÓN PREMILITAR EN LA EDUCACIÓN BÁSICA REGULAR, PARA FORTALECER LA FORMACIÓN CÍVICA, CIUDADANA, PATRIÓTICA Y LA CULTURA DE DEFENSA NACIONAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00039-2026-2031-CD",
+     "fecha": "2026-08-14",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FACULTA LA DENUNCIA DE LA CONVENCIÓN AMERICANA SOBRE DERECHOS HUMANOS \"PACTO DE SAN JOSÉ DE COSTA RICA\"",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Aranda Vasquez, Christian",
    "bancada": "Renovación Popular",
    "sigla": "RP",
@@ -2721,7 +2884,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/aranda-vasquez-christian/",
    "principal": 19,
-   "firmas": 119,
+   "firmas": 121,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 19,
@@ -2871,7 +3034,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/camargo-porta-raul-jesus/",
    "principal": 19,
-   "firmas": 72,
+   "firmas": 75,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 11,
@@ -3007,156 +3170,6 @@
      "fecha": "2026-09-10",
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA EL PROCESO DE LOS DELITOS COMUNES ATRIBUIDOS AL PERSONAL POLICIAL Y MILITAR Y OTORGA SEGURIDAD JURÍDICA A QUIEN ACTÚA EN CUMPLIMIENTO LEGÍTIMO DE SU FUNCIÓN",
      "estado": "CON DICTAMEN",
-     "agenda": "Seguridad y Estado de derecho"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Segura Figueroa, Gustavo Alexander",
-   "bancada": "Renovación Popular",
-   "sigla": "RP",
-   "distrito": "Lima Metropolitana",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/segura-figueroa-gustavo-alexander/",
-   "principal": 19,
-   "firmas": 74,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 18,
-   "proyectos": [
-    {
-     "codigo": "01214-2026-2031-CD",
-     "fecha": "2026-12-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA INSCRIPCIÓN OBLIGATORIA Y CREA EL REGISTRO DE MAQUINARIA PESADA UTILIZADA EN ACTIVIDADES MINERAS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "01213-2026-2031-CD",
-     "fecha": "2026-12-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE QUE LAS REQUISITORIAS POR LOS DELITOS DE PARRICIDIO, HOMICIDIO CALIFICADO, HOMICIDIO CALIFICADO POR LA CONDICIÓN DE LA VÍCTIMA Y SECUESTRO NO CADUCAN HASTA LA EFECTIVA DETENCIÓN DEL REQUISITORIADO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "01014-2026-2031-CD",
-     "fecha": "2026-12-01",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE EL COBRO DE RECARGOS, COMISIONES O MONTOS ADICIONALES POR EL PAGO CON TARJETA DE CRÉDITO, TARJETA DE DÉBITO U OTROS MEDIOS DE PAGO ELECTRÓNICOS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "01013-2026-2031-CD",
-     "fecha": "2026-12-01",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA EL USO GRATUITO DE LOS SERVICIOS HIGIÉNICOS DESTINADOS AL PÚBLICO EN CENTROS COMERCIALES, TIENDAS POR DEPARTAMENTO, SUPERMERCADOS Y TERMINALES TERRESTRES DE TRANSPORTE DE PASAJEROS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00951-2026-2031-CD",
-     "fecha": "2026-11-26",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL USO GRATUITO DE LOS ESTACIONAMIENTOS EN LOS CENTROS COMERCIALES, TIENDAS POR DEPARTAMENTOS Y SUPERMERCADOS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00922-2026-2031-CD",
-     "fecha": "2026-11-23",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1141 PARA INCORPORAR AL COMANDO DE INTELIGENCIA Y OPERACIONES ESPECIALES CONJUNTAS -CIOEC AL SISTEMA DE INTELIGENCIA NACIONAL -SINA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00859-2026-2031-CD",
-     "fecha": "2026-11-17",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS EXTRAORDINARIAS Y TEMPORALES DE ALIVIO TRIBUTARIO Y PROTECCIÓN CREDITICIA PARA LAS MICRO Y PEQUEÑAS EMPRESAS AFECTADAS POR EL FENÓMENO EL NIÑO 2026-2027.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Finanzas públicas y presupuesto"
-    },
-    {
-     "codigo": "00769-2026-2031-CD",
-     "fecha": "2026-11-05",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE LOS PREDIOS E INMUEBLES DESTINADOS A LA DEFENSA Y SEGURIDAD NACIONAL",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00702-2026-2031-CD",
-     "fecha": "2026-10-28",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PRORROGA LAS AUTORIZACIONES OPERATIVAS DE LA COMISIÓN NACIONAL PARA EL DESARROLLO Y VIDA SIN DROGAS (DEVIDA) Y ESTABLECE DISPOSICIONES SOBRE INFORMACIÓN Y TRANSPARENCIA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "00688-2026-2031-CD",
-     "fecha": "2026-10-27",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL TIEMPO DE SERVICIO MILITAR VOLUNTARIO COMO EXPERIENCIA FORMATIVA VALORABLE PARA EL ACCESO AL EMPLEO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00560-2026-2031-CD",
-     "fecha": "2026-10-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, A FIN DE ESTABLECER LA OBLIGATORIEDAD DE LA PRESTACIÓN DE SERVICIOS A LA COMUNIDAD CUANDO LA PENA SEA SUSPENDIDA",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00559-2026-2031-CD",
-     "fecha": "2026-10-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA RESPONSABILIDAD PENAL DE ADULTOS PARA ADOLESCENTES DE 14 A 17 AÑOS POR DELITOS GRAVES",
-     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
-     "agenda": "Inclusión y protección social"
-    },
-    {
-     "codigo": "00522-2026-2031-CD",
-     "fecha": "2026-10-06",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y ADOLESCENTE.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00521-2026-2031-CD",
-     "fecha": "2026-10-06",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL DESARME VOLUNTARIO Y REDUCE LA CIRCULACIÓN DE ARMAS ILEGALES.",
-     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00170-2026-2031-CD",
-     "fecha": "2026-09-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL DELITO DE CLONACIÓN, FALSFICACIÓN, ALTERACIÓN, USO Y COMERCIALIZACIÓN DE PLACAS DE RODAJE EN EL CÓDIGO PENAL.",
-     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00134-2026-2031-CD",
-     "fecha": "2026-09-04",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS CENTROS DE VIDEOVIGILANCIA DE LOS GOBIERNOS REGIONALES, MUNICIPALIDADES PROVINCIALES Y MUNICIPALIDADES DISTRITALES, CON MIEMBROS DE LA POLICIA NACIONAL DEL PERÚ.",
-     "estado": "EN AGENDA DEL PLENO",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00081-2026-2031-CD",
-     "fecha": "2026-08-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL RÉGIMEN PENITENCIARIO CERRADO ESPECIAL DE SEGURIDAD EXTREMA PARA CONDENADOS POR DELITOS DE EXTREMA VIOLENCIA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inclusión y protección social"
-    },
-    {
-     "codigo": "00069-2026-2031-CD",
-     "fecha": "2026-08-20",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, CON LA FINALIDAD DE ESTABLECER LA INSTRUCCIÓN PREMILITAR EN LA EDUCACIÓN BÁSICA REGULAR, PARA FORTALECER LA FORMACIÓN CÍVICA, CIUDADANA, PATRIÓTICA Y LA CULTURA DE DEFENSA NACIONAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00039-2026-2031-CD",
-     "fecha": "2026-08-14",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FACULTA LA DENUNCIA DE LA CONVENCIÓN AMERICANA SOBRE DERECHOS HUMANOS \"PACTO DE SAN JOSÉ DE COSTA RICA\"",
-     "estado": "EN COMISIÓN",
      "agenda": "Seguridad y Estado de derecho"
     }
    ]
@@ -3457,7 +3470,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/huilca-flores-indira-isabel/",
    "principal": 17,
-   "firmas": 98,
+   "firmas": 99,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 13,
@@ -3593,7 +3606,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/rocha-gallegos-roxana-maria/",
    "principal": 17,
-   "firmas": 186,
+   "firmas": 188,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 12,
@@ -3729,7 +3742,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/holguin-loaiza-cesar-augusto/",
    "principal": 16,
-   "firmas": 125,
+   "firmas": 126,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 11,
@@ -3858,7 +3871,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/baella-malca-jose-isidro/",
    "principal": 15,
-   "firmas": 132,
+   "firmas": 134,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 13,
@@ -4102,7 +4115,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/yarrow-lumbreras-norma-martina/",
    "principal": 15,
-   "firmas": 54,
+   "firmas": 55,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 8,
@@ -4326,6 +4339,121 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS NUMERALES 12 Y 14 DEL ARTÍCULO 4 DE LA LEY 32290, LEY QUE CREA LA UNIVERSIDAD NACIONAL DE DESAGUADERO EN EL DEPARTAMENTO DE PUNO, A FIN DE ADECUAR LA DENOMINACIÓN DE LAS CARRERAS PROFESIONALES DE INGENIERÍA ECONÓMICA Y MEDICINA HUMANA.",
      "estado": "EN COMISIÓN",
      "agenda": "Simbólico / declarativo"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Yalta Sotelo, Carlos Alberto",
+   "bancada": "Renovación Popular",
+   "sigla": "RP",
+   "distrito": "Callao",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/yalta-sotelo-carlos-alberto/",
+   "principal": 14,
+   "firmas": 104,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 12,
+   "proyectos": [
+    {
+     "codigo": "01244-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LAS FACULTADES DE LA UNIDAD DE INTELIGENCIA FINANCIERA DEL PERÚ Y LA COORDINACIÓN DEL SISTEMA DE PREVENCIÓN DEL LAVADO DE ACTIVOS Y DEL FINANCIAMIENTO DEL TERRORISMO.",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01164-2026-2031-CD",
+     "fecha": "2026-12-15",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE CONDICIONES DE RESPONSABILIDAD FISCAL PARA LOS APOYOS EXTRAORDINARIOS A EMPRESAS CON PARTICIPACIÓN ESTATAL MAYORITARIA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Finanzas públicas y presupuesto"
+    },
+    {
+     "codigo": "01065-2026-2031-CD",
+     "fecha": "2026-12-07",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE LOS DEFENSORES PÚBLICOS Y GARANTIZA LA CONTINUIDAD DEL SERVICIO DE DEFENSA PÚBLICA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00422-2026-2031-CD",
+     "fecha": "2026-09-23",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE FORTALECIMIENTO DE LAS ASOCIACIONES PÚBLICO PRIVADAS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00373-2026-2031-CD",
+     "fecha": "2026-09-18",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LAS LEYES 29230 Y 29837 PARA INCORPORAR LA MODALIDAD DE TALENTO PRODUCTIVO POR IMPUESTOS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Finanzas públicas y presupuesto"
+    },
+    {
+     "codigo": "00271-2026-2031-CD",
+     "fecha": "2026-09-16",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONSOLIDA LA INSPECCIÓN DEL TRABAJO A NIVEL NACIONAL, FORTALECE LA PREVENCIÓN Y PRESERVA LA CONTINUIDAD DEL PERSONAL INSPECTIVO.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00211-2026-2031-CD",
+     "fecha": "2026-09-14",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE RESPUESTA INMEDIATA FRENTE AL DELITO Y LAS EMERGENCIAS CON VIDEOVIGILANCIA PRIVADA Y APOYO AÉREO.",
+     "estado": "EN AGENDA DEL PLENO",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00199-2026-2031-CD",
+     "fecha": "2026-09-11",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL ACCESO GRATUITO DE ESTUDIANTES A SITIOS ARQUEOLÓGICOS, MUSEOS Y LUGARES HISTÓRICOS ADMINISTRADOS POR EL ESTADO",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00166-2026-2031-CD",
+     "fecha": "2026-09-08",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCREMENTA LA PARTICIPACIÓN EN RENTA DE ADUANAS A FAVOR DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO Y DESTINA LOS RECURSOS ADICIONALES AL CIERRE DE BRECHAS",
+     "estado": "EN COMISIÓN",
+     "agenda": "Reforma política e institucional"
+    },
+    {
+     "codigo": "00127-2026-2031-CD",
+     "fecha": "2026-09-03",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y EL CONTROL DE LAS MODIFICACIONES EN LOS CONTRATOS PÚBLICOS.",
+     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
+     "agenda": "Gestión del Estado y simplificación"
+    },
+    {
+     "codigo": "00109-2026-2031-CD",
+     "fecha": "2026-09-01",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA POLÍTICA DE PROPIEDAD DE LAS EMPRESAS DEL ESTADO E INCORPORA EMPRESA PÚBLICA DE ÁMBITO NACIONAL AL FONAFE.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00087-2026-2031-CD",
+     "fecha": "2026-08-24",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31189 PARA FORTALECER LA INTEROPERABILIDAD DE LA INFORMACIÓN AMBIENTAL Y SANITARIA EN ZONAS PORTUARIAS E INDUSTRIALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00084-2026-2031-CD",
+     "fecha": "2026-08-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA UBICACIÓN, RESERVA Y ENTREGA OPORTUNA DE MEDICAMENTOS EN LAS REDES PÚBLICAS DE SALUD.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00083-2026-2031-CD",
+     "fecha": "2026-08-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA LEY DE CONGELAMIENTO ADMINISTRATIVO DE FONDOS VINCULADOS AL DELITO DE EXTORSIÓN.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
     }
    ]
   },
@@ -4871,114 +4999,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Yalta Sotelo, Carlos Alberto",
-   "bancada": "Renovación Popular",
-   "sigla": "RP",
-   "distrito": "Callao",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/yalta-sotelo-carlos-alberto/",
-   "principal": 13,
-   "firmas": 103,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 11,
-   "proyectos": [
-    {
-     "codigo": "01164-2026-2031-CD",
-     "fecha": "2026-12-15",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE CONDICIONES DE RESPONSABILIDAD FISCAL PARA LOS APOYOS EXTRAORDINARIOS A EMPRESAS CON PARTICIPACIÓN ESTATAL MAYORITARIA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Finanzas públicas y presupuesto"
-    },
-    {
-     "codigo": "01065-2026-2031-CD",
-     "fecha": "2026-12-07",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE LOS DEFENSORES PÚBLICOS Y GARANTIZA LA CONTINUIDAD DEL SERVICIO DE DEFENSA PÚBLICA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00422-2026-2031-CD",
-     "fecha": "2026-09-23",
-     "titulo": "PROPOSICIÓN LEGISLATIVA DE FORTALECIMIENTO DE LAS ASOCIACIONES PÚBLICO PRIVADAS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00373-2026-2031-CD",
-     "fecha": "2026-09-18",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LAS LEYES 29230 Y 29837 PARA INCORPORAR LA MODALIDAD DE TALENTO PRODUCTIVO POR IMPUESTOS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Finanzas públicas y presupuesto"
-    },
-    {
-     "codigo": "00271-2026-2031-CD",
-     "fecha": "2026-09-16",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONSOLIDA LA INSPECCIÓN DEL TRABAJO A NIVEL NACIONAL, FORTALECE LA PREVENCIÓN Y PRESERVA LA CONTINUIDAD DEL PERSONAL INSPECTIVO.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00211-2026-2031-CD",
-     "fecha": "2026-09-14",
-     "titulo": "PROPOSICIÓN LEGISLATIVA DE RESPUESTA INMEDIATA FRENTE AL DELITO Y LAS EMERGENCIAS CON VIDEOVIGILANCIA PRIVADA Y APOYO AÉREO.",
-     "estado": "EN AGENDA DEL PLENO",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00199-2026-2031-CD",
-     "fecha": "2026-09-11",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL ACCESO GRATUITO DE ESTUDIANTES A SITIOS ARQUEOLÓGICOS, MUSEOS Y LUGARES HISTÓRICOS ADMINISTRADOS POR EL ESTADO",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00166-2026-2031-CD",
-     "fecha": "2026-09-08",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCREMENTA LA PARTICIPACIÓN EN RENTA DE ADUANAS A FAVOR DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO Y DESTINA LOS RECURSOS ADICIONALES AL CIERRE DE BRECHAS",
-     "estado": "EN COMISIÓN",
-     "agenda": "Reforma política e institucional"
-    },
-    {
-     "codigo": "00127-2026-2031-CD",
-     "fecha": "2026-09-03",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y EL CONTROL DE LAS MODIFICACIONES EN LOS CONTRATOS PÚBLICOS.",
-     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
-     "agenda": "Gestión del Estado y simplificación"
-    },
-    {
-     "codigo": "00109-2026-2031-CD",
-     "fecha": "2026-09-01",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA POLÍTICA DE PROPIEDAD DE LAS EMPRESAS DEL ESTADO E INCORPORA EMPRESA PÚBLICA DE ÁMBITO NACIONAL AL FONAFE.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00087-2026-2031-CD",
-     "fecha": "2026-08-24",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31189 PARA FORTALECER LA INTEROPERABILIDAD DE LA INFORMACIÓN AMBIENTAL Y SANITARIA EN ZONAS PORTUARIAS E INDUSTRIALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00084-2026-2031-CD",
-     "fecha": "2026-08-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA UBICACIÓN, RESERVA Y ENTREGA OPORTUNA DE MEDICAMENTOS EN LAS REDES PÚBLICAS DE SALUD.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00083-2026-2031-CD",
-     "fecha": "2026-08-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA LEY DE CONGELAMIENTO ADMINISTRATIVO DE FONDOS VINCULADOS AL DELITO DE EXTORSIÓN.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Dominguez Herrera, Carlos Alberto",
    "bancada": "Fuerza Popular",
    "sigla": "FP",
@@ -5369,6 +5389,93 @@
   },
   {
    "camara": "D",
+   "nombre": "Alvaron de la Cruz, Edgar Adrián",
+   "bancada": "Partido Cívico Obras",
+   "sigla": "PCO",
+   "distrito": "Ancash",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/alvaron-de-la-cruz-edgar-adrian/",
+   "principal": 10,
+   "firmas": 37,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 5,
+   "proyectos": [
+    {
+     "codigo": "01242-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL CONSEJO DE ADMINISTRACIÓN DE RECURSOS PARA LA CAPACITACIÓN EN MINERÍA – CAREMIN",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01241-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PARTICIPACIÓN DE PROFESIONALES COMPETENTES EN LAS OBRAS DE AGUA POTABLE Y SANEAMIENTO RURAL",
+     "estado": "PRESENTADO",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "01216-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE AUTORIZA AL GOBIERNO REGIONAL DEL DEPARTAMENTO DE JUNÍN A SUSCRIBIR Y EJECUTAR CONVENIO DE ADMINISTRACIÓN DE RECURSOS CON EL CENTRO AGRONÓMICO TROPICAL DE INVESTIGACIÓN Y ENSEÑANZA (CATIE).",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01215-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE LA LABOR DEL GUARDABOSQUE COMUNAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00886-2026-2031-CD",
+     "fecha": "2026-11-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA A LOS INSTITUTOS PÚBLICOS DE INVESTIGACIÓN COMO BENEFICIARIOS DEL CANON.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00870-2026-2031-CD",
+     "fecha": "2026-11-18",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA LEY GENERAL DEL SISTEMA TRADICIONAL DE SEMILLAS NATIVAS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00719-2026-2031-CD",
+     "fecha": "2026-10-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONCEDE AMNISTÍA POR HECHOS VINCULADOS A LA CRISIS POLÍTICA SOCIAL DESDE EL 28 DE JULIO DE 2021 Y GARANTIZA LOS DERECHOS DE LAS VICTIMAS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00449-2026-2031-CD",
+     "fecha": "2026-09-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RESTITUYE EL DERECHO A LOS CENTROS POBLADOS A PARTICIPAR DE LA DISTRIBUCIÓN DIRECTA DEL CANON.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00438-2026-2031-CD",
+     "fecha": "2026-09-25",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 27803, PARA RECONOCER EL PERIODO DE CESE IRREGULAR EN EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIO DE LOS TRABAJADORES ACTIVOS DE LOS REGÍMENES LABORALES 276 Y 728.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00432-2026-2031-CD",
+     "fecha": "2026-09-24",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE RESOLUCIÓN LEGISLATIVA QUE RESTITUYE LA COMISIÓN DE INCLUSIÓN SOCIAL Y PERSONAS CON DISCAPACIDAD COMO COMISIÓN ORDINARIA LEGISLATIVA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inclusión y protección social"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Buitron Martínez, Freshman",
    "bancada": "Ahora Nación",
    "sigla": "AN",
@@ -5551,7 +5658,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/krklec-torres-frank/",
    "principal": 10,
-   "firmas": 94,
+   "firmas": 95,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 7,
@@ -5638,7 +5745,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/manrique-olivera-bernardino-jair/",
    "principal": 10,
-   "firmas": 78,
+   "firmas": 79,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -5725,7 +5832,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/meneses-crispin-angel-renato/",
    "principal": 10,
-   "firmas": 107,
+   "firmas": 109,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 9,
@@ -5886,6 +5993,93 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA PRIORIZACIÓN DEL PRESUPUESTO DESTINADO A LA GESTIÓN DEL RIESGO DE DESASTRES EN LOS GOBIERNOS SUBNACIONALES.",
      "estado": "Expediente de propuesta legislativa remitida al senado de la república",
      "agenda": "Ambiente y gestión de riesgos"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Zegarra Sánchez, Carlos Alberto",
+   "bancada": "Fuerza Popular",
+   "sigla": "FP",
+   "distrito": "Ica",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/zegarra-sanchez-carlos-alberto/",
+   "principal": 10,
+   "firmas": 29,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 9,
+   "proyectos": [
+    {
+     "codigo": "01243-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, PARA FORTALECER LOS SEMILLEROS DEPORTIVOS.",
+     "estado": "PRESENTADO",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "01079-2026-2031-CD",
+     "fecha": "2026-12-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1218 Y LA LEY 30120 PARA FORTALECER LA PRESERVACIÓN Y TRAZABILIDAD DE LAS GRABACIONES DE VIDEOVIGILANCIA EN LA INVESTIGACIÓN DE DELITOS Y FALTAS",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00837-2026-2031-CD",
+     "fecha": "2026-11-13",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA FINAL DEL DECRETO LEGISLATIVO 1290 PARA PRECISAR LOS CRITERIOS DE PROPORCIONALIDAD Y SIMPLIFICACIÓN ADMINISTRATIVA APLICABLES A LAS MICRO Y PEQUEÑAS EMPRESAS",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00778-2026-2031-CD",
+     "fecha": "2026-11-05",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1340, DECRETO LEGISLATIVO QUE PERFECCIONA EL MARCO NORMATIVO DE LA POLICÍA NACIONAL DEL PERÚ PROHIBIENDO EL USO DE INSTALACIONES POLICIALES COMO DEPÓSITOS VEHICULARES Y MODIFICANDO EL ARTÍCULO 17 DE LA LEY 30264, PARA RECUPERAR LAS VÍAS Y LOS ESPACIOS PÚBLICOS EXTERIORES DE LAS DEPENDENCIAS POLICIALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00643-2026-2031-CD",
+     "fecha": "2026-10-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE MEJORAMIENTO INTEGRAL DE LA GESTIÓN DE LOS SERVICIOS PÚBLICOS DE SALUD.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00582-2026-2031-CD",
+     "fecha": "2026-10-13",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER, PARA FORTALECER LA OPORTUNIDAD Y CONTINUIDAD DE LA ATENCIÓN ONCOLÓGICA.",
+     "estado": "CON DICTAMEN",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00567-2026-2031-CD",
+     "fecha": "2026-10-12",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LINEAMIENTOS PARA LA TRANSICIÓN DE JÓVENES EGRESADOS DE LA EDUCACIÓN SUPERIOR AL EMPLEO FORMAL",
+     "estado": "CON DICTAMEN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00565-2026-2031-CD",
+     "fecha": "2026-10-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29768, LEY DE MANCOMUNIDAD REGIONAL, PARA INCORPORAR CRITERIOS DE ARTICULACIÓN Y PRIORIZACIÓN DE INTERVENCIONES AGRARIAS INTERREGIONALES",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00187-2026-2031-CD",
+     "fecha": "2026-09-10",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE CRITERIOS PARA LA PRIORIZACIÓN PREVENTIVA DE INVERSIONES EN PUNTOS CRÍTICOS MEDIANTE OBRAS POR IMPUESTOS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Finanzas públicas y presupuesto"
+    },
+    {
+     "codigo": "00073-2026-2031-CD",
+     "fecha": "2026-08-20",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODERNIZA LA FORMALIZACIÓN PREDIAL URBANA Y MEJORA EL SANEAMIENTO FÍSICO-LEGAL DE ASENTAMIENTOS CONSOLIDADOS",
+     "estado": "CON DICTAMEN",
+     "agenda": "Inversión, empleo y competitividad"
     }
    ]
   },
@@ -6211,159 +6405,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Zegarra Sánchez, Carlos Alberto",
-   "bancada": "Fuerza Popular",
-   "sigla": "FP",
-   "distrito": "Ica",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/zegarra-sanchez-carlos-alberto/",
-   "principal": 9,
-   "firmas": 28,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 9,
-   "proyectos": [
-    {
-     "codigo": "01079-2026-2031-CD",
-     "fecha": "2026-12-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1218 Y LA LEY 30120 PARA FORTALECER LA PRESERVACIÓN Y TRAZABILIDAD DE LAS GRABACIONES DE VIDEOVIGILANCIA EN LA INVESTIGACIÓN DE DELITOS Y FALTAS",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00837-2026-2031-CD",
-     "fecha": "2026-11-13",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA FINAL DEL DECRETO LEGISLATIVO 1290 PARA PRECISAR LOS CRITERIOS DE PROPORCIONALIDAD Y SIMPLIFICACIÓN ADMINISTRATIVA APLICABLES A LAS MICRO Y PEQUEÑAS EMPRESAS",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00778-2026-2031-CD",
-     "fecha": "2026-11-05",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1340, DECRETO LEGISLATIVO QUE PERFECCIONA EL MARCO NORMATIVO DE LA POLICÍA NACIONAL DEL PERÚ PROHIBIENDO EL USO DE INSTALACIONES POLICIALES COMO DEPÓSITOS VEHICULARES Y MODIFICANDO EL ARTÍCULO 17 DE LA LEY 30264, PARA RECUPERAR LAS VÍAS Y LOS ESPACIOS PÚBLICOS EXTERIORES DE LAS DEPENDENCIAS POLICIALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00643-2026-2031-CD",
-     "fecha": "2026-10-22",
-     "titulo": "PROPOSICIÓN LEGISLATIVA DE MEJORAMIENTO INTEGRAL DE LA GESTIÓN DE LOS SERVICIOS PÚBLICOS DE SALUD.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00582-2026-2031-CD",
-     "fecha": "2026-10-13",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER, PARA FORTALECER LA OPORTUNIDAD Y CONTINUIDAD DE LA ATENCIÓN ONCOLÓGICA.",
-     "estado": "CON DICTAMEN",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00567-2026-2031-CD",
-     "fecha": "2026-10-12",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LINEAMIENTOS PARA LA TRANSICIÓN DE JÓVENES EGRESADOS DE LA EDUCACIÓN SUPERIOR AL EMPLEO FORMAL",
-     "estado": "CON DICTAMEN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00565-2026-2031-CD",
-     "fecha": "2026-10-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29768, LEY DE MANCOMUNIDAD REGIONAL, PARA INCORPORAR CRITERIOS DE ARTICULACIÓN Y PRIORIZACIÓN DE INTERVENCIONES AGRARIAS INTERREGIONALES",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00187-2026-2031-CD",
-     "fecha": "2026-09-10",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE CRITERIOS PARA LA PRIORIZACIÓN PREVENTIVA DE INVERSIONES EN PUNTOS CRÍTICOS MEDIANTE OBRAS POR IMPUESTOS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Finanzas públicas y presupuesto"
-    },
-    {
-     "codigo": "00073-2026-2031-CD",
-     "fecha": "2026-08-20",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODERNIZA LA FORMALIZACIÓN PREDIAL URBANA Y MEJORA EL SANEAMIENTO FÍSICO-LEGAL DE ASENTAMIENTOS CONSOLIDADOS",
-     "estado": "CON DICTAMEN",
-     "agenda": "Inversión, empleo y competitividad"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Alvaron de la Cruz, Edgar Adrián",
-   "bancada": "Partido Cívico Obras",
-   "sigla": "PCO",
-   "distrito": "Ancash",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/alvaron-de-la-cruz-edgar-adrian/",
-   "principal": 8,
-   "firmas": 35,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 3,
-   "proyectos": [
-    {
-     "codigo": "01216-2026-2031-CD",
-     "fecha": "2026-12-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE AUTORIZA AL GOBIERNO REGIONAL DEL DEPARTAMENTO DE JUNÍN A SUSCRIBIR Y EJECUTAR CONVENIO DE ADMINISTRACIÓN DE RECURSOS CON EL CENTRO AGRONÓMICO TROPICAL DE INVESTIGACIÓN Y ENSEÑANZA (CATIE).",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "01215-2026-2031-CD",
-     "fecha": "2026-12-21",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE LA LABOR DEL GUARDABOSQUE COMUNAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00886-2026-2031-CD",
-     "fecha": "2026-11-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA A LOS INSTITUTOS PÚBLICOS DE INVESTIGACIÓN COMO BENEFICIARIOS DEL CANON.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00870-2026-2031-CD",
-     "fecha": "2026-11-18",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA LEY GENERAL DEL SISTEMA TRADICIONAL DE SEMILLAS NATIVAS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00719-2026-2031-CD",
-     "fecha": "2026-10-30",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONCEDE AMNISTÍA POR HECHOS VINCULADOS A LA CRISIS POLÍTICA SOCIAL DESDE EL 28 DE JULIO DE 2021 Y GARANTIZA LOS DERECHOS DE LAS VICTIMAS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00449-2026-2031-CD",
-     "fecha": "2026-09-28",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RESTITUYE EL DERECHO A LOS CENTROS POBLADOS A PARTICIPAR DE LA DISTRIBUCIÓN DIRECTA DEL CANON.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00438-2026-2031-CD",
-     "fecha": "2026-09-25",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 27803, PARA RECONOCER EL PERIODO DE CESE IRREGULAR EN EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIO DE LOS TRABAJADORES ACTIVOS DE LOS REGÍMENES LABORALES 276 Y 728.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00432-2026-2031-CD",
-     "fecha": "2026-09-24",
-     "titulo": "PROPOSICIÓN LEGISLATIVA DE RESOLUCIÓN LEGISLATIVA QUE RESTITUYE LA COMISIÓN DE INCLUSIÓN SOCIAL Y PERSONAS CON DISCAPACIDAD COMO COMISIÓN ORDINARIA LEGISLATIVA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inclusión y protección social"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Bravo Quispe, Aldo Antonio",
    "bancada": "Renovación Popular",
    "sigla": "RP",
@@ -6372,7 +6413,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/bravo-quispe-aldo-antonio/",
    "principal": 8,
-   "firmas": 79,
+   "firmas": 80,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -6518,7 +6559,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/cipriani-thorne-javier-jose-maria/",
    "principal": 8,
-   "firmas": 148,
+   "firmas": 149,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 5,
@@ -6664,7 +6705,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/pinan-mamani-victor-eduardo/",
    "principal": 8,
-   "firmas": 73,
+   "firmas": 75,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -6956,7 +6997,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/barbaran-reyes-rosangela-andrea/",
    "principal": 7,
-   "firmas": 42,
+   "firmas": 43,
    "simbolicos": 0,
    "actualizaciones": 1,
    "desarrollo": 6,
@@ -7352,7 +7393,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/albanil-carmona-henry-antonio/",
    "principal": 6,
-   "firmas": 35,
+   "firmas": 37,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -7470,7 +7511,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/dodero-jovich-pierangeli-daniela/",
    "principal": 6,
-   "firmas": 40,
+   "firmas": 41,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 5,
@@ -7883,7 +7924,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/yataco-torrealva-jose-ricardo/",
    "principal": 6,
-   "firmas": 26,
+   "firmas": 28,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -8506,6 +8547,51 @@
   },
   {
    "camara": "D",
+   "nombre": "Abensur Pinasco, Jaime Americo",
+   "bancada": "Fuerza Popular",
+   "sigla": "FP",
+   "distrito": "Ucayali",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/abensur-pinasco-jaime-americo/",
+   "principal": 4,
+   "firmas": 19,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 3,
+   "proyectos": [
+    {
+     "codigo": "01247-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONTINÚA EL PROCESO DE CONSOLIDACIÓN DEL ESPECTRO NORMATIVO PERUANO Y EXCLUYE NORMAS DEL ORDENAMIENTO JURÍDICO",
+     "estado": "PRESENTADO",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "01057-2026-2031-CD",
+     "fecha": "2026-12-04",
+     "titulo": "PROPOSICIÓN LEGISLATIVA PARA LA REFORESTACIÓN Y PROMOCIÓN DE PLANTACIONES FORESTALES COMERCIALES EN TIERRAS DEGRADADAS DE LA COSTA, SIERRA Y SELVA",
+     "estado": "Retirado por su Autor",
+     "agenda": "Ambiente y gestión de riesgos"
+    },
+    {
+     "codigo": "00857-2026-2031-CD",
+     "fecha": "2026-11-17",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE FORTALECER EL MERCADO DE COMBUSTIBLES",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00088-2026-2031-CD",
+     "fecha": "2026-08-24",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE DESARROLLO SOSTENIBLE DE LAS ACTIVIDADES AGRARIAS EN LA AMAZONIA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Alayza Maccera, Rossana Herminia",
    "bancada": "Partido del Buen Gobierno",
    "sigla": "PBG",
@@ -8776,44 +8862,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Abensur Pinasco, Jaime Americo",
-   "bancada": "Fuerza Popular",
-   "sigla": "FP",
-   "distrito": "Ucayali",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/abensur-pinasco-jaime-americo/",
-   "principal": 3,
-   "firmas": 18,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 3,
-   "proyectos": [
-    {
-     "codigo": "01057-2026-2031-CD",
-     "fecha": "2026-12-04",
-     "titulo": "PROPOSICIÓN LEGISLATIVA PARA LA REFORESTACIÓN Y PROMOCIÓN DE PLANTACIONES FORESTALES COMERCIALES EN TIERRAS DEGRADADAS DE LA COSTA, SIERRA Y SELVA",
-     "estado": "Retirado por su Autor",
-     "agenda": "Ambiente y gestión de riesgos"
-    },
-    {
-     "codigo": "00857-2026-2031-CD",
-     "fecha": "2026-11-17",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE FORTALECER EL MERCADO DE COMBUSTIBLES",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00088-2026-2031-CD",
-     "fecha": "2026-08-24",
-     "titulo": "PROPOSICIÓN LEGISLATIVA DE DESARROLLO SOSTENIBLE DE LAS ACTIVIDADES AGRARIAS EN LA AMAZONIA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Ambrosio Dominguez, Yuli Liliana",
    "bancada": "Juntos por el Perú",
    "sigla": "JP",
@@ -8974,7 +9022,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/espinoza-huillca-edwin/",
    "principal": 3,
-   "firmas": 49,
+   "firmas": 50,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 2,
@@ -9050,7 +9098,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/gatica-vega-francisco-javier/",
    "principal": 3,
-   "firmas": 31,
+   "firmas": 32,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -9447,7 +9495,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/navas-sanchez-jessica-lizbeth/",
    "principal": 2,
-   "firmas": 14,
+   "firmas": 15,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 2,
@@ -9571,7 +9619,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/quezada-castro-geanmarco-antonio/",
    "principal": 2,
-   "firmas": 19,
+   "firmas": 20,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 1,
@@ -9602,7 +9650,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/takayama-jimenez-liliana-milagros/",
    "principal": 2,
-   "firmas": 47,
+   "firmas": 48,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 2,
@@ -9832,7 +9880,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/salas-rivera-alexander/",
    "principal": 1,
-   "firmas": 18,
+   "firmas": 19,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 1,
@@ -9856,7 +9904,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/valqui-ordonez-jhonn-brayam/",
    "principal": 1,
-   "firmas": 22,
+   "firmas": 23,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 1,
@@ -9960,7 +10008,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/munoz-yurivilca-kim-tami/",
    "principal": 0,
-   "firmas": 27,
+   "firmas": 28,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -10008,7 +10056,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/ticlla-rafael-segundo-senovio/",
    "principal": 0,
-   "firmas": 16,
+   "firmas": 17,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -10024,7 +10072,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/trujillo-zegarra-gilmer/",
    "principal": 0,
-   "firmas": 19,
+   "firmas": 20,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -11146,6 +11194,78 @@
   }
  ],
  "proyectos": [
+  {
+   "codigo": "01248-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FOMENTA Y REGULA LA COLABORACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES A FAVOR DE LAS FUERZAS ARMADAS PARA EL FORTALECIMIENTO DE LA CAPACIDAD OPERATIVA, LA DEFENSA NACIONAL, LA SEGURIDAD Y LA ATENCIÓN DE EMERGENCIAS",
+   "estado": "PRESENTADO",
+   "agenda": "Gestión del Estado y simplificación",
+   "autor": "Segura Figueroa, Gustavo Alexander"
+  },
+  {
+   "codigo": "01247-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONTINÚA EL PROCESO DE CONSOLIDACIÓN DEL ESPECTRO NORMATIVO PERUANO Y EXCLUYE NORMAS DEL ORDENAMIENTO JURÍDICO",
+   "estado": "PRESENTADO",
+   "agenda": "Otros",
+   "autor": "Abensur Pinasco, Jaime Americo"
+  },
+  {
+   "codigo": "01246-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO DE URGENCIA N° 002-2020 PARA ESTABLECER UN PLAZO EXCEPCIONAL Y CONDICIONADO DE ADECUACIÓN PROFESIONAL DE DOCENTES DE INSTITUCIONES EDUCATIVAS PRIVADAS DE EDUCACIÓN BÁSICA.",
+   "estado": "PRESENTADO",
+   "agenda": "Capital humano: educación y salud",
+   "autor": "Muedas Balbiese, Cesar Augusto"
+  },
+  {
+   "codigo": "01245-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA CALIDAD EN LA FORMACIÓN SUPERIOR UNIVERSITARIA DE LOS PROFESIONALES DE LA SALUD",
+   "estado": "PRESENTADO",
+   "agenda": "Capital humano: educación y salud",
+   "proponente": "Colegios Profesionales"
+  },
+  {
+   "codigo": "01244-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LAS FACULTADES DE LA UNIDAD DE INTELIGENCIA FINANCIERA DEL PERÚ Y LA COORDINACIÓN DEL SISTEMA DE PREVENCIÓN DEL LAVADO DE ACTIVOS Y DEL FINANCIAMIENTO DEL TERRORISMO.",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Yalta Sotelo, Carlos Alberto"
+  },
+  {
+   "codigo": "01243-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, PARA FORTALECER LOS SEMILLEROS DEPORTIVOS.",
+   "estado": "PRESENTADO",
+   "agenda": "Otros",
+   "autor": "Zegarra Sánchez, Carlos Alberto"
+  },
+  {
+   "codigo": "01242-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL CONSEJO DE ADMINISTRACIÓN DE RECURSOS PARA LA CAPACITACIÓN EN MINERÍA – CAREMIN",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Alvaron de la Cruz, Edgar Adrián"
+  },
+  {
+   "codigo": "01241-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PARTICIPACIÓN DE PROFESIONALES COMPETENTES EN LAS OBRAS DE AGUA POTABLE Y SANEAMIENTO RURAL",
+   "estado": "PRESENTADO",
+   "agenda": "Infraestructura y conectividad",
+   "autor": "Alvaron de la Cruz, Edgar Adrián"
+  },
   {
    "codigo": "01240-2026-2031-CD",
    "camara": "D",
@@ -26090,7 +26210,7 @@
    "camara": "S",
    "fecha": "2026-12-11",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY QUE MODIFICA LA LEY 30580 PARA GARANTIZAR LA CONTINUIDAD DE LA CADENA LOGÍSTICA Y FACILITAR EL CABOTAJE MARÍTIMO EN SITUACIONES DE EMERGENCIA",
-   "estado": "APROBADO",
+   "estado": "AUTÓGRAFA",
    "agenda": "Otros",
    "proponente": "Cámara de Diputados",
    "com": [
@@ -26183,7 +26303,7 @@
    "camara": "S",
    "fecha": "2026-12-10",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - LEY QUE MODIFICA LA LEY 32712 - PROYECTO DE LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL, CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA- Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE",
-   "estado": "AUTÓGRAFA",
+   "estado": "Publicada en el Diario Oficial El Peruano",
    "agenda": "Inversión, empleo y competitividad",
    "proponente": "Cámara de Diputados"
   },
@@ -26276,7 +26396,7 @@
    "camara": "S",
    "fecha": "2026-12-01",
    "titulo": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY QUE PROMUEVE LA ENTREGA VOLUNTARIA DE ARMAS DE FUEGO ILEGALES O IRREGULARES DE USO CIVIL Y DE ARMAS DE FUEGO DE USO POLICIAL O MILITAR, MUNICIONES, EXPLOSIVOS Y GRANADAS, A FIN DE CONTRIBUIR AL FORTALECIMIENTO DE LA SEGURIDAD CIUDADANA",
-   "estado": "APROBADO",
+   "estado": "AUTÓGRAFA",
    "agenda": "Seguridad y Estado de derecho",
    "proponente": "Cámara de Diputados",
    "com": [
@@ -26397,6 +26517,7 @@
    "agenda": "Inclusión y protección social",
    "proponente": "Cámara de Diputados",
    "com": [
+    0,
     2
    ],
    "riesgo_fiscal": true
@@ -26717,6 +26838,86 @@
  ],
  "recientes": [
   {
+   "codigo": "01248-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FOMENTA Y REGULA LA COLABORACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES A FAVOR DE LAS FUERZAS ARMADAS PARA EL FORTALECIMIENTO DE LA CAPACIDAD OPERATIVA, LA DEFENSA NACIONAL, LA SEGURIDAD Y LA ATENCIÓN DE EMERGENCIAS",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Gestión del Estado y simplificación",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01247-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONTINÚA EL PROCESO DE CONSOLIDACIÓN DEL ESPECTRO NORMATIVO PERUANO Y EXCLUYE NORMAS DEL ORDENAMIENTO JURÍDICO",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Otros",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01246-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO DE URGENCIA N° 002-2020 PARA ESTABLECER UN PLAZO EXCEPCIONAL Y CONDICIONADO DE ADECUACIÓN PROFESIONAL DE DOCENTES DE INSTITUCIONES EDUCATIVAS PRIVADAS DE EDUCACIÓN BÁSICA.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Capital humano: educación y salud",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01245-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA CALIDAD EN LA FORMACIÓN SUPERIOR UNIVERSITARIA DE LOS PROFESIONALES DE LA SALUD",
+   "proponente": "Colegios Profesionales",
+   "agenda": "Capital humano: educación y salud",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01244-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LAS FACULTADES DE LA UNIDAD DE INTELIGENCIA FINANCIERA DEL PERÚ Y LA COORDINACIÓN DEL SISTEMA DE PREVENCIÓN DEL LAVADO DE ACTIVOS Y DEL FINANCIAMIENTO DEL TERRORISMO.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01243-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, PARA FORTALECER LOS SEMILLEROS DEPORTIVOS.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Otros",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01242-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL CONSEJO DE ADMINISTRACIÓN DE RECURSOS PARA LA CAPACITACIÓN EN MINERÍA – CAREMIN",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01241-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PARTICIPACIÓN DE PROFESIONALES COMPETENTES EN LAS OBRAS DE AGUA POTABLE Y SANEAMIENTO RURAL",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Infraestructura y conectividad",
+   "riesgo_fiscal": false
+  },
+  {
    "codigo": "01240-2026-2031-CD",
    "camara": "D",
    "estado": "PRESENTADO",
@@ -27034,86 +27235,6 @@
    "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTÍCULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, RESPECTO DEL RÉGIMEN TRIBUTARIO DE LAS INSTITUCIONES EDUCATIVAS PRIVADAS CON FINES DE LUCRO.",
    "proponente": "Cámara de Diputados",
    "agenda": "Finanzas públicas y presupuesto",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01208-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30977, LEY DE PROMOCIÓN DE LA AMAZONÍA SOSTENIBLE, PARA FORTALECER LA INVERSIÓN SOSTENIBLE E INCLUSIVA EN LA AMAZONÍA.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Inversión, empleo y competitividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01207-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29338, LEY DE RECURSOS HÍDRICOS, PARA PROTEGER LAS CAPTACIONES DE AGUA PARA CONSUMO HUMANO EN LA AMAZONÍA.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Infraestructura y conectividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01206-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TUTORÍA Y ORIENTACIÓN EDUCATIVA MEDIANTE LA REGULACIÓN DE LA FUNCIÓN DEL PROMOTOR DE TUTORÍA Y ORIENTACIÓN EDUCATIVA EN LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Capital humano: educación y salud",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01205-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA PARA GARANTIZAR EL ADECUADO FUNCIONAMIENTO DE LAS UNIVERSIDADES ARTÍSTICAS Y LOS SERVICIOS EDUCATIVOS QUE BRINDAN.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Capital humano: educación y salud",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01204-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA PRESTACIÓN DE SERVICIOS DE ASISTENCIA SOCIAL Y COMUNITARIA MEDIANTE LA CESIÓN EN USO DE PREDIOS ESTATALES.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Otros",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01203-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL NUMERAL 57.5 DEL ARTÍCULO 57 Y EL ARTÍCULO 75, E INCORPORA EL ARTÍCULO 75-A Y UN PÁRRAFO FINAL EN EL ARTÍCULO 122 DE LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA IMPARCIALIDAD DEL TRIBUNAL DE HONOR UNIVERSITARIO.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Otros",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01202-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 47-A A LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL AFORO MÁXIMO DE ESTUDIANTES POR HORA EN LAS SESIONES SÍNCRONAS DE LOS CURSOS DE ESPECIALIDAD Y EL AFORO MÁXIMO DE ESTUDIANTES POR SECCIÓN EN LOS CURSOS DE INVESTIGACIÓN EN LAS MODALIDADES SEMIPRESENCIAL Y A DISTANCIA DE LAS UNIVERSIDADES PRIVADAS.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Capital humano: educación y salud",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01201-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL DERECHO A UNA LICENCIA SIN GOCE DE HABER DE UN AÑO, POR ÚNICA VEZ, A LOS TRABAJADORES DE LOS SECTORES PÚBLICO Y PRIVADO QUE CUMPLAN VEINTE AÑOS DE SERVICIOS CON EL MISMO EMPLEADOR.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Inversión, empleo y competitividad",
    "riesgo_fiscal": false
   }
  ]

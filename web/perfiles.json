@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 189,
   "con_comisiones": 190,
-  "informes_representacion": 736,
+  "informes_representacion": 758,
   "viajes": 12
  },
  "perfiles": [
@@ -728,9 +728,14 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-23",
+     "lugar": "San Martín",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ALEGRIA-GARCIA_23-12-2026.pdf"
+    },
+    {
      "fecha": "2026-12-22",
      "lugar": "San Martín",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ALEGRIA-GARCIA_22-12-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ALEGRIA-GARCIA_22-12-2026-1.pdf"
     },
     {
      "fecha": "2026-11-10",
@@ -1276,6 +1281,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-22",
+     "lugar": "Puno",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PEREZ-QUISPE_22-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-13",
      "lugar": "Puno",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PEREZ-QUISPE_13-11-2026.pdf"
@@ -1595,6 +1605,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-23",
+     "lugar": "Piura",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/SILUPU-INGA_23-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-10",
      "lugar": "Piura",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/SILUPU-INGA_10-11-2026.pdf"
@@ -1879,6 +1894,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-23",
+     "lugar": "Pasco",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MUNOZ-YURIVILCA_23-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-13",
      "lugar": "Pasco",
@@ -3047,6 +3067,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-25",
+     "lugar": "LIma Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/MEDINA-STEIN_25-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-16",
      "lugar": "LIma Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/MEDINA-STEIN_16-11-2026.pdf"
@@ -3166,6 +3191,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-23",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/SAMANEZ-GONZALES-VIGIL_23-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-09",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/SAMANEZ-GONZALES-VIGIL_09-11-2026.pdf"
@@ -3252,6 +3282,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-21",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ARMINTA-VALENCIA_22-12-2026-1.pdf"
+    },
     {
      "fecha": "2026-11-11",
      "lugar": "Lima Metropolitana",
@@ -4165,6 +4200,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-24",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PACHECO-QUISPE_24-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-13",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PACHECO-QUISPE_13-11-2026.pdf"
@@ -4819,6 +4859,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-22",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/SEGURA-FIGUEROA_22-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-17",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/SEGURA-FIGUEROA_17-11-2026.pdf"
@@ -5016,6 +5061,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/BAELLA-MALCA_22-12-2026.pdf"
+    },
     {
      "fecha": "2026-12-21",
      "lugar": "Lima Metropolitana",
@@ -5219,6 +5269,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-23",
+     "lugar": "Lambayeque",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ZUNINI-YERREN_23-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-23",
      "lugar": "Lambayeque",
@@ -5610,6 +5665,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-23",
+     "lugar": "La Libertad",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/LAVADO-VALDIVIA_23-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-17",
      "lugar": "La Libertad",
@@ -6381,7 +6441,22 @@
     {
      "fecha": "2026-12-22",
      "lugar": "Ica",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YATACO-TORREALVA_22-12-2026-1.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YATACO-TORREALVA_22-12-2026-2.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Ica",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YATACO-TORREALVA_22-12-2026-3.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Ica",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YATACO-TORREALVA_22-12-2026-4.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Ica",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/YATACO-TORREALVA_22-12-2026-5.pdf"
     }
    ],
    "viajes": []
@@ -8303,6 +8378,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-22",
+     "lugar": "Arequipa",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ARMINTA-VALENCIA_22-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-18",
      "lugar": "Arequipa",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ARMINTA-VALENCIA_18-11-2026.pdf"
@@ -9109,6 +9189,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-23",
+     "lugar": "Amazonas",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/INFANTES-CASTANEDA_23-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-17",
      "lugar": "Amazonas",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/INFANTES-CASTANEDA_17-11-2026.pdf"
@@ -9357,6 +9442,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/JAUREGUI-DE-AGUAYO_22-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-20",
      "lugar": "Octubre",
@@ -12594,7 +12684,7 @@
     {
      "fecha": "2026-09-17",
      "lugar": "Agosto",
-     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/09/YAMASHIRO-ORE-RAFAEL-GUSTAVO-17-09-2026.pdf"
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/YAMASHIRO-ORE_17-09-2026-NUEVO.pdf"
     }
    ],
    "viajes": []
@@ -13336,6 +13426,21 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-22",
+     "lugar": "Setiembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FIGALLO-RIVADENEYRA_22-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Octubre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FIGALLO-RIVADENEYRA_22-12-2026-1.pdf"
+    },
+    {
+     "fecha": "2026-12-22",
+     "lugar": "Noviembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FIGALLO-RIVADENEYRA_22-12-2026-2.pdf"
+    },
+    {
      "fecha": "2026-12-21",
      "lugar": "Agosto",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FIGALLO-RIVADENEYRA_21-12-2026.pdf"
@@ -13569,6 +13674,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-23",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/LUQUE-IBARRA_23-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-19",
      "lugar": "Noviembre",
