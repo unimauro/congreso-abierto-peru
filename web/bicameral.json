@@ -6,14 +6,14 @@
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
-  "proyectos": 1333,
+  "proyectos": 1335,
   "leyes": 32,
   "congresistas": 190
  },
  "camaras": {
   "D": {
    "nombre": "Cámara de Diputados",
-   "proyectos": 1263,
+   "proyectos": 1265,
    "leyes": 3,
    "archivados": 98,
    "por_estado": {
@@ -21,7 +21,7 @@
     "Archivado de Plano": 95,
     "CON DICTAMEN": 71,
     "Expediente de propuesta legislativa remitida al senado de la república": 67,
-    "PRESENTADO": 44,
+    "PRESENTADO": 46,
     "EN AGENDA DEL PLENO": 21,
     "Retirado por su Autor": 15,
     "Publicada en el Diario Oficial El Peruano": 3,
@@ -34,10 +34,10 @@
     "2026-09": 361,
     "2026-10": 264,
     "2026-11": 273,
-    "2026-12": 263
+    "2026-12": 265
    },
    "por_proponente": {
-    "Cámara de Diputados": 998,
+    "Cámara de Diputados": 1000,
     "PODER EJECUTIVO": 180,
     "Colegios Profesionales": 32,
     "Poder Judicial": 18,
@@ -50,10 +50,10 @@
    "materias": {
     "Otros": 286,
     "Justicia y penal": 143,
+    "Economía y tributación": 110,
     "Educación": 110,
-    "Economía y tributación": 109,
     "Salud": 108,
-    "Transporte e infraestructura": 94,
+    "Transporte e infraestructura": 95,
     "Seguridad y orden": 72,
     "Declarativa / simbólica": 69,
     "Trabajo y pensiones": 68,
@@ -64,20 +64,20 @@
     "Agrario, pesca y rural": 26
    },
    "agenda": {
-    "Inversión, empleo y competitividad": 233,
+    "Inversión, empleo y competitividad": 234,
     "Actualización (periodo anterior)": 204,
     "Capital humano: educación y salud": 175,
     "Seguridad y Estado de derecho": 163,
     "Otros": 146,
     "Inclusión y protección social": 79,
-    "Infraestructura y conectividad": 71,
+    "Infraestructura y conectividad": 72,
     "Finanzas públicas y presupuesto": 57,
     "Reforma política e institucional": 54,
     "Gestión del Estado y simplificación": 36,
     "Simbólico / declarativo": 24,
     "Ambiente y gestión de riesgos": 21
    },
-   "pct_desarrollo": 78.8,
+   "pct_desarrollo": 78.9,
    "pct_simbolico": 2.3,
    "riesgo_fiscal": 75,
    "actualizaciones": 204,
@@ -112,10 +112,10 @@
     {
      "bancada": "Fuerza Popular",
      "miembros": 41,
-     "proyectos": 132,
-     "por_miembro": 3.2,
+     "proyectos": 134,
+     "por_miembro": 3.3,
      "actualizaciones": 1,
-     "pct_desarrollo": 86.3,
+     "pct_desarrollo": 86.5,
      "pct_simbolico": 0.8
     },
     {
@@ -7265,7 +7265,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/gamarra-pita-luzmila-maria-del-carmen/",
    "principal": 7,
-   "firmas": 26,
+   "firmas": 28,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -8334,7 +8334,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/paucara-paxi-carmela/",
    "principal": 5,
-   "firmas": 36,
+   "firmas": 38,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -9189,7 +9189,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/gatica-vega-francisco-javier/",
    "principal": 3,
-   "firmas": 33,
+   "firmas": 35,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -9802,6 +9802,37 @@
   },
   {
    "camara": "D",
+   "nombre": "Vidaurre Floridas, César Manuel",
+   "bancada": "Fuerza Popular",
+   "sigla": "FP",
+   "distrito": "Loreto",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/vidaurre-floridas-cesar-manuel/",
+   "principal": 2,
+   "firmas": 6,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 2,
+   "proyectos": [
+    {
+     "codigo": "01265-2026-2031-CD",
+     "fecha": "2026-12-29",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31917, LEY DE TRANSPORTE PÚBLICO DE PERSONAS EN VEHÍCULOS AUTOMOTORES MENORES, CATEGORÍA VEHICULAR L5, PARA PRECISAR LOS ALCANCES DEL RÉGIMEN DE GESTIÓN COMÚN.",
+     "estado": "PRESENTADO",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "01264-2026-2031-CD",
+     "fecha": "2026-12-29",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30897, LEY DE PROMOCIÓN DE LA INVERSIÓN Y DESARROLLO DEL DEPARTAMENTO DE LORETO.",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Avendaño Vilca, Giannina Iris",
    "bancada": "Juntos por el Perú",
    "sigla": "JP",
@@ -9978,7 +10009,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/ramos-rosales-maria-candelaria/",
    "principal": 1,
-   "firmas": 19,
+   "firmas": 21,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 1,
@@ -10114,7 +10145,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/munoz-yurivilca-kim-tami/",
    "principal": 0,
-   "firmas": 28,
+   "firmas": 30,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -10179,22 +10210,6 @@
    "link": "https://diputados.congreso.gob.pe/diputado/trujillo-zegarra-gilmer/",
    "principal": 0,
    "firmas": 21,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 0,
-   "proyectos": []
-  },
-  {
-   "camara": "D",
-   "nombre": "Vidaurre Floridas, César Manuel",
-   "bancada": "Fuerza Popular",
-   "sigla": "FP",
-   "distrito": "Loreto",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/vidaurre-floridas-cesar-manuel/",
-   "principal": 0,
-   "firmas": 4,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -11300,6 +11315,24 @@
   }
  ],
  "proyectos": [
+  {
+   "codigo": "01265-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-29",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31917, LEY DE TRANSPORTE PÚBLICO DE PERSONAS EN VEHÍCULOS AUTOMOTORES MENORES, CATEGORÍA VEHICULAR L5, PARA PRECISAR LOS ALCANCES DEL RÉGIMEN DE GESTIÓN COMÚN.",
+   "estado": "PRESENTADO",
+   "agenda": "Infraestructura y conectividad",
+   "autor": "Vidaurre Floridas, César Manuel"
+  },
+  {
+   "codigo": "01264-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-29",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30897, LEY DE PROMOCIÓN DE LA INVERSIÓN Y DESARROLLO DEL DEPARTAMENTO DE LORETO.",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Vidaurre Floridas, César Manuel"
+  },
   {
    "codigo": "01263-2026-2031-CD",
    "camara": "D",
@@ -27080,6 +27113,26 @@
  ],
  "recientes": [
   {
+   "codigo": "01265-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-29",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 31917, LEY DE TRANSPORTE PÚBLICO DE PERSONAS EN VEHÍCULOS AUTOMOTORES MENORES, CATEGORÍA VEHICULAR L5, PARA PRECISAR LOS ALCANCES DEL RÉGIMEN DE GESTIÓN COMÚN.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Infraestructura y conectividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01264-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-29",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30897, LEY DE PROMOCIÓN DE LA INVERSIÓN Y DESARROLLO DEL DEPARTAMENTO DE LORETO.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
    "codigo": "01263-2026-2031-CD",
    "camara": "D",
    "estado": "PRESENTADO",
@@ -27455,26 +27508,6 @@
    "estado": "EN COMISIÓN",
    "fecha": "2026-12-22",
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Infraestructura y conectividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01225-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-22",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, PARA REGULAR LA REHABILITACIÓN EXCEPCIONAL DE LICENCIAS DE CONDUCIR CANCELADAS DE CLASES A Y B PARA VEHÍCULOS AUTOMOTORES.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Infraestructura y conectividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01224-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-22",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA FISCALIZACIÓN CIUDADANA DE TRÁNSITO Y TRANSPORTE.",
    "proponente": "Cámara de Diputados",
    "agenda": "Infraestructura y conectividad",
    "riesgo_fiscal": false
