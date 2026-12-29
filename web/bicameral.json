@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generado": "2026-12-28",
+  "generado": "2026-12-29",
   "periodo": "2026-2031",
   "instalacion": "2026-07-27",
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
-  "proyectos": 1329,
+  "proyectos": 1333,
   "leyes": 32,
   "congresistas": 190
  },
  "camaras": {
   "D": {
    "nombre": "Cámara de Diputados",
-   "proyectos": 1259,
+   "proyectos": 1263,
    "leyes": 3,
    "archivados": 98,
    "por_estado": {
@@ -21,7 +21,7 @@
     "Archivado de Plano": 95,
     "CON DICTAMEN": 71,
     "Expediente de propuesta legislativa remitida al senado de la república": 67,
-    "PRESENTADO": 40,
+    "PRESENTADO": 44,
     "EN AGENDA DEL PLENO": 21,
     "Retirado por su Autor": 15,
     "Publicada en el Diario Oficial El Peruano": 3,
@@ -34,10 +34,10 @@
     "2026-09": 361,
     "2026-10": 264,
     "2026-11": 273,
-    "2026-12": 259
+    "2026-12": 263
    },
    "por_proponente": {
-    "Cámara de Diputados": 994,
+    "Cámara de Diputados": 998,
     "PODER EJECUTIVO": 180,
     "Colegios Profesionales": 32,
     "Poder Judicial": 18,
@@ -48,12 +48,12 @@
     "Senado de la República": 2
    },
    "materias": {
-    "Otros": 285,
+    "Otros": 286,
     "Justicia y penal": 143,
     "Educación": 110,
     "Economía y tributación": 109,
     "Salud": 108,
-    "Transporte e infraestructura": 93,
+    "Transporte e infraestructura": 94,
     "Seguridad y orden": 72,
     "Declarativa / simbólica": 69,
     "Trabajo y pensiones": 68,
@@ -61,23 +61,23 @@
     "Mujer, familia y niñez": 48,
     "Reforma política y electoral": 42,
     "Descentralización y regiones": 36,
-    "Agrario, pesca y rural": 24
+    "Agrario, pesca y rural": 26
    },
    "agenda": {
-    "Inversión, empleo y competitividad": 231,
+    "Inversión, empleo y competitividad": 233,
     "Actualización (periodo anterior)": 204,
     "Capital humano: educación y salud": 175,
     "Seguridad y Estado de derecho": 163,
-    "Otros": 145,
+    "Otros": 146,
     "Inclusión y protección social": 79,
-    "Infraestructura y conectividad": 70,
+    "Infraestructura y conectividad": 71,
     "Finanzas públicas y presupuesto": 57,
     "Reforma política e institucional": 54,
     "Gestión del Estado y simplificación": 36,
     "Simbólico / declarativo": 24,
     "Ambiente y gestión de riesgos": 21
    },
-   "pct_desarrollo": 78.9,
+   "pct_desarrollo": 78.8,
    "pct_simbolico": 2.3,
    "riesgo_fiscal": 75,
    "actualizaciones": 204,
@@ -103,11 +103,11 @@
     {
      "bancada": "Ahora Nación",
      "miembros": 10,
-     "proyectos": 135,
-     "por_miembro": 13.5,
+     "proyectos": 136,
+     "por_miembro": 13.6,
      "actualizaciones": 0,
-     "pct_desarrollo": 79.3,
-     "pct_simbolico": 3.0
+     "pct_desarrollo": 79.4,
+     "pct_simbolico": 2.9
     },
     {
      "bancada": "Fuerza Popular",
@@ -121,11 +121,11 @@
     {
      "bancada": "Partido Cívico Obras",
      "miembros": 14,
-     "proyectos": 100,
-     "por_miembro": 7.1,
+     "proyectos": 103,
+     "por_miembro": 7.4,
      "actualizaciones": 0,
-     "pct_desarrollo": 73.0,
-     "pct_simbolico": 3.0
+     "pct_desarrollo": 72.8,
+     "pct_simbolico": 2.9
     },
     {
      "bancada": "Partido del Buen Gobierno",
@@ -1753,7 +1753,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/muedas-balbiese-cesar-augusto/",
    "principal": 28,
-   "firmas": 108,
+   "firmas": 109,
    "simbolicos": 2,
    "actualizaciones": 0,
    "desarrollo": 21,
@@ -3062,7 +3062,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/camargo-porta-raul-jesus/",
    "principal": 19,
-   "firmas": 76,
+   "firmas": 79,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 11,
@@ -3498,7 +3498,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/huilca-flores-indira-isabel/",
    "principal": 17,
-   "firmas": 99,
+   "firmas": 100,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 13,
@@ -3770,7 +3770,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/holguin-loaiza-cesar-augusto/",
    "principal": 16,
-   "firmas": 126,
+   "firmas": 127,
    "simbolicos": 1,
    "actualizaciones": 0,
    "desarrollo": 11,
@@ -4495,7 +4495,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/eusebio-padilla-arturo-cesar/",
    "principal": 13,
-   "firmas": 44,
+   "firmas": 46,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 11,
@@ -5323,6 +5323,100 @@
   },
   {
    "camara": "D",
+   "nombre": "Buitron Martínez, Freshman",
+   "bancada": "Ahora Nación",
+   "sigla": "AN",
+   "distrito": "Ayacucho",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/buitron-martinez-freshman/",
+   "principal": 11,
+   "firmas": 129,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 9,
+   "proyectos": [
+    {
+     "codigo": "01261-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE REGULACIÓN AMBIENTAL PARA LAS ACTIVIDADES DE INFRAESTRUCTURA DE TECNOLOGÍA DE LA INFORMACIÓN.",
+     "estado": "PRESENTADO",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "01117-2026-2031-CD",
+     "fecha": "2026-12-11",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL ETIQUETADO Y LA PUBLICIDAD DE HUEVOS DE GALLINA PARA USO O CONSUMO FINAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "01101-2026-2031-CD",
+     "fecha": "2026-12-10",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, CON LA FINALIDAD DE FACILITAR LA INVESTIGACIÓN DE DELITOS COMETIDOS POR ORGANIZACIONES CRIMINALES.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00822-2026-2031-CD",
+     "fecha": "2026-11-10",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1107 CON LA FINALIDAD DE CREAR EL FONDO PARA LA REMEDIACIÓN AMBIENTAL DE LOS DAÑOS OCASIONADOS POR LA MINERÍA ILEGAL E INFORMAL (FORAMII).",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00819-2026-2031-CD",
+     "fecha": "2026-11-10",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE EL ACCESO A CUENTAS PERSONALES EN REDES SOCIALES A MENORES DE QUINCE AÑOS PARA FORTALECER LA PROTECCIÓN DIGITAL DE NIÑOS, NIÑAS Y ADOLESCENTES EN EL PERÚ.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inclusión y protección social"
+    },
+    {
+     "codigo": "00666-2026-2031-CD",
+     "fecha": "2026-10-23",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DESINCENTIVA LA DEFORESTACIÓN Y PROTEGE EL DERECHO A LA CONSULTA PREVIA MEDIANTE LA DEROGACIÓN DE LA LEY N.° 31973.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Ambiente y gestión de riesgos"
+    },
+    {
+     "codigo": "00607-2026-2031-CD",
+     "fecha": "2026-10-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL PROCESO DE FORMALIZACIÓN DE LAS EMBARCACIONES PESQUERAS ARTESANALES EN EL MARCO DEL DECRETO LEGISLATIVO 1392-DECRETO LEGISLATIVO QUE PROMUEVE LA FORMALIZACIÓN DE LA ACTIVIDAD PESQUERA ARTESANAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00583-2026-2031-CD",
+     "fecha": "2026-10-14",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 27795 LEY DE DEMARCACIÓN Y ORGANIZACIÓN TERRITORIAL, PARA OPTIMIZAR LOS PROCEDIMIENTOS SOBRE LA DEMARCACIÓN TERRITORIAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00293-2026-2031-CD",
+     "fecha": "2026-09-17",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA CONTINUIDAD DE LA INVERSIÓN PÚBLICA Y EVITA LA PARALIZACIÓN DE OBRAS POR CAMBIO DE GESTIÓN GUBERNAMENTAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "00171-2026-2031-CD",
+     "fecha": "2026-09-09",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y MERITOCRACIA EN LOS PROCESOS DE ADMISIÓN DE LAS ESCUELAS DE EDUCACIÓN SUPERIOR TÉCNICO PROFESIONAL DE LA POLICÍA NACIONAL DEL PERÚ.",
+     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
+     "agenda": "Capital humano: educación y salud"
+    },
+    {
+     "codigo": "00061-2026-2031-CD",
+     "fecha": "2026-08-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECUPERA LA CALIDAD DE LA EDUCACIÓN UNIVERSITARIA, MEDIANTE LA DEROGACIÓN DE LA LEY 32105.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Capital humano: educación y salud"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Poma Huamaní, Haydee Celinda",
    "bancada": "Juntos por el Perú",
    "sigla": "JP",
@@ -5417,6 +5511,93 @@
   },
   {
    "camara": "D",
+   "nombre": "Albañil Carmona, Henry Antonio",
+   "bancada": "Partido Cívico Obras",
+   "sigla": "PCO",
+   "distrito": "Piura",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/albanil-carmona-henry-antonio/",
+   "principal": 10,
+   "firmas": 41,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 7,
+   "proyectos": [
+    {
+     "codigo": "01263-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PRODUCCIÓN COMERCIAL DE HUEVOS MEDIANTE BUENAS PRÁCTICAS Y SANIDAD AVÍCOLA.",
+     "estado": "PRESENTADO",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "01262-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA PROHIBICIÓN DE SANCIONES AUTOMATIZADAS Y EXIMENTES DE RESPONSABILIDAD ADMINISTRATIVA POR FALLAS EN EL SISTEMA DE SEGUIMIENTO SATELITAL (SISESAT) PARA LA PESCA ARTESANAL",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01260-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PROCEDIMIENTO DE VERIFICACIÓN CATASTRAL INTEROPERABLE PREVIA CON INFORME VINCULANTE EN MATERIA AGRARIA Y FORESTAL",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01254-2026-2031-CD",
+     "fecha": "2026-12-28",
+     "titulo": "PROPOSICIÓN LEGISLATIVA DE RESCATE ECONÓMICO FAMILIAR QUE AUTORIZA EL RETIRO EXTRAORDINARIO DE FONDOS PREVISIONALES PARA PROTEGER A LAS FAMILIAS FRENTE AL FENÓMENO DEL NIÑO.",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01212-2026-2031-CD",
+     "fecha": "2026-12-21",
+     "titulo": "PROPOSICIÓN DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO HEBER LÓPEZ LETONA LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
+     "estado": "Publicada en el Diario Oficial El Peruano",
+     "agenda": "Inclusión y protección social"
+    },
+    {
+     "codigo": "01193-2026-2031-CD",
+     "fecha": "2026-12-18",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ELIMINA LA PARTICIPACIÓN ELECTORAL TERRITORIAL MÍNIMA COMO CAUSAL DE CANCELACIÓN DE LA INSCRIPCIÓN DE LOS PARTIDOS POLÍTICOS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Reforma política e institucional"
+    },
+    {
+     "codigo": "01091-2026-2031-CD",
+     "fecha": "2026-12-10",
+     "titulo": "PROPOSICIÓN DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
+     "estado": "Publicada en el Diario Oficial El Peruano",
+     "agenda": "Inclusión y protección social"
+    },
+    {
+     "codigo": "00948-2026-2031-CD",
+     "fecha": "2026-11-26",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS REQUISITOS DE IDONEIDAD TÉCNICA PARA EL EJERCICIO DE LOS CARGOS DE CONTRALOR GENERAL DE LA REPÚBLICA Y DE VICECONTRALOR GENERAL DE LA REPÚBLICA.",
+     "estado": "Retirado por su Autor",
+     "agenda": "Seguridad y Estado de derecho"
+    },
+    {
+     "codigo": "00719-2026-2031-CD",
+     "fecha": "2026-10-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONCEDE AMNISTÍA POR HECHOS VINCULADOS A LA CRISIS POLÍTICA SOCIAL DESDE EL 28 DE JULIO DE 2021 Y GARANTIZA LOS DERECHOS DE LAS VICTIMAS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Otros"
+    },
+    {
+     "codigo": "00527-2026-2031-CD",
+     "fecha": "2026-10-06",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA RESTRICCIÓN TERRITORIAL PREVISTA EN LA LEY 31560 Y HABILITA LAS COMPETENCIAS COMPARTIDAS EN MATERIA DE FORMALIZACIÓN DE LA PROPIEDAD PREDIAL A FAVOR DE LAS MUNICIPALIDADES DISTRITALES DE CAPITALES DE DEPARTAMENTO Y DE LIMA METROPOLITANA.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Inversión, empleo y competitividad"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Alvaron de la Cruz, Edgar Adrián",
    "bancada": "Partido Cívico Obras",
    "sigla": "PCO",
@@ -5425,7 +5606,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/alvaron-de-la-cruz-edgar-adrian/",
    "principal": 10,
-   "firmas": 38,
+   "firmas": 41,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 5,
@@ -5499,93 +5680,6 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA DE RESOLUCIÓN LEGISLATIVA QUE RESTITUYE LA COMISIÓN DE INCLUSIÓN SOCIAL Y PERSONAS CON DISCAPACIDAD COMO COMISIÓN ORDINARIA LEGISLATIVA.",
      "estado": "EN COMISIÓN",
      "agenda": "Inclusión y protección social"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Buitron Martínez, Freshman",
-   "bancada": "Ahora Nación",
-   "sigla": "AN",
-   "distrito": "Ayacucho",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/buitron-martinez-freshman/",
-   "principal": 10,
-   "firmas": 128,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 8,
-   "proyectos": [
-    {
-     "codigo": "01117-2026-2031-CD",
-     "fecha": "2026-12-11",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL ETIQUETADO Y LA PUBLICIDAD DE HUEVOS DE GALLINA PARA USO O CONSUMO FINAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "01101-2026-2031-CD",
-     "fecha": "2026-12-10",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, CON LA FINALIDAD DE FACILITAR LA INVESTIGACIÓN DE DELITOS COMETIDOS POR ORGANIZACIONES CRIMINALES.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00822-2026-2031-CD",
-     "fecha": "2026-11-10",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1107 CON LA FINALIDAD DE CREAR EL FONDO PARA LA REMEDIACIÓN AMBIENTAL DE LOS DAÑOS OCASIONADOS POR LA MINERÍA ILEGAL E INFORMAL (FORAMII).",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00819-2026-2031-CD",
-     "fecha": "2026-11-10",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE EL ACCESO A CUENTAS PERSONALES EN REDES SOCIALES A MENORES DE QUINCE AÑOS PARA FORTALECER LA PROTECCIÓN DIGITAL DE NIÑOS, NIÑAS Y ADOLESCENTES EN EL PERÚ.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inclusión y protección social"
-    },
-    {
-     "codigo": "00666-2026-2031-CD",
-     "fecha": "2026-10-23",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DESINCENTIVA LA DEFORESTACIÓN Y PROTEGE EL DERECHO A LA CONSULTA PREVIA MEDIANTE LA DEROGACIÓN DE LA LEY N.° 31973.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Ambiente y gestión de riesgos"
-    },
-    {
-     "codigo": "00607-2026-2031-CD",
-     "fecha": "2026-10-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL PROCESO DE FORMALIZACIÓN DE LAS EMBARCACIONES PESQUERAS ARTESANALES EN EL MARCO DEL DECRETO LEGISLATIVO 1392-DECRETO LEGISLATIVO QUE PROMUEVE LA FORMALIZACIÓN DE LA ACTIVIDAD PESQUERA ARTESANAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00583-2026-2031-CD",
-     "fecha": "2026-10-14",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 27795 LEY DE DEMARCACIÓN Y ORGANIZACIÓN TERRITORIAL, PARA OPTIMIZAR LOS PROCEDIMIENTOS SOBRE LA DEMARCACIÓN TERRITORIAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00293-2026-2031-CD",
-     "fecha": "2026-09-17",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA CONTINUIDAD DE LA INVERSIÓN PÚBLICA Y EVITA LA PARALIZACIÓN DE OBRAS POR CAMBIO DE GESTIÓN GUBERNAMENTAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "00171-2026-2031-CD",
-     "fecha": "2026-09-09",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y MERITOCRACIA EN LOS PROCESOS DE ADMISIÓN DE LAS ESCUELAS DE EDUCACIÓN SUPERIOR TÉCNICO PROFESIONAL DE LA POLICÍA NACIONAL DEL PERÚ.",
-     "estado": "Expediente de propuesta legislativa remitida al senado de la república",
-     "agenda": "Capital humano: educación y salud"
-    },
-    {
-     "codigo": "00061-2026-2031-CD",
-     "fecha": "2026-08-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECUPERA LA CALIDAD DE LA EDUCACIÓN UNIVERSITARIA, MEDIANTE LA DEROGACIÓN DE LA LEY 32105.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Capital humano: educación y salud"
     }
    ]
   },
@@ -5773,7 +5867,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/manrique-olivera-bernardino-jair/",
    "principal": 10,
-   "firmas": 79,
+   "firmas": 80,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -5860,7 +5954,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/meneses-crispin-angel-renato/",
    "principal": 10,
-   "firmas": 109,
+   "firmas": 110,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 9,
@@ -6441,7 +6535,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/peralta-jorpa-maximo/",
    "principal": 9,
-   "firmas": 57,
+   "firmas": 59,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 7,
@@ -7092,72 +7186,6 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY Nº 28044, LEY GENERAL DE EDUCACIÓN, PARA GARANTIZAR LA CONTINUIDAD Y NIVELACIÓN EDUCATIVA DE NIÑAS, NIÑOS Y ADOLESCENTES EN SITUACIÓN DE EXTRAEDAD O ATRASO ESCOLAR.",
      "estado": "Expediente de propuesta legislativa remitida al senado de la república",
      "agenda": "Capital humano: educación y salud"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Albañil Carmona, Henry Antonio",
-   "bancada": "Partido Cívico Obras",
-   "sigla": "PCO",
-   "distrito": "Piura",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/albanil-carmona-henry-antonio/",
-   "principal": 7,
-   "firmas": 38,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 5,
-   "proyectos": [
-    {
-     "codigo": "01254-2026-2031-CD",
-     "fecha": "2026-12-28",
-     "titulo": "PROPOSICIÓN LEGISLATIVA DE RESCATE ECONÓMICO FAMILIAR QUE AUTORIZA EL RETIRO EXTRAORDINARIO DE FONDOS PREVISIONALES PARA PROTEGER A LAS FAMILIAS FRENTE AL FENÓMENO DEL NIÑO.",
-     "estado": "PRESENTADO",
-     "agenda": "Inversión, empleo y competitividad"
-    },
-    {
-     "codigo": "01212-2026-2031-CD",
-     "fecha": "2026-12-21",
-     "titulo": "PROPOSICIÓN DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO HEBER LÓPEZ LETONA LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
-     "estado": "Publicada en el Diario Oficial El Peruano",
-     "agenda": "Inclusión y protección social"
-    },
-    {
-     "codigo": "01193-2026-2031-CD",
-     "fecha": "2026-12-18",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE ELIMINA LA PARTICIPACIÓN ELECTORAL TERRITORIAL MÍNIMA COMO CAUSAL DE CANCELACIÓN DE LA INSCRIPCIÓN DE LOS PARTIDOS POLÍTICOS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Reforma política e institucional"
-    },
-    {
-     "codigo": "01091-2026-2031-CD",
-     "fecha": "2026-12-10",
-     "titulo": "PROPOSICIÓN DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
-     "estado": "Publicada en el Diario Oficial El Peruano",
-     "agenda": "Inclusión y protección social"
-    },
-    {
-     "codigo": "00948-2026-2031-CD",
-     "fecha": "2026-11-26",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LOS REQUISITOS DE IDONEIDAD TÉCNICA PARA EL EJERCICIO DE LOS CARGOS DE CONTRALOR GENERAL DE LA REPÚBLICA Y DE VICECONTRALOR GENERAL DE LA REPÚBLICA.",
-     "estado": "Retirado por su Autor",
-     "agenda": "Seguridad y Estado de derecho"
-    },
-    {
-     "codigo": "00719-2026-2031-CD",
-     "fecha": "2026-10-30",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONCEDE AMNISTÍA POR HECHOS VINCULADOS A LA CRISIS POLÍTICA SOCIAL DESDE EL 28 DE JULIO DE 2021 Y GARANTIZA LOS DERECHOS DE LAS VICTIMAS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Otros"
-    },
-    {
-     "codigo": "00527-2026-2031-CD",
-     "fecha": "2026-10-06",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA RESTRICCIÓN TERRITORIAL PREVISTA EN LA LEY 31560 Y HABILITA LAS COMPETENCIAS COMPARTIDAS EN MATERIA DE FORMALIZACIÓN DE LA PROPIEDAD PREDIAL A FAVOR DE LAS MUNICIPALIDADES DISTRITALES DE CAPITALES DE DEPARTAMENTO Y DE LIMA METROPOLITANA.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Inversión, empleo y competitividad"
     }
    ]
   },
@@ -8753,7 +8781,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/marcelo-salazar-jose-miguel/",
    "principal": 4,
-   "firmas": 56,
+   "firmas": 57,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -8798,7 +8826,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/medina-stein-andrea-dayna/",
    "principal": 4,
-   "firmas": 41,
+   "firmas": 43,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -9351,7 +9379,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/samanez-gonzales-vigil-jeenny-cristina/",
    "principal": 3,
-   "firmas": 12,
+   "firmas": 13,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 2,
@@ -11272,6 +11300,42 @@
   }
  ],
  "proyectos": [
+  {
+   "codigo": "01263-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PRODUCCIÓN COMERCIAL DE HUEVOS MEDIANTE BUENAS PRÁCTICAS Y SANIDAD AVÍCOLA.",
+   "estado": "PRESENTADO",
+   "agenda": "Otros",
+   "autor": "Albañil Carmona, Henry Antonio"
+  },
+  {
+   "codigo": "01262-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA PROHIBICIÓN DE SANCIONES AUTOMATIZADAS Y EXIMENTES DE RESPONSABILIDAD ADMINISTRATIVA POR FALLAS EN EL SISTEMA DE SEGUIMIENTO SATELITAL (SISESAT) PARA LA PESCA ARTESANAL",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Albañil Carmona, Henry Antonio"
+  },
+  {
+   "codigo": "01261-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA DE REGULACIÓN AMBIENTAL PARA LAS ACTIVIDADES DE INFRAESTRUCTURA DE TECNOLOGÍA DE LA INFORMACIÓN.",
+   "estado": "PRESENTADO",
+   "agenda": "Infraestructura y conectividad",
+   "autor": "Buitron Martínez, Freshman"
+  },
+  {
+   "codigo": "01260-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PROCEDIMIENTO DE VERIFICACIÓN CATASTRAL INTEROPERABLE PREVIA CON INFORME VINCULANTE EN MATERIA AGRARIA Y FORESTAL",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Albañil Carmona, Henry Antonio"
+  },
   {
    "codigo": "01259-2026-2031-CD",
    "camara": "D",
@@ -27016,6 +27080,46 @@
  ],
  "recientes": [
   {
+   "codigo": "01263-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PRODUCCIÓN COMERCIAL DE HUEVOS MEDIANTE BUENAS PRÁCTICAS Y SANIDAD AVÍCOLA.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Otros",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01262-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA PROHIBICIÓN DE SANCIONES AUTOMATIZADAS Y EXIMENTES DE RESPONSABILIDAD ADMINISTRATIVA POR FALLAS EN EL SISTEMA DE SEGUIMIENTO SATELITAL (SISESAT) PARA LA PESCA ARTESANAL",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01261-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA DE REGULACIÓN AMBIENTAL PARA LAS ACTIVIDADES DE INFRAESTRUCTURA DE TECNOLOGÍA DE LA INFORMACIÓN.",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Infraestructura y conectividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01260-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-28",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PROCEDIMIENTO DE VERIFICACIÓN CATASTRAL INTEROPERABLE PREVIA CON INFORME VINCULANTE EN MATERIA AGRARIA Y FORESTAL",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
    "codigo": "01259-2026-2031-CD",
    "camara": "D",
    "estado": "PRESENTADO",
@@ -27373,46 +27477,6 @@
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA FISCALIZACIÓN CIUDADANA DE TRÁNSITO Y TRANSPORTE.",
    "proponente": "Cámara de Diputados",
    "agenda": "Infraestructura y conectividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01223-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-22",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INSPECCIÓN TÉCNICA VEHICULAR PARA MAYOR SEGURIDAD VIAL Y MENOR CONTAMINACIÓN AMBIENTAL.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Infraestructura y conectividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01222-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL NUMERAL 1 DEL ARTÍCULO 334 DEL CÓDIGO PROCESAL PENAL PARA PRECISAR EL ARCHIVO LIMINAR DE DENUNCIAS MANIFIESTAMENTE AMPARADAS EN UNA CAUSA DE JUSTIFICACIÓN DOCUMENTADA Y FIJAR CRITERIOS PARA COMUNICAR INDICIOS DE DENUNCIA CALUMNIOSA.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Seguridad y Estado de derecho",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01221-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 563-A AL CÓDIGO PROCESAL CIVIL PARA REGULAR LA ANOTACIÓN DE LA DEMANDA DE ALIMENTOS EN LOS REGISTROS PÚBLICOS.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Inclusión y protección social",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01220-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-21",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30321, LEY QUE CREA EL FONDO DE CONTINGENCIA PARA REMEDIACIÓN AMBIENTAL, PARA FORTALECER SU GESTIÓN, SU TRANSPARENCIA Y LA PARTICIPACIÓN DEL GOBIERNO REGIONAL DE LORETO.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Ambiente y gestión de riesgos",
    "riesgo_fiscal": false
   }
  ]

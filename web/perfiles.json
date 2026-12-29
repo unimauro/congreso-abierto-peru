@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-28",
+  "generado": "2026-12-29",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 189,
   "con_comisiones": 190,
-  "informes_representacion": 760,
+  "informes_representacion": 765,
   "viajes": 12
  },
  "perfiles": [
@@ -3423,6 +3423,16 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-23",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/HUILCA-FLORES_23-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-12-23",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/HUILCA-FLORES_23-12-2026-1.pdf"
+    },
+    {
      "fecha": "2026-11-13",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/HUILCA-FLORES_13-11-2026.pdf"
@@ -6772,14 +6782,14 @@
    ],
    "representacion": [
     {
-     "fecha": "2026-11-13",
+     "fecha": "2026-11-23",
      "lugar": "Huánuco",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/AMBROSIO-DOMINGUEZ_13-11-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AMBROSIO-DOMINGUEZ_23-12-2026-1.pdf"
     },
     {
      "fecha": "2026-10-28",
      "lugar": "Huánuco",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/AMBROSIO-DOMINGUEZ_28-10-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AMBROSIO-DOMINGUEZ_23-12-2026.pdf"
     },
     {
      "fecha": "2026-10-09",
@@ -7794,7 +7804,23 @@
      "hasta": "2027-07-26"
     }
    ],
-   "representacion": [],
+   "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/JIBAJA-RAMOS_28-12-2026.pdf"
+    },
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/JIBAJA-RAMOS_28-12-2026-1.pdf"
+    },
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/JIBAJA-RAMOS_24-12-2026.pdf"
+    }
+   ],
    "viajes": []
   },
   {
