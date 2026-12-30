@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-29",
+  "generado": "2026-12-30",
   "fuente": "Webs oficiales de la Cámara de Diputados y del Senado (perfil, cargos, informes de representación y de viajes)",
   "nota": "Solo comisiones con estado Activo. Las cámaras no publican agendas diarias ni actas por congresista."
  },
@@ -8,7 +8,7 @@
   "perfiles": 190,
   "con_foto": 189,
   "con_comisiones": 190,
-  "informes_representacion": 765,
+  "informes_representacion": 779,
   "viajes": 12
  },
  "perfiles": [
@@ -317,6 +317,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Ucayali",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/NAVAS-SANCHEZ_28-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-12",
      "lugar": "Ucayali",
@@ -3004,6 +3009,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-28",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CAMARGO-PORTA_28-12-2026.pdf"
+    },
+    {
      "fecha": "2026-12-07",
      "lugar": "Lima Metropolitana",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CAMARGO-PORTA_07-12-2026.pdf"
@@ -4220,19 +4230,24 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-28",
+     "lugar": "Lima Metropolitana",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PACHECO-QUISPE_28-12-2026.pdf"
+    },
+    {
      "fecha": "2026-12-24",
      "lugar": "Lima Metropolitana",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PACHECO-QUISPE_24-12-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PACHECO-QUISPE_24-12-2026-1.pdf"
     },
     {
      "fecha": "2026-11-13",
      "lugar": "Lima Metropolitana",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PACHECO-QUISPE_13-11-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PACHECO-QUISPE_13-11-2026.pdf"
     },
     {
      "fecha": "2026-10-29",
      "lugar": "Lima Metropolitana",
-     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/PACHECO-QUISPE_29-10-2026.pdf"
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PACHECO-QUISPE_29-10-2026.pdf"
     },
     {
      "fecha": "2026-10-05",
@@ -5216,6 +5231,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Lambayeque",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/CASTREJON-FERNANDEZ_28-12-2026.pdf"
+    },
     {
      "fecha": "2026-12-22",
      "lugar": "Lambayeque",
@@ -6248,6 +6268,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Junín",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AGUIRRE-RAMOS_28-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-20",
      "lugar": "Junín",
@@ -7608,6 +7633,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-29",
+     "lugar": "Callao",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/OBANDO-MORGAN_29-12-2026.pdf"
+    },
+    {
      "fecha": "2026-12-09",
      "lugar": "Callao",
      "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/OBANDO-MORGAN_09-12-2026.pdf"
@@ -7859,6 +7889,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Cajamarca",
+     "pdf": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/GUEVARA-RAMIREZ_28-12-2026.pdf"
+    },
     {
      "fecha": "2026-12-21",
      "lugar": "Cajamarca",
@@ -9777,6 +9812,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-24",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/ALCORTA-SUERO_24-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-12",
      "lugar": "Noviembre",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/ALCORTA-SUERO_12-11-2026.pdf"
@@ -10792,6 +10832,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-28",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/MARAVI-OLARTE_28-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-20",
      "lugar": "Noviembre",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/MARAVI-OLARTE_20-11-2026.pdf"
@@ -10989,6 +11034,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-24",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/ROBLES-ARAUJO_24-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-17",
      "lugar": "Noviembre",
@@ -11342,6 +11392,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/MORALES-RAMIREZ_28-12-2026.pdf"
+    },
     {
      "fecha": "2026-11-24",
      "lugar": "Noviembre",
@@ -12929,6 +12984,11 @@
    ],
    "representacion": [
     {
+     "fecha": "2026-12-23",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/CHACON-TRUJILLO_23-12-2026.pdf"
+    },
+    {
      "fecha": "2026-11-19",
      "lugar": "Noviembre",
      "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/CHACON-TRUJILLO_19-11-2026.pdf"
@@ -13133,6 +13193,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/GAVIDIA-RODRIGUEZ_28-12-2026.pdf"
+    },
     {
      "fecha": "2026-12-11",
      "lugar": "Noviembre",
@@ -13548,6 +13613,11 @@
     }
    ],
    "representacion": [
+    {
+     "fecha": "2026-12-28",
+     "lugar": "Diciembre",
+     "pdf": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/FLORES-SUAREZ_28-12-2026.pdf"
+    },
     {
      "fecha": "2026-10-26",
      "lugar": "Octubre",
