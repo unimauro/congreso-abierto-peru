@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generado": "2026-12-29",
+  "generado": "2026-12-30",
   "desde": "2026-07-27",
   "fuente": "Registro de visitas del Congreso de la República (wb2server.congreso.gob.pe/regvisitastransparencia)",
   "nota": "Visitas registradas en el ingreso. Se atribuyen a un congresista cuando lo visitan a él o ella o a su despacho (asesores). No se publica el DNI de los visitantes."
  },
  "totales": {
-  "visitas": 100623,
-  "a_despachos": 57105,
+  "visitas": 100740,
+  "a_despachos": 57115,
   "congresistas_con_visitas": 190
  },
  "top_entidades": [
@@ -217,11 +217,11 @@
  "por_tipo_entidad": [
   [
    "Sin entidad / particular",
-   37897
+   37906
   ],
   [
    "Otros",
-   8365
+   8366
   ],
   [
    "Sector público",
@@ -833,15 +833,15 @@
    "camara": "D",
    "nombre": "Meneses Crispin, Angel Renato",
    "sigla": "AN",
-   "total": 1151,
+   "total": 1152,
    "al_congresista": 1080,
-   "dias": 83,
+   "dias": 84,
    "por_mes": {
     "2026-08": 501,
     "2026-09": 85,
     "2026-10": 261,
     "2026-11": 253,
-    "2026-12": 51
+    "2026-12": 52
    },
    "top_entidades": [
     [
@@ -884,13 +884,13 @@
     ],
     [
      "Normal",
-     508
+     509
     ]
    ],
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     865
+     866
     ],
     [
      "Otros",
@@ -1000,6 +1000,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:14",
+     "salida": "",
+     "visitante": "RIVERA FLORES, GIANFRANCO JOSUE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "YOVERA PURUGUAY, UBALDO"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "16:12",
@@ -1386,16 +1396,6 @@
      "salida": "",
      "visitante": "MEJIA CACERES , REYNALDO",
      "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MENESES CRISPIN, ANGEL RENATO"
-    },
-    {
-     "fecha": "2026-12-02",
-     "hora": "09:07",
-     "salida": "",
-     "visitante": "MEZARINA AVIA, VALERIA",
-     "entidad": "FEDERACION DE EMPRESARIOS DE GAMARRA",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "MENESES CRISPIN, ANGEL RENATO"
@@ -7004,14 +7004,14 @@
    "camara": "D",
    "nombre": "Camargo Porta, Raúl Jesús",
    "sigla": "PCO",
-   "total": 746,
+   "total": 747,
    "al_congresista": 408,
-   "dias": 56,
+   "dias": 57,
    "por_mes": {
     "2026-09": 162,
     "2026-10": 279,
     "2026-11": 156,
-    "2026-12": 149
+    "2026-12": 150
    },
    "top_entidades": [
     [
@@ -7050,7 +7050,7 @@
    "top_tipos": [
     [
      "Normal",
-     429
+     430
     ],
     [
      "Eventos y ceremonias",
@@ -7060,7 +7060,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     550
+     551
     ],
     [
      "Otros",
@@ -7146,6 +7146,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:38",
+     "salida": "",
+     "visitante": "GARCIA MELGAREJO, RAUL ALBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "RAMIREZ LOPEZ, LEIDY KARINA"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "14:00",
@@ -7532,16 +7542,6 @@
      "salida": "19:55",
      "visitante": "PAREDES LUNA, ALBERTO MARCIAL",
      "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "CAMARGO PORTA, RAUL JESUS"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "19:27",
-     "salida": "19:55",
-     "visitante": "SILVA QUIÑONES, JAVIER JULIO",
-     "entidad": "ASESOR TECNICO LEGAL",
      "motivo": "INVITADO A EVENTO",
      "tipo": "Eventos y Ceremonias",
      "anfitrion": "CAMARGO PORTA, RAUL JESUS"
@@ -14210,16 +14210,16 @@
    "camara": "D",
    "nombre": "Baella Malca, José Isidro",
    "sigla": "RP",
-   "total": 588,
-   "al_congresista": 519,
-   "dias": 61,
+   "total": 589,
+   "al_congresista": 520,
+   "dias": 62,
    "por_mes": {
     "2026-07": 1,
     "2026-08": 25,
     "2026-09": 57,
     "2026-10": 206,
     "2026-11": 177,
-    "2026-12": 122
+    "2026-12": 123
    },
    "top_entidades": [
     [
@@ -14262,13 +14262,13 @@
     ],
     [
      "Normal",
-     238
+     239
     ]
    ],
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     491
+     492
     ],
     [
      "Otros",
@@ -14354,6 +14354,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:40",
+     "salida": "",
+     "visitante": "LOPEZ ESCUDERO, AUBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "12:55",
@@ -14740,16 +14750,6 @@
      "salida": "16:57",
      "visitante": "SANTOS ROJAS, EDGAR",
      "entidad": "CENTRO COMERCIAL MESA REDONDA - LAS MALVINAS",
-     "motivo": "INVITADO A EVENTO - ROL DE LA POLICIA NACIONAL EN LA LUCHA CONTRA LA CRIMINALIDAD EXTORCIONES",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "15:00",
-     "salida": "16:57",
-     "visitante": "ARIZA SILVA, PAULA TERESA",
-     "entidad": "",
      "motivo": "INVITADO A EVENTO - ROL DE LA POLICIA NACIONAL EN LA LUCHA CONTRA LA CRIMINALIDAD EXTORCIONES",
      "tipo": "Eventos y Ceremonias",
      "anfitrion": "BAELLA MALCA, JOSE ISIDRO"
@@ -16931,15 +16931,15 @@
    "camara": "S",
    "nombre": "Vásquez Villanueva, Absalón",
    "sigla": "RP",
-   "total": 537,
+   "total": 538,
    "al_congresista": 379,
-   "dias": 74,
+   "dias": 75,
    "por_mes": {
     "2026-08": 146,
     "2026-09": 42,
     "2026-10": 129,
     "2026-11": 140,
-    "2026-12": 80
+    "2026-12": 81
    },
    "top_entidades": [
     [
@@ -16978,13 +16978,13 @@
    "top_tipos": [
     [
      "Normal",
-     537
+     538
     ]
    ],
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     399
+     400
     ],
     [
      "Otros",
@@ -17066,6 +17066,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:11",
+     "salida": "09:26",
+     "visitante": "AYALA GALLARDO, ENRIQUE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "VELARDE LOPEZ, JUAN MANUEL"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "11:35",
@@ -17455,16 +17465,6 @@
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "CARRASCO AGUILAR, JAVIER FRANCISCO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "16:31",
-     "salida": "16:49",
-     "visitante": "ARROYO GARCIA, RICARDO",
-     "entidad": "",
-     "motivo": "NORMAL - AUTORIZA LA SRTA TAKAMURI ISHII MIRIAN",
-     "tipo": "Normal",
-     "anfitrion": "TAKAMURE ISHII, MIRIAM"
     }
    ]
   },
@@ -25129,16 +25129,16 @@
    "camara": "S",
    "nombre": "Astucuri Laura, Roger Miguel",
    "sigla": "PCO",
-   "total": 416,
-   "al_congresista": 402,
-   "dias": 52,
+   "total": 418,
+   "al_congresista": 404,
+   "dias": 53,
    "por_mes": {
     "2026-07": 2,
     "2026-08": 63,
     "2026-09": 53,
     "2026-10": 185,
     "2026-11": 84,
-    "2026-12": 29
+    "2026-12": 31
    },
    "top_entidades": [
     [
@@ -25177,7 +25177,7 @@
    "top_tipos": [
     [
      "Normal",
-     266
+     268
     ],
     [
      "Eventos y ceremonias",
@@ -25191,7 +25191,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     354
+     356
     ],
     [
      "Otros",
@@ -25251,10 +25251,36 @@
      "visitas": 4,
      "entidad": "",
      "ultima": "2026-10-30"
+    },
+    {
+     "visitante": "ANDRADE POBLETE, PEDRO",
+     "visitas": 3,
+     "entidad": "CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERU",
+     "ultima": "2026-12-30"
     }
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "08:33",
+     "salida": "09:35",
+     "visitante": "ANDRADE POBLETE, PEDRO",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "ASTUCURI LAURA, ROGER MIGUEL"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "08:33",
+     "salida": "09:35",
+     "visitante": "CARBAJAL BENAVIDES, JACQUELINE ROCIO",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "ASTUCURI LAURA, ROGER MIGUEL"
+    },
     {
      "fecha": "2026-12-28",
      "hora": "14:44",
@@ -25631,26 +25657,6 @@
      "salida": "08:10",
      "visitante": "MELGAR GUTIERREZ, PILAR",
      "entidad": "ENTIDAD PÚBLICA - MINISTERIO DE VIVIENDA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ASTUCURI LAURA, ROGER MIGUEL"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "16:57",
-     "salida": "19:52",
-     "visitante": "REVILLA TORRES, MOISES",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ASTUCURI LAURA, ROGER MIGUEL"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "16:55",
-     "salida": "19:52",
-     "visitante": "VALENTIN MENDOZA, RUBEN",
-     "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "ASTUCURI LAURA, ROGER MIGUEL"
@@ -27287,16 +27293,16 @@
    "camara": "S",
    "nombre": "Juárez Gallegos, Carmen Patricia",
    "sigla": "FP",
-   "total": 393,
+   "total": 394,
    "al_congresista": 370,
-   "dias": 50,
+   "dias": 51,
    "por_mes": {
     "2026-07": 1,
     "2026-08": 69,
     "2026-09": 14,
     "2026-10": 172,
     "2026-11": 93,
-    "2026-12": 44
+    "2026-12": 45
    },
    "top_entidades": [
     [
@@ -27335,7 +27341,7 @@
    "top_tipos": [
     [
      "Normal",
-     198
+     199
     ],
     [
      "Eventos y ceremonias",
@@ -27345,7 +27351,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     310
+     311
     ],
     [
      "Otros",
@@ -27429,6 +27435,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:47",
+     "salida": "",
+     "visitante": "SALAS CORONADO , PABLO VICTOR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ESTREMADOYRO PEREZ, SOFIA LUZ"
+    },
     {
      "fecha": "2026-12-28",
      "hora": "12:40",
@@ -27815,16 +27831,6 @@
      "salida": "12:23",
      "visitante": "SALAZAR MINAYA, CRISTHIAN",
      "entidad": "",
-     "motivo": "NORMAL - REUNION SALA JOSE GALVEZ",
-     "tipo": "Normal",
-     "anfitrion": "JUAREZ GONZALEZ, MILAGROS"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:54",
-     "salida": "12:23",
-     "visitante": "BALLESTEROS CRISANTO, NILTON",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE POZUZO - PASCO",
      "motivo": "NORMAL - REUNION SALA JOSE GALVEZ",
      "tipo": "Normal",
      "anfitrion": "JUAREZ GONZALEZ, MILAGROS"
@@ -52251,15 +52257,15 @@
    "camara": "D",
    "nombre": "Santana Vera, Milagros Karina",
    "sigla": "PBG",
-   "total": 210,
+   "total": 212,
    "al_congresista": 181,
-   "dias": 34,
+   "dias": 35,
    "por_mes": {
     "2026-08": 34,
     "2026-09": 75,
     "2026-10": 31,
     "2026-11": 59,
-    "2026-12": 11
+    "2026-12": 13
    },
    "top_entidades": [
     [
@@ -52275,16 +52281,16 @@
      4
     ],
     [
+     "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
+     3
+    ],
+    [
      "ASOCIACION INCLUIDOS",
      3
     ],
     [
      "CONASMAPE",
      3
-    ],
-    [
-     "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
-     2
     ],
     [
      "FENAPTEASP",
@@ -52298,7 +52304,7 @@
    "top_tipos": [
     [
      "Normal",
-     192
+     194
     ],
     [
      "Eventos y ceremonias",
@@ -52308,11 +52314,11 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     89
+     90
     ],
     [
      "Otros",
-     74
+     75
     ],
     [
      "Sector público",
@@ -52329,9 +52335,36 @@
    ],
    "empresas": [],
    "proveedores_congreso": [],
-   "frecuentes": [],
+   "frecuentes": [
+    {
+     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
+     "visitas": 3,
+     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
+     "ultima": "2026-12-30"
+    }
+   ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:41",
+     "salida": "",
+     "visitante": "LARIOS LARIOS, DIANA DENSSA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:00",
+     "salida": "",
+     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
+     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "10:13",
@@ -52708,26 +52741,6 @@
      "salida": "14:25",
      "visitante": "GANBOA ENCISO, OSCAR LUIS",
      "entidad": "HOSPITAL CARLOS NANFRANCO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "12:29",
-     "salida": "14:25",
-     "visitante": "USQUIANO PAREDES, YERALSITO HADLIN",
-     "entidad": "HOSPITAL DE BARRANCA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "12:28",
-     "salida": "14:25",
-     "visitante": "SOLORZANO MACHADO, DIANEE JHESICA",
-     "entidad": "HOSPITAL DE BARRANCA",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "SANTANA VERA, MILAGROS KARINA"
@@ -72588,15 +72601,15 @@
    "camara": "D",
    "nombre": "Pérez Mallqui, Julián Luis",
    "sigla": "JP",
-   "total": 133,
+   "total": 134,
    "al_congresista": 48,
-   "dias": 45,
+   "dias": 46,
    "por_mes": {
     "2026-08": 6,
     "2026-09": 53,
     "2026-10": 47,
     "2026-11": 19,
-    "2026-12": 8
+    "2026-12": 9
    },
    "top_entidades": [
     [
@@ -72635,13 +72648,13 @@
    "top_tipos": [
     [
      "Normal",
-     133
+     134
     ]
    ],
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     75
+     76
     ],
     [
      "Sector público",
@@ -72714,6 +72727,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:03",
+     "salida": "",
+     "visitante": "MAMANI AYALA , ABDON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "HINOSTROZA HUACACHI DE RIVERA, PETRONILA"
+    },
     {
      "fecha": "2026-12-23",
      "hora": "10:25",
@@ -73103,16 +73126,6 @@
      "motivo": "REUNIÓN",
      "tipo": "NORMAL",
      "anfitrion": "PEREZ MALLQUI, JULIAN LUIS"
-    },
-    {
-     "fecha": "2026-10-28",
-     "hora": "09:43",
-     "salida": "10:22",
-     "visitante": "ARROYO SALAS, ABEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ORREGO PALACIOS, ANGIE YOVANA"
     }
    ]
   },

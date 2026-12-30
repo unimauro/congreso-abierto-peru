@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-15",
+  "generado": "2026-12-30",
   "anio": 2026,
   "mes": 11,
   "fuente": "transparencia.gob.pe (PTE) · id_entidad=16",
@@ -16,13 +16,13 @@
   "planilla_activa": 3610,
   "pensionistas": 527,
   "registros": 4137,
-  "masa_mensual_activa": 31234259.65,
-  "masa_anual_activa_est": 437279635.1,
+  "masa_mensual_activa": 31251125.91,
+  "masa_anual_activa_est": 437515762.74,
   "masa_mensual_pensiones": 2283857.69
  },
  "sueldos": {
   "mediana": 8310.11,
-  "promedio": 8681.01,
+  "promedio": 8685.69,
   "min": 140.17,
   "max": 31741.41,
   "distribucion": [
@@ -32,19 +32,19 @@
    },
    {
     "rango": "2.5k–5k",
-    "n": 1160
+    "n": 1157
    },
    {
     "rango": "5k–8k",
-    "n": 479
+    "n": 480
    },
    {
     "rango": "8k–12k",
-    "n": 846
+    "n": 847
    },
    {
     "rango": "12k–18k",
-    "n": 935
+    "n": 936
    },
    {
     "rango": "> 18k",
@@ -66,7 +66,7 @@
   {
    "regimen": "CAS",
    "n": 42,
-   "masa": 239718.2
+   "masa": 256584.46
   },
   {
    "regimen": "Régimen 276",
@@ -77,11 +77,11 @@
  "por_cargo": [
   {
    "cargo": "TECNICO",
-   "n": 838
+   "n": 839
   },
   {
    "cargo": "AUXILIAR",
-   "n": 655
+   "n": 653
   },
   {
    "cargo": "ASESOR II",
@@ -89,7 +89,7 @@
   },
   {
    "cargo": "PROFESIONAL",
-   "n": 222
+   "n": 223
   },
   {
    "cargo": "ASISTENTE",
@@ -143,11 +143,11 @@
   },
   {
    "dependencia": "DEPARTAMENTO DE SEGURIDAD",
-   "n": 146
+   "n": 142
   },
   {
    "dependencia": "AREA DE ADMINISTRACION DE EDIFICIOS",
-   "n": 100
+   "n": 102
   },
   {
    "dependencia": "DEPARTAMENTO DE COMUNICACIONES E IMAGEN INSTITUCIONAL",
@@ -1580,6 +1580,13 @@
    3964.19
   ],
   [
+   "AMAO FERNANDEZ, MERCEDES FLOR",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   3964.19
+  ],
+  [
    "AMASIFUEN PEREZ, ROLANDO ALBERTO",
    "AUXILIAR",
    "Régimen 728",
@@ -1921,6 +1928,13 @@
    "Régimen 728",
    "COMISION DE PROCEDIMIENTOS ESPECIALES DEL SENADO",
    12100.11
+  ],
+  [
+   "ARANA DEL AGUILA, PAOLA DE LOURDES",
+   "TECNICO",
+   "CAS",
+   "DIRECCION GENERAL DE SERVICIOS ESPECIALIZADOS",
+   10199.19
   ],
   [
    "ARANA DEL AGUILA, PAOLA DE LOURDES",
@@ -2679,13 +2693,6 @@
    4205.11
   ],
   [
-   "AYALA MARCHAN, OMAR ALFREDO",
-   "AUXILIAR",
-   "CAS",
-   "DEPARTAMENTO DE SEGURIDAD",
-   3832.05
-  ],
-  [
    "AYASTA CASO, MARLENE ALEJANDRA",
    "ANALISTA DE SISTEMAS",
    "Régimen 728",
@@ -3146,6 +3153,13 @@
    "Régimen 728",
    "VILLANUEVA CALDERON JUAN AMILCAR",
    8310.11
+  ],
+  [
+   "BARZOLA MONTERO, RUBEN ELMO",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   3964.19
   ],
   [
    "BARZOLA MONTERO, RUBEN ELMO",
@@ -7376,6 +7390,13 @@
    12177.19
   ],
   [
+   "CORRALES ARRIETA, JOSE ANTONIO",
+   "PROFESIONAL",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   12177.19
+  ],
+  [
    "CORRALES DIAZ, KELLIE CAROLYN",
    "PROFESIONAL",
    "Régimen 728",
@@ -7787,6 +7808,13 @@
    "Régimen 728",
    "LAVADO VALDIVIA MARINO TEOFILO",
    8310.11
+  ],
+  [
+   "CUSIRRAMOS QUISPE, RANDOL HENRY",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   3832.05
   ],
   [
    "CUSIRRAMOS QUISPE, RANDOL HENRY",
@@ -8622,6 +8650,20 @@
    7006.19
   ],
   [
+   "DIAZ REYES, MIGUEL EULOGIO",
+   "TECNICO",
+   "CAS",
+   "DEPARTAMENTO DE COMUNICACIONES E IMAGEN INSTITUCIONAL",
+   7006.19
+  ],
+  [
+   "DIAZ RIOS, WISTON HEBER",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   3699.91
+  ],
+  [
    "DIAZ RIOS, WISTON HEBER",
    "AUXILIAR",
    "CAS",
@@ -8746,13 +8788,6 @@
    "Régimen 728",
    "COMISION DE JUSTICIA Y DERECHOS HUMANOS DEL SENADO",
    14700.11
-  ],
-  [
-   "DIOS MURGUIA, DEBORA BETYNA",
-   "AUXILIAR",
-   "CAS",
-   "DEPARTAMENTO DE SEGURIDAD",
-   3964.19
   ],
   [
    "DOMINGUEZ CHINCHA, GUSTAVO REYNALDO",
@@ -9334,13 +9369,6 @@
    "Régimen 728",
    "AVENDAÑO VILCA GIANNINA IRIS",
    3644.43
-  ],
-  [
-   "ESPINOZA NAVARRO, JUAN ANTONIO",
-   "TECNICO",
-   "CAS",
-   "DEPARTAMENTO DE COMUNICACIONES E IMAGEN INSTITUCIONAL",
-   7006.19
   ],
   [
    "ESPINOZA PALOMINO, LUIS STALIN",
@@ -11009,13 +11037,6 @@
    22306.11
   ],
   [
-   "GIRALDO TRIGOSO, ROBERTO MARTIN",
-   "AUXILIAR",
-   "CAS",
-   "AREA DE ADMINISTRACION DE EDIFICIOS",
-   3699.91
-  ],
-  [
    "GIRALDO VILLANUEVA, DANIELA KATHERYN",
    "TECNICO",
    "Régimen 728",
@@ -11275,13 +11296,6 @@
    6931.11
   ],
   [
-   "GONZALES RIOS, LUIS ENRIQUE",
-   "AUXILIAR",
-   "CAS",
-   "AREA DE ADMINISTRACION DE EDIFICIOS",
-   3964.19
-  ],
-  [
    "GONZALES ROJAS, YANET VANESA",
    "ASISTENTE",
    "Régimen 728",
@@ -11476,13 +11490,6 @@
    "Régimen 728",
    "MARCELO SALAZAR JOSE MIGUEL",
    14823.11
-  ],
-  [
-   "GRANDA VALVERDE, FELIX",
-   "AUXILIAR",
-   "CAS",
-   "DEPARTAMENTO DE SEGURIDAD",
-   3964.19
   ],
   [
    "GRANDEZ MURRIETA VDA DE VICTORIA, ELENA",
@@ -16266,13 +16273,6 @@
    8310.11
   ],
   [
-   "MESTANZA MANTILLA, SAYRA JAQUELINE",
-   "AUXILIAR",
-   "CAS",
-   "AREA DE ADMINISTRACION DE EDIFICIOS",
-   3964.19
-  ],
-  [
    "MESTANZA PINPINCO, CESAR EUSEBIO",
    "TECNICO EN SERVICIOS",
    "Régimen 728",
@@ -16516,13 +16516,6 @@
    "Régimen 728",
    "FLORES RUIZ VICTOR SEFERINO",
    4205.11
-  ],
-  [
-   "MOLINA DELGADO, LUIS ALFREDO",
-   "AUXILIAR",
-   "CAS",
-   "AREA DE ADMINISTRACION DE EDIFICIOS",
-   3964.19
   ],
   [
    "MOLINA MARIN, JIMENA ALEJANDRA",
@@ -17792,6 +17785,13 @@
    5028.19
   ],
   [
+   "OCHOA CORCINO, GONZALO DAVID",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE TRANSPORTES Y SERVICIOS",
+   5028.19
+  ],
+  [
    "OCHOA GARCIA, ZOILA CLARA LUZ",
    "TECNICO PARLAMENTARIO",
    "Régimen 728",
@@ -18868,6 +18868,13 @@
    "Régimen 728",
    "AREA DE TRAMITE DOCUMENTARIO",
    4328.11
+  ],
+  [
+   "PANANA SILVA, OSCAR",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   3964.19
   ],
   [
    "PANANA SILVA, OSCAR",
@@ -20597,13 +20604,6 @@
    "Régimen 728",
    "VARAS SEGUIN DANIEL JEFFERSON",
    3674.99
-  ],
-  [
-   "QUEZADA HERRERA, DAVID AARON",
-   "AUXILIAR",
-   "CAS",
-   "AREA DE ADMINISTRACION DE EDIFICIOS",
-   2609.93
   ],
   [
    "QUEZADA YEPES, CARLOS EDUARDO",
@@ -22454,13 +22454,6 @@
    6238.0
   ],
   [
-   "RODRIGUEZ LOPEZ, SERGIO MANUEL JESUS",
-   "AUXILIAR",
-   "CAS",
-   "DEPARTAMENTO DE SEGURIDAD",
-   3832.05
-  ],
-  [
    "RODRIGUEZ MARTINEZ, SANDRA ELIZABETH",
    "ASISTENTE",
    "Régimen 728",
@@ -23679,13 +23672,6 @@
    17928.11
   ],
   [
-   "SALDARRIAGA VELEZ, MARILY MILAGROS",
-   "AUXILIAR",
-   "CAS",
-   "DEPARTAMENTO DE SEGURIDAD",
-   3964.19
-  ],
-  [
    "SALDAÑA BENANCIO, ESTHER YOLANDA",
    "TECNICO",
    "Régimen 728",
@@ -24209,6 +24195,13 @@
    "Régimen 728",
    "DEPARTAMENTO DE COMISIONES",
    14700.11
+  ],
+  [
+   "SANDOVAL GOMEZ, ROSA ELENA",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   3964.19
   ],
   [
    "SANDOVAL GOMEZ, ROSA ELENA",
@@ -25821,13 +25814,6 @@
    12223.11
   ],
   [
-   "TITO SHAPIAMA, VANIA CRISTHEL",
-   "AUXILIAR",
-   "CAS",
-   "AREA DE ADMINISTRACION DE EDIFICIOS",
-   3964.19
-  ],
-  [
    "TITO VEGA, RUBEN",
    "TECNICO",
    "Régimen 728",
@@ -26239,6 +26225,13 @@
    "Régimen 728",
    "ANDRES LUJAN SERAFIN",
    14700.11
+  ],
+  [
+   "TRIVEÑO VILLEGAS, HECTOR",
+   "AUXILIAR",
+   "CAS",
+   "AREA DE ADMINISTRACION DE EDIFICIOS",
+   3832.05
   ],
   [
    "TRIVEÑO VILLEGAS, HECTOR",
@@ -27730,6 +27723,13 @@
    "Régimen 728",
    "AREA DE TRANSCRIPCIONES",
    6931.11
+  ],
+  [
+   "VERA FLORES, JAVIER RENE",
+   "AUXILIAR",
+   "CAS",
+   "DEPARTAMENTO DE SEGURIDAD",
+   3964.19
   ],
   [
    "VERA FLORES, JAVIER RENE",
