@@ -6,8 +6,8 @@
   "nota": "Visitas registradas en el ingreso. Se atribuyen a un congresista cuando lo visitan a él o ella o a su despacho (asesores). No se publica el DNI de los visitantes."
  },
  "totales": {
-  "visitas": 100740,
-  "a_despachos": 57115,
+  "visitas": 100917,
+  "a_despachos": 57151,
   "congresistas_con_visitas": 190
  },
  "top_entidades": [
@@ -217,23 +217,23 @@
  "por_tipo_entidad": [
   [
    "Sin entidad / particular",
-   37906
+   37933
   ],
   [
    "Otros",
-   8366
+   8367
   ],
   [
    "Sector público",
-   6679
+   6682
   ],
   [
    "Sociedad civil",
-   1937
+   1941
   ],
   [
    "Gremio o sindicato",
-   1645
+   1646
   ],
   [
    "Empresa",
@@ -1003,7 +1003,7 @@
     {
      "fecha": "2026-12-30",
      "hora": "09:14",
-     "salida": "",
+     "salida": "10:38",
      "visitante": "RIVERA FLORES, GIANFRANCO JOSUE",
      "entidad": "",
      "motivo": "NORMAL",
@@ -6454,16 +6454,16 @@
    "camara": "D",
    "nombre": "Dodero Jovich, Pierangeli Daniela",
    "sigla": "FP",
-   "total": 755,
-   "al_congresista": 681,
-   "dias": 50,
+   "total": 759,
+   "al_congresista": 684,
+   "dias": 51,
    "por_mes": {
     "2026-07": 7,
     "2026-08": 43,
     "2026-09": 74,
     "2026-10": 171,
     "2026-11": 243,
-    "2026-12": 217
+    "2026-12": 221
    },
    "top_entidades": [
     [
@@ -6506,13 +6506,13 @@
     ],
     [
      "Normal",
-     260
+     264
     ]
    ],
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     632
+     636
     ],
     [
      "Otros",
@@ -6549,9 +6549,15 @@
    "frecuentes": [
     {
      "visitante": "ALEGRE PIÑA, OSCAR",
-     "visitas": 4,
+     "visitas": 5,
      "entidad": "",
-     "ultima": "2026-12-22"
+     "ultima": "2026-12-30"
+    },
+    {
+     "visitante": "SOSA PAZ, JEAN LUIS",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-12-30"
     },
     {
      "visitante": "ATAULLUCO CUEVA , ALEXANDRA CESAR",
@@ -6588,16 +6594,50 @@
      "visitas": 3,
      "entidad": "",
      "ultima": "2026-11-13"
-    },
-    {
-     "visitante": "PARIONA MARTINEZ, JOSE JESUS",
-     "visitas": 3,
-     "entidad": "ENTIDAD PRIVADA - ESCUELA DE LIDERES SAN LUIS",
-     "ultima": "2026-11-13"
     }
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:10",
+     "salida": "11:51",
+     "visitante": "SIPION CASTILLO, JESUS MARTIN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PONCE ARNILLAS, LUIS ALBERTO MAX"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:03",
+     "salida": "12:56",
+     "visitante": "ALEGRE PIÑA, OSCAR",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "10:57",
+     "salida": "16:50",
+     "visitante": "SANCHEZ CONTRERAS, LUIS ALBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "10:56",
+     "salida": "12:56",
+     "visitante": "SOSA PAZ, JEAN LUIS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
+    },
     {
      "fecha": "2026-12-28",
      "hora": "12:18",
@@ -6957,46 +6997,6 @@
      "motivo": "REUNIÓN",
      "tipo": "NORMAL",
      "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
-    },
-    {
-     "fecha": "2026-12-04",
-     "hora": "08:46",
-     "salida": "10:52",
-     "visitante": "TEJADA MERA, CARLOS ROBERTO",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
-     "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
-    },
-    {
-     "fecha": "2026-12-04",
-     "hora": "08:46",
-     "salida": "11:25",
-     "visitante": "ALVARADO RAMOS, CRISTIAN JOEL EDUARDO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - EVENTO: “SEMINARIO OXI PARA GOBERNADORES Y ALCALDES ELECTOS”",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
-    },
-    {
-     "fecha": "2026-12-04",
-     "hora": "08:44",
-     "salida": "11:27",
-     "visitante": "TAGATA SILVA, MARTA CECILIA",
-     "entidad": "ISA REP - LIMA",
-     "motivo": "INVITADO A EVENTO - EVENTO: “SEMINARIO OXI PARA GOBERNADORES Y ALCALDES ELECTOS”",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
-    },
-    {
-     "fecha": "2026-12-04",
-     "hora": "08:42",
-     "salida": "11:36",
-     "visitante": "ARONI LUDEÑA, DIANA YENNY",
-     "entidad": "COFFE BREACK",
-     "motivo": "NORMAL - EVENTO: “SEMINARIO OXI PARA GOBERNADORES Y ALCALDES ELECTOS”",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "DODERO JOVICH, PIERANGELI DANIELA"
     }
    ]
   },
@@ -7149,7 +7149,7 @@
     {
      "fecha": "2026-12-30",
      "hora": "09:38",
-     "salida": "",
+     "salida": "12:50",
      "visitante": "GARCIA MELGAREJO, RAUL ALBERTO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -7552,16 +7552,16 @@
    "camara": "S",
    "nombre": "Barragán Coloma, Daniel Hugo",
    "sigla": "PCO",
-   "total": 734,
-   "al_congresista": 647,
-   "dias": 95,
+   "total": 737,
+   "al_congresista": 650,
+   "dias": 96,
    "por_mes": {
     "2026-07": 1,
     "2026-08": 144,
     "2026-09": 146,
     "2026-10": 142,
     "2026-11": 214,
-    "2026-12": 87
+    "2026-12": 90
    },
    "top_entidades": [
     [
@@ -7600,7 +7600,7 @@
    "top_tipos": [
     [
      "Normal",
-     711
+     714
     ],
     [
      "Sesión de comisión senado",
@@ -7622,7 +7622,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     473
+     476
     ],
     [
      "Otros",
@@ -7671,9 +7671,9 @@
    "frecuentes": [
     {
      "visitante": "ROLDAN ARGANDOÑA, DELFOR OMAR",
-     "visitas": 28,
+     "visitas": 29,
      "entidad": "",
-     "ultima": "2026-12-28"
+     "ultima": "2026-12-30"
     },
     {
      "visitante": "MALAGA CARCASI, VICTOR ADAN",
@@ -7682,16 +7682,22 @@
      "ultima": "2026-12-17"
     },
     {
+     "visitante": "SARAVIA ALMEYDA, PEDRO HUMBERTO",
+     "visitas": 8,
+     "entidad": "",
+     "ultima": "2026-12-30"
+    },
+    {
+     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
+     "visitas": 7,
+     "entidad": "",
+     "ultima": "2026-12-30"
+    },
+    {
      "visitante": "QUILLAS RODRIGUEZ, ORCELIO FELIPE",
      "visitas": 7,
      "entidad": "",
      "ultima": "2026-12-17"
-    },
-    {
-     "visitante": "SARAVIA ALMEYDA, PEDRO HUMBERTO",
-     "visitas": 7,
-     "entidad": "",
-     "ultima": "2026-12-07"
     },
     {
      "visitante": "FERNANDEZ VELARDE, MAIKA ELIANA",
@@ -7706,12 +7712,6 @@
      "ultima": "2026-11-20"
     },
     {
-     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
-     "visitas": 6,
-     "entidad": "",
-     "ultima": "2026-12-29"
-    },
-    {
      "visitante": "LOPEZ CORDOVA, EDUARDO RIQUELMER",
      "visitas": 6,
      "entidad": "",
@@ -7720,6 +7720,36 @@
    ],
    "fuera_de_horario": 5,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "12:55",
+     "salida": "14:41",
+     "visitante": "ROLDAN ARGANDOÑA, DELFOR OMAR",
+     "entidad": "",
+     "motivo": "VISITA PERSONAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "10:46",
+     "salida": "12:31",
+     "visitante": "SARAVIA ALMEYDA, PEDRO HUMBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:59",
+     "salida": "12:21",
+     "visitante": "SHIAPPA PIETRA CUBAS , JULIO EDUARDO",
+     "entidad": "",
+     "motivo": "VISITA PERSONAL",
+     "tipo": "Normal",
+     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "12:30",
@@ -8085,36 +8115,6 @@
      "hora": "15:09",
      "salida": "17:07",
      "visitante": "ALARCON LOAYZA, CRISTINA MARGARITA",
-     "entidad": "",
-     "motivo": "OTROS",
-     "tipo": "NORMAL",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:09",
-     "salida": "17:08",
-     "visitante": "MALLQUI ASENCIOS, DELFINA FLORENTINA",
-     "entidad": "",
-     "motivo": "OTROS",
-     "tipo": "NORMAL",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:09",
-     "salida": "17:09",
-     "visitante": "FLORES SOLIS, OBLITAS",
-     "entidad": "",
-     "motivo": "OTROS",
-     "tipo": "NORMAL",
-     "anfitrion": "BARRAGAN COLOMA, DANIEL HUGO"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:09",
-     "salida": "17:09",
-     "visitante": "MUÑOZ BARRERA, LUIS ALBERTO",
      "entidad": "",
      "motivo": "OTROS",
      "tipo": "NORMAL",
@@ -11974,16 +11974,16 @@
    "camara": "D",
    "nombre": "Yalta Sotelo, Carlos Alberto",
    "sigla": "RP",
-   "total": 642,
-   "al_congresista": 496,
-   "dias": 81,
+   "total": 643,
+   "al_congresista": 497,
+   "dias": 82,
    "por_mes": {
     "2026-07": 2,
     "2026-08": 79,
     "2026-09": 178,
     "2026-10": 197,
     "2026-11": 74,
-    "2026-12": 112
+    "2026-12": 113
    },
    "top_entidades": [
     [
@@ -12022,7 +12022,7 @@
    "top_tipos": [
     [
      "Normal",
-     584
+     585
     ],
     [
      "Eventos y ceremonias",
@@ -12040,7 +12040,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     331
+     332
     ],
     [
      "Otros",
@@ -12122,6 +12122,12 @@
      "ultima": "2026-09-22"
     },
     {
+     "visitante": "CÁCERES ATOCHE, MARCO ARTURO",
+     "visitas": 4,
+     "entidad": "",
+     "ultima": "2026-12-30"
+    },
+    {
      "visitante": "BRAVO SILVA, RUBEN MOISES",
      "visitas": 4,
      "entidad": "",
@@ -12138,16 +12144,20 @@
      "visitas": 3,
      "entidad": "MUNICIPALIDAD DEL CALLAO - COURRIER",
      "ultima": "2026-12-29"
-    },
-    {
-     "visitante": "CÁCERES ATOCHE, MARCO ARTURO",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-12-22"
     }
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "13:15",
+     "salida": "13:36",
+     "visitante": "CÁCERES ATOCHE, MARCO ARTURO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "15:35",
@@ -12535,16 +12545,6 @@
      "visitante": "ESPINOZA RIVAS, JORGE JUNIOR",
      "entidad": "AUTORIDAD PORTUARIA NACIONAL",
      "motivo": "NORMAL - MESA TECNICA: CABOTAJE MARITIMO: BARRERAS Y MEDINAS PARA SU DESARROLLO",
-     "tipo": "Normal",
-     "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "15:42",
-     "salida": "19:11",
-     "visitante": "DE LA CRUZ CACEDA, RICHARD MITCHELL",
-     "entidad": "",
-     "motivo": "NORMAL - MESA TECNICA CABOTAJE MARITIMO BARRERAS Y MEDIDAS PARA SU DESARROLLO",
      "tipo": "Normal",
      "anfitrion": "YALTA SOTELO, CARLOS ALBERTO"
     }
@@ -14357,7 +14357,7 @@
     {
      "fecha": "2026-12-30",
      "hora": "09:40",
-     "salida": "",
+     "salida": "10:02",
      "visitante": "LOPEZ ESCUDERO, AUBERTO",
      "entidad": "",
      "motivo": "NORMAL",
@@ -15837,14 +15837,14 @@
    "camara": "S",
    "nombre": "Vásquez Chuquilín, Mirtha Esther",
    "sigla": "AN",
-   "total": 553,
+   "total": 556,
    "al_congresista": 534,
-   "dias": 37,
+   "dias": 38,
    "por_mes": {
     "2026-09": 27,
     "2026-10": 257,
     "2026-11": 191,
-    "2026-12": 78
+    "2026-12": 81
    },
    "top_entidades": [
     [
@@ -15883,7 +15883,7 @@
    "top_tipos": [
     [
      "Normal",
-     285
+     288
     ],
     [
      "Eventos y ceremonias",
@@ -15897,7 +15897,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     410
+     411
     ],
     [
      "Otros",
@@ -15909,11 +15909,11 @@
     ],
     [
      "Sociedad civil",
-     20
+     21
     ],
     [
      "Gremio o sindicato",
-     14
+     15
     ],
     [
      "Empresa",
@@ -15943,6 +15943,36 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "15:22",
+     "salida": "16:08",
+     "visitante": "HUAMAN HUAMAN, JESUS",
+     "entidad": "COMUNIDAD CAMPESINA ORIGINARIA DE SALLANI-CUSCO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SALDAÑA CUBA, JOSE HUMBERTO"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "15:22",
+     "salida": "16:08",
+     "visitante": "CARLOS CHUARATA, NICASIO",
+     "entidad": "FEDERACION DE CAMPESINOS - CUSCO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SALDAÑA CUBA, JOSE HUMBERTO"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "15:21",
+     "salida": "16:08",
+     "visitante": "HUAMAN CHOQUE, MOISES",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SALDAÑA CUBA, JOSE HUMBERTO"
+    },
     {
      "fecha": "2026-12-16",
      "hora": "16:22",
@@ -16309,36 +16339,6 @@
      "salida": "16:59",
      "visitante": "ORTEGA CHUQUIYAURI, IBLES",
      "entidad": "SIN INSTITUCION",
-     "motivo": "INVITADO A EVENTO - MESA DE TRABAJO, DIALOGO CON DIRIGENTES INDIGENAS - SALA JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "VASQUEZ CHUQUILIN, MIRTHA ESTHER"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "15:18",
-     "salida": "16:56",
-     "visitante": "FELICIANO DE PUMA , TEODOSIA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - MESA DE TRABAJO, DIALOGO CON DIRIGENTES INDIGENAS - SALA JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "VASQUEZ CHUQUILIN, MIRTHA ESTHER"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "15:17",
-     "salida": "16:59",
-     "visitante": "ROJAS CAMPOS DE CRISTOBAL, PRIMITIVA",
-     "entidad": "FENMUCARINAP",
-     "motivo": "INVITADO A EVENTO - MESA DE TRABAJO, DIALOGO CON DIRIGENTES INDIGENAS - SALA JOSE GALVEZ",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "VASQUEZ CHUQUILIN, MIRTHA ESTHER"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "15:01",
-     "salida": "16:56",
-     "visitante": "PFLUCKER NUÑEZ, MARCO EUGENIO",
-     "entidad": "",
      "motivo": "INVITADO A EVENTO - MESA DE TRABAJO, DIALOGO CON DIRIGENTES INDIGENAS - SALA JOSE GALVEZ",
      "tipo": "Eventos y Ceremonias",
      "anfitrion": "VASQUEZ CHUQUILIN, MIRTHA ESTHER"
@@ -18565,16 +18565,16 @@
    "camara": "S",
    "nombre": "Torres Morales, Miguel Ángel",
    "sigla": "FP",
-   "total": 507,
-   "al_congresista": 502,
-   "dias": 46,
+   "total": 509,
+   "al_congresista": 504,
+   "dias": 47,
    "por_mes": {
     "2026-07": 7,
     "2026-08": 34,
     "2026-09": 56,
     "2026-10": 141,
     "2026-11": 56,
-    "2026-12": 213
+    "2026-12": 215
    },
    "top_entidades": [
     [
@@ -18617,7 +18617,7 @@
     ],
     [
      "Normal",
-     149
+     151
     ],
     [
      "Prensa",
@@ -18635,7 +18635,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     443
+     445
     ],
     [
      "Otros",
@@ -18689,6 +18689,26 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "10:54",
+     "salida": "12:38",
+     "visitante": "OLCESE GONZALES, FRANCO RENZO",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "TORRES MORALES, MIGUEL ANGEL"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "10:53",
+     "salida": "12:38",
+     "visitante": "FERREIRA LEGUA, CAMILO SEBASTIAN",
+     "entidad": "",
+     "motivo": "REUNIÓN",
+     "tipo": "NORMAL",
+     "anfitrion": "TORRES MORALES, MIGUEL ANGEL"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "11:32",
@@ -19064,26 +19084,6 @@
      "hora": "15:30",
      "salida": "16:50",
      "visitante": "GAMBONI KOIFMAN, FRANCO FEDERICO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - RECONOCIMIENTO A LAS MUJERES VANGUARDIA EN CNONMEMORACION DEL DIA INTERNACIONAL DE LA MUJER EMPRENDEDORA",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TORRES MORALES, MIGUEL ANGEL"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "15:26",
-     "salida": "16:50",
-     "visitante": "CERNA REBOLLO, YOLANDA GUILLERMINA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - RECONOCIMIENTO A LAS MUJERES VANGUARDIA EN CNONMEMORACION DEL DIA INTERNACIONAL DE LA MUJER EMPRENDEDORA",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "TORRES MORALES, MIGUEL ANGEL"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "15:24",
-     "salida": "16:50",
-     "visitante": "OLIVEROS MARQUEZ, HELEN STEFANY",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - RECONOCIMIENTO A LAS MUJERES VANGUARDIA EN CNONMEMORACION DEL DIA INTERNACIONAL DE LA MUJER EMPRENDEDORA",
      "tipo": "Eventos y Ceremonias",
@@ -21280,16 +21280,16 @@
    "camara": "D",
    "nombre": "Beteta Rubín, Karina Juliza",
    "sigla": "FP",
-   "total": 440,
+   "total": 441,
    "al_congresista": 320,
-   "dias": 82,
+   "dias": 83,
    "por_mes": {
     "2026-07": 8,
     "2026-08": 154,
     "2026-09": 94,
     "2026-10": 60,
     "2026-11": 88,
-    "2026-12": 36
+    "2026-12": 37
    },
    "top_entidades": [
     [
@@ -21328,7 +21328,7 @@
    "top_tipos": [
     [
      "Normal",
-     439
+     440
     ],
     [
      "Coordinador parlamentario",
@@ -21342,7 +21342,7 @@
     ],
     [
      "Sector público",
-     88
+     89
     ],
     [
      "Otros",
@@ -21411,6 +21411,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "12:45",
+     "salida": "12:51",
+     "visitante": "OIMAS ATOCCSA, VICTOR ALEJANDRO",
+     "entidad": "EMBAJADA PARAGUAY - MENSAJERO",
+     "motivo": "OTROS - ENTREGAR INVITACION AL DESPACHO DE DIPUTADA BETETA RUBIN",
+     "tipo": "Normal",
+     "anfitrion": "RIVERA CONTRERAS, MIRIAM ROCIO"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "09:54",
@@ -21799,16 +21809,6 @@
      "entidad": "CAMARA DE COMERCIO DE HUANUCO",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "BETETA RUBIN, KARINA JULIZA"
-    },
-    {
-     "fecha": "2026-11-30",
-     "hora": "10:53",
-     "salida": "16:06",
-     "visitante": "CERNA FERNANDEZ, ANA EDELMIRA",
-     "entidad": "",
-     "motivo": "REUNIÓN",
-     "tipo": "NORMAL",
      "anfitrion": "BETETA RUBIN, KARINA JULIZA"
     }
    ]
@@ -25664,6 +25664,545 @@
    ]
   },
   {
+   "camara": "S",
+   "nombre": "Osorio Palpán, Percy Herbert",
+   "sigla": "JP",
+   "total": 410,
+   "al_congresista": 209,
+   "dias": 47,
+   "por_mes": {
+    "2026-09": 16,
+    "2026-10": 164,
+    "2026-11": 72,
+    "2026-12": 158
+   },
+   "top_entidades": [
+    [
+     "MINISTERIO DE CULTURA",
+     5
+    ],
+    [
+     "CONTRALORIA",
+     4
+    ],
+    [
+     "ASOC. NAC. DE LIC. VETERANOS DE LA PACIFICACION DEL PERÚ",
+     4
+    ],
+    [
+     "COLEGIO QUIMICO FARMACEUTICOS",
+     4
+    ],
+    [
+     "SUNEDU",
+     4
+    ],
+    [
+     "MINISTERIO DE SALUD",
+     4
+    ],
+    [
+     "ENTIDAD PRIVADA - PRENSA DE CERRO DE PASCO- RADIO LIDER",
+     3
+    ],
+    [
+     "OECE",
+     3
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     299
+    ],
+    [
+     "Eventos y ceremonias",
+     97
+    ],
+    [
+     "Sesión de comisión",
+     14
+    ]
+   ],
+   "por_tipo_entidad": [
+    [
+     "Sin entidad / particular",
+     248
+    ],
+    [
+     "Sector público",
+     67
+    ],
+    [
+     "Otros",
+     60
+    ],
+    [
+     "Sociedad civil",
+     18
+    ],
+    [
+     "Gremio o sindicato",
+     17
+    ]
+   ],
+   "empresas": [],
+   "proveedores_congreso": [],
+   "frecuentes": [
+    {
+     "visitante": "SANCHEZ KAMADA, LINA",
+     "visitas": 7,
+     "entidad": "",
+     "ultima": "2026-12-29"
+    },
+    {
+     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
+     "visitas": 7,
+     "entidad": "",
+     "ultima": "2026-12-29"
+    },
+    {
+     "visitante": "TORRES VASQUEZ, VICTOR HUGO",
+     "visitas": 5,
+     "entidad": "",
+     "ultima": "2026-12-14"
+    },
+    {
+     "visitante": "HINOSTROZA PICOY, FELIX RAUL",
+     "visitas": 4,
+     "entidad": "",
+     "ultima": "2026-12-11"
+    },
+    {
+     "visitante": "PONCE CORTEZ, CESAR EDUARDO",
+     "visitas": 4,
+     "entidad": "",
+     "ultima": "2026-12-03"
+    },
+    {
+     "visitante": "POZO MARTINEZ, EDITH FLOR DE MARIA",
+     "visitas": 4,
+     "entidad": "COORDINADORA DE LA JUNTA NACIONAL DE JUSTICIA",
+     "ultima": "2026-11-24"
+    },
+    {
+     "visitante": "CUEVA RIOJA, JUAN ESKORCENY",
+     "visitas": 4,
+     "entidad": "COLEGIO QUIMICO FARMACEUTICOS",
+     "ultima": "2026-10-22"
+    },
+    {
+     "visitante": "VEGA CHUCO, BENICIO VICTOR",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-12-30"
+    }
+   ],
+   "fuera_de_horario": 0,
+   "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "12:34",
+     "salida": "12:51",
+     "visitante": "GONZALES MENDOZA, GERSON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "12:29",
+     "salida": "16:47",
+     "visitante": "VEGA CHUCO, BENICIO VICTOR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "12:41",
+     "salida": "14:01",
+     "visitante": "BUSTAMENTE MORENO, EDNA MARIETTA",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE OXAPAMPA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "12:41",
+     "salida": "14:01",
+     "visitante": "CANGALAYA BUSTAMANTE, PIERO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "12:05",
+     "salida": "12:31",
+     "visitante": "SANDOVAL BARRIOS, NELSON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "10:04",
+     "salida": "12:31",
+     "visitante": "CHANCA CHUPALLO, JULIO CESAR",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "10:03",
+     "salida": "12:29",
+     "visitante": "SANCHEZ KAMADA, LINA",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "10:03",
+     "salida": "12:31",
+     "visitante": "PAZ VERGARA BULEJE, LUIS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "10:02",
+     "salida": "12:29",
+     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "09:42",
+     "salida": "17:07",
+     "visitante": "ISMODES PAJUELO, JORGE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "09:42",
+     "salida": "17:07",
+     "visitante": "CANO RIOS, MANUEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "10:53",
+     "salida": "11:29",
+     "visitante": "CORDOVA GUADALUPE, GUSTACO ATILIO",
+     "entidad": "SI",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "10:18",
+     "salida": "11:18",
+     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "OSORIO PALPAN, PERCY HERBEERT"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "10:17",
+     "salida": "10:37",
+     "visitante": "MOLINA AGUILAR, LADISLAO JHON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "OSORIO PALPAN, PERCY HERBEERT"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "10:17",
+     "salida": "11:18",
+     "visitante": "SANCHEZ KAMADA, LINA",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "OSORIO PALPAN, PERCY HERBEERT"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "09:57",
+     "salida": "11:01",
+     "visitante": "BERMUDO VALLADARES DE PINEDO, LIDA EMILIA",
+     "entidad": "MUNICIPALIDADA DE BREÑA - REGIDORA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "09:56",
+     "salida": "11:01",
+     "visitante": "LOPEZ GONZALES , MARYBEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "09:55",
+     "salida": "11:01",
+     "visitante": "RUIZ SIMON, DAYANA ESTEFANY",
+     "entidad": "MUNICIPALIDAD DIT. DE BREÑA - LIMA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "11:45",
+     "salida": "12:18",
+     "visitante": "REQUIZ ALANIA, FELIX",
+     "entidad": "ENTIDAD PRIVADA - ASOCIACION DE AGROGANADEROS DEL PORVENIR ATALAYA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "09:19",
+     "salida": "09:55",
+     "visitante": "QUISPE BENDITA, LIDIA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "09:18",
+     "salida": "09:55",
+     "visitante": "RUIZ RAMAL, ARIANA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "14:09",
+     "salida": "15:27",
+     "visitante": "SOLIS GOMEZ, MANUEL ALEJANDRO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "14:09",
+     "salida": "15:27",
+     "visitante": "INCASOLLER VILCA, CARLOS ANDRES CESAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "11:23",
+     "salida": "12:46",
+     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "11:22",
+     "salida": "12:46",
+     "visitante": "SANCHEZ KAMADA, LINA",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-18",
+     "hora": "11:32",
+     "salida": "14:04",
+     "visitante": "HUAMANI CONDOR, GISELA RUTH",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ROMERO POMA, EDGARDO"
+    },
+    {
+     "fecha": "2026-12-18",
+     "hora": "11:31",
+     "salida": "14:05",
+     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ROMERO POMA, EDGARDO"
+    },
+    {
+     "fecha": "2026-12-18",
+     "hora": "11:28",
+     "salida": "14:04",
+     "visitante": "SANCHEZ KAMADA, LINA",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ROMERO POMA, EDGARDO"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "15:45",
+     "salida": "17:04",
+     "visitante": "LEIVA RODRIGUEZ, ELISABED ASTANITA",
+     "entidad": "SINDICATO NACIONAL DE CONTRALORIA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "15:45",
+     "salida": "17:04",
+     "visitante": "MUÑOZ CASTAÑEDA, JOSE LALO",
+     "entidad": "SINDICATO ÚNICO DE TRABAJADORES E INSPECTORES",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "14:34",
+     "salida": "16:10",
+     "visitante": "VILELA ENRIQUEZ , OSCAR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:27",
+     "salida": "10:54",
+     "visitante": "MOGOLLON QUEZADA, LUIS ENRIQUE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ROMERO POMA, EDGARDO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:26",
+     "salida": "10:54",
+     "visitante": "TORRES VASQUEZ, VICTOR HUGO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ROMERO POMA, EDGARDO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "10:26",
+     "salida": "10:54",
+     "visitante": "ORTIZ MOGOLLON, JOSE EDUARDO",
+     "entidad": "REICO SERVIS UNION DE PIURA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ROMERO POMA, EDGARDO"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "12:24",
+     "salida": "12:54",
+     "visitante": "HINOSTROZA PICOY, FELIX RAUL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "12:24",
+     "salida": "12:54",
+     "visitante": "BARBA ASCANOA, LUIS",
+     "entidad": "ENTIDAD PRIVADA - PRENSA DE CERRO DE PASCO- RADIO LIDER",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "11:07",
+     "salida": "11:51",
+     "visitante": "ANGULO BAJARANO, RUBEN DANILO",
+     "entidad": "INA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "10:16",
+     "salida": "10:35",
+     "visitante": "SANTIAGO RIVERA , JAIME",
+     "entidad": "REGIDOR DE MUNICIPALIDAD DE DANIEL A. CARRION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "10:15",
+     "salida": "10:16",
+     "visitante": "SANTIAGO RIVERA , JAIME",
+     "entidad": "REGIDOR DE MUNICIPALIDAD DE DANIEL A. CARRION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "09:13",
+     "salida": "09:53",
+     "visitante": "JOVE ALVA, YESSICA LUZ",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
+    }
+   ]
+  },
+  {
    "camara": "D",
    "nombre": "Avendaño Vilca, Giannina Iris",
    "sigla": "JP",
@@ -26185,545 +26724,6 @@
      "motivo": "INVITADO A EVENTO - CAMBIO CLIMATICO Y LOS IMPACTOS EN LA SEGURIDAD ALIMENTARIA Y LA SALUD",
      "tipo": "Eventos y Ceremonias",
      "anfitrion": "AVENDAÑO VILCA, GIANNINA IRIS"
-    }
-   ]
-  },
-  {
-   "camara": "S",
-   "nombre": "Osorio Palpán, Percy Herbert",
-   "sigla": "JP",
-   "total": 408,
-   "al_congresista": 209,
-   "dias": 46,
-   "por_mes": {
-    "2026-09": 16,
-    "2026-10": 164,
-    "2026-11": 72,
-    "2026-12": 156
-   },
-   "top_entidades": [
-    [
-     "MINISTERIO DE CULTURA",
-     5
-    ],
-    [
-     "CONTRALORIA",
-     4
-    ],
-    [
-     "ASOC. NAC. DE LIC. VETERANOS DE LA PACIFICACION DEL PERÚ",
-     4
-    ],
-    [
-     "COLEGIO QUIMICO FARMACEUTICOS",
-     4
-    ],
-    [
-     "SUNEDU",
-     4
-    ],
-    [
-     "MINISTERIO DE SALUD",
-     4
-    ],
-    [
-     "ENTIDAD PRIVADA - PRENSA DE CERRO DE PASCO- RADIO LIDER",
-     3
-    ],
-    [
-     "OECE",
-     3
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     297
-    ],
-    [
-     "Eventos y ceremonias",
-     97
-    ],
-    [
-     "Sesión de comisión",
-     14
-    ]
-   ],
-   "por_tipo_entidad": [
-    [
-     "Sin entidad / particular",
-     246
-    ],
-    [
-     "Sector público",
-     67
-    ],
-    [
-     "Otros",
-     60
-    ],
-    [
-     "Sociedad civil",
-     18
-    ],
-    [
-     "Gremio o sindicato",
-     17
-    ]
-   ],
-   "empresas": [],
-   "proveedores_congreso": [],
-   "frecuentes": [
-    {
-     "visitante": "SANCHEZ KAMADA, LINA",
-     "visitas": 7,
-     "entidad": "",
-     "ultima": "2026-12-29"
-    },
-    {
-     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
-     "visitas": 7,
-     "entidad": "",
-     "ultima": "2026-12-29"
-    },
-    {
-     "visitante": "TORRES VASQUEZ, VICTOR HUGO",
-     "visitas": 5,
-     "entidad": "",
-     "ultima": "2026-12-14"
-    },
-    {
-     "visitante": "HINOSTROZA PICOY, FELIX RAUL",
-     "visitas": 4,
-     "entidad": "",
-     "ultima": "2026-12-11"
-    },
-    {
-     "visitante": "PONCE CORTEZ, CESAR EDUARDO",
-     "visitas": 4,
-     "entidad": "",
-     "ultima": "2026-12-03"
-    },
-    {
-     "visitante": "POZO MARTINEZ, EDITH FLOR DE MARIA",
-     "visitas": 4,
-     "entidad": "COORDINADORA DE LA JUNTA NACIONAL DE JUSTICIA",
-     "ultima": "2026-11-24"
-    },
-    {
-     "visitante": "CUEVA RIOJA, JUAN ESKORCENY",
-     "visitas": 4,
-     "entidad": "COLEGIO QUIMICO FARMACEUTICOS",
-     "ultima": "2026-10-22"
-    },
-    {
-     "visitante": "MOLINA AGUILAR, LADISLAO JHON",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-12-28"
-    }
-   ],
-   "fuera_de_horario": 0,
-   "ultimas": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "12:41",
-     "salida": "14:01",
-     "visitante": "BUSTAMENTE MORENO, EDNA MARIETTA",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE OXAPAMPA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "12:41",
-     "salida": "14:01",
-     "visitante": "CANGALAYA BUSTAMANTE, PIERO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "12:05",
-     "salida": "12:31",
-     "visitante": "SANDOVAL BARRIOS, NELSON",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "10:04",
-     "salida": "12:31",
-     "visitante": "CHANCA CHUPALLO, JULIO CESAR",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "10:03",
-     "salida": "12:29",
-     "visitante": "SANCHEZ KAMADA, LINA",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "10:03",
-     "salida": "12:31",
-     "visitante": "PAZ VERGARA BULEJE, LUIS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "10:02",
-     "salida": "12:29",
-     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "09:42",
-     "salida": "17:07",
-     "visitante": "ISMODES PAJUELO, JORGE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "09:42",
-     "salida": "17:07",
-     "visitante": "CANO RIOS, MANUEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "10:53",
-     "salida": "11:29",
-     "visitante": "CORDOVA GUADALUPE, GUSTACO ATILIO",
-     "entidad": "SI",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "10:18",
-     "salida": "11:18",
-     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "OSORIO PALPAN, PERCY HERBEERT"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "10:17",
-     "salida": "10:37",
-     "visitante": "MOLINA AGUILAR, LADISLAO JHON",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "OSORIO PALPAN, PERCY HERBEERT"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "10:17",
-     "salida": "11:18",
-     "visitante": "SANCHEZ KAMADA, LINA",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "OSORIO PALPAN, PERCY HERBEERT"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "09:57",
-     "salida": "11:01",
-     "visitante": "BERMUDO VALLADARES DE PINEDO, LIDA EMILIA",
-     "entidad": "MUNICIPALIDADA DE BREÑA - REGIDORA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "09:56",
-     "salida": "11:01",
-     "visitante": "LOPEZ GONZALES , MARYBEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "09:55",
-     "salida": "11:01",
-     "visitante": "RUIZ SIMON, DAYANA ESTEFANY",
-     "entidad": "MUNICIPALIDAD DIT. DE BREÑA - LIMA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-22",
-     "hora": "11:45",
-     "salida": "12:18",
-     "visitante": "REQUIZ ALANIA, FELIX",
-     "entidad": "ENTIDAD PRIVADA - ASOCIACION DE AGROGANADEROS DEL PORVENIR ATALAYA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-22",
-     "hora": "09:19",
-     "salida": "09:55",
-     "visitante": "QUISPE BENDITA, LIDIA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-22",
-     "hora": "09:18",
-     "salida": "09:55",
-     "visitante": "RUIZ RAMAL, ARIANA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "14:09",
-     "salida": "15:27",
-     "visitante": "SOLIS GOMEZ, MANUEL ALEJANDRO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "14:09",
-     "salida": "15:27",
-     "visitante": "INCASOLLER VILCA, CARLOS ANDRES CESAR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "11:23",
-     "salida": "12:46",
-     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "11:22",
-     "salida": "12:46",
-     "visitante": "SANCHEZ KAMADA, LINA",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "11:32",
-     "salida": "14:04",
-     "visitante": "HUAMANI CONDOR, GISELA RUTH",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ROMERO POMA, EDGARDO"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "11:31",
-     "salida": "14:05",
-     "visitante": "CABRERA SANCHEZ, ZOILA JULY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ROMERO POMA, EDGARDO"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "11:28",
-     "salida": "14:04",
-     "visitante": "SANCHEZ KAMADA, LINA",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ROMERO POMA, EDGARDO"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:45",
-     "salida": "17:04",
-     "visitante": "LEIVA RODRIGUEZ, ELISABED ASTANITA",
-     "entidad": "SINDICATO NACIONAL DE CONTRALORIA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "15:45",
-     "salida": "17:04",
-     "visitante": "MUÑOZ CASTAÑEDA, JOSE LALO",
-     "entidad": "SINDICATO ÚNICO DE TRABAJADORES E INSPECTORES",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "14:34",
-     "salida": "16:10",
-     "visitante": "VILELA ENRIQUEZ , OSCAR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:27",
-     "salida": "10:54",
-     "visitante": "MOGOLLON QUEZADA, LUIS ENRIQUE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ROMERO POMA, EDGARDO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:26",
-     "salida": "10:54",
-     "visitante": "TORRES VASQUEZ, VICTOR HUGO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ROMERO POMA, EDGARDO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "10:26",
-     "salida": "10:54",
-     "visitante": "ORTIZ MOGOLLON, JOSE EDUARDO",
-     "entidad": "REICO SERVIS UNION DE PIURA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ROMERO POMA, EDGARDO"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "12:24",
-     "salida": "12:54",
-     "visitante": "HINOSTROZA PICOY, FELIX RAUL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "12:24",
-     "salida": "12:54",
-     "visitante": "BARBA ASCANOA, LUIS",
-     "entidad": "ENTIDAD PRIVADA - PRENSA DE CERRO DE PASCO- RADIO LIDER",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "11:07",
-     "salida": "11:51",
-     "visitante": "ANGULO BAJARANO, RUBEN DANILO",
-     "entidad": "INA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "10:16",
-     "salida": "10:35",
-     "visitante": "SANTIAGO RIVERA , JAIME",
-     "entidad": "REGIDOR DE MUNICIPALIDAD DE DANIEL A. CARRION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "10:15",
-     "salida": "10:16",
-     "visitante": "SANTIAGO RIVERA , JAIME",
-     "entidad": "REGIDOR DE MUNICIPALIDAD DE DANIEL A. CARRION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "09:13",
-     "salida": "09:53",
-     "visitante": "JOVE ALVA, YESSICA LUZ",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "16:58",
-     "salida": "17:02",
-     "visitante": "BRAVO MOSQUERA, GERMAN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "15:58",
-     "salida": "17:02",
-     "visitante": "LOZANO CARCAMO, JOSE LUIS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "ENCINAS FERREYRA, LOURDES PAOLA"
     }
    ]
   },
@@ -27438,7 +27438,7 @@
     {
      "fecha": "2026-12-30",
      "hora": "09:47",
-     "salida": "",
+     "salida": "10:26",
      "visitante": "SALAS CORONADO , PABLO VICTOR",
      "entidad": "",
      "motivo": "NORMAL",
@@ -31673,15 +31673,15 @@
    "camara": "S",
    "nombre": "Jauregui Martínez de Aguayo, María de los Milagros Jackeline",
    "sigla": "RP",
-   "total": 340,
-   "al_congresista": 315,
-   "dias": 31,
+   "total": 341,
+   "al_congresista": 316,
+   "dias": 32,
    "por_mes": {
     "2026-08": 18,
     "2026-09": 13,
     "2026-10": 109,
     "2026-11": 172,
-    "2026-12": 28
+    "2026-12": 29
    },
    "top_entidades": [
     [
@@ -31724,7 +31724,7 @@
     ],
     [
      "Normal",
-     167
+     168
     ]
    ],
    "por_tipo_entidad": [
@@ -31738,7 +31738,7 @@
     ],
     [
      "Sector público",
-     23
+     24
     ],
     [
      "Sociedad civil",
@@ -31788,6 +31788,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "12:33",
+     "salida": "12:37",
+     "visitante": "OIMAS ATOCCSA, VICTOR ALEJANDRO",
+     "entidad": "EMBAJADA CHINA - MENSAJERO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "JAUREGUI MARTINEZ DE AGUAYO, MARIA DE LOS MILAGROS"
+    },
     {
      "fecha": "2026-12-18",
      "hora": "14:08",
@@ -32173,16 +32183,6 @@
      "hora": "15:40",
      "salida": "16:31",
      "visitante": "ARAGON GUTIERREZ, REYNALDO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO - CEREMONIA: \"CONMEMORACIÓN DE LOS QUINCE AÑOS DE LA LEY N° 29635 LEY DE LIBERTAD RELIGIOSA\"",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "JAUREGUI MARTINEZ DE AGUAYO, MARIA DE LOS MILAGROS"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "15:37",
-     "salida": "16:31",
-     "visitante": "HUERTA MEZA, JESSICA ROXANA",
      "entidad": "",
      "motivo": "INVITADO A EVENTO - CEREMONIA: \"CONMEMORACIÓN DE LOS QUINCE AÑOS DE LA LEY N° 29635 LEY DE LIBERTAD RELIGIOSA\"",
      "tipo": "Eventos y Ceremonias",
@@ -33797,20 +33797,20 @@
    "camara": "D",
    "nombre": "Buitron Martínez, Freshman",
    "sigla": "AN",
-   "total": 326,
-   "al_congresista": 279,
-   "dias": 65,
+   "total": 328,
+   "al_congresista": 280,
+   "dias": 66,
    "por_mes": {
     "2026-08": 42,
     "2026-09": 44,
     "2026-10": 70,
     "2026-11": 87,
-    "2026-12": 83
+    "2026-12": 85
    },
    "top_entidades": [
     [
      "ASOCIACION DESARROLLO INTEGRAL DE VILCASUAMAN",
-     14
+     15
     ],
     [
      "CONSEJO NACIONAL DE CULTURA",
@@ -33844,7 +33844,7 @@
    "top_tipos": [
     [
      "Normal",
-     324
+     326
     ],
     [
      "Coordinador parlamentario",
@@ -33858,7 +33858,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     191
+     192
     ],
     [
      "Otros",
@@ -33870,7 +33870,7 @@
     ],
     [
      "Sociedad civil",
-     25
+     26
     ],
     [
      "Gremio o sindicato",
@@ -33882,9 +33882,9 @@
    "frecuentes": [
     {
      "visitante": "NAJARRO GAMBOA, MELITON",
-     "visitas": 11,
+     "visitas": 12,
      "entidad": "ASOCIACION DESARROLLO INTEGRAL DE VILCASUAMAN",
-     "ultima": "2026-12-01"
+     "ultima": "2026-12-30"
     },
     {
      "visitante": "QUISPE CHUCHON, MIGUEL",
@@ -33931,6 +33931,26 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:39",
+     "salida": "12:34",
+     "visitante": "NAJARRO GAMBOA, MELITON",
+     "entidad": "ASOCIACION DESARROLLO INTEGRAL DE VILCASUAMAN",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "BUITRON MARTINEZ, FRESHMAN"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "10:40",
+     "salida": "12:12",
+     "visitante": "ROJAS NEYRA, CARLOS ROBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "HUACHALLANQUI SALCEDO, JESUS ALBERTO"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "16:19",
@@ -34307,26 +34327,6 @@
      "salida": "10:19",
      "visitante": "HUALLANI RAMOS , BACILIO FERNAN",
      "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BUITRON MARTINEZ, FRESHMAN"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "09:37",
-     "salida": "10:19",
-     "visitante": "SANTI MALDONADO, RAUL FRIOLAN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BUITRON MARTINEZ, FRESHMAN"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "09:35",
-     "salida": "10:19",
-     "visitante": "HUYHUA HUAMANI, SEGUNDO SANTOS",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE UPAHUACHO - AYACUCHO",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "BUITRON MARTINEZ, FRESHMAN"
@@ -41276,14 +41276,14 @@
    "camara": "S",
    "nombre": "Miyashiro Arashiro, Marco Enrique",
    "sigla": "FP",
-   "total": 264,
-   "al_congresista": 241,
-   "dias": 55,
+   "total": 265,
+   "al_congresista": 242,
+   "dias": 56,
    "por_mes": {
     "2026-09": 56,
     "2026-10": 84,
     "2026-11": 87,
-    "2026-12": 37
+    "2026-12": 38
    },
    "top_entidades": [
     [
@@ -41293,6 +41293,10 @@
     [
      "COMITE DE SERENAZGO DEL PERU",
      4
+    ],
+    [
+     "COMITE DE AUTODEFENSA DE AYACUCHO",
+     3
     ],
     [
      "MAGISTRADO DEL PODER JUDICIAL",
@@ -41307,10 +41311,6 @@
      2
     ],
     [
-     "COMITE DE AUTODEFENSA DE AYACUCHO",
-     2
-    ],
-    [
      "MUNICIPALIDAD DEL SANTA ANCASH",
      2
     ],
@@ -41322,7 +41322,7 @@
    "top_tipos": [
     [
      "Normal",
-     264
+     265
     ]
    ],
    "por_tipo_entidad": [
@@ -41340,7 +41340,7 @@
     ],
     [
      "Sociedad civil",
-     7
+     8
     ],
     [
      "Gremio o sindicato",
@@ -41387,20 +41387,30 @@
      "ultima": "2026-10-20"
     },
     {
+     "visitante": "ROJAS GUTIERREZ , ESPERANZA NEMICIA",
+     "visitas": 3,
+     "entidad": "COMITE DE AUTODEFENSA DE AYACUCHO",
+     "ultima": "2026-12-30"
+    },
+    {
      "visitante": "TORRES CABEZAS, ELIAS",
      "visitas": 3,
      "entidad": "ASOC. CENTRO UNION CAHUA - HUANCAVELICA",
      "ultima": "2026-12-29"
-    },
-    {
-     "visitante": "FLORES CARRANZA, NELLY MERCEDES",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-12-11"
     }
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:37",
+     "salida": "17:01",
+     "visitante": "ROJAS GUTIERREZ , ESPERANZA NEMICIA",
+     "entidad": "COMITE DE AUTODEFENSA DE AYACUCHO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MIYASHIRO ARASHIRO, MARCO ENRIQUE"
+    },
     {
      "fecha": "2026-12-29",
      "hora": "11:01",
@@ -41787,16 +41797,6 @@
      "salida": "11:37",
      "visitante": "BAEZ SOTO, FABIAN PAULINO",
      "entidad": "PRESIDENTE DE DEFENSA DEL CONSUMISOR DE YACUCHO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "HERBOZO PACORA, HUGO ELIAS"
-    },
-    {
-     "fecha": "2026-11-30",
-     "hora": "10:26",
-     "salida": "11:09",
-     "visitante": "RODRIGO BURGOS, ELVIN",
-     "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "HERBOZO PACORA, HUGO ELIAS"
@@ -45466,6 +45466,500 @@
   },
   {
    "camara": "S",
+   "nombre": "Castillo Terrones, José Mercedes",
+   "sigla": "JP",
+   "total": 241,
+   "al_congresista": 94,
+   "dias": 39,
+   "por_mes": {
+    "2026-10": 116,
+    "2026-11": 53,
+    "2026-12": 72
+   },
+   "top_entidades": [
+    [
+     "SEDAPAL",
+     3
+    ],
+    [
+     "SINDICATOS DE AUXILIARES DE EDUCACION REGION UCAYALI FENAE",
+     3
+    ],
+    [
+     "MINEDU",
+     3
+    ],
+    [
+     "CODISA",
+     3
+    ],
+    [
+     "COLEGIO DE TECNOLOGOS DEL PERU",
+     2
+    ],
+    [
+     "MINSA",
+     2
+    ],
+    [
+     "MINISTERIO DE SALUD",
+     2
+    ],
+    [
+     "MINISTERIO DEL INTERIOR",
+     2
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     241
+    ]
+   ],
+   "por_tipo_entidad": [
+    [
+     "Sin entidad / particular",
+     148
+    ],
+    [
+     "Otros",
+     48
+    ],
+    [
+     "Sector público",
+     29
+    ],
+    [
+     "Sociedad civil",
+     11
+    ],
+    [
+     "Gremio o sindicato",
+     5
+    ]
+   ],
+   "empresas": [],
+   "proveedores_congreso": [],
+   "frecuentes": [
+    {
+     "visitante": "FLORES SOLIS, OBLITAS",
+     "visitas": 4,
+     "entidad": "",
+     "ultima": "2026-12-21"
+    },
+    {
+     "visitante": "TELLO YAHUARCANI, LINDAURA",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-12-14"
+    }
+   ],
+   "fuera_de_horario": 0,
+   "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "14:51",
+     "salida": "15:34",
+     "visitante": "MENDOZA SILVA, ERWIN ALEXANDRO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "AGUILERA OSORIO, SAHIRA MARGARITA"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "14:14",
+     "salida": "15:34",
+     "visitante": "HUERTA CUBAS, DELBER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "AGUILERA OSORIO, SAHIRA MARGARITA"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "14:13",
+     "salida": "15:34",
+     "visitante": "Florian Vergaray, Luis Davinson",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "AGUILERA OSORIO, SAHIRA MARGARITA"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "12:04",
+     "salida": "15:07",
+     "visitante": "BERNUY GOICOCHEA, MIRIAM GIOVANNI",
+     "entidad": "COLEGIO DE TECNOLOGOS DEL PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "AGUILERA OSORIO, SAHIRA MARGARITA"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "14:08",
+     "salida": "14:38",
+     "visitante": "TORRES LUJAN, JULIA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANCHEZ SANCHEZ, WILSON"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "16:15",
+     "salida": "16:30",
+     "visitante": "MILLA BACILIO, DAMIAN EUCEBIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANCHEZ SANCHEZ, WILSON"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "16:01",
+     "salida": "19:08",
+     "visitante": "ALTAMIRANO CARBAJAL, GLORIA IVONNE",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "16:00",
+     "salida": "19:09",
+     "visitante": "VILELA GARCIA, LUIS FERNANDO",
+     "entidad": "PRONIS",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:59",
+     "salida": "19:09",
+     "visitante": "ROMERO ASCENCIO, CESAR",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:59",
+     "salida": "19:09",
+     "visitante": "ASENJO BACA, ERICK",
+     "entidad": "MINSA",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:57",
+     "salida": "19:09",
+     "visitante": "MONTENEGRO LIMO, JOSE GUILLERMO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:51",
+     "salida": "19:10",
+     "visitante": "GODOY MENDOZA, JULY GIULIANA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:50",
+     "salida": "19:08",
+     "visitante": "MALLQUI ASENCIOS , DELFINA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:49",
+     "salida": "19:08",
+     "visitante": "CORDOVA DOMINGUEZ, MARIA EUSTRAGILDA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:49",
+     "salida": "19:08",
+     "visitante": "AURIS VILCAPUMA , ELVIS GROBBER",
+     "entidad": "PROYECTO 400 S. J. L.",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:48",
+     "salida": "19:09",
+     "visitante": "BONIFACIO ORTEGA, HONORATA GUILLERMINA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:47",
+     "salida": "19:10",
+     "visitante": "GOMEZ RAMIREZ, NADIA ALEXANDRA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:47",
+     "salida": "19:09",
+     "visitante": "MORAN MORAN, JAVIER RENATO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:44",
+     "salida": "19:08",
+     "visitante": "MUÑOZ BARRERA, LUIS ALBERTO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:44",
+     "salida": "19:08",
+     "visitante": "FLORES SOLIS, OBLITAS",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:43",
+     "salida": "19:09",
+     "visitante": "RIOJAS ESTRADA, ROGELIO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:41",
+     "salida": "19:08",
+     "visitante": "SIERRA SULCA, EDILBERTO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:40",
+     "salida": "19:10",
+     "visitante": "CONGACHI HUAMANSANA, GRISELDA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:39",
+     "salida": "19:08",
+     "visitante": "CHOQUE PAURO, WILVER GOMZALO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:38",
+     "salida": "19:08",
+     "visitante": "DAMIAN SANTAMARIA, LUZ BETTY",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:37",
+     "salida": "19:09",
+     "visitante": "TANANTA DIAZ, JESSICA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:36",
+     "salida": "19:09",
+     "visitante": "SANTILLAN GOMEZ, MARGARITA CELINDA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:36",
+     "salida": "19:08",
+     "visitante": "AMAO ESPINOZA, EDUARDO FAUSTINO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:34",
+     "salida": "19:08",
+     "visitante": "ANCAJIMA YOVERA, SEGUNDO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:33",
+     "salida": "19:08",
+     "visitante": "QUISPE SUAREZ, JIM ROBERT",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:32",
+     "salida": "19:08",
+     "visitante": "ROQUE SANTOS, NATALIA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:31",
+     "salida": "19:10",
+     "visitante": "AMBROSIO VENANCIO, EUGENIO GUILLERMO",
+     "entidad": "ASOCIACION FINDO PERÚ INTERNACIONAL",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:30",
+     "salida": "19:08",
+     "visitante": "TINEO TINEO, NEIDA YLIANA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:30",
+     "salida": "19:09",
+     "visitante": "HUAMAN RODRIGUEZ, WILLIAM",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:29",
+     "salida": "19:09",
+     "visitante": "CHOQUE HUISA, HUGO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:28",
+     "salida": "19:08",
+     "visitante": "GUERRERO SOEL, GENARO",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:27",
+     "salida": "19:08",
+     "visitante": "HUAMANLAZO FLORES, MAGDALENA EVERALDINA",
+     "entidad": "",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:23",
+     "salida": "19:10",
+     "visitante": "CERRON VALDIVIA, SILVIA ANTONELA",
+     "entidad": "GERENTE DE PROYECTOS SEDAPAL",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:23",
+     "salida": "19:10",
+     "visitante": "ARIAS CUYA, ALEJANDRO ALCIDES",
+     "entidad": "SEDAPAL",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "15:10",
+     "salida": "19:09",
+     "visitante": "CACERES GONZALES, ERICK HECTOR",
+     "entidad": "SEDAPAL",
+     "motivo": "NORMAL - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
+    }
+   ]
+  },
+  {
+   "camara": "S",
    "nombre": "Robles Araujo, Silvana Emperatriz",
    "sigla": "JP",
    "total": 240,
@@ -46555,500 +47049,6 @@
      "motivo": "INVITADO A SESIÓN DE COMISIÓN",
      "tipo": "SESIÓN DE COMISIÓN DIPUTADO",
      "anfitrion": "MASCO CACERES, LUIS AURELIO"
-    }
-   ]
-  },
-  {
-   "camara": "S",
-   "nombre": "Castillo Terrones, José Mercedes",
-   "sigla": "JP",
-   "total": 238,
-   "al_congresista": 94,
-   "dias": 38,
-   "por_mes": {
-    "2026-10": 116,
-    "2026-11": 53,
-    "2026-12": 69
-   },
-   "top_entidades": [
-    [
-     "SEDAPAL",
-     3
-    ],
-    [
-     "SINDICATOS DE AUXILIARES DE EDUCACION REGION UCAYALI FENAE",
-     3
-    ],
-    [
-     "MINEDU",
-     3
-    ],
-    [
-     "CODISA",
-     3
-    ],
-    [
-     "COLEGIO DE TECNOLOGOS DEL PERU",
-     2
-    ],
-    [
-     "MINSA",
-     2
-    ],
-    [
-     "MINISTERIO DE SALUD",
-     2
-    ],
-    [
-     "MINISTERIO DEL INTERIOR",
-     2
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     238
-    ]
-   ],
-   "por_tipo_entidad": [
-    [
-     "Sin entidad / particular",
-     145
-    ],
-    [
-     "Otros",
-     48
-    ],
-    [
-     "Sector público",
-     29
-    ],
-    [
-     "Sociedad civil",
-     11
-    ],
-    [
-     "Gremio o sindicato",
-     5
-    ]
-   ],
-   "empresas": [],
-   "proveedores_congreso": [],
-   "frecuentes": [
-    {
-     "visitante": "FLORES SOLIS, OBLITAS",
-     "visitas": 4,
-     "entidad": "",
-     "ultima": "2026-12-21"
-    },
-    {
-     "visitante": "TELLO YAHUARCANI, LINDAURA",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-12-14"
-    }
-   ],
-   "fuera_de_horario": 0,
-   "ultimas": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "12:04",
-     "salida": "15:07",
-     "visitante": "BERNUY GOICOCHEA, MIRIAM GIOVANNI",
-     "entidad": "COLEGIO DE TECNOLOGOS DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "AGUILERA OSORIO, SAHIRA MARGARITA"
-    },
-    {
-     "fecha": "2026-12-23",
-     "hora": "14:08",
-     "salida": "14:38",
-     "visitante": "TORRES LUJAN, JULIA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANCHEZ SANCHEZ, WILSON"
-    },
-    {
-     "fecha": "2026-12-22",
-     "hora": "16:15",
-     "salida": "16:30",
-     "visitante": "MILLA BACILIO, DAMIAN EUCEBIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANCHEZ SANCHEZ, WILSON"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "16:01",
-     "salida": "19:08",
-     "visitante": "ALTAMIRANO CARBAJAL, GLORIA IVONNE",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "16:00",
-     "salida": "19:09",
-     "visitante": "VILELA GARCIA, LUIS FERNANDO",
-     "entidad": "PRONIS",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:59",
-     "salida": "19:09",
-     "visitante": "ROMERO ASCENCIO, CESAR",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:59",
-     "salida": "19:09",
-     "visitante": "ASENJO BACA, ERICK",
-     "entidad": "MINSA",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:57",
-     "salida": "19:09",
-     "visitante": "MONTENEGRO LIMO, JOSE GUILLERMO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:51",
-     "salida": "19:10",
-     "visitante": "GODOY MENDOZA, JULY GIULIANA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:50",
-     "salida": "19:08",
-     "visitante": "MALLQUI ASENCIOS , DELFINA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:49",
-     "salida": "19:08",
-     "visitante": "CORDOVA DOMINGUEZ, MARIA EUSTRAGILDA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:49",
-     "salida": "19:08",
-     "visitante": "AURIS VILCAPUMA , ELVIS GROBBER",
-     "entidad": "PROYECTO 400 S. J. L.",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:48",
-     "salida": "19:09",
-     "visitante": "BONIFACIO ORTEGA, HONORATA GUILLERMINA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:47",
-     "salida": "19:10",
-     "visitante": "GOMEZ RAMIREZ, NADIA ALEXANDRA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:47",
-     "salida": "19:09",
-     "visitante": "MORAN MORAN, JAVIER RENATO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:44",
-     "salida": "19:08",
-     "visitante": "MUÑOZ BARRERA, LUIS ALBERTO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:44",
-     "salida": "19:08",
-     "visitante": "FLORES SOLIS, OBLITAS",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:43",
-     "salida": "19:09",
-     "visitante": "RIOJAS ESTRADA, ROGELIO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:41",
-     "salida": "19:08",
-     "visitante": "SIERRA SULCA, EDILBERTO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:40",
-     "salida": "19:10",
-     "visitante": "CONGACHI HUAMANSANA, GRISELDA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:39",
-     "salida": "19:08",
-     "visitante": "CHOQUE PAURO, WILVER GOMZALO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:38",
-     "salida": "19:08",
-     "visitante": "DAMIAN SANTAMARIA, LUZ BETTY",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:37",
-     "salida": "19:09",
-     "visitante": "TANANTA DIAZ, JESSICA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:36",
-     "salida": "19:09",
-     "visitante": "SANTILLAN GOMEZ, MARGARITA CELINDA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:36",
-     "salida": "19:08",
-     "visitante": "AMAO ESPINOZA, EDUARDO FAUSTINO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:34",
-     "salida": "19:08",
-     "visitante": "ANCAJIMA YOVERA, SEGUNDO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:33",
-     "salida": "19:08",
-     "visitante": "QUISPE SUAREZ, JIM ROBERT",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:32",
-     "salida": "19:08",
-     "visitante": "ROQUE SANTOS, NATALIA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:31",
-     "salida": "19:10",
-     "visitante": "AMBROSIO VENANCIO, EUGENIO GUILLERMO",
-     "entidad": "ASOCIACION FINDO PERÚ INTERNACIONAL",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:30",
-     "salida": "19:08",
-     "visitante": "TINEO TINEO, NEIDA YLIANA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:30",
-     "salida": "19:09",
-     "visitante": "HUAMAN RODRIGUEZ, WILLIAM",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:29",
-     "salida": "19:09",
-     "visitante": "CHOQUE HUISA, HUGO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:28",
-     "salida": "19:08",
-     "visitante": "GUERRERO SOEL, GENARO",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:27",
-     "salida": "19:08",
-     "visitante": "HUAMANLAZO FLORES, MAGDALENA EVERALDINA",
-     "entidad": "",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:23",
-     "salida": "19:10",
-     "visitante": "CERRON VALDIVIA, SILVIA ANTONELA",
-     "entidad": "GERENTE DE PROYECTOS SEDAPAL",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:23",
-     "salida": "19:10",
-     "visitante": "ARIAS CUYA, ALEJANDRO ALCIDES",
-     "entidad": "SEDAPAL",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:10",
-     "salida": "19:09",
-     "visitante": "CACERES GONZALES, ERICK HECTOR",
-     "entidad": "SEDAPAL",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:10",
-     "salida": "19:09",
-     "visitante": "CHAHUA GONZALES, JOSÉ ANTONIO",
-     "entidad": "SEDAPAL",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:09",
-     "salida": "19:09",
-     "visitante": "ASENCIOS OBREGON, ANTHONY JHONY",
-     "entidad": "MINISTERIO DE SALUD",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:08",
-     "salida": "19:09",
-     "visitante": "ROJAS CRISOSTOMO, ANTONIO",
-     "entidad": "MUNICIPALIDAD DE SAN JUAN DE LURIGANCHO",
-     "motivo": "NORMAL - MESA DE TRABAJO",
-     "tipo": "Normal",
-     "anfitrion": "CASTILLO TERRONES, JOSE MERCEDES"
     }
    ]
   },
@@ -49659,6 +49659,527 @@
   },
   {
    "camara": "D",
+   "nombre": "Krklec Torres, Frank",
+   "sigla": "RP",
+   "total": 224,
+   "al_congresista": 158,
+   "dias": 45,
+   "por_mes": {
+    "2026-08": 26,
+    "2026-09": 83,
+    "2026-10": 69,
+    "2026-11": 3,
+    "2026-12": 43
+   },
+   "top_entidades": [
+    [
+     "MIGRACIONES",
+     5
+    ],
+    [
+     "MUNICIPALIDAD DE LIMA",
+     5
+    ],
+    [
+     "SINDICATO DE MIGRACIONES",
+     4
+    ],
+    [
+     "MACROSUR",
+     3
+    ],
+    [
+     "CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERU",
+     3
+    ],
+    [
+     "SOCIEDAD NACIONAL DE PESQUERIA",
+     3
+    ],
+    [
+     "ENTIDAD PÚBLICA - SOCIEDAD DE MINERIA PETROLEO Y ENERGIA",
+     2
+    ],
+    [
+     "CECOMSAP",
+     2
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     224
+    ]
+   ],
+   "por_tipo_entidad": [
+    [
+     "Sin entidad / particular",
+     114
+    ],
+    [
+     "Otros",
+     48
+    ],
+    [
+     "Sector público",
+     27
+    ],
+    [
+     "Gremio o sindicato",
+     20
+    ],
+    [
+     "Sociedad civil",
+     13
+    ],
+    [
+     "Empresa",
+     2
+    ]
+   ],
+   "empresas": [
+    [
+     "CORPO SAC",
+     1
+    ],
+    [
+     "MCR IMPORT S.A.C",
+     1
+    ]
+   ],
+   "proveedores_congreso": [],
+   "frecuentes": [
+    {
+     "visitante": "COSQUILLO FABIÁN, TEÓFILO VALENTÍN",
+     "visitas": 5,
+     "entidad": "MUNICIPALIDAD DE LIMA",
+     "ultima": "2026-10-21"
+    },
+    {
+     "visitante": "OSORIO BAZAN , JOSE RAMON",
+     "visitas": 4,
+     "entidad": "",
+     "ultima": "2026-12-23"
+    },
+    {
+     "visitante": "ROMERO VELEZMORO, LUIS ALBERTO",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-12-28"
+    },
+    {
+     "visitante": "ANDRADE POBLETE, PEDRO",
+     "visitas": 3,
+     "entidad": "CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERU",
+     "ultima": "2026-10-12"
+    }
+   ],
+   "fuera_de_horario": 0,
+   "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "15:00",
+     "salida": "15:51",
+     "visitante": "ZUÑIGA CHAMPI, RAUL ALONSO",
+     "entidad": "DIRIGENTES DE VILLA MARIA DEL TRIUNFO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:32",
+     "salida": "12:08",
+     "visitante": "HILACHOQUE COPA, BALTAZAR MELCHOR",
+     "entidad": "COMITE DE OBRAS AGUA Y DESAGUE CERRO CAMOTE",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:32",
+     "salida": "12:08",
+     "visitante": "QUISPE LIZANA, LUCY GREGORIA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:32",
+     "salida": "12:08",
+     "visitante": "MONTES NOA, RICARDINA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:31",
+     "salida": "12:08",
+     "visitante": "ENCISO VILLALOBOS, AMELIA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "10:25",
+     "salida": "11:04",
+     "visitante": "PEÑA LEON, ESLUBIAN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "15:52",
+     "salida": "16:39",
+     "visitante": "RAGGIO GUERRA, WALTER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "15:52",
+     "salida": "16:39",
+     "visitante": "MARANGUNICH RACHUMI, JULISSA MARIA",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "15:46",
+     "salida": "16:05",
+     "visitante": "CABANILLAS ROJAS DE CABANILLAS, ZOILA",
+     "entidad": "SI",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "15:45",
+     "salida": "16:05",
+     "visitante": "PACHAS GALLARDO, FLOYD EDSON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "15:11",
+     "salida": "15:38",
+     "visitante": "ROMERO VELEZMORO, LUIS ALBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "14:58",
+     "salida": "15:38",
+     "visitante": "VASQUEZ NEGREIROS, MARTIN CONRADO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "11:56",
+     "salida": "12:07",
+     "visitante": "BERTOLA VALDIVIA, KAREN RAQUEL",
+     "entidad": "ENTIDAD PRIVADA - CONTRALORIA GENERAL DE LA REPUBLICA",
+     "motivo": "ENTREGA DE DOCUMENTOS",
+     "tipo": "Normal",
+     "anfitrion": "CALAMBROGIO CORREA DE BALMACEDA, GIULIANA"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "11:55",
+     "salida": "12:26",
+     "visitante": "OSORIO BAZAN , JOSE RAMON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "CALAMBROGIO CORREA DE BALMACEDA, GIULIANA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:29",
+     "salida": "10:39",
+     "visitante": "GARCIA NARRO, ASTRID CAROLINA",
+     "entidad": "",
+     "motivo": "ENTREGA DE DOCUMENTOS",
+     "tipo": "Normal",
+     "anfitrion": "CALAMBROGIO CORREA DE BALMACEDA, GIULIANA"
+    },
+    {
+     "fecha": "2026-12-18",
+     "hora": "09:43",
+     "salida": "10:43",
+     "visitante": "ABASOLO ADRIANZEN, JORGE RAMON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:52",
+     "salida": "17:01",
+     "visitante": "VARGAS PIZARRO, OMAR MOISES",
+     "entidad": "ENTIDAD PÚBLICA - MIGRACIONES OSEMPE PERU",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:52",
+     "salida": "17:01",
+     "visitante": "POZO FERRO , SONIA LEONOR",
+     "entidad": "MIGRACIONES",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:52",
+     "salida": "17:01",
+     "visitante": "QUIÑON TOLENTINO, LUIS JOSE",
+     "entidad": "MIGRACIONES",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:29",
+     "salida": "17:01",
+     "visitante": "OCHOA HERRERA, ERIK RONAL",
+     "entidad": "SINDICATO DE MIGRACIONES",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:28",
+     "salida": "17:01",
+     "visitante": "CORDOVA ALTAMIRANO, ANALI KATHERINE",
+     "entidad": "MIGRACIONES",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:28",
+     "salida": "17:01",
+     "visitante": "BRAVO VENANCIO, GRENTZ EMIL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:26",
+     "salida": "17:01",
+     "visitante": "RONDON BERECHE, KATHERINE ROCIO",
+     "entidad": "SINDICATO DE MIGRACIONES",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "16:26",
+     "salida": "17:01",
+     "visitante": "QUINTANA VELA, EDWAR",
+     "entidad": "MIGRACIONES",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "15:26",
+     "salida": "16:25",
+     "visitante": "PASTOR PORTOCARRERO, JOVAN ENRIQUE",
+     "entidad": "SPGL SOCC. PERUANA DE GAS LICUADO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "15:18",
+     "salida": "16:48",
+     "visitante": "MESIA MANRIQUE, JORGE WASHINGTON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "15:06",
+     "salida": "16:25",
+     "visitante": "CHAVEZ DURAN, ENRIQUE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "14:30",
+     "salida": "15:43",
+     "visitante": "RUIZ LECAROS, LUIS FERNANDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "12:32",
+     "salida": "13:13",
+     "visitante": "BECERRA SALAS, TELMO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PEREZ DEL SOLAR SALERNO, SYLVIA LOURDES"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:40",
+     "salida": "12:01",
+     "visitante": "CHAGRAY NICHO, LUIS",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE CHILCA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:14",
+     "salida": "11:53",
+     "visitante": "USQUIANO MALDONADO, CESAR ANDRE",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "10:26",
+     "salida": "11:08",
+     "visitante": "SANZ PARRA, VICTOR RAUL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "10:25",
+     "salida": "11:08",
+     "visitante": "NOGUERA ZAVALA, FEDERICO DOMINGO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "10:25",
+     "salida": "11:08",
+     "visitante": "MORALES CIUDAD, FREDDY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    },
+    {
+     "fecha": "2026-12-16",
+     "hora": "16:02",
+     "salida": "17:02",
+     "visitante": "PUMA LLAMOCCA, NICANOR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+    },
+    {
+     "fecha": "2026-12-16",
+     "hora": "16:02",
+     "salida": "17:02",
+     "visitante": "MILLAN JURADO , EDITH ZARAGOSA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+    },
+    {
+     "fecha": "2026-12-16",
+     "hora": "14:44",
+     "salida": "15:35",
+     "visitante": "ZEVALLOS VALLADOLID, JULIO GASTON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+    },
+    {
+     "fecha": "2026-12-16",
+     "hora": "14:44",
+     "salida": "15:35",
+     "visitante": "ZEVALLOS RAMOS , GERSON GUSTAVO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "15:49",
+     "salida": "17:06",
+     "visitante": "KARADZA MEDRANO, MARITZA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "DIAZ AQUINO, MOISES ILDEFONSO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "15:09",
+     "salida": "16:25",
+     "visitante": "ROSALES VALENCIA, JUAN CARLOS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "KRKLEC TORRES, FRANK"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Zeballos Aponte, Jorge Arturo",
    "sigla": "RP",
    "total": 222,
@@ -50673,523 +51194,545 @@
    ]
   },
   {
-   "camara": "D",
-   "nombre": "Krklec Torres, Frank",
-   "sigla": "RP",
-   "total": 218,
-   "al_congresista": 152,
-   "dias": 44,
+   "camara": "S",
+   "nombre": "Andrés Luján, Serafín",
+   "sigla": "JP",
+   "total": 217,
+   "al_congresista": 36,
+   "dias": 41,
    "por_mes": {
-    "2026-08": 26,
-    "2026-09": 83,
-    "2026-10": 69,
-    "2026-11": 3,
-    "2026-12": 37
+    "2026-10": 110,
+    "2026-11": 36,
+    "2026-12": 71
    },
    "top_entidades": [
     [
-     "MIGRACIONES",
+     "CONADEP",
      5
     ],
     [
-     "MUNICIPALIDAD DE LIMA",
-     5
-    ],
-    [
-     "SINDICATO DE MIGRACIONES",
-     4
-    ],
-    [
-     "MACROSUR",
+     "GOBIERNO REGIONAL DE JUNIN",
      3
     ],
     [
-     "CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERU",
+     "GOBIERNO REGIONAL DE HUANUCO",
      3
     ],
     [
-     "SOCIEDAD NACIONAL DE PESQUERIA",
+     "COMITE DE AUTODEFENSA DEL VRAEM",
      3
     ],
     [
-     "ENTIDAD PÚBLICA - SOCIEDAD DE MINERIA PETROLEO Y ENERGIA",
+     "COOPERTIVA ALTO MANTARO - JUNIN",
+     3
+    ],
+    [
+     "MUNICIPALIDAD DISTRITAL DE APARICIO-POMARES-YAROWILCA",
+     3
+    ],
+    [
+     "SINDICATO DE LA CONTRALORIA GENERAL DE LA REPUBLICA",
      2
     ],
     [
-     "CECOMSAP",
+     "MUNICIPALIDAD DE PAICO - SUCRE - AYACUCHO",
      2
     ]
    ],
    "top_tipos": [
     [
      "Normal",
-     218
+     195
+    ],
+    [
+     "Eventos y ceremonias",
+     22
     ]
    ],
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     110
-    ],
-    [
-     "Otros",
-     47
+     144
     ],
     [
      "Sector público",
-     27
+     30
     ],
     [
-     "Gremio o sindicato",
-     20
+     "Otros",
+     26
     ],
     [
      "Sociedad civil",
-     12
+     13
+    ],
+    [
+     "Gremio o sindicato",
+     3
     ],
     [
      "Empresa",
-     2
+     1
     ]
    ],
    "empresas": [
     [
-     "CORPO SAC",
-     1
-    ],
-    [
-     "MCR IMPORT S.A.C",
+     "ESLIMP CALLAO S.A.",
      1
     ]
    ],
    "proveedores_congreso": [],
    "frecuentes": [
     {
-     "visitante": "COSQUILLO FABIÁN, TEÓFILO VALENTÍN",
-     "visitas": 5,
-     "entidad": "MUNICIPALIDAD DE LIMA",
-     "ultima": "2026-10-21"
+     "visitante": "RIVERA TORRES, MARCO",
+     "visitas": 8,
+     "entidad": "",
+     "ultima": "2026-12-22"
     },
     {
-     "visitante": "OSORIO BAZAN , JOSE RAMON",
+     "visitante": "ADRIAZOLA CESPEDES, EDGARDO HERNALDO",
+     "visitas": 8,
+     "entidad": "",
+     "ultima": "2026-11-27"
+    },
+    {
+     "visitante": "FALCONI ALVARADO, HUGO MARTIN",
+     "visitas": 5,
+     "entidad": "CONADEP",
+     "ultima": "2026-11-24"
+    },
+    {
+     "visitante": "ADRIANO PASCUAL, JOSELYN",
      "visitas": 4,
      "entidad": "",
-     "ultima": "2026-12-23"
+     "ultima": "2026-12-04"
     },
     {
-     "visitante": "ROMERO VELEZMORO, LUIS ALBERTO",
+     "visitante": "COLOS RODRIGUEZ , JORGE LUIS",
+     "visitas": 4,
+     "entidad": "",
+     "ultima": "2026-11-30"
+    },
+    {
+     "visitante": "ROJAS RIVAS , CIRO AUGUSTO",
      "visitas": 3,
      "entidad": "",
-     "ultima": "2026-12-28"
+     "ultima": "2026-12-30"
     },
     {
-     "visitante": "ANDRADE POBLETE, PEDRO",
+     "visitante": "PARDO HIDALGO, JESUS",
      "visitas": 3,
-     "entidad": "CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERU",
-     "ultima": "2026-10-12"
+     "entidad": "GOBIERNO REGIONAL DE HUANUCO",
+     "ultima": "2026-12-10"
+    },
+    {
+     "visitante": "HIDALGO QUEZADA , CAMILO OSWALDO",
+     "visitas": 3,
+     "entidad": "COOPERTIVA ALTO MANTARO - JUNIN",
+     "ultima": "2026-12-03"
     }
    ],
    "fuera_de_horario": 0,
    "ultimas": [
     {
-     "fecha": "2026-12-28",
-     "hora": "15:52",
-     "salida": "16:39",
-     "visitante": "RAGGIO GUERRA, WALTER",
+     "fecha": "2026-12-30",
+     "hora": "14:59",
+     "salida": "15:35",
+     "visitante": "ROJAS RIVAS , CIRO AUGUSTO",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
+     "anfitrion": "OCHOA CARDENAS, JHONY"
     },
     {
-     "fecha": "2026-12-28",
-     "hora": "15:52",
-     "salida": "16:39",
-     "visitante": "MARANGUNICH RACHUMI, JULISSA MARIA",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "15:46",
-     "salida": "16:05",
-     "visitante": "CABANILLAS ROJAS DE CABANILLAS, ZOILA",
-     "entidad": "SI",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "15:45",
-     "salida": "16:05",
-     "visitante": "PACHAS GALLARDO, FLOYD EDSON",
+     "fecha": "2026-12-30",
+     "hora": "14:53",
+     "salida": "15:54",
+     "visitante": "ANDRES PEREZ, MANNY PRETTY",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
     },
     {
-     "fecha": "2026-12-28",
-     "hora": "15:11",
-     "salida": "15:38",
-     "visitante": "ROMERO VELEZMORO, LUIS ALBERTO",
+     "fecha": "2026-12-30",
+     "hora": "10:23",
+     "salida": "12:00",
+     "visitante": "JARA CASTAÑEDA, ASTRID",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
+     "anfitrion": "BOCANEGRA LORO, JOSE ABEL"
     },
     {
-     "fecha": "2026-12-28",
-     "hora": "14:58",
-     "salida": "15:38",
-     "visitante": "VASQUEZ NEGREIROS, MARTIN CONRADO",
+     "fecha": "2026-12-29",
+     "hora": "16:37",
+     "salida": "17:07",
+     "visitante": "ANDRES PEREZ, MANNY PRETTY",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
+     "anfitrion": "OCHOA CARDENAS, JHONY"
     },
     {
-     "fecha": "2026-12-23",
-     "hora": "11:56",
-     "salida": "12:07",
-     "visitante": "BERTOLA VALDIVIA, KAREN RAQUEL",
-     "entidad": "ENTIDAD PRIVADA - CONTRALORIA GENERAL DE LA REPUBLICA",
-     "motivo": "ENTREGA DE DOCUMENTOS",
-     "tipo": "Normal",
-     "anfitrion": "CALAMBROGIO CORREA DE BALMACEDA, GIULIANA"
-    },
-    {
-     "fecha": "2026-12-23",
-     "hora": "11:55",
-     "salida": "12:26",
-     "visitante": "OSORIO BAZAN , JOSE RAMON",
+     "fecha": "2026-12-22",
+     "hora": "15:35",
+     "salida": "17:01",
+     "visitante": "RIVERA TORRES, MARCO",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "CALAMBROGIO CORREA DE BALMACEDA, GIULIANA"
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
     },
     {
      "fecha": "2026-12-21",
-     "hora": "10:29",
-     "salida": "10:39",
-     "visitante": "GARCIA NARRO, ASTRID CAROLINA",
-     "entidad": "",
-     "motivo": "ENTREGA DE DOCUMENTOS",
+     "hora": "15:24",
+     "salida": "16:54",
+     "visitante": "ROMERO ROJAS, ROXANA ELIZABETH",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "CALAMBROGIO CORREA DE BALMACEDA, GIULIANA"
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "12:30",
+     "salida": "17:02",
+     "visitante": "POLINARI SABINO, MARCELO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "10:41",
+     "salida": "11:33",
+     "visitante": "ARGUELLES LOAYZA , FROEVEL CATALINO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "09:38",
+     "salida": "11:05",
+     "visitante": "SANTOS TRINIDAD, WILFREDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "09:36",
+     "salida": "11:05",
+     "visitante": "HUARANGA CLRQUE , MILAGROS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-21",
+     "hora": "09:35",
+     "salida": "11:05",
+     "visitante": "SANTOS BARZOLA, ELVIS WILFREDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
     },
     {
      "fecha": "2026-12-18",
-     "hora": "09:43",
-     "salida": "10:43",
-     "visitante": "ABASOLO ADRIANZEN, JORGE RAMON",
+     "hora": "09:46",
+     "salida": "09:59",
+     "visitante": "GUILLEN CABALLERO, DANIEL",
+     "entidad": "SINDICATO DE LA CONTRALORIA GENERAL DE LA REPUBLICA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TRINIDAD ABARCA, GIANCARLO ORLANDO"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:57",
+     "salida": "15:24",
+     "visitante": "GUILLEN CABALLERO, DANIEL",
+     "entidad": "SINDICATO DE LA CONTRALORIA GENERAL DE LA REPUBLICA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "TRINIDAD ABARCA, GIANCARLO ORLANDO"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:29",
+     "salida": "11:58",
+     "visitante": "DE LA CRUZ CACERES , MICHAEL JACBSON",
+     "entidad": "MUNICIPALIDAD DE PAICO - SUCRE - AYACUCHO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "16:03",
+     "salida": "17:00",
+     "visitante": "NUÑEZ ORTIZ , RENZO MANUEL",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+     "anfitrion": "BOCANEGRA LORO, JOSE ABEL"
     },
     {
-     "fecha": "2026-12-17",
-     "hora": "16:52",
-     "salida": "17:01",
-     "visitante": "VARGAS PIZARRO, OMAR MOISES",
-     "entidad": "ENTIDAD PÚBLICA - MIGRACIONES OSEMPE PERU",
+     "fecha": "2026-12-15",
+     "hora": "16:03",
+     "salida": "17:00",
+     "visitante": "ZAPATA ZOCOLA , PEDRO MIGUEL",
+     "entidad": "S/I",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
+     "anfitrion": "BOCANEGRA LORO, JOSE ABEL"
     },
     {
-     "fecha": "2026-12-17",
-     "hora": "16:52",
-     "salida": "17:01",
-     "visitante": "POZO FERRO , SONIA LEONOR",
-     "entidad": "MIGRACIONES",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "16:52",
-     "salida": "17:01",
-     "visitante": "QUIÑON TOLENTINO, LUIS JOSE",
-     "entidad": "MIGRACIONES",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "16:29",
-     "salida": "17:01",
-     "visitante": "OCHOA HERRERA, ERIK RONAL",
-     "entidad": "SINDICATO DE MIGRACIONES",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "16:28",
-     "salida": "17:01",
-     "visitante": "CORDOVA ALTAMIRANO, ANALI KATHERINE",
-     "entidad": "MIGRACIONES",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "16:28",
-     "salida": "17:01",
-     "visitante": "BRAVO VENANCIO, GRENTZ EMIL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "16:26",
-     "salida": "17:01",
-     "visitante": "RONDON BERECHE, KATHERINE ROCIO",
-     "entidad": "SINDICATO DE MIGRACIONES",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "16:26",
-     "salida": "17:01",
-     "visitante": "QUINTANA VELA, EDWAR",
-     "entidad": "MIGRACIONES",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "15:26",
-     "salida": "16:25",
-     "visitante": "PASTOR PORTOCARRERO, JOVAN ENRIQUE",
-     "entidad": "SPGL SOCC. PERUANA DE GAS LICUADO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "15:18",
-     "salida": "16:48",
-     "visitante": "MESIA MANRIQUE, JORGE WASHINGTON",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "15:06",
-     "salida": "16:25",
-     "visitante": "CHAVEZ DURAN, ENRIQUE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "14:30",
-     "salida": "15:43",
-     "visitante": "RUIZ LECAROS, LUIS FERNANDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "12:32",
-     "salida": "13:13",
-     "visitante": "BECERRA SALAS, TELMO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PEREZ DEL SOLAR SALERNO, SYLVIA LOURDES"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:40",
-     "salida": "12:01",
-     "visitante": "CHAGRAY NICHO, LUIS",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE CHILCA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:14",
-     "salida": "11:53",
-     "visitante": "USQUIANO MALDONADO, CESAR ANDRE",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "10:26",
-     "salida": "11:08",
-     "visitante": "SANZ PARRA, VICTOR RAUL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "10:25",
-     "salida": "11:08",
-     "visitante": "NOGUERA ZAVALA, FEDERICO DOMINGO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "10:25",
-     "salida": "11:08",
-     "visitante": "MORALES CIUDAD, FREDDY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "16:02",
-     "salida": "17:02",
-     "visitante": "PUMA LLAMOCCA, NICANOR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "16:02",
-     "salida": "17:02",
-     "visitante": "MILLAN JURADO , EDITH ZARAGOSA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "14:44",
-     "salida": "15:35",
-     "visitante": "ZEVALLOS VALLADOLID, JULIO GASTON",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "14:44",
-     "salida": "15:35",
-     "visitante": "ZEVALLOS RAMOS , GERSON GUSTAVO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
-    },
-    {
-     "fecha": "2026-12-14",
-     "hora": "15:49",
+     "fecha": "2026-12-11",
+     "hora": "14:32",
      "salida": "17:06",
-     "visitante": "KARADZA MEDRANO, MARITZA",
+     "visitante": "CABIA MINAYA, MAGLORIO",
+     "entidad": "SE",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "12:43",
+     "salida": "14:02",
+     "visitante": "MAZA TARAZONA, HERBERT EDUARDO",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "DIAZ AQUINO, MOISES ILDEFONSO"
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
     },
     {
-     "fecha": "2026-12-14",
-     "hora": "15:09",
-     "salida": "16:25",
-     "visitante": "ROSALES VALENCIA, JUAN CARLOS",
+     "fecha": "2026-12-11",
+     "hora": "12:42",
+     "salida": "14:02",
+     "visitante": "CABRERA GUTIERREZ, AURELIO",
      "entidad": "",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "KRKLEC TORRES, FRANK"
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
     },
     {
-     "fecha": "2026-12-14",
-     "hora": "12:29",
-     "salida": "13:02",
-     "visitante": "ROMERO GIORDANO, RODRIGO GIACOMO RAFAEL",
-     "entidad": "ENTIDAD PRIVADA - SOL TV",
+     "fecha": "2026-12-11",
+     "hora": "12:41",
+     "salida": "14:02",
+     "visitante": "GARCIA MELGAREJO, RAUL ALBERTO",
+     "entidad": "CONFEDERACION NACIONALDE MINEROS DEL PERÚ",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "KRIETE URRUCHI, KAROLINA KIRA"
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
     },
     {
-     "fecha": "2026-12-14",
-     "hora": "11:39",
-     "salida": "11:59",
-     "visitante": "CHAGUA TACO, GRACIELA GUADALUPE",
-     "entidad": "SUPREFECTURA VILLA MARIA DEL TRIUNFO",
+     "fecha": "2026-12-11",
+     "hora": "12:40",
+     "salida": "14:02",
+     "visitante": "CUTIPA QUISPE, LUZ MARINA",
+     "entidad": "CONFEMIN PERU",
      "motivo": "NORMAL",
      "tipo": "Normal",
-     "anfitrion": "HERMOSILLA SALGUERO, KARIN MILAGROS"
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
     },
     {
-     "fecha": "2026-12-04",
-     "hora": "11:47",
-     "salida": "11:54",
-     "visitante": "OSORIO BAZAN , JOSE RAMON",
+     "fecha": "2026-12-11",
+     "hora": "12:39",
+     "salida": "14:02",
+     "visitante": "BURGOS ABANTO, JORGE JUSTINIANO",
+     "entidad": "ASOC.DE MINEROS PUERTO INCA",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:09",
+     "salida": "19:26",
+     "visitante": "OLIVARES FLORES, GLADYS",
      "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "CALAMBROGIO CORREA DE BALMACEDA, GIULIANA"
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
     },
     {
-     "fecha": "2026-11-05",
-     "hora": "15:12",
-     "salida": "16:34",
-     "visitante": "REY HERNANDEZ DE AGÜERO, JOAQUIN",
-     "entidad": "CONTRAPORTADORA DE GAS DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+     "fecha": "2026-12-10",
+     "hora": "18:09",
+     "salida": "19:26",
+     "visitante": "MEJIA ANTON, MANUEL",
+     "entidad": "GOBIERNO REGIONAL DE PIURA",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
     },
     {
-     "fecha": "2026-11-05",
-     "hora": "15:11",
-     "salida": "16:34",
-     "visitante": "MARTINEZ STOLZEMBACH, ENRIQUE CARLOS",
+     "fecha": "2026-12-10",
+     "hora": "18:08",
+     "salida": "19:26",
+     "visitante": "FEBRES PARDO, JHON",
      "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
     },
     {
-     "fecha": "2026-11-05",
-     "hora": "15:03",
-     "salida": "16:34",
-     "visitante": "SILVA CEPERO, TANIA INES",
-     "entidad": "TGP TRANSPORTADORA DE GAS DEL PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "DEUSTUA CARAVEDO, FERNANDO RICARDO"
+     "fecha": "2026-12-10",
+     "hora": "18:07",
+     "salida": "19:26",
+     "visitante": "ZEA MALLEA, WALTER ROLANDO",
+     "entidad": "GOB. REGIONAL DE PUNO",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:05",
+     "salida": "19:26",
+     "visitante": "CORDOVA ZEBALLOS , AMADEO",
+     "entidad": "GORE APURIMAC",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:04",
+     "salida": "19:26",
+     "visitante": "PARDOO YABAR, KAREN",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:04",
+     "salida": "19:26",
+     "visitante": "BELTRAN BRAÑEZ, LILY NANCY",
+     "entidad": "GOBIERNO REGIONAL DE JUNIN",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:04",
+     "salida": "19:26",
+     "visitante": "GIRON YARLEQUE, JULIO CESAR",
+     "entidad": "GOBIERNO REGIONAL DE PIURA",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:04",
+     "salida": "19:26",
+     "visitante": "DOMINGUEZ RIVERA, EDGAR",
+     "entidad": "GORE APURIMAC",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:03",
+     "salida": "19:26",
+     "visitante": "BENITES BARRETO, ESTHER CECILIA",
+     "entidad": "GORE JUNIN",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:02",
+     "salida": "19:26",
+     "visitante": "BARRERA FLORES, JESUS ARMANDO",
+     "entidad": "GOBIERNO REGIONAL DE JUNIN",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:02",
+     "salida": "19:26",
+     "visitante": "SANCHEZ LLANOS, ERIK",
+     "entidad": "SIN INTI",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:02",
+     "salida": "19:26",
+     "visitante": "RAMIREZ PASTOR, DELMIR",
+     "entidad": "GORE APURIMAC SINDICATO",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:01",
+     "salida": "19:26",
+     "visitante": "DE LA CRUZ MAZZINI, GIANNINA",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:00",
+     "salida": "19:26",
+     "visitante": "GOMEZ SHAPIAMA, GILBERTO",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "18:00",
+     "salida": "19:26",
+     "visitante": "VELIZ SOCLUPE, MANUEL AGUSTO",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "17:59",
+     "salida": "19:26",
+     "visitante": "LOYOLA VICTORIO, FELIPE",
+     "entidad": "",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "17:58",
+     "salida": "19:26",
+     "visitante": "PARDO HIDALGO, JESUS",
+     "entidad": "GOBIERNO REGIONAL DE HUANUCO",
+     "motivo": "INVITADO A EVENTO",
+     "tipo": "Eventos y Ceremonias",
+     "anfitrion": "ANDRES LUJAN, SERAFIN"
     }
    ]
   },
@@ -51711,549 +52254,6 @@
    ]
   },
   {
-   "camara": "S",
-   "nombre": "Andrés Luján, Serafín",
-   "sigla": "JP",
-   "total": 214,
-   "al_congresista": 35,
-   "dias": 40,
-   "por_mes": {
-    "2026-10": 110,
-    "2026-11": 36,
-    "2026-12": 68
-   },
-   "top_entidades": [
-    [
-     "CONADEP",
-     5
-    ],
-    [
-     "GOBIERNO REGIONAL DE JUNIN",
-     3
-    ],
-    [
-     "GOBIERNO REGIONAL DE HUANUCO",
-     3
-    ],
-    [
-     "COMITE DE AUTODEFENSA DEL VRAEM",
-     3
-    ],
-    [
-     "COOPERTIVA ALTO MANTARO - JUNIN",
-     3
-    ],
-    [
-     "MUNICIPALIDAD DISTRITAL DE APARICIO-POMARES-YAROWILCA",
-     3
-    ],
-    [
-     "SINDICATO DE LA CONTRALORIA GENERAL DE LA REPUBLICA",
-     2
-    ],
-    [
-     "MUNICIPALIDAD DE PAICO - SUCRE - AYACUCHO",
-     2
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     192
-    ],
-    [
-     "Eventos y ceremonias",
-     22
-    ]
-   ],
-   "por_tipo_entidad": [
-    [
-     "Sin entidad / particular",
-     141
-    ],
-    [
-     "Sector público",
-     30
-    ],
-    [
-     "Otros",
-     26
-    ],
-    [
-     "Sociedad civil",
-     13
-    ],
-    [
-     "Gremio o sindicato",
-     3
-    ],
-    [
-     "Empresa",
-     1
-    ]
-   ],
-   "empresas": [
-    [
-     "ESLIMP CALLAO S.A.",
-     1
-    ]
-   ],
-   "proveedores_congreso": [],
-   "frecuentes": [
-    {
-     "visitante": "RIVERA TORRES, MARCO",
-     "visitas": 8,
-     "entidad": "",
-     "ultima": "2026-12-22"
-    },
-    {
-     "visitante": "ADRIAZOLA CESPEDES, EDGARDO HERNALDO",
-     "visitas": 8,
-     "entidad": "",
-     "ultima": "2026-11-27"
-    },
-    {
-     "visitante": "FALCONI ALVARADO, HUGO MARTIN",
-     "visitas": 5,
-     "entidad": "CONADEP",
-     "ultima": "2026-11-24"
-    },
-    {
-     "visitante": "ADRIANO PASCUAL, JOSELYN",
-     "visitas": 4,
-     "entidad": "",
-     "ultima": "2026-12-04"
-    },
-    {
-     "visitante": "COLOS RODRIGUEZ , JORGE LUIS",
-     "visitas": 4,
-     "entidad": "",
-     "ultima": "2026-11-30"
-    },
-    {
-     "visitante": "PARDO HIDALGO, JESUS",
-     "visitas": 3,
-     "entidad": "GOBIERNO REGIONAL DE HUANUCO",
-     "ultima": "2026-12-10"
-    },
-    {
-     "visitante": "HIDALGO QUEZADA , CAMILO OSWALDO",
-     "visitas": 3,
-     "entidad": "COOPERTIVA ALTO MANTARO - JUNIN",
-     "ultima": "2026-12-03"
-    },
-    {
-     "visitante": "DIONISIO SALIS, MILHER GUSTAVO",
-     "visitas": 3,
-     "entidad": "MUNICIPALIDAD DISTRITAL DE APARICIO-POMARES-YAROWILCA",
-     "ultima": "2026-11-19"
-    }
-   ],
-   "fuera_de_horario": 0,
-   "ultimas": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "16:37",
-     "salida": "17:07",
-     "visitante": "ANDRES PEREZ, MANNY PRETTY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "OCHOA CARDENAS, JHONY"
-    },
-    {
-     "fecha": "2026-12-22",
-     "hora": "15:35",
-     "salida": "17:01",
-     "visitante": "RIVERA TORRES, MARCO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "15:24",
-     "salida": "16:54",
-     "visitante": "ROMERO ROJAS, ROXANA ELIZABETH",
-     "entidad": "SIN INSTITUCION",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "12:30",
-     "salida": "17:02",
-     "visitante": "POLINARI SABINO, MARCELO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "10:41",
-     "salida": "11:33",
-     "visitante": "ARGUELLES LOAYZA , FROEVEL CATALINO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "09:38",
-     "salida": "11:05",
-     "visitante": "SANTOS TRINIDAD, WILFREDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "09:36",
-     "salida": "11:05",
-     "visitante": "HUARANGA CLRQUE , MILAGROS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-21",
-     "hora": "09:35",
-     "salida": "11:05",
-     "visitante": "SANTOS BARZOLA, ELVIS WILFREDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "09:46",
-     "salida": "09:59",
-     "visitante": "GUILLEN CABALLERO, DANIEL",
-     "entidad": "SINDICATO DE LA CONTRALORIA GENERAL DE LA REPUBLICA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TRINIDAD ABARCA, GIANCARLO ORLANDO"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:57",
-     "salida": "15:24",
-     "visitante": "GUILLEN CABALLERO, DANIEL",
-     "entidad": "SINDICATO DE LA CONTRALORIA GENERAL DE LA REPUBLICA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "TRINIDAD ABARCA, GIANCARLO ORLANDO"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:29",
-     "salida": "11:58",
-     "visitante": "DE LA CRUZ CACERES , MICHAEL JACBSON",
-     "entidad": "MUNICIPALIDAD DE PAICO - SUCRE - AYACUCHO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "16:03",
-     "salida": "17:00",
-     "visitante": "NUÑEZ ORTIZ , RENZO MANUEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BOCANEGRA LORO, JOSE ABEL"
-    },
-    {
-     "fecha": "2026-12-15",
-     "hora": "16:03",
-     "salida": "17:00",
-     "visitante": "ZAPATA ZOCOLA , PEDRO MIGUEL",
-     "entidad": "S/I",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "BOCANEGRA LORO, JOSE ABEL"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "14:32",
-     "salida": "17:06",
-     "visitante": "CABIA MINAYA, MAGLORIO",
-     "entidad": "SE",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "12:43",
-     "salida": "14:02",
-     "visitante": "MAZA TARAZONA, HERBERT EDUARDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "12:42",
-     "salida": "14:02",
-     "visitante": "CABRERA GUTIERREZ, AURELIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "12:41",
-     "salida": "14:02",
-     "visitante": "GARCIA MELGAREJO, RAUL ALBERTO",
-     "entidad": "CONFEDERACION NACIONALDE MINEROS DEL PERÚ",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "12:40",
-     "salida": "14:02",
-     "visitante": "CUTIPA QUISPE, LUZ MARINA",
-     "entidad": "CONFEMIN PERU",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "12:39",
-     "salida": "14:02",
-     "visitante": "BURGOS ABANTO, JORGE JUSTINIANO",
-     "entidad": "ASOC.DE MINEROS PUERTO INCA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SEMINO RUIZ, MIRTHA CLARA MONICA"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:09",
-     "salida": "19:26",
-     "visitante": "OLIVARES FLORES, GLADYS",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:09",
-     "salida": "19:26",
-     "visitante": "MEJIA ANTON, MANUEL",
-     "entidad": "GOBIERNO REGIONAL DE PIURA",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:08",
-     "salida": "19:26",
-     "visitante": "FEBRES PARDO, JHON",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:07",
-     "salida": "19:26",
-     "visitante": "ZEA MALLEA, WALTER ROLANDO",
-     "entidad": "GOB. REGIONAL DE PUNO",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:05",
-     "salida": "19:26",
-     "visitante": "CORDOVA ZEBALLOS , AMADEO",
-     "entidad": "GORE APURIMAC",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:04",
-     "salida": "19:26",
-     "visitante": "PARDOO YABAR, KAREN",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:04",
-     "salida": "19:26",
-     "visitante": "BELTRAN BRAÑEZ, LILY NANCY",
-     "entidad": "GOBIERNO REGIONAL DE JUNIN",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:04",
-     "salida": "19:26",
-     "visitante": "GIRON YARLEQUE, JULIO CESAR",
-     "entidad": "GOBIERNO REGIONAL DE PIURA",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:04",
-     "salida": "19:26",
-     "visitante": "DOMINGUEZ RIVERA, EDGAR",
-     "entidad": "GORE APURIMAC",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:03",
-     "salida": "19:26",
-     "visitante": "BENITES BARRETO, ESTHER CECILIA",
-     "entidad": "GORE JUNIN",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:02",
-     "salida": "19:26",
-     "visitante": "BARRERA FLORES, JESUS ARMANDO",
-     "entidad": "GOBIERNO REGIONAL DE JUNIN",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:02",
-     "salida": "19:26",
-     "visitante": "SANCHEZ LLANOS, ERIK",
-     "entidad": "SIN INTI",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:02",
-     "salida": "19:26",
-     "visitante": "RAMIREZ PASTOR, DELMIR",
-     "entidad": "GORE APURIMAC SINDICATO",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:01",
-     "salida": "19:26",
-     "visitante": "DE LA CRUZ MAZZINI, GIANNINA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:00",
-     "salida": "19:26",
-     "visitante": "GOMEZ SHAPIAMA, GILBERTO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "18:00",
-     "salida": "19:26",
-     "visitante": "VELIZ SOCLUPE, MANUEL AGUSTO",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "17:59",
-     "salida": "19:26",
-     "visitante": "LOYOLA VICTORIO, FELIPE",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "17:58",
-     "salida": "19:26",
-     "visitante": "PARDO HIDALGO, JESUS",
-     "entidad": "GOBIERNO REGIONAL DE HUANUCO",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "17:53",
-     "salida": "19:26",
-     "visitante": "QUISPE TURPO, ROXANA",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "17:49",
-     "salida": "19:26",
-     "visitante": "MACEDO MEJIA, OSCAR",
-     "entidad": "",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "17:47",
-     "salida": "19:26",
-     "visitante": "MEDINA HERMOSILLA, ELIZABETH SARA",
-     "entidad": "SUTEP",
-     "motivo": "INVITADO A EVENTO",
-     "tipo": "Eventos y Ceremonias",
-     "anfitrion": "ANDRES LUJAN, SERAFIN"
-    }
-   ]
-  },
-  {
    "camara": "D",
    "nombre": "Santana Vera, Milagros Karina",
    "sigla": "PBG",
@@ -52348,7 +52348,7 @@
     {
      "fecha": "2026-12-30",
      "hora": "09:41",
-     "salida": "",
+     "salida": "14:46",
      "visitante": "LARIOS LARIOS, DIANA DENSSA",
      "entidad": "",
      "motivo": "NORMAL",
@@ -52358,7 +52358,7 @@
     {
      "fecha": "2026-12-30",
      "hora": "09:00",
-     "salida": "",
+     "salida": "15:55",
      "visitante": "GUEVARA SLEE, LUIS ANTONIO",
      "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
      "motivo": "NORMAL",
@@ -57031,14 +57031,14 @@
    "camara": "S",
    "nombre": "Aguinaga Recuenco, Alejandro Aurelio",
    "sigla": "FP",
-   "total": 192,
+   "total": 194,
    "al_congresista": 158,
-   "dias": 53,
+   "dias": 54,
    "por_mes": {
     "2026-09": 16,
     "2026-10": 85,
     "2026-11": 73,
-    "2026-12": 18
+    "2026-12": 20
    },
    "top_entidades": [
     [
@@ -57077,13 +57077,13 @@
    "top_tipos": [
     [
      "Normal",
-     192
+     194
     ]
    ],
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     120
+     121
     ],
     [
      "Otros",
@@ -57091,7 +57091,7 @@
     ],
     [
      "Sector público",
-     25
+     26
     ],
     [
      "Gremio o sindicato",
@@ -57156,6 +57156,26 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "14:03",
+     "salida": "14:06",
+     "visitante": "MALDONADO RAMIREZ, JAIRO",
+     "entidad": "PODER JUDICIAL",
+     "motivo": "ENTREGA DE DOCUMENTOS",
+     "tipo": "Normal",
+     "anfitrion": "GRADOS GARCIA, MIGUEL ALBERTO"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "12:00",
+     "salida": "14:41",
+     "visitante": "DIAZ VILLANUEVA, GLADYS MARLENY",
+     "entidad": "SIN INSTITUCION",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "GRADOS GARCIA, MIGUEL ALBERTO"
+    },
     {
      "fecha": "2026-12-23",
      "hora": "11:13",
@@ -57535,26 +57555,6 @@
      "motivo": "NORMAL - MESA DE TRABAJO AUTORIDADES ELECTAS Y PERSONAL DEL DEPARTAMENTO DE PUNO - SALA JOSE GALVEZ",
      "tipo": "Normal",
      "anfitrion": "AGUINAGA RECUENCO, ALEJANDRO AURELIO"
-    },
-    {
-     "fecha": "2026-11-30",
-     "hora": "09:46",
-     "salida": "12:39",
-     "visitante": "RAMOS CRUZ, MANUEL ARTURO",
-     "entidad": "SI",
-     "motivo": "NORMAL - MESA DE TRABAJO AUTORIDADES ELECTAS Y PERSONAL DEL DPTO DE PUNO. - SALA JOSE GALVEZ",
-     "tipo": "Normal",
-     "anfitrion": "AGUINAGA RECUENCO, ALEJANDRO AURELIO"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "14:29",
-     "salida": "15:46",
-     "visitante": "SANTA CRUZ DELGADO, HEBER",
-     "entidad": "ENTIDAD PRIVADA - LOCADOR DE SERVICIO",
-     "motivo": "OTROS - SOPORTE TECNICO",
-     "tipo": "Normal",
-     "anfitrion": "MENESES GONZALES, ESTELA ROSEMARI"
     }
    ]
   },
@@ -63364,6 +63364,520 @@
   },
   {
    "camara": "D",
+   "nombre": "Sonco Villanueva, Helard Bladimir",
+   "sigla": "AN",
+   "total": 176,
+   "al_congresista": 174,
+   "dias": 37,
+   "por_mes": {
+    "2026-08": 49,
+    "2026-09": 40,
+    "2026-10": 22,
+    "2026-11": 59,
+    "2026-12": 6
+   },
+   "top_entidades": [
+    [
+     "UNIVERSIDAD NACIONAL DEL ANTIPLANO",
+     4
+    ],
+    [
+     "MUNICIPALIDAD DE PUNO",
+     4
+    ],
+    [
+     "MACROSUR",
+     3
+    ],
+    [
+     "MUNICIPALIDAD DISTRITAL DE AYAPATA - PUNO",
+     2
+    ],
+    [
+     "MUNICIPALIDAD DE CARABAYA PUNO",
+     2
+    ],
+    [
+     "MUNICPALIDAD PROVINCIAL DE AZANGARO",
+     2
+    ],
+    [
+     "MUNICIPIO DE CAMINACA AZANGARO PUNO",
+     2
+    ],
+    [
+     "UNIVERSIDAD DEL ANTIPLANO",
+     2
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     176
+    ]
+   ],
+   "por_tipo_entidad": [
+    [
+     "Sin entidad / particular",
+     110
+    ],
+    [
+     "Sector público",
+     33
+    ],
+    [
+     "Otros",
+     28
+    ],
+    [
+     "Sociedad civil",
+     3
+    ],
+    [
+     "Gremio o sindicato",
+     2
+    ]
+   ],
+   "empresas": [],
+   "proveedores_congreso": [],
+   "frecuentes": [
+    {
+     "visitante": "UGARTE CHAMBI, VICTOR",
+     "visitas": 4,
+     "entidad": "MUNICIPALIDAD DE PUNO",
+     "ultima": "2026-11-24"
+    },
+    {
+     "visitante": "SONCCO QUISPE , HUMBERTO",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-11-24"
+    },
+    {
+     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-11-24"
+    },
+    {
+     "visitante": "ARELLANO OLAECHEA, MADAI",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-09-03"
+    },
+    {
+     "visitante": "SARAVIA QUISPE, OMAR",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-08-19"
+    }
+   ],
+   "fuera_de_horario": 0,
+   "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:32",
+     "salida": "16:37",
+     "visitante": "ROJAS HUAROC, LUIS ANTONIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "13:53",
+     "salida": "14:01",
+     "visitante": "GONZALES QUISPE, GODOFREDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "13:53",
+     "salida": "14:01",
+     "visitante": "JARATA QUISPE, ERMILIO",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE AYAPATA - PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "12:10",
+     "salida": "12:47",
+     "visitante": "GONZALES QUISPE, GODOFREDO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MEDINA COILA, JHONY"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hora": "12:09",
+     "salida": "12:47",
+     "visitante": "JARATA QUISPE, ERMILIO",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE AYAPATA - PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "MEDINA COILA, JHONY"
+    },
+    {
+     "fecha": "2026-12-04",
+     "hora": "07:33",
+     "salida": "08:02",
+     "visitante": "RAMOS ALVAREZ, DULIANO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-30",
+     "hora": "10:23",
+     "salida": "10:59",
+     "visitante": "YUCRA MENDOZA, FREDEMO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-30",
+     "hora": "10:23",
+     "salida": "10:59",
+     "visitante": "YUCRA MENDOZA, CARMELO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "12:58",
+     "salida": "13:53",
+     "visitante": "SARMIENTO MAMANI, VILMA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "12:37",
+     "salida": "13:09",
+     "visitante": "SALAS AVILA, JOSE JAVIER",
+     "entidad": "ESCUELA DE FOLKLOR JOSE MARIA ARGUEDAS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-27",
+     "hora": "12:37",
+     "salida": "13:09",
+     "visitante": "SALAS AVILA, DANTE ATILIO",
+     "entidad": "UNIVERSIDAD NACIONAL DEL ANTIPLANO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "13:37",
+     "salida": "14:25",
+     "visitante": "CANAZA CAÑAZACA, RUDY",
+     "entidad": "MUNICIPALIDAD DISTRITAL SAN PEDRO PUTINA PUNCO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "13:37",
+     "salida": "15:46",
+     "visitante": "UGARTE CHAMBI, VICTOR",
+     "entidad": "MUNICIPALIDAD DE PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "13:36",
+     "salida": "15:46",
+     "visitante": "HUAYHUA APAZA, ROGELIO",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE SAN JUAN DEL ORO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "13:36",
+     "salida": "15:46",
+     "visitante": "CALIZAYA QUISPE, PEDRO",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE QUIACA - PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "13:35",
+     "salida": "14:25",
+     "visitante": "CACERES CALCINA , CLEVER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "10:44",
+     "salida": "11:03",
+     "visitante": "SONCCO QUISPE , HUMBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-24",
+     "hora": "10:44",
+     "salida": "11:03",
+     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "12:51",
+     "salida": "13:45",
+     "visitante": "SONCCO QUISPE , HUMBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "12:50",
+     "salida": "13:45",
+     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "11:21",
+     "salida": "11:47",
+     "visitante": "MIRAMIRA GALINDO, ALEXIS",
+     "entidad": "MUNICIPALIDAD DE DESAGUADERO PROV. DE CHUCUITO PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "09:45",
+     "salida": "17:06",
+     "visitante": "ITO APAZA, DEYVID RUFINO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "09:43",
+     "salida": "17:06",
+     "visitante": "CALSIN CALSIN, ODON GUILLERMO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "09:33",
+     "salida": "11:36",
+     "visitante": "MAMANI BARRIGA, REY EDERSON",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "09:32",
+     "salida": "11:06",
+     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "09:30",
+     "salida": "11:06",
+     "visitante": "SONCCO QUISPE , HUMBERTO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-20",
+     "hora": "12:09",
+     "salida": "12:42",
+     "visitante": "PAREDES UGARTE , WILBER",
+     "entidad": "UNIVERSIDAD DEL ALTIPLANO PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-20",
+     "hora": "11:15",
+     "salida": "12:44",
+     "visitante": "SANTAMARIA TIPO, CHANIEL ISAIAS",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "16:47",
+     "salida": "17:08",
+     "visitante": "APAZA ORTEGA, ROGELIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "16:47",
+     "salida": "17:08",
+     "visitante": "RAMOS CACERES, JOB ANTONIO ELIEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "16:46",
+     "salida": "17:08",
+     "visitante": "UGARTE CHAMBI, VICTOR",
+     "entidad": "MUNICIPALIDAD DE PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "16:46",
+     "salida": "17:08",
+     "visitante": "RODRIGUEZ RAMOS, AUGUSTO",
+     "entidad": "MUNICIPALIDAD DISTRITAL DE ATE",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "12:15",
+     "salida": "14:43",
+     "visitante": "APAZA ORTEGA, ROGELIO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "12:09",
+     "salida": "14:43",
+     "visitante": "RAMOS CACERES, JOB ANTONIO ELIEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "12:08",
+     "salida": "14:43",
+     "visitante": "UGARTE CHAMBI, VICTOR",
+     "entidad": "MUNICIPALIDAD DE PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "10:06",
+     "salida": "16:54",
+     "visitante": "ARRATIA CHAMBI, ADOLFO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "10:05",
+     "salida": "16:54",
+     "visitante": "CHURA QUISPE, FREDY",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "08:51",
+     "salida": "09:31",
+     "visitante": "AÑACATA QUISPE, ROSENDA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-19",
+     "hora": "08:50",
+     "salida": "09:31",
+     "visitante": "Llanque MAQUERA, OSCAR ELOY",
+     "entidad": "S.I",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "16:32",
+     "salida": "17:51",
+     "visitante": "UGARTE CHAMBI, VICTOR",
+     "entidad": "MUNICIPALIDAD DE PUNO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Holguin Aguirre, James Arturo",
    "sigla": "JP",
    "total": 175,
@@ -63849,520 +64363,6 @@
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "HOLGUIN AGUIRRE, JAMES ARTURO"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Sonco Villanueva, Helard Bladimir",
-   "sigla": "AN",
-   "total": 175,
-   "al_congresista": 173,
-   "dias": 36,
-   "por_mes": {
-    "2026-08": 49,
-    "2026-09": 40,
-    "2026-10": 22,
-    "2026-11": 59,
-    "2026-12": 5
-   },
-   "top_entidades": [
-    [
-     "UNIVERSIDAD NACIONAL DEL ANTIPLANO",
-     4
-    ],
-    [
-     "MUNICIPALIDAD DE PUNO",
-     4
-    ],
-    [
-     "MACROSUR",
-     3
-    ],
-    [
-     "MUNICIPALIDAD DISTRITAL DE AYAPATA - PUNO",
-     2
-    ],
-    [
-     "MUNICIPALIDAD DE CARABAYA PUNO",
-     2
-    ],
-    [
-     "MUNICPALIDAD PROVINCIAL DE AZANGARO",
-     2
-    ],
-    [
-     "MUNICIPIO DE CAMINACA AZANGARO PUNO",
-     2
-    ],
-    [
-     "UNIVERSIDAD DEL ANTIPLANO",
-     2
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     175
-    ]
-   ],
-   "por_tipo_entidad": [
-    [
-     "Sin entidad / particular",
-     109
-    ],
-    [
-     "Sector público",
-     33
-    ],
-    [
-     "Otros",
-     28
-    ],
-    [
-     "Sociedad civil",
-     3
-    ],
-    [
-     "Gremio o sindicato",
-     2
-    ]
-   ],
-   "empresas": [],
-   "proveedores_congreso": [],
-   "frecuentes": [
-    {
-     "visitante": "UGARTE CHAMBI, VICTOR",
-     "visitas": 4,
-     "entidad": "MUNICIPALIDAD DE PUNO",
-     "ultima": "2026-11-24"
-    },
-    {
-     "visitante": "SONCCO QUISPE , HUMBERTO",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-11-24"
-    },
-    {
-     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-11-24"
-    },
-    {
-     "visitante": "ARELLANO OLAECHEA, MADAI",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-09-03"
-    },
-    {
-     "visitante": "SARAVIA QUISPE, OMAR",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-08-19"
-    }
-   ],
-   "fuera_de_horario": 0,
-   "ultimas": [
-    {
-     "fecha": "2026-12-10",
-     "hora": "13:53",
-     "salida": "14:01",
-     "visitante": "GONZALES QUISPE, GODOFREDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "13:53",
-     "salida": "14:01",
-     "visitante": "JARATA QUISPE, ERMILIO",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE AYAPATA - PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "12:10",
-     "salida": "12:47",
-     "visitante": "GONZALES QUISPE, GODOFREDO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MEDINA COILA, JHONY"
-    },
-    {
-     "fecha": "2026-12-10",
-     "hora": "12:09",
-     "salida": "12:47",
-     "visitante": "JARATA QUISPE, ERMILIO",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE AYAPATA - PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "MEDINA COILA, JHONY"
-    },
-    {
-     "fecha": "2026-12-04",
-     "hora": "07:33",
-     "salida": "08:02",
-     "visitante": "RAMOS ALVAREZ, DULIANO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-30",
-     "hora": "10:23",
-     "salida": "10:59",
-     "visitante": "YUCRA MENDOZA, FREDEMO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-30",
-     "hora": "10:23",
-     "salida": "10:59",
-     "visitante": "YUCRA MENDOZA, CARMELO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:58",
-     "salida": "13:53",
-     "visitante": "SARMIENTO MAMANI, VILMA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:37",
-     "salida": "13:09",
-     "visitante": "SALAS AVILA, JOSE JAVIER",
-     "entidad": "ESCUELA DE FOLKLOR JOSE MARIA ARGUEDAS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-27",
-     "hora": "12:37",
-     "salida": "13:09",
-     "visitante": "SALAS AVILA, DANTE ATILIO",
-     "entidad": "UNIVERSIDAD NACIONAL DEL ANTIPLANO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "13:37",
-     "salida": "14:25",
-     "visitante": "CANAZA CAÑAZACA, RUDY",
-     "entidad": "MUNICIPALIDAD DISTRITAL SAN PEDRO PUTINA PUNCO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "13:37",
-     "salida": "15:46",
-     "visitante": "UGARTE CHAMBI, VICTOR",
-     "entidad": "MUNICIPALIDAD DE PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "13:36",
-     "salida": "15:46",
-     "visitante": "HUAYHUA APAZA, ROGELIO",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE SAN JUAN DEL ORO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "13:36",
-     "salida": "15:46",
-     "visitante": "CALIZAYA QUISPE, PEDRO",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE QUIACA - PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "13:35",
-     "salida": "14:25",
-     "visitante": "CACERES CALCINA , CLEVER",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "10:44",
-     "salida": "11:03",
-     "visitante": "SONCCO QUISPE , HUMBERTO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-24",
-     "hora": "10:44",
-     "salida": "11:03",
-     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "12:51",
-     "salida": "13:45",
-     "visitante": "SONCCO QUISPE , HUMBERTO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "12:50",
-     "salida": "13:45",
-     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "11:21",
-     "salida": "11:47",
-     "visitante": "MIRAMIRA GALINDO, ALEXIS",
-     "entidad": "MUNICIPALIDAD DE DESAGUADERO PROV. DE CHUCUITO PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "09:45",
-     "salida": "17:06",
-     "visitante": "ITO APAZA, DEYVID RUFINO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "09:43",
-     "salida": "17:06",
-     "visitante": "CALSIN CALSIN, ODON GUILLERMO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "09:33",
-     "salida": "11:36",
-     "visitante": "MAMANI BARRIGA, REY EDERSON",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "09:32",
-     "salida": "11:06",
-     "visitante": "CAYTE CONDORI, JAVIER IGNACIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "09:30",
-     "salida": "11:06",
-     "visitante": "SONCCO QUISPE , HUMBERTO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "12:09",
-     "salida": "12:42",
-     "visitante": "PAREDES UGARTE , WILBER",
-     "entidad": "UNIVERSIDAD DEL ALTIPLANO PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "11:15",
-     "salida": "12:44",
-     "visitante": "SANTAMARIA TIPO, CHANIEL ISAIAS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "16:47",
-     "salida": "17:08",
-     "visitante": "APAZA ORTEGA, ROGELIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "16:47",
-     "salida": "17:08",
-     "visitante": "RAMOS CACERES, JOB ANTONIO ELIEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "16:46",
-     "salida": "17:08",
-     "visitante": "UGARTE CHAMBI, VICTOR",
-     "entidad": "MUNICIPALIDAD DE PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "16:46",
-     "salida": "17:08",
-     "visitante": "RODRIGUEZ RAMOS, AUGUSTO",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE ATE",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "12:15",
-     "salida": "14:43",
-     "visitante": "APAZA ORTEGA, ROGELIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "12:09",
-     "salida": "14:43",
-     "visitante": "RAMOS CACERES, JOB ANTONIO ELIEL",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "12:08",
-     "salida": "14:43",
-     "visitante": "UGARTE CHAMBI, VICTOR",
-     "entidad": "MUNICIPALIDAD DE PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "10:06",
-     "salida": "16:54",
-     "visitante": "ARRATIA CHAMBI, ADOLFO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "10:05",
-     "salida": "16:54",
-     "visitante": "CHURA QUISPE, FREDY",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "08:51",
-     "salida": "09:31",
-     "visitante": "AÑACATA QUISPE, ROSENDA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-19",
-     "hora": "08:50",
-     "salida": "09:31",
-     "visitante": "Llanque MAQUERA, OSCAR ELOY",
-     "entidad": "S.I",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "16:32",
-     "salida": "17:51",
-     "visitante": "UGARTE CHAMBI, VICTOR",
-     "entidad": "MUNICIPALIDAD DE PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
-    },
-    {
-     "fecha": "2026-11-17",
-     "hora": "14:29",
-     "salida": "15:10",
-     "visitante": "OSCALLA TUMBILLO, RUBEN VALERIANO",
-     "entidad": "ALCALDE PHARA - SANDIA - PUNO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SONCO VILLANUEVA, HELARD BLADIMIR"
     }
    ]
   },
@@ -70548,14 +70548,14 @@
    "camara": "S",
    "nombre": "Morales Ramírez, Edyson Humberto",
    "sigla": "JP",
-   "total": 140,
+   "total": 141,
    "al_congresista": 38,
-   "dias": 29,
+   "dias": 30,
    "por_mes": {
     "2026-07": 6,
     "2026-10": 50,
     "2026-11": 66,
-    "2026-12": 18
+    "2026-12": 19
    },
    "top_entidades": [
     [
@@ -70594,7 +70594,7 @@
    "top_tipos": [
     [
      "Normal",
-     127
+     128
     ],
     [
      "Eventos y ceremonias",
@@ -70604,7 +70604,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     72
+     73
     ],
     [
      "Otros",
@@ -70647,6 +70647,16 @@
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "11:29",
+     "salida": "11:41",
+     "visitante": "SOLORZANO BERRIOS, HERNAN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "QUISPE BETALLELUZ, INGRIT"
+    },
     {
      "fecha": "2026-12-17",
      "hora": "11:16",
@@ -71033,16 +71043,6 @@
      "salida": "14:20",
      "visitante": "FLORIAN GONZALES, FRANCISCO JAVIER",
      "entidad": "FREDEMAP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "QUISPE BETALLELUZ, INGRIT"
-    },
-    {
-     "fecha": "2026-11-20",
-     "hora": "11:54",
-     "salida": "12:29",
-     "visitante": "FLORES MEJIA, FRANCISCO VICTOR",
-     "entidad": "GOBIERNO REGIONAL DE AYACUCHO",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "QUISPE BETALLELUZ, INGRIT"
@@ -72730,7 +72730,7 @@
     {
      "fecha": "2026-12-30",
      "hora": "09:03",
-     "salida": "",
+     "salida": "12:51",
      "visitante": "MAMANI AYALA , ABDON",
      "entidad": "",
      "motivo": "NORMAL",

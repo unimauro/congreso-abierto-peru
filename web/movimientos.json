@@ -41,8 +41,8 @@
   },
   {
    "mes": "2026-11",
-   "activos": 3596,
-   "masa": 31174045.79
+   "activos": 3608,
+   "masa": 31222775.25
   }
  ],
  "comparaciones": [
@@ -1038,14 +1038,14 @@
    "desde": "2026-10",
    "hasta": "2026-11",
    "activos_desde": 3572,
-   "activos_hasta": 3596,
+   "activos_hasta": 3608,
    "altas": 107,
-   "bajas": 83,
+   "bajas": 71,
    "cambio_dependencia": 31,
    "cambio_cargo": 41,
    "aumento_20pct": 112,
    "masa_desde": 30764223.66,
-   "masa_hasta": 31174045.79,
+   "masa_hasta": 31222775.25,
    "altas_por_cargo": {
     "TECNICO": 30,
     "AUXILIAR": 26,
@@ -1057,8 +1057,8 @@
     "ASESOR": 2
    },
    "bajas_por_cargo": {
-    "AUXILIAR": 24,
-    "TECNICO": 16,
+    "TECNICO": 15,
+    "AUXILIAR": 13,
     "ASESOR PRINCIPAL": 10,
     "COORDINADOR": 9,
     "ASESOR II": 8,
