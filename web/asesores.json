@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-30T23:01:19+00:00",
+  "generado": "2026-12-31T18:18:26+00:00",
   "fuentes": {
    "pte_historico": {
     "nombre": "Portal de Transparencia Estándar — planillas",
@@ -22,15 +22,15 @@
    },
    "designaciones": {
     "nombre": "Diario Oficial El Peruano — designaciones",
-    "desde": "2021-08-11",
-    "hasta": "2026-12-23",
-    "filas": 2976
+    "desde": "2019-08-02",
+    "hasta": "2026-12-31",
+    "filas": 3026
    },
    "contratos_ocds": {
     "nombre": "OECE/SEACE — contrataciones abiertas (OCDS)",
     "desde": "2025-12-29",
-    "hasta": "2026-12-28",
-    "filas": 32836
+    "hasta": "2026-12-29",
+    "filas": 33086
    }
   },
   "nota": "Cruce por nombre completo (sin DNI) con registros oficiales de otras entidades; excluye al Congreso. Pueden existir homónimos: 'ambiguo' marca nombres con señales de más de una persona. Nombres de 3 palabras con apellidos frecuentes requieren una segunda coincidencia (cargo o área). 'otra_planilla_2026' = figura en la planilla de otra entidad desde agosto de 2026. Máximo 12 registros por asesor, lo más reciente primero."

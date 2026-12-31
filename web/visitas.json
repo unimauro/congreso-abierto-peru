@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generado": "2026-12-30",
+  "generado": "2026-12-31",
   "desde": "2026-07-27",
   "fuente": "Registro de visitas del Congreso de la República (wb2server.congreso.gob.pe/regvisitastransparencia)",
   "nota": "Visitas registradas en el ingreso. Se atribuyen a un congresista cuando lo visitan a él o ella o a su despacho (asesores). No se publica el DNI de los visitantes."
  },
  "totales": {
-  "visitas": 100917,
-  "a_despachos": 57151,
+  "visitas": 101045,
+  "a_despachos": 57167,
   "congresistas_con_visitas": 190
  },
  "top_entidades": [
@@ -32,11 +32,11 @@
    94
   ],
   [
-   "SINDICATO SUNAT",
-   80
+   "PNP",
+   81
   ],
   [
-   "PNP",
+   "SINDICATO SUNAT",
    80
   ],
   [
@@ -217,7 +217,7 @@
  "por_tipo_entidad": [
   [
    "Sin entidad / particular",
-   37933
+   37936
   ],
   [
    "Otros",
@@ -225,7 +225,7 @@
   ],
   [
    "Sector público",
-   6682
+   6695
   ],
   [
    "Sociedad civil",
@@ -49659,6 +49659,500 @@
   },
   {
    "camara": "D",
+   "nombre": "Santana Vera, Milagros Karina",
+   "sigla": "PBG",
+   "total": 227,
+   "al_congresista": 196,
+   "dias": 36,
+   "por_mes": {
+    "2026-08": 34,
+    "2026-09": 75,
+    "2026-10": 31,
+    "2026-11": 59,
+    "2026-12": 28
+   },
+   "top_entidades": [
+    [
+     "POLICIA NACIONAL DEL PERU",
+     12
+    ],
+    [
+     "CONFECAS",
+     9
+    ],
+    [
+     "HOSPITAL DE BARRANCA",
+     4
+    ],
+    [
+     "ANA CHANCAY",
+     4
+    ],
+    [
+     "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
+     3
+    ],
+    [
+     "ASOCIACION INCLUIDOS",
+     3
+    ],
+    [
+     "CONASMAPE",
+     3
+    ],
+    [
+     "FENAPTEASP",
+     2
+    ]
+   ],
+   "top_tipos": [
+    [
+     "Normal",
+     209
+    ],
+    [
+     "Eventos y ceremonias",
+     18
+    ]
+   ],
+   "por_tipo_entidad": [
+    [
+     "Sin entidad / particular",
+     92
+    ],
+    [
+     "Otros",
+     75
+    ],
+    [
+     "Sector público",
+     47
+    ],
+    [
+     "Gremio o sindicato",
+     7
+    ],
+    [
+     "Sociedad civil",
+     6
+    ]
+   ],
+   "empresas": [],
+   "proveedores_congreso": [],
+   "frecuentes": [
+    {
+     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
+     "visitas": 4,
+     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
+     "ultima": "2026-12-31"
+    }
+   ],
+   "fuera_de_horario": 0,
+   "ultimas": [
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:29",
+     "salida": "10:46",
+     "visitante": "AGUILAR COLLAO , YOJANI",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:28",
+     "salida": "10:07",
+     "visitante": "MAYHUA RIVERA, ROCIO DE LOS MILAGROS",
+     "entidad": "PNP",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:26",
+     "salida": "10:07",
+     "visitante": "LOPEZ AGUELA, VALERIA DEL CIELO",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:25",
+     "salida": "10:07",
+     "visitante": "QUISPE PINEDO, STEYSI VALERY",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:24",
+     "salida": "10:07",
+     "visitante": "PATIÑO CASAS, LORENA MERCEDES",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:22",
+     "salida": "10:07",
+     "visitante": "PEREZ DELGADO , LEYSI ANABELLA",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:20",
+     "salida": "10:07",
+     "visitante": "CHINCHAY PANTA, JOSE MARTIN",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:17",
+     "salida": "10:07",
+     "visitante": "RENGIFO REYES, JHAROL ADRIAN",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:16",
+     "salida": "10:07",
+     "visitante": "CASTILLO HERRERA, IVAN MIGUEL",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:14",
+     "salida": "10:07",
+     "visitante": "CORDOVA ALMERCO, EDGAR LORENZO",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:13",
+     "salida": "10:07",
+     "visitante": "ANDIA PACORI, YADHIRA NICOLE",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:10",
+     "salida": "10:07",
+     "visitante": "PRINCIPE MEZA, MARI YSABEL",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:09",
+     "salida": "10:07",
+     "visitante": "ESCOBEDO VASQUEZ , LUCIANA GABRIELA",
+     "entidad": "POLICIA NACIONAL DEL PERU",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:07",
+     "salida": "10:07",
+     "visitante": "CHAVEZ DIAZ , ESTHEFANY REBECA",
+     "entidad": "",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:05",
+     "salida": "10:45",
+     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
+     "entidad": "",
+     "motivo": "OTROS - MESA DE TRABAJO",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:41",
+     "salida": "14:46",
+     "visitante": "LARIOS LARIOS, DIANA DENSSA",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "09:00",
+     "salida": "15:55",
+     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
+     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "10:13",
+     "salida": "11:10",
+     "visitante": "JIMENEZ CASTILLO, NESTOR",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:32",
+     "salida": "12:14",
+     "visitante": "CALLA MAMANI, PATRICIA SILVIA",
+     "entidad": "ANUPP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:15",
+     "salida": "12:05",
+     "visitante": "SANCHEZ HAU , GERARDO JAVIER",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:13",
+     "salida": "12:05",
+     "visitante": "LAIZA CUYUBANBA, ITALO",
+     "entidad": "MOVEMOS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:12",
+     "salida": "12:15",
+     "visitante": "PAUCAR SULLCA , SOLEDAD",
+     "entidad": "ANUP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:11",
+     "salida": "12:15",
+     "visitante": "BARDALES TITO, ELIZABETH LUZ",
+     "entidad": "UNUP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "11:10",
+     "salida": "12:15",
+     "visitante": "TUESTA CANAHUALPA, KAREN MILUSKA",
+     "entidad": "ASOCIACION NACIONAL DE UNIVERSIDADES PUBLICAS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "10:29",
+     "salida": "11:24",
+     "visitante": "RIVERA ROJAS , PABLO RUBEN",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "10:28",
+     "salida": "11:24",
+     "visitante": "CAYETANO ISLA , SAUL DOMINGO",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hora": "16:15",
+     "salida": "17:08",
+     "visitante": "NICHO MACHADO, JOSE CARLOS",
+     "entidad": "DIRECCION GENERAL DE GOBIERNO INTERIOR",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hora": "14:40",
+     "salida": "17:03",
+     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
+     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-26",
+     "hora": "18:31",
+     "salida": "19:28",
+     "visitante": "VILLON AZAÑERO, STEVEN GERARD",
+     "entidad": "",
+     "motivo": "OTROS",
+     "tipo": "NORMAL",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-26",
+     "hora": "18:31",
+     "salida": "19:28",
+     "visitante": "PORRAS REYES, BRUNO PHELIPPE",
+     "entidad": "",
+     "motivo": "OTROS",
+     "tipo": "NORMAL",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "15:05",
+     "salida": "15:59",
+     "visitante": "BASURCO CAVERO, ROSA ESPERANZA",
+     "entidad": "FENAPTEASP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "15:05",
+     "salida": "15:59",
+     "visitante": "GUADALUPE ANTIALON, GLORIA YOVANA",
+     "entidad": "PERSONAL DE SALUD DE LAS FUERZAS ARMADAS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "15:04",
+     "salida": "15:59",
+     "visitante": "BRIONES CASTILLO, ZOILA INES",
+     "entidad": "ENTIDAD PRIVADA - FENAPTEASP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "15:04",
+     "salida": "15:59",
+     "visitante": "BALAGUER ARANA, MERCEDES ROSA",
+     "entidad": "FENAPTEASP",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "15:03",
+     "salida": "15:59",
+     "visitante": "YGNACIO CASTAÑEDA, YAJAIRA MELISSA",
+     "entidad": "SECRETARIA DE LA ORGANIZACION DE LA FEDERACION DE ENFERMER",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "10:29",
+     "salida": "12:06",
+     "visitante": "HILARIO OSORIO, OLIVIA MARIA",
+     "entidad": "COLEGIO DE OBSTETRAS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "10:19",
+     "salida": "12:06",
+     "visitante": "DE LA CRUZ ATENCIO, NILA PATRICIA",
+     "entidad": "FEDERACION DE OBSTETRAS DEL MINISTERIO DE SALUD",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
+    {
+     "fecha": "2026-11-25",
+     "hora": "10:18",
+     "salida": "12:06",
+     "visitante": "PEÑA RODRIGUEZ, HAYDEE BEATRIZ",
+     "entidad": "ENTIDAD PÚBLICA - FEDERACION DE OBSTETRAS DEL MINISTERIO DE SALUD",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "15:08",
+     "salida": "17:56",
+     "visitante": "SEVILLA CARNERO, CARMEN LOURDES",
+     "entidad": "CONADIS",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    },
+    {
+     "fecha": "2026-11-23",
+     "hora": "15:04",
+     "salida": "17:56",
+     "visitante": "RODRIGUEZ NIETO , RUDY PAMELA",
+     "entidad": "INCLUIDOS DE ASC DE AUTISMO",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Krklec Torres, Frank",
    "sigla": "RP",
    "total": 224,
@@ -52250,500 +52744,6 @@
      "motivo": "NORMAL - TERCERA VICE PRESIDENCIADE LA CAMARA DE DIPUTADOS MESA DE TRABAJO",
      "tipo": "Normal",
      "anfitrion": "YATACO TORREALVA, JOSE RICARDO"
-    }
-   ]
-  },
-  {
-   "camara": "D",
-   "nombre": "Santana Vera, Milagros Karina",
-   "sigla": "PBG",
-   "total": 212,
-   "al_congresista": 181,
-   "dias": 35,
-   "por_mes": {
-    "2026-08": 34,
-    "2026-09": 75,
-    "2026-10": 31,
-    "2026-11": 59,
-    "2026-12": 13
-   },
-   "top_entidades": [
-    [
-     "CONFECAS",
-     9
-    ],
-    [
-     "HOSPITAL DE BARRANCA",
-     4
-    ],
-    [
-     "ANA CHANCAY",
-     4
-    ],
-    [
-     "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
-     3
-    ],
-    [
-     "ASOCIACION INCLUIDOS",
-     3
-    ],
-    [
-     "CONASMAPE",
-     3
-    ],
-    [
-     "FENAPTEASP",
-     2
-    ],
-    [
-     "MINSA",
-     2
-    ]
-   ],
-   "top_tipos": [
-    [
-     "Normal",
-     194
-    ],
-    [
-     "Eventos y ceremonias",
-     18
-    ]
-   ],
-   "por_tipo_entidad": [
-    [
-     "Sin entidad / particular",
-     90
-    ],
-    [
-     "Otros",
-     75
-    ],
-    [
-     "Sector público",
-     34
-    ],
-    [
-     "Gremio o sindicato",
-     7
-    ],
-    [
-     "Sociedad civil",
-     6
-    ]
-   ],
-   "empresas": [],
-   "proveedores_congreso": [],
-   "frecuentes": [
-    {
-     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
-     "visitas": 3,
-     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
-     "ultima": "2026-12-30"
-    }
-   ],
-   "fuera_de_horario": 0,
-   "ultimas": [
-    {
-     "fecha": "2026-12-30",
-     "hora": "09:41",
-     "salida": "14:46",
-     "visitante": "LARIOS LARIOS, DIANA DENSSA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
-    },
-    {
-     "fecha": "2026-12-30",
-     "hora": "09:00",
-     "salida": "15:55",
-     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
-     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "10:13",
-     "salida": "11:10",
-     "visitante": "JIMENEZ CASTILLO, NESTOR",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:32",
-     "salida": "12:14",
-     "visitante": "CALLA MAMANI, PATRICIA SILVIA",
-     "entidad": "ANUPP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:15",
-     "salida": "12:05",
-     "visitante": "SANCHEZ HAU , GERARDO JAVIER",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:13",
-     "salida": "12:05",
-     "visitante": "LAIZA CUYUBANBA, ITALO",
-     "entidad": "MOVEMOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:12",
-     "salida": "12:15",
-     "visitante": "PAUCAR SULLCA , SOLEDAD",
-     "entidad": "ANUP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:11",
-     "salida": "12:15",
-     "visitante": "BARDALES TITO, ELIZABETH LUZ",
-     "entidad": "UNUP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "11:10",
-     "salida": "12:15",
-     "visitante": "TUESTA CANAHUALPA, KAREN MILUSKA",
-     "entidad": "ASOCIACION NACIONAL DE UNIVERSIDADES PUBLICAS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "10:29",
-     "salida": "11:24",
-     "visitante": "RIVERA ROJAS , PABLO RUBEN",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "10:28",
-     "salida": "11:24",
-     "visitante": "CAYETANO ISLA , SAUL DOMINGO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-11",
-     "hora": "16:15",
-     "salida": "17:08",
-     "visitante": "NICHO MACHADO, JOSE CARLOS",
-     "entidad": "DIRECCION GENERAL DE GOBIERNO INTERIOR",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-12-07",
-     "hora": "14:40",
-     "salida": "17:03",
-     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
-     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "18:31",
-     "salida": "19:28",
-     "visitante": "VILLON AZAÑERO, STEVEN GERARD",
-     "entidad": "",
-     "motivo": "OTROS",
-     "tipo": "NORMAL",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-26",
-     "hora": "18:31",
-     "salida": "19:28",
-     "visitante": "PORRAS REYES, BRUNO PHELIPPE",
-     "entidad": "",
-     "motivo": "OTROS",
-     "tipo": "NORMAL",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "15:05",
-     "salida": "15:59",
-     "visitante": "BASURCO CAVERO, ROSA ESPERANZA",
-     "entidad": "FENAPTEASP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "15:05",
-     "salida": "15:59",
-     "visitante": "GUADALUPE ANTIALON, GLORIA YOVANA",
-     "entidad": "PERSONAL DE SALUD DE LAS FUERZAS ARMADAS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "15:04",
-     "salida": "15:59",
-     "visitante": "BRIONES CASTILLO, ZOILA INES",
-     "entidad": "ENTIDAD PRIVADA - FENAPTEASP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "15:04",
-     "salida": "15:59",
-     "visitante": "BALAGUER ARANA, MERCEDES ROSA",
-     "entidad": "FENAPTEASP",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "15:03",
-     "salida": "15:59",
-     "visitante": "YGNACIO CASTAÑEDA, YAJAIRA MELISSA",
-     "entidad": "SECRETARIA DE LA ORGANIZACION DE LA FEDERACION DE ENFERMER",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "10:29",
-     "salida": "12:06",
-     "visitante": "HILARIO OSORIO, OLIVIA MARIA",
-     "entidad": "COLEGIO DE OBSTETRAS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "10:19",
-     "salida": "12:06",
-     "visitante": "DE LA CRUZ ATENCIO, NILA PATRICIA",
-     "entidad": "FEDERACION DE OBSTETRAS DEL MINISTERIO DE SALUD",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
-    },
-    {
-     "fecha": "2026-11-25",
-     "hora": "10:18",
-     "salida": "12:06",
-     "visitante": "PEÑA RODRIGUEZ, HAYDEE BEATRIZ",
-     "entidad": "ENTIDAD PÚBLICA - FEDERACION DE OBSTETRAS DEL MINISTERIO DE SALUD",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "PANTA SALDARRIAGA, ELBERT"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "15:08",
-     "salida": "17:56",
-     "visitante": "SEVILLA CARNERO, CARMEN LOURDES",
-     "entidad": "CONADIS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "15:04",
-     "salida": "17:56",
-     "visitante": "RODRIGUEZ NIETO , RUDY PAMELA",
-     "entidad": "INCLUIDOS DE ASC DE AUTISMO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "15:04",
-     "salida": "17:56",
-     "visitante": "ORTIZ ROJAS, FIORELLA LUZ",
-     "entidad": "ASOCIACION INCLUIDOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "15:03",
-     "salida": "17:56",
-     "visitante": "CASTILLO ESPINOZA, CELESTINA",
-     "entidad": "ASOCIACION INCLUIDOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "15:02",
-     "salida": "17:56",
-     "visitante": "TRUJILLO GONZALES, ELVIRA",
-     "entidad": "INCLUIDOS ASC DE AUTISMO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "15:01",
-     "salida": "17:56",
-     "visitante": "QUILLAY PALOMARES, MILAGROS AURIA",
-     "entidad": "ASOCIACION INCLUIDOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "15:00",
-     "salida": "17:56",
-     "visitante": "YARLEQUE ALVAREZ, ELSA MARGARITA",
-     "entidad": "SONRISOLOGOS",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "14:42",
-     "salida": "17:56",
-     "visitante": "CANEVARO MONTESINOS , JEAN CARLOS",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "14:41",
-     "salida": "17:56",
-     "visitante": "BACA RIOS, CANDY SHIRLEY",
-     "entidad": "MUNICIPALIDAD DE HUARAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "14:40",
-     "salida": "17:56",
-     "visitante": "BONIFACIO PINEDO , ELIAS ELISEO",
-     "entidad": "MUNICPALIDAD DE HURAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "11:39",
-     "salida": "12:51",
-     "visitante": "GUEVARA SLEE, LUIS ANTONIO",
-     "entidad": "AGENCIA DE NOTICIA LIMA PAGINA WEB Y DIGITAL",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "10:52",
-     "salida": "11:40",
-     "visitante": "HURTADO PALOMARES, DANIEL SERAPIO",
-     "entidad": "MUNICIPALIDAD DISTRITAL DE HUANCAYA",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "10:52",
-     "salida": "11:40",
-     "visitante": "SANDOVAL CASAS, HERACLIO LIDIO",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "10:51",
-     "salida": "11:40",
-     "visitante": "SANDOVAL CASAS , CARMELA JULIANA",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-23",
-     "hora": "10:50",
-     "salida": "11:40",
-     "visitante": "HURTADO SANDOVAL , DANIEL ALBERT SOCRATES",
-     "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "12:39",
-     "salida": "14:25",
-     "visitante": "JAIME PICHILINGUE, DORIS MAGDALENA",
-     "entidad": "HOSPITAL REGIONAL DE HUACHO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
-    },
-    {
-     "fecha": "2026-11-13",
-     "hora": "12:32",
-     "salida": "14:25",
-     "visitante": "GANBOA ENCISO, OSCAR LUIS",
-     "entidad": "HOSPITAL CARLOS NANFRANCO",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "SANTANA VERA, MILAGROS KARINA"
     }
    ]
   },
@@ -71053,15 +71053,15 @@
    "camara": "D",
    "nombre": "Valqui Calderón, Demetrio Flavio",
    "sigla": "PCO",
-   "total": 137,
-   "al_congresista": 121,
-   "dias": 39,
+   "total": 138,
+   "al_congresista": 122,
+   "dias": 40,
    "por_mes": {
     "2026-08": 4,
     "2026-09": 32,
     "2026-10": 64,
     "2026-11": 30,
-    "2026-12": 7
+    "2026-12": 8
    },
    "top_entidades": [
     [
@@ -71100,7 +71100,7 @@
    "top_tipos": [
     [
      "Normal",
-     134
+     135
     ],
     [
      "Sesión de comisión",
@@ -71110,7 +71110,7 @@
    "por_tipo_entidad": [
     [
      "Sin entidad / particular",
-     60
+     61
     ],
     [
      "Otros",
@@ -71168,6 +71168,12 @@
      "ultima": "2026-09-30"
     },
     {
+     "visitante": "IZQUIERDO VERA, WILLIAM MANUEL",
+     "visitas": 3,
+     "entidad": "",
+     "ultima": "2026-12-31"
+    },
+    {
      "visitante": "CASTILLO CALDAS , MARIO CAMADULENSES",
      "visitas": 3,
      "entidad": "",
@@ -71190,16 +71196,20 @@
      "visitas": 3,
      "entidad": "AZUCARERA POMALCA",
      "ultima": "2026-10-28"
-    },
-    {
-     "visitante": "VIDAURRE GARCIA, VICTOR BERLAINE",
-     "visitas": 3,
-     "entidad": "",
-     "ultima": "2026-10-28"
     }
    ],
    "fuera_de_horario": 0,
    "ultimas": [
+    {
+     "fecha": "2026-12-31",
+     "hora": "09:46",
+     "salida": "10:11",
+     "visitante": "IZQUIERDO VERA, WILLIAM MANUEL",
+     "entidad": "",
+     "motivo": "NORMAL",
+     "tipo": "Normal",
+     "anfitrion": "VALQUI CALDERON, DEMETRIO FLAVIO"
+    },
     {
      "fecha": "2026-12-11",
      "hora": "10:19",
@@ -71586,16 +71596,6 @@
      "salida": "16:59",
      "visitante": "CALDERON RODRIGUEZ, JOSE WILFREDO",
      "entidad": "",
-     "motivo": "NORMAL",
-     "tipo": "Normal",
-     "anfitrion": "VALQUI CALDERON, DEMETRIO FLAVIO"
-    },
-    {
-     "fecha": "2026-10-30",
-     "hora": "16:22",
-     "salida": "16:59",
-     "visitante": "VERA DAMIAN , ROMAN EDINSON",
-     "entidad": "SINDICATO NACI. DE TRAB. DE LA AUTORIDAD NACIONAL DEL AGUA",
      "motivo": "NORMAL",
      "tipo": "Normal",
      "anfitrion": "VALQUI CALDERON, DEMETRIO FLAVIO"
