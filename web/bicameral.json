@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generado": "2026-12-30",
+  "generado": "2026-12-31",
   "periodo": "2026-2031",
   "instalacion": "2026-07-27",
   "fuente": "api.congreso.gob.pe/spley-portal-service (codTipoParl S/D/C) · padrón: senado/diputados.congreso.gob.pe"
  },
  "totales": {
-  "proyectos": 1361,
+  "proyectos": 1365,
   "leyes": 32,
   "congresistas": 190
  },
  "camaras": {
   "D": {
    "nombre": "Cámara de Diputados",
-   "proyectos": 1291,
+   "proyectos": 1295,
    "leyes": 3,
    "archivados": 98,
    "por_estado": {
@@ -21,7 +21,7 @@
     "Archivado de Plano": 95,
     "CON DICTAMEN": 71,
     "Expediente de propuesta legislativa remitida al senado de la república": 67,
-    "PRESENTADO": 36,
+    "PRESENTADO": 40,
     "EN AGENDA DEL PLENO": 21,
     "Retirado por su Autor": 15,
     "Publicada en el Diario Oficial El Peruano": 3,
@@ -34,10 +34,10 @@
     "2026-09": 361,
     "2026-10": 264,
     "2026-11": 273,
-    "2026-12": 291
+    "2026-12": 295
    },
    "por_proponente": {
-    "Cámara de Diputados": 1026,
+    "Cámara de Diputados": 1030,
     "PODER EJECUTIVO": 180,
     "Colegios Profesionales": 32,
     "Poder Judicial": 18,
@@ -51,12 +51,12 @@
     "Otros": 294,
     "Justicia y penal": 146,
     "Educación": 116,
+    "Economía y tributación": 113,
     "Salud": 112,
-    "Economía y tributación": 112,
-    "Transporte e infraestructura": 95,
-    "Seguridad y orden": 72,
+    "Transporte e infraestructura": 96,
+    "Seguridad y orden": 73,
     "Declarativa / simbólica": 70,
-    "Trabajo y pensiones": 68,
+    "Trabajo y pensiones": 69,
     "Ambiente y recursos": 53,
     "Mujer, familia y niñez": 48,
     "Reforma política y electoral": 43,
@@ -64,20 +64,20 @@
     "Agrario, pesca y rural": 26
    },
    "agenda": {
-    "Inversión, empleo y competitividad": 239,
+    "Inversión, empleo y competitividad": 241,
     "Actualización (periodo anterior)": 204,
     "Capital humano: educación y salud": 183,
-    "Seguridad y Estado de derecho": 168,
+    "Seguridad y Estado de derecho": 169,
     "Otros": 147,
     "Inclusión y protección social": 79,
-    "Infraestructura y conectividad": 73,
+    "Infraestructura y conectividad": 74,
     "Finanzas públicas y presupuesto": 57,
     "Reforma política e institucional": 55,
     "Gestión del Estado y simplificación": 37,
     "Simbólico / declarativo": 25,
     "Ambiente y gestión de riesgos": 24
    },
-   "pct_desarrollo": 79.1,
+   "pct_desarrollo": 79.2,
    "pct_simbolico": 2.3,
    "riesgo_fiscal": 76,
    "actualizaciones": 204,
@@ -103,10 +103,10 @@
     {
      "bancada": "Ahora Nación",
      "miembros": 10,
-     "proyectos": 146,
-     "por_miembro": 14.6,
+     "proyectos": 147,
+     "por_miembro": 14.7,
      "actualizaciones": 0,
-     "pct_desarrollo": 78.8,
+     "pct_desarrollo": 78.9,
      "pct_simbolico": 3.4
     },
     {
@@ -130,10 +130,10 @@
     {
      "bancada": "Partido del Buen Gobierno",
      "miembros": 18,
-     "proyectos": 83,
-     "por_miembro": 4.6,
+     "proyectos": 86,
+     "por_miembro": 4.8,
      "actualizaciones": 0,
-     "pct_desarrollo": 75.9,
+     "pct_desarrollo": 76.7,
      "pct_simbolico": 0.0
     },
     {
@@ -2433,12 +2433,19 @@
    "genero": "masculino",
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/colchado-huamani-harvey-julio/",
-   "principal": 24,
-   "firmas": 79,
+   "principal": 25,
+   "firmas": 80,
    "simbolicos": 0,
    "actualizaciones": 0,
-   "desarrollo": 23,
+   "desarrollo": 24,
    "proyectos": [
+    {
+     "codigo": "01292-2026-2031-CD",
+     "fecha": "2026-12-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA FORTALECER LA PERSECUCIÓN PENAL DE LAS ORGANIZACIONES CRIMINALES",
+     "estado": "PRESENTADO",
+     "agenda": "Seguridad y Estado de derecho"
+    },
     {
      "codigo": "01291-2026-2031-CD",
      "fecha": "2026-12-30",
@@ -5436,7 +5443,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/buitron-martinez-freshman/",
    "principal": 11,
-   "firmas": 138,
+   "firmas": 139,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 9,
@@ -5972,7 +5979,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/manrique-olivera-bernardino-jair/",
    "principal": 10,
-   "firmas": 87,
+   "firmas": 88,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 6,
@@ -6059,7 +6066,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/meneses-crispin-angel-renato/",
    "principal": 10,
-   "firmas": 120,
+   "firmas": 121,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 9,
@@ -6560,7 +6567,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/fernandez-nina-nery-rodolfo/",
    "principal": 9,
-   "firmas": 20,
+   "firmas": 23,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -7370,7 +7377,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/benitez-barrionuevo-jessica/",
    "principal": 7,
-   "firmas": 57,
+   "firmas": 60,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 7,
@@ -8178,6 +8185,65 @@
   },
   {
    "camara": "D",
+   "nombre": "Quispe Candia, Luis Eliseo",
+   "bancada": "Partido del Buen Gobierno",
+   "sigla": "PBG",
+   "distrito": "Lima Metropolitana",
+   "genero": "masculino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/quispe-candia-luis-eliseo/",
+   "principal": 6,
+   "firmas": 65,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 6,
+   "proyectos": [
+    {
+     "codigo": "01294-2026-2031-CD",
+     "fecha": "2026-12-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA SEGURIDAD Y RESILIENCIA DE LA INFRAESTRUCTURA Y SERVICIOS DE TRANSPORTES ANTE RIESGOS DE DESASTRES NATURALES POR EFECTO DEL CAMBIO CLIMÁTICO",
+     "estado": "PRESENTADO",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "01226-2026-2031-CD",
+     "fecha": "2026-12-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "01224-2026-2031-CD",
+     "fecha": "2026-12-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA FISCALIZACIÓN CIUDADANA DE TRÁNSITO Y TRANSPORTE.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "01223-2026-2031-CD",
+     "fecha": "2026-12-22",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INSPECCIÓN TÉCNICA VEHICULAR PARA MAYOR SEGURIDAD VIAL Y MENOR CONTAMINACIÓN AMBIENTAL.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00895-2026-2031-CD",
+     "fecha": "2026-11-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE DE PERSONAS Y MERCANCÍAS.",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    },
+    {
+     "codigo": "00888-2026-2031-CD",
+     "fecha": "2026-11-19",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30936, LEY QUE PROMUEVE Y REGULA EL USO DE LA BICICLETA COMO MEDIO DE TRANSPORTE SOSTENIBLE; PARA FOMENTAR EL DESARROLLO DE LA INFRAESTRUCTURA CICLOVIAL SEGURA Y LOS SISTEMAS DE BICICLETAS PÚBLICAS",
+     "estado": "EN COMISIÓN",
+     "agenda": "Infraestructura y conectividad"
+    }
+   ]
+  },
+  {
+   "camara": "D",
    "nombre": "Yataco Torrealva, José Ricardo",
    "bancada": "Partido Cívico Obras",
    "sigla": "PCO",
@@ -8705,58 +8771,6 @@
   },
   {
    "camara": "D",
-   "nombre": "Quispe Candia, Luis Eliseo",
-   "bancada": "Partido del Buen Gobierno",
-   "sigla": "PBG",
-   "distrito": "Lima Metropolitana",
-   "genero": "masculino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/quispe-candia-luis-eliseo/",
-   "principal": 5,
-   "firmas": 62,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 5,
-   "proyectos": [
-    {
-     "codigo": "01226-2026-2031-CD",
-     "fecha": "2026-12-22",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA IMPLEMENTACIÓN OBLIGATORIA DE LA EDUCACIÓN EN SEGURIDAD VIAL DESDE LA NIÑEZ Y ESTABLECE MEDIDAS PARA ENTORNOS ESCOLARES SEGUROS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "01224-2026-2031-CD",
-     "fecha": "2026-12-22",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA FISCALIZACIÓN CIUDADANA DE TRÁNSITO Y TRANSPORTE.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "01223-2026-2031-CD",
-     "fecha": "2026-12-22",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA INSPECCIÓN TÉCNICA VEHICULAR PARA MAYOR SEGURIDAD VIAL Y MENOR CONTAMINACIÓN AMBIENTAL.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00895-2026-2031-CD",
-     "fecha": "2026-11-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE DE PERSONAS Y MERCANCÍAS.",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    },
-    {
-     "codigo": "00888-2026-2031-CD",
-     "fecha": "2026-11-19",
-     "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30936, LEY QUE PROMUEVE Y REGULA EL USO DE LA BICICLETA COMO MEDIO DE TRANSPORTE SOSTENIBLE; PARA FOMENTAR EL DESARROLLO DE LA INFRAESTRUCTURA CICLOVIAL SEGURA Y LOS SISTEMAS DE BICICLETAS PÚBLICAS",
-     "estado": "EN COMISIÓN",
-     "agenda": "Infraestructura y conectividad"
-    }
-   ]
-  },
-  {
-   "camara": "D",
    "nombre": "Tapullima Insapillo, Jacqueline Viviana",
    "bancada": "Juntos por el Perú",
    "sigla": "JP",
@@ -8959,7 +8973,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/castrejon-fernandez-segundo-juan/",
    "principal": 4,
-   "firmas": 33,
+   "firmas": 35,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -9004,7 +9018,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/marcelo-salazar-jose-miguel/",
    "principal": 4,
-   "firmas": 61,
+   "firmas": 62,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 4,
@@ -9094,7 +9108,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/molina-soto-nathaly-milagros/",
    "principal": 4,
-   "firmas": 41,
+   "firmas": 44,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 3,
@@ -9381,7 +9395,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/espinoza-huillca-edwin/",
    "principal": 3,
-   "firmas": 53,
+   "firmas": 55,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 2,
@@ -9947,7 +9961,7 @@
    "condicion": "en ejercicio",
    "link": "https://diputados.congreso.gob.pe/diputado/reto-otero-oscar-de-jesus/",
    "principal": 2,
-   "firmas": 6,
+   "firmas": 7,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 2,
@@ -9965,6 +9979,37 @@
      "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA PRIORIDAD DE ATENCIÓN ESTATAL A LAS PERSONAS DEFENSORAS DE DERECHOS HUMANOS QUE DESARROLLAN ACTIVIDADES EN FAVOR DE LAS POBLACIONES ASENTADAS EN LA AMAZONÍA PERUANA",
      "estado": "PRESENTADO",
      "agenda": "Seguridad y Estado de derecho"
+    }
+   ]
+  },
+  {
+   "camara": "D",
+   "nombre": "Santana Vera, Milagros Karina",
+   "bancada": "Partido del Buen Gobierno",
+   "sigla": "PBG",
+   "distrito": "Lima Provincias",
+   "genero": "femenino",
+   "condicion": "en ejercicio",
+   "link": "https://diputados.congreso.gob.pe/diputado/santana-vera-milagros-karina/",
+   "principal": 2,
+   "firmas": 12,
+   "simbolicos": 0,
+   "actualizaciones": 0,
+   "desarrollo": 2,
+   "proyectos": [
+    {
+     "codigo": "01295-2026-2031-CD",
+     "fecha": "2026-12-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL VALOR CULTURAL DEL PALLAQUEO TRADICIONAL Y ESTABLECE MEDIDAS DE SALVAGUARDA CULTURAL, ORGANIZATIVA Y DE INCLUSIÓN SOCIOECONÓMICA PARA LAS PERSONAS PALLAQUERAS DEL PERÚ",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
+    },
+    {
+     "codigo": "01293-2026-2031-CD",
+     "fecha": "2026-12-30",
+     "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA CONTINUIDAD LABORAL Y LA PROTECCIÓN INTEGRAL DE LOS SERVIDORES CON DIAGNÓSTICO ONCOLÓGICO EN EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS (CAS)",
+     "estado": "PRESENTADO",
+     "agenda": "Inversión, empleo y competitividad"
     }
    ]
   },
@@ -10352,22 +10397,6 @@
    "link": "https://diputados.congreso.gob.pe/diputado/munoz-yurivilca-kim-tami/",
    "principal": 0,
    "firmas": 34,
-   "simbolicos": 0,
-   "actualizaciones": 0,
-   "desarrollo": 0,
-   "proyectos": []
-  },
-  {
-   "camara": "D",
-   "nombre": "Santana Vera, Milagros Karina",
-   "bancada": "Partido del Buen Gobierno",
-   "sigla": "PBG",
-   "distrito": "Lima Provincias",
-   "genero": "femenino",
-   "condicion": "en ejercicio",
-   "link": "https://diputados.congreso.gob.pe/diputado/santana-vera-milagros-karina/",
-   "principal": 0,
-   "firmas": 9,
    "simbolicos": 0,
    "actualizaciones": 0,
    "desarrollo": 0,
@@ -11505,6 +11534,42 @@
   }
  ],
  "proyectos": [
+  {
+   "codigo": "01295-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL VALOR CULTURAL DEL PALLAQUEO TRADICIONAL Y ESTABLECE MEDIDAS DE SALVAGUARDA CULTURAL, ORGANIZATIVA Y DE INCLUSIÓN SOCIOECONÓMICA PARA LAS PERSONAS PALLAQUERAS DEL PERÚ",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Santana Vera, Milagros Karina"
+  },
+  {
+   "codigo": "01294-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA SEGURIDAD Y RESILIENCIA DE LA INFRAESTRUCTURA Y SERVICIOS DE TRANSPORTES ANTE RIESGOS DE DESASTRES NATURALES POR EFECTO DEL CAMBIO CLIMÁTICO",
+   "estado": "PRESENTADO",
+   "agenda": "Infraestructura y conectividad",
+   "autor": "Quispe Candia, Luis Eliseo"
+  },
+  {
+   "codigo": "01293-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA CONTINUIDAD LABORAL Y LA PROTECCIÓN INTEGRAL DE LOS SERVIDORES CON DIAGNÓSTICO ONCOLÓGICO EN EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS (CAS)",
+   "estado": "PRESENTADO",
+   "agenda": "Inversión, empleo y competitividad",
+   "autor": "Santana Vera, Milagros Karina"
+  },
+  {
+   "codigo": "01292-2026-2031-CD",
+   "camara": "D",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA FORTALECER LA PERSECUCIÓN PENAL DE LAS ORGANIZACIONES CRIMINALES",
+   "estado": "PRESENTADO",
+   "agenda": "Seguridad y Estado de derecho",
+   "autor": "Colchado Huamani, Harvey Julio"
+  },
   {
    "codigo": "01291-2026-2031-CD",
    "camara": "D",
@@ -27655,6 +27720,46 @@
  ],
  "recientes": [
   {
+   "codigo": "01295-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL VALOR CULTURAL DEL PALLAQUEO TRADICIONAL Y ESTABLECE MEDIDAS DE SALVAGUARDA CULTURAL, ORGANIZATIVA Y DE INCLUSIÓN SOCIOECONÓMICA PARA LAS PERSONAS PALLAQUERAS DEL PERÚ",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01294-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA SEGURIDAD Y RESILIENCIA DE LA INFRAESTRUCTURA Y SERVICIOS DE TRANSPORTES ANTE RIESGOS DE DESASTRES NATURALES POR EFECTO DEL CAMBIO CLIMÁTICO",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Infraestructura y conectividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01293-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA CONTINUIDAD LABORAL Y LA PROTECCIÓN INTEGRAL DE LOS SERVIDORES CON DIAGNÓSTICO ONCOLÓGICO EN EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS (CAS)",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Inversión, empleo y competitividad",
+   "riesgo_fiscal": false
+  },
+  {
+   "codigo": "01292-2026-2031-CD",
+   "camara": "D",
+   "estado": "PRESENTADO",
+   "fecha": "2026-12-30",
+   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO, PARA FORTALECER LA PERSECUCIÓN PENAL DE LAS ORGANIZACIONES CRIMINALES",
+   "proponente": "Cámara de Diputados",
+   "agenda": "Seguridad y Estado de derecho",
+   "riesgo_fiscal": false
+  },
+  {
    "codigo": "01291-2026-2031-CD",
    "camara": "D",
    "estado": "PRESENTADO",
@@ -28012,46 +28117,6 @@
    "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA RECONOCER LA LENGUA DE SEÑAS PERUANA COMO ALTERNATIVA DE ACREDITACIÓN DEL REQUISITO LINGÜÍSTICO PARA LA OBTENCIÓN DE GRADOS ACADÉMICOS.",
    "proponente": "Cámara de Diputados",
    "agenda": "Capital humano: educación y salud",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01255-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-28",
-   "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE INCORPORA EL RECONOCIMIENTO EXPRESO DEL DERECHO FUNDAMENTAL A LA PROTESTA PACÍFICA EN LA CONSTITUCIÓN POLÍTICA DEL PERÚ",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Reforma política e institucional",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01254-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-28",
-   "titulo": "PROPOSICIÓN LEGISLATIVA DE RESCATE ECONÓMICO FAMILIAR QUE AUTORIZA EL RETIRO EXTRAORDINARIO DE FONDOS PREVISIONALES PARA PROTEGER A LAS FAMILIAS FRENTE AL FENÓMENO DEL NIÑO.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Inversión, empleo y competitividad",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01253-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-28",
-   "titulo": "PROPOSICIÓN LEGISLATIVA QUE DESIGNA AL MINISTERIO DE DEFENSA COMO AUTORIDAD AERONÁUTICA DE LA AVIACIÓN DE ESTADO DEL PERÚ, EJERCIDO POR LA DIRECCIÓN GENERAL DE AVIACIÓN DE ESTADO DE LA FUERZA AÉREA DEL PERÚ, QUE ES LA INSTITUCIÓN COORDINADORA ANTE LA DIRECCIÓN GENERAL DE AERONÁUTICA CIVIL",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Otros",
-   "riesgo_fiscal": false
-  },
-  {
-   "codigo": "01252-2026-2031-CD",
-   "camara": "D",
-   "estado": "EN COMISIÓN",
-   "fecha": "2026-12-28",
-   "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTICULO 179 DE LA CONSTITUCIÓN Política DEL PERÚ, RESPECTO A LA ELECCIÓN DEL REPRESENTANTE DE LOS COLEGIOS DE ABOGADOS ANTE EL JURADO NACIONAL DE ELECCIONES.",
-   "proponente": "Cámara de Diputados",
-   "agenda": "Reforma política e institucional",
    "riesgo_fiscal": false
   }
  ]
